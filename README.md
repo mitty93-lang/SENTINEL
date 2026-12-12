@@ -14,6 +14,6 @@ The starter release evaluates synthetic security test observations against expli
 
 [Source and usage instructions](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0) · [Complete ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip) · SHA-256 `91ddb3069ea522ae5966daf7381b36c882d7cb457d0ca183cdbaa16f376e7870`.
 
-The release ledger records actual verified publication and the hourly task status separately.
+The initial software release has been published and verified. SENTINEL's independent hourly R&D task is active; every successful cycle must publish a functional software increment, complete source, a reproducible ZIP and verification evidence. The release ledger records actual publication outcomes separately.
 
 [Discovery index](llms.txt) · [Publication ledger](publication.json).
