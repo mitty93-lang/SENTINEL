@@ -17,3 +17,7 @@ The starter release evaluates synthetic security test observations against expli
 The initial software release has been published and verified. SENTINEL's independent hourly R&D task is active; every successful cycle must publish a functional software increment, complete source, a reproducible ZIP and verification evidence. The release ledger records actual publication outcomes separately.
 
 [Discovery index](llms.txt) · [Publication ledger](publication.json).
+
+## Offensive security market catalogue
+
+SENTINEL uses the same catalogue-first development methodology as NULLIFY, with its own independent market taxonomy and release queue. The [initial researched market catalogue](catalogue/market-v1.0.0.json) defines 24 domains, 96 capability categories and 72 professional offerings, with permanent identifiers and 12 source references. Existing starter workstream IDs and published artifacts remain preserved. Market classifications are research records, not a commitment to publish intrusion tools. Each engineering release must perform a practical authorized assessment function using real supported inputs; synthetic fixtures are test evidence, not a substitute for functionality. The catalogue is an initial taxonomy, not a complete market census.
