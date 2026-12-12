@@ -49,3 +49,7 @@
 - **Android Manifest Permission Gate (SEN-MOBILE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-MOBILE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-MOBILE-001/SENTINEL-SEN-MOBILE-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.11.json)
+
+- **Offline Traffic Policy Gate (SEN-WIRE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/SENTINEL-SEN-WIRE-001-v0.1.0.zip) · 8 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.12.json)

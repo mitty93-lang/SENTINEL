@@ -1,0 +1,13 @@
+{
+  "id": "SEN-WIRE-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T12:39:58.023Z",
+  "tests_passed": 8,
+  "package_sha256": "a373e9f91c1aa7bd98ddb452c574f5d8759ccfe7f7555649839ed86950ed7617",
+  "package_git_blob": "83d0332271fcf0a81d4049a2feaa25741427e929",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/SENTINEL-SEN-WIRE-001-v0.1.0.zip",
+  "catalogue": "catalogue/manifest-v0.2.12.json",
+  "artifact_commit": "f7e44c3697de08dc97b74c082e0bf177cc3fff3f",
+  "expected_base_commit": "c88b565732e7ab26db240c888172f902a23bc32d"
+}
