@@ -51,3 +51,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **Access Decision Evaluator (SEN-IDENTITY-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-IDENTITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-IDENTITY-001/SENTINEL-SEN-IDENTITY-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.7.json)
+
+- **OpenAPI Access Policy Gate (SEN-WEB-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-WEB-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-WEB-001/SENTINEL-SEN-WEB-001-v0.1.0.zip) · 6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.8.json)

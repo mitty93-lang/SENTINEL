@@ -1,0 +1,11 @@
+test_bad_schemes (test_tool.Tests.test_bad_schemes) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_inherited_and_public_override (test_tool.Tests.test_inherited_and_public_override) ... ok
+test_missing_expected_and_unlisted_operations (test_tool.Tests.test_missing_expected_and_unlisted_operations) ... ok
+test_optional_anonymous_alternative (test_tool.Tests.test_optional_anonymous_alternative) ... ok
+test_requires_responses (test_tool.Tests.test_requires_responses) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.039s
+
+OK

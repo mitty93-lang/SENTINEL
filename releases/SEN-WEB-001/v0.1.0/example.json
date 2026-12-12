@@ -1,0 +1,5 @@
+{"openapi":"3.0.3","info":{"title":"Fixture API","version":"1"},
+ "components":{"securitySchemes":{"token":{"type":"http","scheme":"bearer"}}},
+ "security":[{"token":[]}],
+ "paths":{"/inventory":{"get":{"responses":{"200":{"description":"OK"}}}},
+          "/health":{"get":{"security":[],"responses":{"200":{"description":"OK"}}}}}}
