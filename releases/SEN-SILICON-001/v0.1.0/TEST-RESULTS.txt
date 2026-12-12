@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_empty (test_tool.Tests.test_empty) ... ok
+test_identical (test_tool.Tests.test_identical) ... ok
+test_reject_symlink (test_tool.Tests.test_reject_symlink) ... ok
+test_size_difference_and_range_coalescing (test_tool.Tests.test_size_difference_and_range_coalescing) ... ok
+test_two_nonadjacent_changes (test_tool.Tests.test_two_nonadjacent_changes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.053s
+
+OK
