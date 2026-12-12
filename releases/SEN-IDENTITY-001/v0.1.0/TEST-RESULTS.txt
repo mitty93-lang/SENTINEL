@@ -1,0 +1,11 @@
+test_bad_grant_rejected (test_tool.Tests.test_bad_grant_rejected) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_expected_mismatch (test_tool.Tests.test_expected_mismatch) ... ok
+test_group_cycle_terminates (test_tool.Tests.test_group_cycle_terminates) ... ok
+test_inheritance_precedence_default (test_tool.Tests.test_inheritance_precedence_default) ... ok
+test_unrecognized_member_rejected (test_tool.Tests.test_unrecognized_member_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.045s
+
+OK

@@ -1,0 +1,14 @@
+{
+ "schema":"sentinel.access-export.v1",
+ "users":["user-a","user-b"],
+ "groups":["team","department"],
+ "memberships":[{"member":"user-a","group":"team"},{"member":"team","group":"department"}],
+ "grants":[
+  {"id":"g1","principal":"department","resource":"test-docs","action":"read","effect":"allow"},
+  {"id":"g2","principal":"user-a","resource":"test-docs","action":"write","effect":"deny"},
+  {"id":"g3","principal":"team","resource":"test-docs","action":"write","effect":"allow"}],
+ "requests":[
+  {"id":"q1","user":"user-a","resource":"test-docs","action":"read","expected":"allow"},
+  {"id":"q2","user":"user-a","resource":"test-docs","action":"write","expected":"deny"},
+  {"id":"q3","user":"user-b","resource":"test-docs","action":"read","expected":"deny"}]
+}
