@@ -1,0 +1,13 @@
+test_cli_bad_address (test_tool.Tests.test_cli_bad_address) ... ok
+test_cli_success (test_tool.Tests.test_cli_success) ... ok
+test_cli_violation (test_tool.Tests.test_cli_violation) ... ok
+test_direction_and_counts (test_tool.Tests.test_direction_and_counts) ... ok
+test_no_address_disclosure (test_tool.Tests.test_no_address_disclosure) ... ok
+test_reject_bad_header (test_tool.Tests.test_reject_bad_header) ... ok
+test_reject_default_route (test_tool.Tests.test_reject_default_route) ... ok
+test_reject_duplicate_keys (test_tool.Tests.test_reject_duplicate_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.156s
+
+OK

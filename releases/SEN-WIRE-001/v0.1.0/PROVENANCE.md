@@ -1,0 +1,1 @@
+Original implementation and tests for Synthicsoft Labs LLC. Included flow records are synthetic and use documentation addresses. No third-party capture or payload is redistributed. IP version handling uses Python's ipaddress module. Policy classification is based on the networks supplied by the operator.

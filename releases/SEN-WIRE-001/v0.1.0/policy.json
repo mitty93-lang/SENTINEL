@@ -1,0 +1,1 @@
+{"internal_networks":["192.0.2.0/24","2001:db8:1::/48"],"allowed_egress_protocols":["tcp","icmpv6"]}
