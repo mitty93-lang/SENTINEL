@@ -1,0 +1,21 @@
+{
+  "id": "SEN-IMPORT-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-23-02",
+  "built_at_utc": "2026-12-12T18:12:07.291242+00:00",
+  "tests_passed": 11,
+  "package_sha256": "ac4fcc4409f095e603f349f65154e9cfddb353aef1f693bb7af16c544f1e4901",
+  "package_git_blob": "dd0d0fd01228b2428b30371546b524bf20d028c4",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8074a871dd7098d0a672d811518f3280392016c8/releases/SEN-IMPORT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8074a871dd7098d0a672d811518f3280392016c8/releases/SEN-IMPORT-001/SENTINEL-SEN-IMPORT-001-v0.1.0.zip",
+  "artifact_commit": "8074a871dd7098d0a672d811518f3280392016c8",
+  "catalogue": "catalogue/manifest-v0.2.22.json",
+  "expected_base_commit": "521f0db606c0cc2c46488912223dff6b3eafee1f",
+  "sample": {
+    "inputs": 2,
+    "observations": 3,
+    "findings": 2,
+    "disagreements_preserved": 1
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
