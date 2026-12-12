@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_hash_and_metadata (test_tool.Tests.test_hash_and_metadata) ... ok
+test_multiple_files_and_empty (test_tool.Tests.test_multiple_files_and_empty) ... ok
+test_reject_directory (test_tool.Tests.test_reject_directory) ... ok
+test_reject_duplicates (test_tool.Tests.test_reject_duplicates) ... ok
+test_reject_symlink (test_tool.Tests.test_reject_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.043s
+
+OK

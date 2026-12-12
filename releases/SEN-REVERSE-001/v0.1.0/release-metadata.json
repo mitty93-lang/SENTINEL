@@ -1,0 +1,12 @@
+{
+  "id": "SEN-REVERSE-001",
+  "version": "0.1.0",
+  "name": "File Evidence Manifest",
+  "summary": "Compute SHA-256 and filesystem evidence from explicit local inputs.",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}
