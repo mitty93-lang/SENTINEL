@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0",
+  "project": "SENTINEL",
+  "id": "SEN-INTAKE-001",
+  "catalogue_ids": [
+    "SEN-CY-18-01",
+    "SEN-LEDGER-001"
+  ],
+  "name": "SENTINEL ATT&CK Market Corpus Audit",
+  "version": "0.1.0",
+  "release_date": "2026-12-12",
+  "artifact_type": "software",
+  "description": "Audits supplied ATT&CK-derived market corpus consistency and evidence limitations from a local ZIP.",
+  "creator": {
+    "name": "Adam Joseph Rivers",
+    "organization": "Synthicsoft Labs LLC"
+  },
+  "publisher": "Synthicsoft Labs LLC",
+  "contributors": [],
+  "automated_assistance": "Manus (Manus AI agent)",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "third_party_licenses": [
+    "MITRE ATT&CK Terms of Use; MITRE-ATTACK-LICENSE.txt"
+  ],
+  "repository": "https://github.com/mitty93-lang/SENTINEL",
+  "keywords": [
+    "cybersecurity",
+    "ATT&CK",
+    "market research",
+    "corpus validation",
+    "provenance"
+  ],
+  "requirements": [
+    "Python 3.10+",
+    "Python standard library"
+  ],
+  "coverage": "Audits the provided corpus structure; does not establish market completeness, product counts, or validated classifier performance.",
+  "source_references": [
+    "https://github.com/mitre/cti",
+    "https://attack.mitre.org/resources/legal-and-branding/terms-of-use/"
+  ],
+  "testing": {
+    "environment": "Ubuntu Linux sandbox; Python runtime recorded in TEST-RESULTS.txt",
+    "commands": [
+      "python3 -m unittest -v",
+      "python3 corpus_audit.py <archive.zip> --output <report.json>"
+    ],
+    "results": "4 unit tests passed; real supplied archive audit completed; two deterministic ZIP builds matched; clean extraction checksum validation and smoke tests passed."
+  },
+  "license_url": "https://github.com/mitty93-lang/NULLIFY"
+}

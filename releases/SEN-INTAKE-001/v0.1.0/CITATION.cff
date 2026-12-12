@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite this software and version."
+title: "SENTINEL ATT&CK Market Corpus Audit"
+version: "0.1.0"
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+repository-code: https://github.com/mitty93-lang/SENTINEL

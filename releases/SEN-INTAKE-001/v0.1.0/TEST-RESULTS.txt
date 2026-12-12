@@ -1,0 +1,10 @@
+SENTINEL SEN-INTAKE-001 v0.1.0 — release test record
+
+Environment: Ubuntu Linux sandbox; Python 3.12.3.
+Unit command: python3 -m unittest -v
+Unit results: 4 tests passed, 0 failed.
+Real-input command: python3 corpus_audit.py <supplied-market-archive.zip> --output <audit-report.json>
+Real-input result: completed against the supplied attack-market-output.zip; 867 technique records, 845 software records, and 11,608 valid unique software-to-technique relationships; 13 segments audited; two segments with zero mapped software links; six unmapped technique IDs in the IoT/OT mapping; mixed numeric scales in all 13 demand records; no model training provenance in the supplied model artifact.
+Metadata checks: release-metadata.json and schema.jsonld parsed as valid JSON. The MITRE copyright designation and full ATT&CK license were verified in the package and repository notice; generated JSON reports embed the designation, license text, and source links.
+Packaging: two deterministic builds produced byte-identical ZIP archives. The final archive was extracted to a clean temporary directory; SHA256SUMS verified; all four unit tests and the audit against the supplied archive passed from the extracted package.
+Publication evidence: the sibling versioned publication receipt records the immutable source commit, public package URL, package SHA-256, and readback verification after publication.
