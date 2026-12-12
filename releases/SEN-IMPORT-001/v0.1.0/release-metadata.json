@@ -1,0 +1,12 @@
+{
+  "id": "SEN-IMPORT-001",
+  "version": "0.1.0",
+  "name": "SARIF Findings Merger",
+  "summary": "Merge local SARIF exports into a findings index with source hashes and severity conflicts",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

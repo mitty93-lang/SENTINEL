@@ -1,0 +1,4 @@
+SENTINEL SEN-IMPORT-001 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+11 tests pass in source and after clean ZIP extraction. The sample imports two different SARIF files, preserves both source hashes and both severity levels for the shared finding, and emits two groups for three results. Tests also cover reversed order, byte-identical inputs, rule defaults, separate tools/regions, omitted unsafe paths, bad indexes, missing locations, duplicate keys, and CLI attribution. Independently rebuilt ZIP bytes match.

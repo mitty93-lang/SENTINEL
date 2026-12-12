@@ -1,0 +1,1 @@
+{"version":"2.1.0","runs":[{"tool":{"driver":{"name":"Example Style Audit","rules":[{"id":"style.blank","defaultConfiguration":{"level":"note"}}]}},"artifacts":[{"location":{"uri":"docs/guide.md"}}],"results":[{"ruleIndex":0,"message":{"text":"Use a blank line before headings."},"locations":[{"physicalLocation":{"artifactLocation":{"index":0},"region":{"startLine":8}}}]}]}]}
