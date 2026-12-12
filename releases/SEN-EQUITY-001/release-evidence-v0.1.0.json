@@ -1,0 +1,13 @@
+{
+  "id": "SEN-EQUITY-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T12:40:37.294Z",
+  "tests_passed": 7,
+  "package_sha256": "e84e692c8c00cb1c03117cbc3faa27b34046eec9c1e9d882cf94ee2aa2f04d49",
+  "package_git_blob": "558e5222faa696b89e0850f504fab3a0364495e1",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4afbde79ec1684f14be50106de4efbd8b23c71d8/releases/SEN-EQUITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4afbde79ec1684f14be50106de4efbd8b23c71d8/releases/SEN-EQUITY-001/SENTINEL-SEN-EQUITY-001-v0.1.0.zip",
+  "catalogue": "catalogue/manifest-v0.2.13.json",
+  "artifact_commit": "4afbde79ec1684f14be50106de4efbd8b23c71d8",
+  "expected_base_commit": "919439d606627f7be9b00be6ee24c7ef33e3bdd9"
+}
