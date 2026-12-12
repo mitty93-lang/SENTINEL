@@ -10,3 +10,5 @@ Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC
 6. If a tool fails, repair or narrow the increment within the same cycle. Persist actual tested artifacts and accurately record any unresolved publication fault. Do not count empty or documentation-only cycles.
 
 Schedule only after repository access and a complete trial publication are verified. Do not duplicate or change the NULLIFY task.
+
+Maintenance: run `python3 tools/verify_releases.py` after checkout. The verifier checks catalogue ZIP digests, source manifests, exact archive members, and attribution without executing any release package. The GitHub Actions workflow also runs unit tests for the verifier.

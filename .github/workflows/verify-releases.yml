@@ -1,0 +1,20 @@
+name: Verify SENTINEL releases
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out source
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Compare registered ZIPs and source
+        run: python3 tools/verify_releases.py
+      - name: Test the integrity checker
+        run: python3 -m unittest discover -s tools -v

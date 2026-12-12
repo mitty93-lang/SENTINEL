@@ -103,3 +103,6 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **Toy Parser Conformance Runner (SEN-FUZZ-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/SENTINEL-SEN-FUZZ-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.20.json)
+
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.21.json) · [Release integrity verifier](tools/verify_releases.py)
