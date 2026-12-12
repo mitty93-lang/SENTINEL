@@ -73,3 +73,7 @@
 - **Public Disclosure Ledger (SEN-LEDGER-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/SENTINEL-SEN-LEDGER-001-v0.1.0.zip) · 7 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.17.json)
+
+- **Sandbox Tool-Policy Trace Validator (SEN-AGENT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/SENTINEL-SEN-AGENT-001-v0.1.0.zip) · 7 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.18.json)

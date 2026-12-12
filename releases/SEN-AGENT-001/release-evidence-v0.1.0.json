@@ -1,0 +1,13 @@
+{
+  "id": "SEN-AGENT-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:42:38.346Z",
+  "tests_passed": 7,
+  "package_sha256": "c84be4e5203aa489c9b976789e216ed81985a1887a23ce98f52b8dc3ca2cd137",
+  "package_git_blob": "93a5dff73e0bda7f451425ad11fd506b79859b5b",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/SENTINEL-SEN-AGENT-001-v0.1.0.zip",
+  "artifact_commit": "ce671f0739350b0b7f8d152016246bb6749a7366",
+  "catalogue": "catalogue/manifest-v0.2.18.json",
+  "expected_base_commit": "e91ca3d17a9f18efcf39686f9897c5e051f42138"
+}
