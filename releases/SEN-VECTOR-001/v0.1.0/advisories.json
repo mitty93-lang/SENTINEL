@@ -1,0 +1,5 @@
+[
+  {"id":"DEMO-001","source":"https://example.invalid/advisories/001"},
+  {"id":"DEMO-002","source":"https://example.invalid/advisories/002"},
+  {"id":"DEMO-003","source":"https://example.invalid/advisories/003"}
+]

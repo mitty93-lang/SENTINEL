@@ -1,0 +1,12 @@
+test_citation_credentials_rejected (test_tool.Tests.test_citation_credentials_rejected) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_complete (test_tool.Tests.test_complete) ... ok
+test_counts (test_tool.Tests.test_counts) ... ok
+test_duplicate (test_tool.Tests.test_duplicate) ... ok
+test_receipt_does_not_close_open (test_tool.Tests.test_receipt_does_not_close_open) ... ok
+test_unknown_local_record (test_tool.Tests.test_unknown_local_record) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.073s
+
+OK
