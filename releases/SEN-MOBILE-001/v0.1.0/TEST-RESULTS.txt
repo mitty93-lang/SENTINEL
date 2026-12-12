@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_current_sdk (test_tool.Tests.test_current_sdk) ... ok
+test_dtd_rejected (test_tool.Tests.test_dtd_rejected) ... ok
+test_invalid_policy (test_tool.Tests.test_invalid_policy) ... ok
+test_missing_required (test_tool.Tests.test_missing_required) ... ok
+test_older_sdk (test_tool.Tests.test_older_sdk) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.037s
+
+OK
