@@ -1,0 +1,11 @@
+{
+  "id": "SEN-RECON-001",
+  "version": "0.1.0",
+  "tests_passed": 5,
+  "package_sha256": "f7e928cdc558733c4afaa6dd7e45e4ed4a6ca3a94397dffb32535706b147f335",
+  "package_git_blob": "4fea6ddbbc4a6da9a4fc77207ee2d9ceeed7918a",
+  "package_path": "releases/SEN-RECON-001/SENTINEL-SEN-RECON-001-v0.1.0.zip",
+  "source_path": "releases/SEN-RECON-001/v0.1.0",
+  "catalogue": "catalogue/manifest-v0.2.3.json",
+  "expected_base_commit": "b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955"
+}

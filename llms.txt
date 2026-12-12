@@ -13,3 +13,7 @@
 - **Detector Outcome Evaluator (SEN-EROSION-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-EROSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip) · 5 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.2.json)
+
+- **Asset Inventory CSV Normalizer (SEN-RECON-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-RECON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-RECON-001/SENTINEL-SEN-RECON-001-v0.1.0.zip) · 5 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.3.json)

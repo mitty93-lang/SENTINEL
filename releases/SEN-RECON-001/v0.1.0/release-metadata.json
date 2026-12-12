@@ -1,0 +1,12 @@
+{
+  "id": "SEN-RECON-001",
+  "version": "0.1.0",
+  "name": "Asset Inventory CSV Normalizer",
+  "summary": "Transform local inventory exports into deterministic JSONL.",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

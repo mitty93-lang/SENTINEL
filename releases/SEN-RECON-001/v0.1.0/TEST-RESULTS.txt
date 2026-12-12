@@ -1,0 +1,10 @@
+test_alias_collision (test_tool.Tests.test_alias_collision) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_duplicate_id (test_tool.Tests.test_duplicate_id) ... ok
+test_invalid_ip (test_tool.Tests.test_invalid_ip) ... ok
+test_normalize (test_tool.Tests.test_normalize) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.032s
+
+OK

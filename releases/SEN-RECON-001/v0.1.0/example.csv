@@ -1,0 +1,3 @@
+Asset ID,Hostname,IP Address,Asset Owner,Labels
+A-02,DEMO-2.INVALID.,2001:0db8::2,IT,critical;server;critical
+A-01,DEMO-1.INVALID,192.0.2.10,,workstation
