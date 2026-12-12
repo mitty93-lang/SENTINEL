@@ -1,0 +1,4 @@
+{"kit":"recovery-class","version":"1.0","materials":[
+  {"path":"example-facilitator.txt","role":"facilitator"},
+  {"path":"example-worksheet.csv","role":"worksheet"}
+]}

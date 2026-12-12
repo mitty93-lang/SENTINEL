@@ -1,0 +1,12 @@
+{
+  "id": "SEN-KIT-001",
+  "version": "0.1.0",
+  "name": "Classroom Kit Snapshot",
+  "summary": "Capture and restore explicitly selected passive classroom materials from a pinned content snapshot",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

@@ -1,0 +1,1 @@
+Original capture/restore tool and fictional recovery-workshop materials by Synthicsoft Labs LLC. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. Engineering assistance: Clueweld (ChatGPT). No range images, scripts, binaries or external training content are included.

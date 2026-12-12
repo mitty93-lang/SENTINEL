@@ -1,0 +1,8 @@
+SENTINEL SEN-KIT-001 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+Nine tests passed from source and clean extraction. Both CLI commands ran.
+Tests cover byte-exact reconstruction, reproducible locks, material and lock tampering,
+no overwrite, portable passive file formats, directory collisions and content deduplication.
+An independent CLI replay restored two files after removing the original input folder.
+Two release ZIP builds matched.
