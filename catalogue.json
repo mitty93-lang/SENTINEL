@@ -7,13 +7,17 @@
       "workstream": "PRISM",
       "category": "Control coverage validation",
       "objective": "Compare declared expectations with synthetic test results",
-      "state": "tested_local",
+      "state": "published_verified",
       "version": "0.1.0",
-      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0",
-      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip",
       "package_sha256": "91ddb3069ea522ae5966daf7381b36c882d7cb457d0ca183cdbaa16f376e7870",
       "tests": "9 unit tests including 3 CLI paths passed",
-      "coverage": "synthetic fixture comparison only"
+      "coverage": "synthetic fixture comparison only",
+      "commit": "6a5a94724f6d86606137464a83fac89a7401a2de",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "integrity": "21/21 publication blobs matched; 14-file ZIP reproduced and verified; public repository visibility confirmed",
+      "indexing_status": "not submitted"
     },
     {
       "id": "SEN-MIRROR-001",
