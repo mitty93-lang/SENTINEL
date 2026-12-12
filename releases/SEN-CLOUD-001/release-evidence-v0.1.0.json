@@ -1,0 +1,13 @@
+{
+  "id": "SEN-CLOUD-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T12:41:19.691Z",
+  "tests_passed": 6,
+  "package_sha256": "2358b7b160eaa9ba74c0732f383c3b3dd23b3ed3480593134384892a9106ae1c",
+  "package_git_blob": "a5ef28cdf95c211db2f1eefebfeb818411fe623f",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/SENTINEL-SEN-CLOUD-001-v0.1.0.zip",
+  "catalogue": "catalogue/manifest-v0.2.14.json",
+  "artifact_commit": "328b17bc6aeec271dabcc7cc957c3218386f5b57",
+  "expected_base_commit": "fa1514526764d4936a977814add275690e8c1921"
+}
