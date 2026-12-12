@@ -1,0 +1,12 @@
+{
+  "id": "SEN-HUMAN-001",
+  "version": "0.1.0",
+  "name": "Security Tabletop Runner",
+  "summary": "Render and score explicitly labeled local security exercises",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

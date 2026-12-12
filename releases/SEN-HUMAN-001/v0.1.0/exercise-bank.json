@@ -1,0 +1,20 @@
+[
+  {
+    "id":"backup-01","topic":"Recovery",
+    "scenario":"The daily backup ran, but nobody has tested restoring it this quarter. What demonstrates that the backup can support recovery?",
+    "choices":{"A":"Record the successful job and close the review.","B":"Restore to an isolated environment and verify the recovered data.","C":"Increase backup frequency and assume the copies are usable."},
+    "answer":"B","feedback":"A restore drill checks recoverability; a successful job only records that the copy process ran."
+  },
+  {
+    "id":"evidence-01","topic":"Incident response",
+    "scenario":"An authorized review produced a log export that must be preserved. What should the facilitator record before handing it off?",
+    "choices":{"A":"A filename only.","B":"An edited subset as the sole retained copy.","C":"A checksum of the original, collection time, and custody record."},
+    "answer":"C","feedback":"Retained original bytes and a custody record allow later integrity checks and review."
+  },
+  {
+    "id":"recovery-02","topic":"Recovery",
+    "scenario":"A restoration succeeds, but essential records are two days older than the recovery requirement. What is the correct finding?",
+    "choices":{"A":"Recoverable, but the available recovery point missed the requirement.","B":"Passed because the application launched.","C":"No finding because the backup schedule was documented."},
+    "answer":"A","feedback":"Recovery success and acceptable data age are different checks."
+  }
+]

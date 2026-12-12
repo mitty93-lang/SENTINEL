@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_duplicate_fields (test_tool.Tests.test_duplicate_fields) ... ok
+test_reject_unlisted_choice (test_tool.Tests.test_reject_unlisted_choice) ... ok
+test_render_no_solution (test_tool.Tests.test_render_no_solution) ... ok
+test_score_distinct_outcomes (test_tool.Tests.test_score_distinct_outcomes) ... ok
+test_topic_exact_casefold (test_tool.Tests.test_topic_exact_casefold) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.096s
+
+OK
