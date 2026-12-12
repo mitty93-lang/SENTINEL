@@ -30,6 +30,8 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 
 - **Training Outcome Chart (SEN-LEARN-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/SENTINEL-SEN-LEARN-001-v0.1.0.zip) · 9 tests passed.
 
+- **Classroom Kit Snapshot (SEN-KIT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/456e3159e7a9b1718b8dae7eeb749c834efe8570/releases/SEN-KIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/456e3159e7a9b1718b8dae7eeb749c834efe8570/releases/SEN-KIT-001/SENTINEL-SEN-KIT-001-v0.1.0.zip) · 9 tests passed.
+
 [Current catalogue](catalogue/manifest-v0.2.1.json) · [Recurring workflow](project/recurring-workflow.md)
 
 - **Detector Outcome Evaluator (SEN-EROSION-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip) · 5 tests passed.
@@ -109,4 +111,4 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.20.json)
 
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.23.json) · [Release integrity verifier](tools/verify_releases.py)
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.24.json) · [Release integrity verifier](tools/verify_releases.py)
