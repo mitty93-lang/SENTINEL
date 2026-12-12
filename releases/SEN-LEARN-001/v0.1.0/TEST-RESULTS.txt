@@ -1,0 +1,7 @@
+SENTINEL SEN-LEARN-001 v0.1.0
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC
+
+Nine source and clean-extraction tests passed. Checks cover paired arithmetic,
+negative changes, minimum-size suppression without counts, schema and type failures,
+stable output order, SVG parsing and accessible labeling, both CLI formats and launch credit.
+Two ZIP builds matched. Regenerating the SVG from the sample produced identical bytes.

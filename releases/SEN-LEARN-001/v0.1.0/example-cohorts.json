@@ -1,0 +1,5 @@
+{"cohorts":[
+  {"cohort":"Recovery workshop","fail_fail":3,"fail_pass":7,"pass_fail":2,"pass_pass":8},
+  {"cohort":"Evidence workshop","fail_fail":2,"fail_pass":5,"pass_fail":4,"pass_pass":14},
+  {"cohort":"Pilot module","fail_fail":1,"fail_pass":3,"pass_fail":0,"pass_pass":0}
+]}

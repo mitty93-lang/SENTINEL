@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390" role="img" aria-labelledby="title description">
+  <title id="title">Matched training outcome comparison</title>
+  <desc id="description">Pre/post pass rates and percentage-point changes. Suppressed cohorts show no counts.</desc>
+  <rect x="0" y="0" width="900" height="390" fill="#fafbfe" />
+  <text x="24" y="34" font-size="23" fill="#14213d">Training outcomes · matched cohort</text>
+  <text x="24" y="57" font-size="13" fill="#334155">Blue: pre-training · Green: post-training · fixed 0–100% scale</text>
+  <text x="24" y="85" font-size="15" fill="#14213d">Evidence workshop</text>
+  <rect x="65" y="96" width="500" height="13" fill="#e0e7f0" />
+  <rect x="65" y="96" width="360.0" height="13" fill="#3154a4" />
+  <text x="24" y="107" font-size="13" fill="#14213d">Pre</text>
+  <text x="576" y="107" font-size="13" fill="#14213d">72.0%</text>
+  <rect x="65" y="119" width="500" height="13" fill="#e0e7f0" />
+  <rect x="65" y="119" width="380.0" height="13" fill="#007866" />
+  <text x="24" y="130" font-size="13" fill="#14213d">Post</text>
+  <text x="576" y="130" font-size="13" fill="#14213d">76.0%</text>
+  <text x="664" y="120" font-size="14" fill="#14213d">4.0 pp · 25 matched</text>
+  <text x="24" y="175" font-size="15" fill="#14213d">Pilot module</text>
+  <text x="24" y="202" font-size="14" fill="#475569">Suppressed: below the minimum matched cohort size</text>
+  <text x="24" y="265" font-size="15" fill="#14213d">Recovery workshop</text>
+  <rect x="65" y="276" width="500" height="13" fill="#e0e7f0" />
+  <rect x="65" y="276" width="250.0" height="13" fill="#3154a4" />
+  <text x="24" y="287" font-size="13" fill="#14213d">Pre</text>
+  <text x="576" y="287" font-size="13" fill="#14213d">50.0%</text>
+  <rect x="65" y="299" width="500" height="13" fill="#e0e7f0" />
+  <rect x="65" y="299" width="375.0" height="13" fill="#007866" />
+  <text x="24" y="310" font-size="13" fill="#14213d">Post</text>
+  <text x="576" y="310" font-size="13" fill="#14213d">75.0%</text>
+  <text x="664" y="300" font-size="14" fill="#14213d">25.0 pp · 20 matched</text>
+  <text x="24" y="376" font-size="12" fill="#334155">Adam Joseph Rivers, CEO &amp; Founder, Synthicsoft Labs LLC</text>
+</svg>

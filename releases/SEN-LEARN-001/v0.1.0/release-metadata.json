@@ -1,0 +1,12 @@
+{
+  "id": "SEN-LEARN-001",
+  "version": "0.1.0",
+  "name": "Training Outcome Chart",
+  "summary": "Generate a cohort-level chart from matched training outcomes without ingesting participant records",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}
