@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_fixture_mismatch_or_missing (test_tool.Tests.test_fixture_mismatch_or_missing) ... ok
+test_good (test_tool.Tests.test_good) ... ok
+test_network_findings (test_tool.Tests.test_network_findings) ... ok
+test_rejects_escape (test_tool.Tests.test_rejects_escape) ... ok
+test_rejects_symlink (test_tool.Tests.test_rejects_symlink) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.063s
+
+OK

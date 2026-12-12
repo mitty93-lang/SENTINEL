@@ -1,0 +1,11 @@
+{
+  "id": "SEN-RANGE-001",
+  "version": "0.1.0",
+  "tests_passed": 6,
+  "package_sha256": "9b7439bbe43a6b740f7eb2126eede2bcdf139dc3f0995153478ed9f2cfcc095c",
+  "package_git_blob": "e28ddfac2e0a18d0cd2f16be7f10de4d813e58fb",
+  "package_path": "releases/SEN-RANGE-001/SENTINEL-SEN-RANGE-001-v0.1.0.zip",
+  "source_path": "releases/SEN-RANGE-001/v0.1.0",
+  "catalogue": "catalogue/manifest-v0.2.6.json",
+  "expected_base_commit": "7efd0408f2c0f03482b87f98cb2e29df32c43ee7"
+}

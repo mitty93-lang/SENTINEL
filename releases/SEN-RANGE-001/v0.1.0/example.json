@@ -1,0 +1,19 @@
+{
+  "schema": "sentinel.range-manifest.v1",
+  "external_egress": false,
+  "networks": [
+    "192.168.55.0/24"
+  ],
+  "nodes": [
+    {
+      "id": "simulated-sensor",
+      "ip": "192.168.55.10"
+    }
+  ],
+  "fixtures": [
+    {
+      "path": "fixture.txt",
+      "sha256": "4ba5d071a774aa435a752d7e06d539a01613cde1eb1464989ab17b92991bf605"
+    }
+  ]
+}
