@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL Public Disclosure Ledger",
+  "version": "0.1.0",
+  "description": "Organize cited annual public aggregates and compute comparable changes",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

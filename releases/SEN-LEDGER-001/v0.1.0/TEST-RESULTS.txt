@@ -1,0 +1,12 @@
+test_annual_difference (test_tool.Tests.test_annual_difference) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_deterministic_order (test_tool.Tests.test_deterministic_order) ... ok
+test_duplicate_year (test_tool.Tests.test_duplicate_year) ... ok
+test_incompatible_series_not_combined (test_tool.Tests.test_incompatible_series_not_combined) ... ok
+test_missing_year_no_comparison (test_tool.Tests.test_missing_year_no_comparison) ... ok
+test_unusable_citation (test_tool.Tests.test_unusable_citation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.054s
+
+OK
