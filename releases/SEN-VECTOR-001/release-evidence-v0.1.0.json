@@ -1,0 +1,13 @@
+{
+  "id": "SEN-VECTOR-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:43:24.325Z",
+  "tests_passed": 7,
+  "package_sha256": "7af0bff595411d2d6cdb24190b0cdfa8b18625967aa350da215e6391fa5a5a83",
+  "package_git_blob": "45b7dac3c34690ff33254b6ba173b93784c0e9f0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/SENTINEL-SEN-VECTOR-001-v0.1.0.zip",
+  "artifact_commit": "f50e65a15852ed3d19fcdf373ead215a455bd546",
+  "catalogue": "catalogue/manifest-v0.2.19.json",
+  "expected_base_commit": "1bda6bbdeead57cab0ad9cc1ca5c3bbb034bee15"
+}
