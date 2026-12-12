@@ -1,2 +1,2 @@
 # SENTINEL
-Free Open-Source Offensive Cybersecurity Resources by Synthicsoft Labs LLC
+Autonomous security assessment, adversarial simulation and cybersecurity research by Synthicsoft Labs LLC. Free public source code. Mandatory attribution.
