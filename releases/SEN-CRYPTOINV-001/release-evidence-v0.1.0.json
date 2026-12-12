@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CRYPTOINV-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-14-01",
+  "built_at_utc": "2026-12-12T19:40:40.987139+00:00",
+  "tests_passed": 11,
+  "package_sha256": "d78d2b243bed87161a20983a0e3d7dc4d5c63678fdfdcc95589617284aa99427",
+  "package_git_blob": "ff6e24a07f32acaf627ddaf43ad13aa911dcb017",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9e63cc3aed97deb96f6d55045bda5d827ac2ebf1/releases/SEN-CRYPTOINV-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9e63cc3aed97deb96f6d55045bda5d827ac2ebf1/releases/SEN-CRYPTOINV-001/SENTINEL-SEN-CRYPTOINV-001-v0.1.0.zip",
+  "artifact_commit": "9e63cc3aed97deb96f6d55045bda5d827ac2ebf1",
+  "catalogue": "catalogue/manifest-v0.2.25.json",
+  "expected_base_commit": "cbae67ef86fff99de4721f14d36ad85863483e1b",
+  "sample": {
+    "declarations": 4,
+    "inventory_rows": 3,
+    "review_rows": 1,
+    "retained_evidence_ids": [
+      "CHANGE-82",
+      "DOC-19"
+    ]
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
