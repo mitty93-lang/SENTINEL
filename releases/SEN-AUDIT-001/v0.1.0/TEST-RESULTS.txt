@@ -1,0 +1,12 @@
+test_boundary_and_valid (test_tool.Tests.test_boundary_and_valid) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_duplicate_observation_rejected (test_tool.Tests.test_duplicate_observation_rejected) ... ok
+test_findings (test_tool.Tests.test_findings) ... ok
+test_nonfinite_rejected (test_tool.Tests.test_nonfinite_rejected) ... ok
+test_rule_duplicates (test_tool.Tests.test_rule_duplicates) ... ok
+test_type_not_coerced (test_tool.Tests.test_type_not_coerced) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.098s
+
+OK
