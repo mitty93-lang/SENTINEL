@@ -87,3 +87,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **Security Tabletop Runner (SEN-HUMAN-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/SENTINEL-SEN-HUMAN-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.16.json)
+
+- **Public Disclosure Ledger (SEN-LEDGER-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/SENTINEL-SEN-LEDGER-001-v0.1.0.zip) · 7 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.17.json)

@@ -1,0 +1,13 @@
+{
+  "id": "SEN-LEDGER-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:14:09.496Z",
+  "tests_passed": 7,
+  "package_sha256": "cc16b57140d42d28c19aa5af1e6c14a3e9d9244f3cca4ed24f10899cc27134b6",
+  "package_git_blob": "ab9d378eceb010e9a2254bcf03a3bec0d1499eee",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/SENTINEL-SEN-LEDGER-001-v0.1.0.zip",
+  "catalogue": "catalogue/manifest-v0.2.17.json",
+  "artifact_commit": "d5f63fc5e5204f3f36710d13c44b41cf449a9fbc",
+  "expected_base_commit": "3b648277c088bd392e1b4b9d51b80ed35e179264"
+}
