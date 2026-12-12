@@ -1,0 +1,11 @@
+test_cli_all_outcomes (test_tool.Tests.test_cli_all_outcomes) ... ok
+test_explicit_controls (test_tool.Tests.test_explicit_controls) ... ok
+test_missing_property (test_tool.Tests.test_missing_property) ... ok
+test_reference_is_not_literal_control (test_tool.Tests.test_reference_is_not_literal_control) ... ok
+test_reject_duplicate_keys (test_tool.Tests.test_reject_duplicate_keys) ... ok
+test_reject_empty_scope (test_tool.Tests.test_reject_empty_scope) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.124s
+
+OK

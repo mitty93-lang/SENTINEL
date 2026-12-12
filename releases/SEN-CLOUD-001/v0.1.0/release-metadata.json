@@ -1,0 +1,12 @@
+{
+  "id": "SEN-CLOUD-001",
+  "version": "0.1.0",
+  "name": "CloudFormation S3 Configuration Gate",
+  "summary": "Check explicit S3 controls in exported CloudFormation JSON",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}
