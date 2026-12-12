@@ -1,0 +1,6 @@
+SEN-CRYPTOINV-001 / v0.1.0
+Python 3.10+ standard-library tool. Actual entry point: python tool.py --rules example-rules.json example-usage.json
+Observed: four source observations -> three distinct usages, one review row. The review row retained both evidence IDs.
+Eleven tests passed: normalization, evidence preservation, version split, rule isolation, conflicting owners, repeated records and order, schema and purpose failures, alias cycles, duplicate keys and size bounds, and positive and negative CLI runs.
+Reproduce package from its source directory: python package.py. Check SHA256SUMS in a fresh extraction, then use python -m unittest -q.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

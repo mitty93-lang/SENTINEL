@@ -1,0 +1,9 @@
+{
+  "schema": "sentinel.crypto-usage.v1",
+  "records": [
+    {"asset":"asset-01","component":"artifact-signer","version":"3.2","algorithm":"RSA 2048","purpose":"signature","owner":"release-team","evidence":"DOC-19"},
+    {"asset":"asset-01","component":"artifact-signer","version":"3.2","algorithm":"RSA-2048","purpose":"signature","owner":"release-team","evidence":"CHANGE-82"},
+    {"asset":"asset-01","component":"artifact-signer","version":"4.0","algorithm":"ML-DSA-65","purpose":"signature","owner":"release-team","evidence":"DOC-31"},
+    {"asset":"asset-02","component":"archive-service","version":"1.8","algorithm":"AES-256-GCM","purpose":"encryption","owner":"archive-team","evidence":"DOC-23"}
+  ]
+}
