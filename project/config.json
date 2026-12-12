@@ -1,0 +1,16 @@
+{
+  "name": "SENTINEL",
+  "publisher": "Synthicsoft Labs LLC",
+  "creator": "Adam Joseph Rivers",
+  "repository": "https://github.com/mitty93-lang/SENTINEL",
+  "branch": "main",
+  "catalogue": "catalogue/manifest-v0.2.1.json",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "requested_interval_seconds": 1800,
+  "scope": [
+    "defensive control validation",
+    "local evidence analysis",
+    "benign synthetic data testing",
+    "public market reference data"
+  ]
+}

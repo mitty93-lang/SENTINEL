@@ -6,3 +6,6 @@
 - [ZIP package](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip): complete reproducible release.
 - [Catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue.json): 20 starter workstreams.
 - [License](https://github.com/mitty93-lang/SENTINEL/blob/main/LICENSE): custom attribution-required license, signature-free.
+
+- SEN-INTAKE-001 v0.1.0: [Source](https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip)
+- [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.1.json)

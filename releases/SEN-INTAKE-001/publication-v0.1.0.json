@@ -1,0 +1,15 @@
+{
+  "schema": "sentinel-publication-v1",
+  "release": "SEN-INTAKE-001 v0.1.0",
+  "state": "published_verified",
+  "commit": "8c117f8401552fde53ca870985257368ea278a29",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip",
+  "package_sha256": "886dfc4156860a04e9314eb1155a0d1495f492ea96cbc882574b65f29582f05f",
+  "package_size_bytes": 15648,
+  "verification": "All 18 candidate paths matched at immutable commit; ZIP internal checksums matched; public commit and ZIP pages opened.",
+  "tests": "Four executed tests recorded in the prepared release evidence; not rerun at publication.",
+  "repository_visibility": "public",
+  "indexing": "not submitted",
+  "tagged_release": "not created"
+}

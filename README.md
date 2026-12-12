@@ -14,10 +14,16 @@ The starter release evaluates synthetic security test observations against expli
 
 [Source and usage instructions](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0) · [Complete ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip) · SHA-256 `91ddb3069ea522ae5966daf7381b36c882d7cb457d0ca183cdbaa16f376e7870`.
 
-The initial software release has been published and verified. The requested independent 30-minute R&D task is being activated after this complete trial publication; each successful cycle publishes a functional software increment, complete source, a reproducible ZIP and verification evidence. Actual task status and release outcomes are recorded separately.
+The initial software release has been published and verified. The independent R&D workflow targets a 30-minute cadence; each successful cycle publishes a functional software increment, complete source, a reproducible ZIP and verification evidence. Actual task status and release outcomes are recorded separately.
 
 [Discovery index](llms.txt) · [Publication ledger](publication.json).
 
 ## Offensive security market catalogue
 
 SENTINEL uses the same catalogue-first development methodology as NULLIFY, with its own independent market taxonomy and release queue. The [initial researched market catalogue](catalogue/market-v1.0.0.json) defines 24 domains, 96 capability categories and 72 professional offerings, with permanent identifiers and 12 source references. Existing starter workstream IDs and published artifacts remain preserved. Market classifications are research records, not a commitment to publish intrusion tools. Each engineering release must perform a practical authorized assessment function using real supported inputs; synthetic fixtures are test evidence, not a substitute for functionality. The catalogue is an initial taxonomy, not a complete market census.
+
+## Verified corpus auditor release
+
+[SEN-INTAKE-001 v0.1.0 source](https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip) · [Verification receipt](releases/SEN-INTAKE-001/publication-v0.1.0.json)
+
+[Current catalogue](catalogue/manifest-v0.2.1.json) · [Recurring workflow](project/recurring-workflow.md)
