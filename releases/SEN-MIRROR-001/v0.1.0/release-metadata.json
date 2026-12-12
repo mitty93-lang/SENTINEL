@@ -1,0 +1,12 @@
+{
+  "id": "SEN-MIRROR-001",
+  "version": "0.1.0",
+  "name": "Offline Security Event Replay",
+  "summary": "Replay timestamped synthetic security fixtures to JSONL for local exercises.",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL Offline Security Event Replay",
+  "version": "0.1.0",
+  "description": "Replay timestamped synthetic security fixtures to JSONL for local exercises.",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

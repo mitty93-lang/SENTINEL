@@ -1,0 +1,11 @@
+{
+  "id": "SEN-MIRROR-001",
+  "version": "0.1.0",
+  "tests_passed": 5,
+  "package_sha256": "ebc2bc2ffe269cfb1385cb3aaea0e520096b50f8a4d7923728b4535a0d4ad5d8",
+  "package_git_blob": "783a6965158c934efb483b833fa817ec38860fa0",
+  "package_path": "releases/SEN-MIRROR-001/SENTINEL-SEN-MIRROR-001-v0.1.0.zip",
+  "source_path": "releases/SEN-MIRROR-001/v0.1.0",
+  "catalogue": "catalogue/manifest-v0.2.5.json",
+  "expected_base_commit": "83005f3aa4825b2dd410a4b1f4710eff55d6b32a"
+}

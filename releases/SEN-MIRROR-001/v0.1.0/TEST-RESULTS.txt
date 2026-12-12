@@ -1,0 +1,10 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_invalid_speed (test_tool.Tests.test_invalid_speed) ... ok
+test_order_and_ties (test_tool.Tests.test_order_and_ties) ... ok
+test_paced_without_drift (test_tool.Tests.test_paced_without_drift) ... ok
+test_validates_all_before_emitting (test_tool.Tests.test_validates_all_before_emitting) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.051s
+
+OK

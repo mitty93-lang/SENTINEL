@@ -1,0 +1,5 @@
+{"schema":"sentinel.synthetic-fixture.v1","events":[
+  {"id":"event-c","offset_ms":120,"event":{"category":"control","status":"restored"}},
+  {"id":"event-a","offset_ms":0,"event":{"category":"exercise","status":"started"}},
+  {"id":"event-b","offset_ms":120,"event":{"category":"control","status":"verified"}}
+]}

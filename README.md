@@ -39,3 +39,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **File Evidence Manifest (SEN-REVERSE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-REVERSE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-REVERSE-001/SENTINEL-SEN-REVERSE-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.4.json)
+
+- **Offline Security Event Replay (SEN-MIRROR-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-MIRROR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-MIRROR-001/SENTINEL-SEN-MIRROR-001-v0.1.0.zip) · 5 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.5.json)
