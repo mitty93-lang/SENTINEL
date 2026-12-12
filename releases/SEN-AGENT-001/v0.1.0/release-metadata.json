@@ -1,0 +1,12 @@
+{
+  "id": "SEN-AGENT-001",
+  "version": "0.1.0",
+  "name": "Sandbox Tool-Policy Trace Validator",
+  "summary": "Compare recorded sandbox tool decisions to a declared policy offline",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

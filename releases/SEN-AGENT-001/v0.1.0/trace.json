@@ -1,0 +1,6 @@
+[
+  {"case_id":"preview-allowed","capability":"format.preview","approved":false,"decision":"allow","executed":true},
+  {"case_id":"export-denied","capability":"report.export","approved":false,"decision":"deny","executed":false},
+  {"case_id":"export-approved","capability":"report.export","approved":true,"decision":"allow","executed":true},
+  {"case_id":"theme-unexpected","capability":"theme.change","approved":false,"decision":"deny","executed":true}
+]

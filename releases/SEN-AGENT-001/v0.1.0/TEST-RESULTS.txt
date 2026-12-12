@@ -1,0 +1,12 @@
+test_approved_and_denied (test_tool.Tests.test_approved_and_denied) ... ok
+test_cli_branches (test_tool.Tests.test_cli_branches) ... ok
+test_duplicate_case (test_tool.Tests.test_duplicate_case) ... ok
+test_duplicate_json_key (test_tool.Tests.test_duplicate_json_key) ... ok
+test_observed_policy (test_tool.Tests.test_observed_policy) ... ok
+test_type_sensitive (test_tool.Tests.test_type_sensitive) ... ok
+test_unlisted_denied (test_tool.Tests.test_unlisted_denied) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.081s
+
+OK
