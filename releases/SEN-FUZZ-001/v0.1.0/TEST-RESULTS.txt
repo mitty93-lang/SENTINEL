@@ -1,0 +1,11 @@
+test_boundaries (test_tool.Tests.test_boundaries) ... ok
+test_cli (test_tool.Tests.test_cli) ... ok
+test_full_grammar (test_tool.Tests.test_full_grammar) ... ok
+test_match_entire_literal (test_tool.Tests.test_match_entire_literal) ... ok
+test_reject_nontext_and_bool (test_tool.Tests.test_reject_nontext_and_bool) ... ok
+test_render_exact (test_tool.Tests.test_render_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.023s
+
+OK
