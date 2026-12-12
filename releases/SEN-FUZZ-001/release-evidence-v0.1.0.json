@@ -1,0 +1,13 @@
+{
+  "id": "SEN-FUZZ-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:44:02.605Z",
+  "tests_passed": 6,
+  "package_sha256": "32831a0a7296e9278d539582fe4abc400324094da798bb18bd84f5cc29656903",
+  "package_git_blob": "334faa00a65e2b282a4088c0924294d45d26aa65",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/SENTINEL-SEN-FUZZ-001-v0.1.0.zip",
+  "artifact_commit": "2d4286a7f59db5cede05566d6270b3f6b8b38ca7",
+  "catalogue": "catalogue/manifest-v0.2.20.json",
+  "expected_base_commit": "310c0b8fd9d3cb61a89b53676c3823485b0bb724"
+}

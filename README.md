@@ -99,3 +99,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **Advisory Remediation Evidence Reconciler (SEN-VECTOR-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/SENTINEL-SEN-VECTOR-001-v0.1.0.zip) · 7 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.19.json)
+
+- **Toy Parser Conformance Runner (SEN-FUZZ-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/SENTINEL-SEN-FUZZ-001-v0.1.0.zip) · 6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.20.json)
