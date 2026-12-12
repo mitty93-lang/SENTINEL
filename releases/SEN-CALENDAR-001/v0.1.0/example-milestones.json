@@ -1,0 +1,9 @@
+{
+  "schema":"sentinel.disclosure-milestones.v1",
+  "calendar_id":"example-psirt",
+  "milestones":[
+    {"case_id":"case-009","milestone_id":"checkpoint-A","kind":"review","date":"2026-12-18","updated_at":"2026-12-12T16:00:00Z","sequence":1},
+    {"case_id":"case-004","milestone_id":"intake","kind":"received","date":"2026-12-10","updated_at":"2026-12-10T21:00:00Z","sequence":0},
+    {"case_id":"case-004","milestone_id":"checkpoint-A","kind":"coordination","date":"2026-12-16","updated_at":"2026-12-12T15:00:00Z","sequence":2}
+  ]
+}

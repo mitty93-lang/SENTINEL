@@ -1,0 +1,6 @@
+SEN-CALENDAR-001 / v0.1.0
+Ten tests passed: all-day event fields, stable UID on update, independent calendar namespaces, folded lines and CRLF, deterministic order, duplicate identities, bad dates and revisions, extra fields and property injection, CLI output and attribution, and rejection of an empty calendar.
+Independent import: icalendar 6.3.1 read three private all-day events dated 2026-12-10, 2026-12-16, and 2026-12-18. The sample requires no credentials or external communication.
+CLI: python tool.py example-milestones.json > milestones.ics
+Rebuild: python package.py. Verify SHA256SUMS and run python -m unittest -q after clean extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.
