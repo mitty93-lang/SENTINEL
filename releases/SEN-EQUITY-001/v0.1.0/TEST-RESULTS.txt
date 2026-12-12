@@ -1,0 +1,12 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_disparate_controls (test_tool.Tests.test_disparate_controls) ... ok
+test_duplicate (test_tool.Tests.test_duplicate) ... ok
+test_exact_costs (test_tool.Tests.test_exact_costs) ... ok
+test_fractional_minor_units (test_tool.Tests.test_fractional_minor_units) ... ok
+test_mixed_currency (test_tool.Tests.test_mixed_currency) ... ok
+test_no_division_on_zero_coverage (test_tool.Tests.test_no_division_on_zero_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.089s
+
+OK

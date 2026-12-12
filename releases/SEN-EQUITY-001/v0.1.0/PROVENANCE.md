@@ -1,0 +1,1 @@
+Original source and fictional sample by Synthicsoft Labs LLC. The sample is not organization or procurement data. Comparisons use only records provided by the operator, with no outbound network activity.

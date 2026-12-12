@@ -1,0 +1,7 @@
+option,control,status,cost_minor,currency
+baseline,inventory,covered,12000,USD
+baseline,identity,not_covered,1000,USD
+baseline,backup,not_assessed,0,USD
+extended,inventory,covered,13000,USD
+extended,identity,covered,8000,USD
+extended,backup,not_covered,2000,USD
