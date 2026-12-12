@@ -1,0 +1,16 @@
+{
+  "schema": "sentinel-publication-v1",
+  "release": "SEN-PRISM-001 v0.1.0",
+  "state": "published_verified",
+  "commit": "6a5a94724f6d86606137464a83fac89a7401a2de",
+  "repository_visibility": "public",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip",
+  "package_sha256": "91ddb3069ea522ae5966daf7381b36c882d7cb457d0ca183cdbaa16f376e7870",
+  "tests": "9 unit tests including 3 CLI paths passed",
+  "verification": "21/21 publication blobs matched; 14-file ZIP reproduced and verified; public repository visibility confirmed",
+  "coverage": "synthetic fixture comparison only",
+  "anonymous_access": "not independently tested",
+  "indexing": "not submitted",
+  "tagged_release": "not created"
+}
