@@ -13,7 +13,8 @@ from zipfile import BadZipFile, ZipFile
 CREDIT = "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/NULLIFY"
 REPOSITORY = "mitty93-lang/SENTINEL"
 HEX = re.compile(r"[0-9a-f]{64}")
-REF = re.compile(r"(?:main|[0-9a-f]{40})")
+REF = re.compile(r"[0-9a-f]{40}")
+DISCOVERY_LINK = re.compile(r"https://github\.com/mitty93-lang/SENTINEL/(?:blob|tree)/[^/\s)]+/releases/[^\s)]+")
 ID = re.compile(r"SEN-[A-Z]+-[0-9]+")
 VERSION = re.compile(r"[0-9]+\.[0-9]+\.[0-9]+")
 NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]*")
@@ -65,7 +66,9 @@ def release_ref(url, action, relative):
     if parser.scheme != "https" or parser.netloc != "github.com" or not parser.path.startswith(prefix) or parser.query or parser.fragment:
         raise ValueError("URL must identify a canonical SENTINEL artifact")
     ref, sep, rest = parser.path[len(prefix):].partition("/")
-    if not sep or not REF.fullmatch(ref) or rest != relative:
+    if not REF.fullmatch(ref):
+        raise ValueError("URL must pin an immutable release commit")
+    if not sep or rest != relative:
         raise ValueError("release URL and expected path do not match")
     return ref
 
@@ -116,6 +119,17 @@ def verify_zip(root, entry):
     return len(expected), package_ref != "main"
 
 
+def verify_discovery_links(root, documents, expected):
+    count = 0
+    for name in sorted(documents):
+        body = read(checked_file(root, name), MEMBER_CAP).decode("utf-8")
+        for url in DISCOVERY_LINK.findall(body):
+            if url not in expected:
+                raise ValueError(f"release link does not match catalogue: {name}: {url}")
+            count += 1
+    return count
+
+
 def verify(root):
     cfg = json.loads(read(checked_file(root, "project/config.json")).decode("utf-8"),object_pairs_hook=unique)
     path = cfg["catalogue"]
@@ -126,6 +140,7 @@ def verify(root):
     if not isinstance(entries,list) or not all(isinstance(e,dict) for e in entries):
         raise ValueError("expected a list of catalogue entries")
     seen=set()
+    expected_links=set()
     count=total=pinned=0
     for release in entries:
         if release.get("state")!="published_verified":
@@ -135,13 +150,15 @@ def verify(root):
             raise ValueError("invalid or duplicate published release ID")
         seen.add(rid)
         members,immutable=verify_zip(root,release)
+        expected_links.update((release.get("source_url",release.get("public_url")),release["package_url"]))
         total+=members
         count+=1
         pinned+=immutable
     if not count:
         raise ValueError("no published releases to verify")
     return {"catalogue":path,"verified_zips":count,"verified_zip_members":total,
-            "immutable_release_links":pinned,"branch_release_links":count-pinned}
+            "immutable_release_links":pinned,"branch_release_links":count-pinned,
+            "verified_discovery_links":verify_discovery_links(root,{"README.md","llms.txt"},expected_links)}
 
 
 def main():

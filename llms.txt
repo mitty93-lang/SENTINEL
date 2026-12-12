@@ -2,51 +2,51 @@
 
 > Free public source security assessment research for authorized local and synthetic environments. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
-- [Synthetic Control Check](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0): compare declared security control expectations with synthetic observations.
-- [ZIP package](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip): complete reproducible release.
+- [Synthetic Control Check](https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0): compare declared security control expectations with synthetic observations.
+- [ZIP package](https://github.com/mitty93-lang/SENTINEL/blob/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip): complete reproducible release.
 - [Catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue.json): 20 starter workstreams.
 - [License](https://github.com/mitty93-lang/SENTINEL/blob/main/LICENSE): custom attribution-required license, signature-free.
 
 - SEN-INTAKE-001 v0.1.0: [Source](https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip)
 - [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.1.json)
 
-- **Detector Outcome Evaluator (SEN-EROSION-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-EROSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip) · 5 tests passed.
+- **Detector Outcome Evaluator (SEN-EROSION-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip) · 5 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.2.json)
 
-- **Asset Inventory CSV Normalizer (SEN-RECON-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-RECON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-RECON-001/SENTINEL-SEN-RECON-001-v0.1.0.zip) · 5 tests passed.
+- **Asset Inventory CSV Normalizer (SEN-RECON-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/da1edd042ffd123f32d3c6689066881645643ee3/releases/SEN-RECON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/da1edd042ffd123f32d3c6689066881645643ee3/releases/SEN-RECON-001/SENTINEL-SEN-RECON-001-v0.1.0.zip) · 5 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.3.json)
 
-- **File Evidence Manifest (SEN-REVERSE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-REVERSE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-REVERSE-001/SENTINEL-SEN-REVERSE-001-v0.1.0.zip) · 6 tests passed.
+- **File Evidence Manifest (SEN-REVERSE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/83005f3aa4825b2dd410a4b1f4710eff55d6b32a/releases/SEN-REVERSE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/83005f3aa4825b2dd410a4b1f4710eff55d6b32a/releases/SEN-REVERSE-001/SENTINEL-SEN-REVERSE-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.4.json)
 
-- **Offline Security Event Replay (SEN-MIRROR-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-MIRROR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-MIRROR-001/SENTINEL-SEN-MIRROR-001-v0.1.0.zip) · 5 tests passed.
+- **Offline Security Event Replay (SEN-MIRROR-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/7efd0408f2c0f03482b87f98cb2e29df32c43ee7/releases/SEN-MIRROR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7efd0408f2c0f03482b87f98cb2e29df32c43ee7/releases/SEN-MIRROR-001/SENTINEL-SEN-MIRROR-001-v0.1.0.zip) · 5 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.5.json)
 
-- **Range Fixture Preflight (SEN-RANGE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-RANGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-RANGE-001/SENTINEL-SEN-RANGE-001-v0.1.0.zip) · 6 tests passed.
+- **Range Fixture Preflight (SEN-RANGE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/03fae54c0bf9678aaacef64d0f779cb6002e2e06/releases/SEN-RANGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/03fae54c0bf9678aaacef64d0f779cb6002e2e06/releases/SEN-RANGE-001/SENTINEL-SEN-RANGE-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.6.json)
 
-- **Access Decision Evaluator (SEN-IDENTITY-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-IDENTITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-IDENTITY-001/SENTINEL-SEN-IDENTITY-001-v0.1.0.zip) · 6 tests passed.
+- **Access Decision Evaluator (SEN-IDENTITY-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/95aba5091fbd1b3e4a173b7f349d2faf9a534ae3/releases/SEN-IDENTITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/95aba5091fbd1b3e4a173b7f349d2faf9a534ae3/releases/SEN-IDENTITY-001/SENTINEL-SEN-IDENTITY-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.7.json)
 
-- **OpenAPI Access Policy Gate (SEN-WEB-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-WEB-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-WEB-001/SENTINEL-SEN-WEB-001-v0.1.0.zip) · 6 tests passed.
+- **OpenAPI Access Policy Gate (SEN-WEB-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/35e2b3bf5564b3b0c9b4d63ae451580d22d51469/releases/SEN-WEB-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/35e2b3bf5564b3b0c9b4d63ae451580d22d51469/releases/SEN-WEB-001/SENTINEL-SEN-WEB-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.8.json)
 
-- **HMAC Known-Answer Gate (SEN-CIPHER-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-CIPHER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-CIPHER-001/SENTINEL-SEN-CIPHER-001-v0.1.0.zip) · 6 tests passed.
+- **HMAC Known-Answer Gate (SEN-CIPHER-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/3db6fda6a91c0609410fa39982c7796865a21bf4/releases/SEN-CIPHER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3db6fda6a91c0609410fa39982c7796865a21bf4/releases/SEN-CIPHER-001/SENTINEL-SEN-CIPHER-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.9.json)
 
-- **Firmware Evidence Comparator (SEN-SILICON-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-SILICON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-SILICON-001/SENTINEL-SEN-SILICON-001-v0.1.0.zip) · 6 tests passed.
+- **Firmware Evidence Comparator (SEN-SILICON-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/68c54955adf13a44b1652bc369b67ed9013dd252/releases/SEN-SILICON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/68c54955adf13a44b1652bc369b67ed9013dd252/releases/SEN-SILICON-001/SENTINEL-SEN-SILICON-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.10.json)
 
-- **Android Manifest Permission Gate (SEN-MOBILE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-MOBILE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-MOBILE-001/SENTINEL-SEN-MOBILE-001-v0.1.0.zip) · 6 tests passed.
+- **Android Manifest Permission Gate (SEN-MOBILE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/c88b565732e7ab26db240c888172f902a23bc32d/releases/SEN-MOBILE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c88b565732e7ab26db240c888172f902a23bc32d/releases/SEN-MOBILE-001/SENTINEL-SEN-MOBILE-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.11.json)
 

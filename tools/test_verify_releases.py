@@ -21,6 +21,27 @@ class Tests(unittest.TestCase):
         self.assertGreater(n,0)
         self.assertTrue(immutable)
 
+    def test_mutable_catalogue_ref_rejected(self):
+        row=ENTRY.copy()
+        for key in ("source_url","public_url","package_url"):
+            if key in row:
+                segments=row[key].split("/")
+                segments[6]="main"
+                row[key]="/".join(segments)
+        with self.assertRaisesRegex(ValueError,"immutable release commit"):
+            verify_zip(ROOT,row)
+
+    def test_public_docs_reject_catalogue_link_drift(self):
+        import verify_releases as checker
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            link=ENTRY["package_url"]
+            (root/"README.md").write_text(f"[ZIP]({link})\n",encoding="utf-8")
+            self.assertEqual(checker.verify_discovery_links(root,{"README.md"}, {link}),1)
+            (root/"README.md").write_text(f"[ZIP]({link.replace(link.split('/')[6],'0'*40)})\n",encoding="utf-8")
+            with self.assertRaisesRegex(ValueError,"does not match catalogue"):
+                checker.verify_discovery_links(root,{"README.md"},{link})
+
     def test_invalid_hash_rejected(self):
         with self.assertRaisesRegex(ValueError,"ZIP digest mismatch"):
             verify_zip(ROOT,{**ENTRY,"package_sha256":"0"*64})

@@ -11,4 +11,4 @@ Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC
 
 Schedule only after repository access and a complete trial publication are verified. Do not duplicate or change the NULLIFY task.
 
-Maintenance: run `python3 tools/verify_releases.py` after checkout. The verifier checks catalogue ZIP digests, source manifests, exact archive members, and attribution without executing any release package. The GitHub Actions workflow also runs unit tests for the verifier.
+Maintenance: run `python3 tools/verify_releases.py` after checkout. The verifier checks catalogue ZIP digests, source manifests, exact archive members, attribution, and agreement between immutable catalogue links and the public discovery documents without executing any release package. The GitHub Actions workflow also runs unit tests for the verifier.

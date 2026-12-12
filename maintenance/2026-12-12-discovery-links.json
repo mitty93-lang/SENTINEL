@@ -1,0 +1,15 @@
+{
+  "schema": "sentinel.maintenance-evidence.v1",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC",
+  "assistant": "Clueweld (ChatGPT)",
+  "date_utc": "2026-12-12",
+  "input_commit": "2392b9a554499885d009bc8db50e07a991e5fbc7",
+  "catalogue": "catalogue/manifest-v0.2.21.json",
+  "pinned_discovery_links": 44,
+  "verified_discovery_links": 84,
+  "checked_original_git_paths": 332,
+  "checked_archives": 21,
+  "checked_archive_members": 311,
+  "unchanged_release_packages": 21,
+  "integrity_verifier_tests_passed": 7
+}
