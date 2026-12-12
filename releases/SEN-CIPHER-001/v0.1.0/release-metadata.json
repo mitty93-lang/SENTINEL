@@ -1,0 +1,12 @@
+{
+  "id": "SEN-CIPHER-001",
+  "version": "0.1.0",
+  "name": "HMAC Known-Answer Gate",
+  "summary": "Validate HMAC-SHA-2 profile settings and known-answer test vectors.",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

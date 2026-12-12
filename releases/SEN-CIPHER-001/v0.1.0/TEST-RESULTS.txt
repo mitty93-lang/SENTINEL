@@ -1,0 +1,11 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_duplicate_ids (test_tool.Tests.test_duplicate_ids) ... ok
+test_invalid_config (test_tool.Tests.test_invalid_config) ... ok
+test_mismatch_without_key_output (test_tool.Tests.test_mismatch_without_key_output) ... ok
+test_rfc_vector (test_tool.Tests.test_rfc_vector) ... ok
+test_truncated_vector (test_tool.Tests.test_truncated_vector) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.043s
+
+OK

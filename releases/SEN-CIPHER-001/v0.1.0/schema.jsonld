@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL HMAC Known-Answer Gate",
+  "version": "0.1.0",
+  "description": "Validate HMAC-SHA-2 profile settings and known-answer test vectors.",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}
