@@ -79,3 +79,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 - **CloudFormation S3 Configuration Gate (SEN-CLOUD-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/SENTINEL-SEN-CLOUD-001-v0.1.0.zip) · 6 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.14.json)
+
+- **Local Assessment Findings (SEN-AUDIT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/SENTINEL-SEN-AUDIT-001-v0.1.0.zip) · 7 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.15.json)
