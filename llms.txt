@@ -1,0 +1,8 @@
+# SENTINEL
+
+> Free public source security assessment research for authorized local and synthetic environments. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+- [Synthetic Control Check](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0): compare declared security control expectations with synthetic observations.
+- [ZIP package](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip): complete reproducible release.
+- [Catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue.json): 20 starter workstreams.
+- [License](https://github.com/mitty93-lang/SENTINEL/blob/main/LICENSE): custom attribution-required license, signature-free.

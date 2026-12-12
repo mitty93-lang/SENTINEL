@@ -1,0 +1,16 @@
+Executed with 3.13.5; synthetic fixtures only.
+Command: python -m unittest -v
+test_cli (test_controlcheck.Tests.test_cli) ... ok
+test_duplicate (test_controlcheck.Tests.test_duplicate) ... ok
+test_duplicate_json (test_controlcheck.Tests.test_duplicate_json) ... ok
+test_empty (test_controlcheck.Tests.test_empty) ... ok
+test_integer (test_controlcheck.Tests.test_integer) ... ok
+test_mismatch (test_controlcheck.Tests.test_mismatch) ... ok
+test_negative_expected (test_controlcheck.Tests.test_negative_expected) ... ok
+test_pass (test_controlcheck.Tests.test_pass) ... ok
+test_schema (test_controlcheck.Tests.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 2.707s
+
+OK

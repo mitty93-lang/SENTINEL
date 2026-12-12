@@ -1,0 +1,33 @@
+{
+  "name": "SENTINEL Synthetic Control Check",
+  "version": "0.1.0",
+  "catalogue_id": "SEN-PRISM-001",
+  "creator": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC",
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "repository": "https://github.com/mitty93-lang/SENTINEL",
+  "publication_status": "candidate_at_build_time; consult repository catalogue for publication receipt",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "keywords": [
+    "synthetic security testing",
+    "control validation",
+    "offline fixture evaluation",
+    "JSON evidence"
+  ],
+  "runtime": "Python 3.9+",
+  "release_date": "2026-12-12",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-PRISM-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip",
+  "scope": "offline synthetic fixture evaluation only",
+  "frameworks": [
+    "RIVERS",
+    "ATHOS",
+    "KAIROS",
+    "ALETHEIA"
+  ],
+  "license_url": "https://github.com/mitty93-lang/SENTINEL/blob/main/LICENSE",
+  "requirements": {
+    "python": ">=3.9",
+    "third_party_packages": []
+  }
+}

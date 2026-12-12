@@ -1,0 +1,15 @@
+{
+  "schema": "sentinel-synthetic-v1",
+  "cases": [
+    {
+      "id": "example-denied-event",
+      "expected": true,
+      "observed": true
+    },
+    {
+      "id": "example-benign-event",
+      "expected": false,
+      "observed": false
+    }
+  ]
+}
