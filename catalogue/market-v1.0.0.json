@@ -1,0 +1,1221 @@
+{
+  "schema": "sentinel-market-catalogue-v1",
+  "version": "1.0.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "development_assistance": "ChatGPT",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "method": "RIVERS / Long Table, ATHOS, KAIROS, ALETHEIA",
+  "scope": "Research-grounded initial taxonomy of offensive security products and services, not an exhaustive market census. Market classifications do not authorize operational offensive development.",
+  "sources": {
+    "NIST": "https://www.nist.gov/publications/technical-guide-information-security-testing-and-assessment",
+    "DOI": "https://www.doi.gov/ocio/customers/penetration-testing/",
+    "OFFSEC": "https://www.offsec.com/organizations/penetration-testing/",
+    "BITDEF": "https://www.bitdefender.com/en-us/business/services/offensive-services",
+    "UKRED": "https://www.gov.uk/government/publications/commercial-offensive-cyber-capabilities/commercial-offensive-cyber-capabilities-red-team-subsector-focus",
+    "PALL": "https://www.gov.uk/government/publications/the-pall-mall-process-guidelines-for-industry",
+    "OWASPW": "https://owasp.org/www-project-web-security-testing-guide/",
+    "OWASPM": "https://owasp.org/projects/mobile-application-security",
+    "LLVM": "https://www.llvm.org/docs/LibFuzzer.html",
+    "NICE": "https://www.nist.gov/itl/applied-cybersecurity/nice/nice-framework-resource-center/getting-started",
+    "CISA": "https://www.cisa.gov/coordinated-vulnerability-disclosure-process",
+    "CERT": "https://certcc.github.io/CERT-Guide-to-CVD/reference/policy_templates/reporters/"
+  },
+  "domains": [
+    {
+      "id": "SEN-D01",
+      "code": "RECON",
+      "name": "Asset discovery and attack-surface assessment",
+      "source_refs": [
+        "NIST",
+        "DOI"
+      ],
+      "implementation_boundary": "Analyze authorized asset inventory and exposure exports; reconcile ownership and scope.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-01-01",
+          "name": "Asset inventory discovery",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-01-02",
+          "name": "External exposure assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-01-03",
+          "name": "Technology inventory",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-01-04",
+          "name": "Attack-surface management",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-01-01",
+          "name": "External assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-01-02",
+          "name": "Internal asset assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-01-03",
+          "name": "Continuous exposure review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D02",
+      "code": "AUDIT",
+      "name": "Penetration testing and security assessment",
+      "source_refs": [
+        "NIST",
+        "DOI",
+        "OFFSEC"
+      ],
+      "implementation_boundary": "Build usable scope validators, local assessment evidence analyzers and retest tooling.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-02-01",
+          "name": "Assessment scoping",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-02-02",
+          "name": "Security test orchestration",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-02-03",
+          "name": "Finding management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-02-04",
+          "name": "Retest evidence",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-02-01",
+          "name": "Infrastructure penetration testing",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-02-02",
+          "name": "Black-box/white-box/gray-box assessments",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-02-03",
+          "name": "Penetration testing as a service",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D03",
+      "code": "VECTOR",
+      "name": "Vulnerability research",
+      "source_refs": [
+        "NIST",
+        "CISA",
+        "OFFSEC"
+      ],
+      "implementation_boundary": "Analyze public advisories, local patch diffs and remediation evidence without operational exploits.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-03-01",
+          "name": "Vulnerability classification",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-03-02",
+          "name": "Root-cause analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-03-03",
+          "name": "Disclosure tracking",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-03-04",
+          "name": "Patch comparison",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-03-01",
+          "name": "Vulnerability research",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-03-02",
+          "name": "Product security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-03-03",
+          "name": "Coordinated disclosure support",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D04",
+      "code": "MIRROR",
+      "name": "Red teaming and adversary emulation",
+      "source_refs": [
+        "UKRED",
+        "BITDEF"
+      ],
+      "implementation_boundary": "Validate exercise plans, scope, actual recorded control outcomes and evidence; use inert scenarios.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-04-01",
+          "name": "Exercise management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-04-02",
+          "name": "Scenario coverage",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-04-03",
+          "name": "Control evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-04-04",
+          "name": "Exercise evidence",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-04-01",
+          "name": "Red team engagement",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-04-02",
+          "name": "Adversary emulation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-04-03",
+          "name": "Purple team exercise",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D05",
+      "code": "RANGE",
+      "name": "Cyber ranges and training infrastructure",
+      "source_refs": [
+        "NICE",
+        "UKRED"
+      ],
+      "implementation_boundary": "Build real local range configuration validators, assessment scoring and reproducibility checks.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-05-01",
+          "name": "Lab configuration",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-05-02",
+          "name": "Scenario orchestration",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-05-03",
+          "name": "Exercise scoring",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-05-04",
+          "name": "Environment reproducibility",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-05-01",
+          "name": "Cyber range provision",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-05-02",
+          "name": "Hands-on security training",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-05-03",
+          "name": "Exercise facilitation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D06",
+      "code": "FUZZ",
+      "name": "Software robustness and fuzz testing",
+      "source_refs": [
+        "LLVM",
+        "OFFSEC"
+      ],
+      "implementation_boundary": "Build bounded tests of project-owned parsers and analyze authorized coverage/crash records.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-06-01",
+          "name": "Input corpus management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-06-02",
+          "name": "Coverage reporting",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-06-03",
+          "name": "Crash triage",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-06-04",
+          "name": "Regression reproduction",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-06-01",
+          "name": "Software robustness assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-06-02",
+          "name": "Fuzz testing services",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-06-03",
+          "name": "Crash analysis",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D07",
+      "code": "REVERSE",
+      "name": "Reverse engineering and binary analysis",
+      "source_refs": [
+        "OFFSEC",
+        "OWASPM"
+      ],
+      "implementation_boundary": "Build offline static metadata and integrity analysis for actual files; do not execute unknown samples.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-07-01",
+          "name": "Binary format inspection",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-07-02",
+          "name": "File provenance",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-07-03",
+          "name": "Dependency inspection",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-07-04",
+          "name": "Symbol metadata analysis",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-07-01",
+          "name": "Binary security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-07-02",
+          "name": "Software composition assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-07-03",
+          "name": "Reverse engineering assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D08",
+      "code": "WEB",
+      "name": "Web application and API security testing",
+      "source_refs": [
+        "OWASPW",
+        "DOI"
+      ],
+      "implementation_boundary": "Analyze real local source, OpenAPI documents, and captured authorized response evidence.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-08-01",
+          "name": "HTTP security configuration review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-08-02",
+          "name": "OpenAPI assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-08-03",
+          "name": "Application authorization review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-08-04",
+          "name": "Secure application code review",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-08-01",
+          "name": "Web application assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-08-02",
+          "name": "API assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-08-03",
+          "name": "Application source review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D09",
+      "code": "WIRE",
+      "name": "Network and protocol assessment",
+      "source_refs": [
+        "NIST",
+        "DOI"
+      ],
+      "implementation_boundary": "Analyze authorized packet-capture files, configuration exports and topology descriptions offline.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-09-01",
+          "name": "Network configuration assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-09-02",
+          "name": "Protocol evidence analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-09-03",
+          "name": "Wireless configuration review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-09-04",
+          "name": "Network segmentation review",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-09-01",
+          "name": "Internal network assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-09-02",
+          "name": "External network assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-09-03",
+          "name": "Wireless security assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D10",
+      "code": "IDENTITY",
+      "name": "Identity and access security assessment",
+      "source_refs": [
+        "OWASPW",
+        "NIST"
+      ],
+      "implementation_boundary": "Evaluate actual exported policies and access matrices locally; no credential collection or bypass.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-10-01",
+          "name": "Access policy evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-10-02",
+          "name": "Role review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-10-03",
+          "name": "Authentication configuration review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-10-04",
+          "name": "Permission change review",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-10-01",
+          "name": "Identity security assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-10-02",
+          "name": "Directory security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-10-03",
+          "name": "Access-control assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D11",
+      "code": "CLOUD",
+      "name": "Cloud and container security assessment",
+      "source_refs": [
+        "BITDEF",
+        "NIST"
+      ],
+      "implementation_boundary": "Inspect real local infrastructure-as-code and deployment manifests for configuration issues.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-11-01",
+          "name": "Infrastructure-as-code review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-11-02",
+          "name": "Container configuration review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-11-03",
+          "name": "Cloud permission review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-11-04",
+          "name": "Deployment evidence evaluation",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-11-01",
+          "name": "Cloud security assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-11-02",
+          "name": "Container security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-11-03",
+          "name": "Cloud architecture assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D12",
+      "code": "SILICON",
+      "name": "Hardware, firmware and platform security assessment",
+      "source_refs": [
+        "OFFSEC",
+        "NIST"
+      ],
+      "implementation_boundary": "Analyze authorized acquired firmware metadata and platform evidence; no implants or bypass tooling.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-12-01",
+          "name": "Firmware metadata inspection",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-12-02",
+          "name": "Boot configuration assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-12-03",
+          "name": "Hardware trust evidence review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-12-04",
+          "name": "Firmware update provenance",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-12-01",
+          "name": "Hardware security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-12-02",
+          "name": "Firmware security assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-12-03",
+          "name": "Platform assurance assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D13",
+      "code": "MOBILE",
+      "name": "Mobile and embedded application assessment",
+      "source_refs": [
+        "OWASPM"
+      ],
+      "implementation_boundary": "Inspect actual local APK/application manifests and authorized configuration evidence statically.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-13-01",
+          "name": "Application manifest review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-13-02",
+          "name": "Permission review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-13-03",
+          "name": "Package metadata inspection",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-13-04",
+          "name": "Mobile assurance evidence",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-13-01",
+          "name": "Android assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-13-02",
+          "name": "iOS assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-13-03",
+          "name": "Mobile application security review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D14",
+      "code": "CIPHER",
+      "name": "Cryptographic implementation assessment",
+      "source_refs": [
+        "NIST",
+        "OWASPM"
+      ],
+      "implementation_boundary": "Verify standard cryptographic test vectors, local certificate metadata and configuration.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-14-01",
+          "name": "Algorithm inventory",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-14-02",
+          "name": "Known-answer testing",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-14-03",
+          "name": "Certificate metadata review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-14-04",
+          "name": "Cryptographic configuration review",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-14-01",
+          "name": "Cryptographic implementation review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-14-02",
+          "name": "Protocol security assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-14-03",
+          "name": "Cryptographic migration review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D15",
+      "code": "AGENT",
+      "name": "AI and agent security evaluation",
+      "source_refs": [
+        "NICE",
+        "UKRED"
+      ],
+      "implementation_boundary": "Evaluate actual local agent policy definitions and evaluation results; no jailbreak or bypass optimization.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-15-01",
+          "name": "Tool policy evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-15-02",
+          "name": "Model evaluation records",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-15-03",
+          "name": "Agent authorization review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-15-04",
+          "name": "AI security assurance",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-15-01",
+          "name": "AI application assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-15-02",
+          "name": "Agent security review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-15-03",
+          "name": "AI assurance engagement",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D16",
+      "code": "HUMAN",
+      "name": "Human-factor security assessment",
+      "source_refs": [
+        "BITDEF",
+        "NICE"
+      ],
+      "implementation_boundary": "Build non-deceptive training and consent-based assessment scoring; no phishing or credential capture.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-16-01",
+          "name": "Awareness assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-16-02",
+          "name": "Training effectiveness",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-16-03",
+          "name": "Exercise governance",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-16-04",
+          "name": "Reporting metrics",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-16-01",
+          "name": "Social engineering assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-16-02",
+          "name": "Awareness exercise",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-16-03",
+          "name": "Security training evaluation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D17",
+      "code": "PRISM",
+      "name": "Security control validation",
+      "source_refs": [
+        "NIST",
+        "UKRED"
+      ],
+      "implementation_boundary": "Consume actual authorized telemetry and assessment records; distinguish synthetic-only validation from real evidence.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-17-01",
+          "name": "Control coverage analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-17-02",
+          "name": "Telemetry evidence review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-17-03",
+          "name": "Validation evidence",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-17-04",
+          "name": "Control test reporting",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-17-01",
+          "name": "Control effectiveness assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-17-02",
+          "name": "Detection coverage review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-17-03",
+          "name": "Independent validation",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D18",
+      "code": "LEDGER",
+      "name": "Commercial offensive cyber market research",
+      "source_refs": [
+        "PALL",
+        "UKRED",
+        "CISA"
+      ],
+      "implementation_boundary": "Aggregate public historical statistics and cited policy evidence; no acquisition guidance or participant targeting.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-18-01",
+          "name": "Public market classification",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-18-02",
+          "name": "Historical policy analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-18-03",
+          "name": "Aggregate expenditure analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-18-04",
+          "name": "Disclosure lifecycle statistics",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-18-01",
+          "name": "Market research",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-18-02",
+          "name": "Public accountability research",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-18-03",
+          "name": "Regulatory compliance research",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D19",
+      "code": "EROSION",
+      "name": "Detection engineering validation",
+      "source_refs": [
+        "UKRED",
+        "NIST"
+      ],
+      "implementation_boundary": "Validate benign rules and authorized telemetry with offline analysis; no evasion optimization.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-19-01",
+          "name": "Rule syntax validation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-19-02",
+          "name": "Test corpus management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-19-03",
+          "name": "Rule regression analysis",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-19-04",
+          "name": "Detection evidence metrics",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-19-01",
+          "name": "Detection validation engagement",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-19-02",
+          "name": "Rule quality review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-19-03",
+          "name": "Detection engineering assessment",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D20",
+      "code": "EQUITY",
+      "name": "Assessment economics and accessibility",
+      "source_refs": [
+        "UKRED",
+        "NICE"
+      ],
+      "implementation_boundary": "Build cost/coverage comparison and planning tools from user-supplied or aggregate public data.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-20-01",
+          "name": "Assessment cost modeling",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-20-02",
+          "name": "Coverage comparison",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-20-03",
+          "name": "Engagement planning",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-20-04",
+          "name": "Resource allocation",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-20-01",
+          "name": "Assessment programme planning",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-20-02",
+          "name": "Procurement evaluation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-20-03",
+          "name": "Security assessment affordability analysis",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D21",
+      "code": "DISCLOSURE",
+      "name": "Vulnerability disclosure and bug bounty services",
+      "source_refs": [
+        "CISA",
+        "CERT"
+      ],
+      "implementation_boundary": "Build report intake, redaction and lifecycle management software; no exploit generation.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-21-01",
+          "name": "Report intake",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-21-02",
+          "name": "Duplicate report management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-21-03",
+          "name": "Disclosure timeline tracking",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-21-04",
+          "name": "Remediation verification",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-21-01",
+          "name": "Bug bounty programme management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-21-02",
+          "name": "VDP administration",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-21-03",
+          "name": "Disclosure coordination",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D22",
+      "code": "ASSURANCE",
+      "name": "Independent technical assurance",
+      "source_refs": [
+        "NIST",
+        "NICE"
+      ],
+      "implementation_boundary": "Verify actual evidence bundles, traceability and reproducible assessment records.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-22-01",
+          "name": "Assessment evidence integrity",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-22-02",
+          "name": "Requirements traceability",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-22-03",
+          "name": "Retest management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-22-04",
+          "name": "Quality review",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-22-01",
+          "name": "Independent security assessment",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-22-02",
+          "name": "Assurance review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-22-03",
+          "name": "Security test quality review",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D23",
+      "code": "PLATFORM",
+      "name": "Assessment software platforms and integration",
+      "source_refs": [
+        "UKRED",
+        "NIST"
+      ],
+      "implementation_boundary": "Implement reusable assessment data schemas, integration adapters, and local evidence tooling.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-23-01",
+          "name": "Assessment workflow management",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-23-02",
+          "name": "Evidence import/export",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-23-03",
+          "name": "Report generation",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-23-04",
+          "name": "Release and dependency integrity",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-23-01",
+          "name": "Managed assessment platform",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-23-02",
+          "name": "Assessment integration",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-23-03",
+          "name": "Continuous assessment programme",
+          "status": "planned"
+        }
+      ]
+    },
+    {
+      "id": "SEN-D24",
+      "code": "GOVERNANCE",
+      "name": "Commercial intrusion market governance",
+      "source_refs": [
+        "PALL",
+        "UKRED"
+      ],
+      "implementation_boundary": "Analyze public policy documents and aggregate transparency records. No operational procurement or intrusion development.",
+      "capabilities": [
+        {
+          "id": "SEN-CY-24-01",
+          "name": "Export-control policy research",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-24-02",
+          "name": "Human rights due diligence",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-24-03",
+          "name": "Procurement oversight",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-CY-24-04",
+          "name": "Transparency reporting",
+          "status": "planned"
+        }
+      ],
+      "offerings": [
+        {
+          "id": "SEN-OF-24-01",
+          "name": "Responsible-use policy review",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-24-02",
+          "name": "Public procurement oversight",
+          "status": "planned"
+        },
+        {
+          "id": "SEN-OF-24-03",
+          "name": "Governance research",
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "market_only": [
+    {
+      "category": "Commercial intrusion capabilities and exploit products",
+      "disposition": "aggregate policy and market research only; not an implementation or procurement queue",
+      "source_refs": [
+        "PALL"
+      ]
+    },
+    {
+      "category": "Intrusion services and surveillance products",
+      "disposition": "aggregate accountability research only; not an implementation or procurement queue",
+      "source_refs": [
+        "PALL"
+      ]
+    }
+  ],
+  "acceptance": "Functional tools must analyze real authorized artifacts or implement usable assessment workflows, not merely generate mock data. Synthetic fixtures qualify tests, not the entire product."
+}
