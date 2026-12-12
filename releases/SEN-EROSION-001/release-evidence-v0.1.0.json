@@ -1,0 +1,11 @@
+{
+  "id": "SEN-EROSION-001",
+  "version": "0.1.0",
+  "tests_passed": 5,
+  "package_sha256": "c074d2f90677c05f0a854b473b052f2ee7f9727be50764ad2a5f849f3db42bb1",
+  "package_git_blob": "8f245093be080b6502fc72c8fed21231c226638f",
+  "package_path": "releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip",
+  "source_path": "releases/SEN-EROSION-001/v0.1.0",
+  "catalogue": "catalogue/manifest-v0.2.2.json",
+  "expected_base_commit": "7f38111829443853510df2aa5df888241f9d0b9b"
+}

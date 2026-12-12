@@ -27,3 +27,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 [SEN-INTAKE-001 v0.1.0 source](https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip) · [Verification receipt](releases/SEN-INTAKE-001/publication-v0.1.0.json)
 
 [Current catalogue](catalogue/manifest-v0.2.1.json) · [Recurring workflow](project/recurring-workflow.md)
+
+- **Detector Outcome Evaluator (SEN-EROSION-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/main/releases/SEN-EROSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip) · 5 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.2.json)

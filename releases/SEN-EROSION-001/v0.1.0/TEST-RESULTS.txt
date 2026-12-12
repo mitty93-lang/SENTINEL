@@ -1,0 +1,10 @@
+test_cli (test_tool.Tests.test_cli) ... ok
+test_confusion (test_tool.Tests.test_confusion) ... ok
+test_null_denominator (test_tool.Tests.test_null_denominator) ... ok
+test_rejects_bad_rows (test_tool.Tests.test_rejects_bad_rows) ... ok
+test_rejects_duplicate (test_tool.Tests.test_rejects_duplicate) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.038s
+
+OK
