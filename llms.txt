@@ -65,3 +65,7 @@
 - **Local Assessment Findings (SEN-AUDIT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/SENTINEL-SEN-AUDIT-001-v0.1.0.zip) · 7 tests passed.
 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.15.json)
+
+- **Security Tabletop Runner (SEN-HUMAN-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/SENTINEL-SEN-HUMAN-001-v0.1.0.zip) · 6 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.16.json)

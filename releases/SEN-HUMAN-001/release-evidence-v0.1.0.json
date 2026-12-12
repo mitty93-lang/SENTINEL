@@ -1,0 +1,13 @@
+{
+  "id": "SEN-HUMAN-001",
+  "version": "0.1.0",
+  "built_at_utc": "2026-12-12T13:13:22.676Z",
+  "tests_passed": 6,
+  "package_sha256": "0effa4fbbe33b52d7884efbababdaab7482815fbb7a14e1fb984cfef3e8a8afc",
+  "package_git_blob": "352e3723c7312874f48ec344f003fdc3299faf46",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/SENTINEL-SEN-HUMAN-001-v0.1.0.zip",
+  "catalogue": "catalogue/manifest-v0.2.16.json",
+  "artifact_commit": "c8f9c7c26d81325d1e5603aac7959e7c4437f26f",
+  "expected_base_commit": "ed87ac5bde536b88c69bf88fc80a17f41af2332b"
+}
