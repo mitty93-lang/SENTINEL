@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "claims": [
+    {
+      "model_sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "cohort": "receipt-samples",
+      "split": "held-out",
+      "id": "accuracy-line",
+      "metric": "accuracy",
+      "value_ppm": 800000,
+      "sample_size": 10
+    },
+    {
+      "model_sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "cohort": "receipt-samples",
+      "split": "held-out",
+      "id": "precision-line",
+      "metric": "precision",
+      "value_ppm": 833333,
+      "sample_size": 10
+    }
+  ]
+}

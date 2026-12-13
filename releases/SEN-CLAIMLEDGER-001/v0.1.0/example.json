@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "evaluations": [
+    {
+      "model_sha256": "5555555555555555555555555555555555555555555555555555555555555555",
+      "cohort": "receipt-samples",
+      "split": "held-out",
+      "receipt": "evaluation-a",
+      "tp": 5,
+      "tn": 3,
+      "fp": 1,
+      "fn": 1
+    }
+  ]
+}
