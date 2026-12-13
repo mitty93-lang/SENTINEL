@@ -1,0 +1,25 @@
+{
+  "id": "SEN-GRANT-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-10-04",
+  "built_at_utc": "2026-12-13T03:41:57.571974+00:00",
+  "tests_passed": 10,
+  "package_sha256": "7cb4973d98dc3a27559485a5b7550c56e49f178668b305464056be85d25b5eb8",
+  "package_git_blob": "62f79c1236fb75fad9520492daa878ba9d004348",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/SENTINEL-SEN-GRANT-001-v0.1.0.zip",
+  "artifact_commit": "0d8bece306e6eb3e233db291ba2602834f92350b",
+  "catalogue": "catalogue/manifest-v0.2.32.json",
+  "expected_base_commit": "696dc90ed2e21ee414c15e0d14dd5e965a2d410a",
+  "sample": {
+    "observed_changes": 3,
+    "counts": {
+      "approval_does_not_cover_window": 1,
+      "approved_change_not_observed": 1,
+      "matched": 1,
+      "out_of_window_no_change": 0,
+      "unexplained_change": 1
+    }
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

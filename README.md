@@ -118,4 +118,6 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.20.json)
 
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.31.json) · [Release integrity verifier](tools/verify_releases.py)
+- **Permission Change Reconciler (SEN-GRANT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/SENTINEL-SEN-GRANT-001-v0.1.0.zip) · 10 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.32.json) · [Release integrity verifier](tools/verify_releases.py)
