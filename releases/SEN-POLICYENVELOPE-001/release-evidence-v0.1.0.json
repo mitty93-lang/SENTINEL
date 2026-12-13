@@ -1,0 +1,23 @@
+{
+  "id": "SEN-POLICYENVELOPE-001",
+  "workstream": "AGENT",
+  "category": "AI and agent security evaluation",
+  "objective": "Tool policy evaluation",
+  "catalogue_ids": [
+    "SEN-CY-15-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/SENTINEL-SEN-POLICYENVELOPE-001-v0.1.0.zip",
+  "package_sha256": "bdebad1bb4da8b340f2f69fb2fa8b5e3a981dcea2e68ce2f80ea030eb672f605",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved benign clerical tool declarations for allowed operations and data classes, required previews and approvals, and record and retention bounds without invoking tools or agents.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "69be10aeb7d15ea872708cb13d5f421ad29eff9a",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T23:26:47Z",
+  "expected_base_commit": "59a6fd5fdfd333cc24d9a087262c3c0341fa929d",
+  "package_git_blob": "e2b7b0f3ff82f5c60d1eab031deebdc10853d691",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
