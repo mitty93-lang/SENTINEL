@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AnchorTrace** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.72.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SpendFrame** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.73.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -271,3 +271,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AnchorTrace (SEN-CY-22-01) v0.1.0**: Checks an ordered evidence metadata snapshot against a separately trusted digest and count, detecting changes, insertion, truncation and reordering. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `15450b7bb857999948da16f8f72e361df3e58d2442bdf374606ed49c6b063591`.
 
 [Current catalogue v0.2.72](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.72.json)
+
+- **SpendFrame (SEN-CY-18-03) v0.1.0**: Summarizes supplied quarterly expenditure by currency and preserves missing or suppressed cells instead of estimating unreported totals. [Source](https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip) · 12 tests passed. SHA-256 `992a5e6cc445dfe85d6fe0e5b64ce617ffd8887a3b5a6d64e871f3bffcad4424`.
+
+[Current catalogue v0.2.73](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.73.json)

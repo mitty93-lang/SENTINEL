@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SPENDFRAME-001",
+  "workstream": "LEDGER",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Aggregate expenditure analysis",
+  "catalogue_ids": [
+    "SEN-CY-18-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip",
+  "package_sha256": "992a5e6cc445dfe85d6fe0e5b64ce617ffd8887a3b5a6d64e871f3bffcad4424",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Summarizes supplied quarterly expenditure by currency and preserves missing or suppressed cells instead of estimating unreported totals.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "638a6030c8e281a8ee8e4f735678e465987378d0",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T17:10:00Z",
+  "expected_base_commit": "1d5b6cd8a98e8df074054cd20625a06c78f769fb",
+  "package_git_blob": "7266e1a885333950c3ebfafd1f4eb73d5fdff54b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
