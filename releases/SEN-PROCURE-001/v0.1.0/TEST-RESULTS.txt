@@ -1,0 +1,7 @@
+Python 3.12.16
+----------------------------------------------------------------------
+Ran 12 tests in 1.405s
+
+OK
+
+Subprocess CLI tests: aggregate threshold, separation of duties, timing, evidence references, malformed inputs and 20,000-lot input.

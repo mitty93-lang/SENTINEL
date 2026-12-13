@@ -1,0 +1,13 @@
+{
+ "schema":1,
+ "policy":{"currency":"USD","escalation_minor":100000},
+ "requests":[{"id":"r1","requester":"staff-a"}],
+ "lots":[
+  {"id":"l1","request":"r1","currency":"USD","minor":60000,"committed_at":"2026-04-01T09:00:00Z"},
+  {"id":"l2","request":"r1","currency":"USD","minor":40000,"committed_at":"2026-04-01T10:00:00Z"}
+ ],
+ "approvals":[
+  {"id":"e1","request":"r1","approver":"staff-b","role":"budget","currency":"USD","ceiling_minor":100000,"approved_at":"2026-03-31T12:00:00Z"},
+  {"id":"e2","request":"r1","approver":"staff-c","role":"oversight","currency":"USD","ceiling_minor":100000,"approved_at":"2026-03-31T13:00:00Z"}
+ ]
+}
