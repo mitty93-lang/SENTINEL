@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "window_minutes": 60,
+  "cues": [
+    {
+      "id": "introductions",
+      "duration": 10,
+      "after": [],
+      "not_before": 0,
+      "due_by": null
+    },
+    {
+      "id": "handoff",
+      "duration": 20,
+      "after": [
+        "introductions"
+      ],
+      "not_before": 0,
+      "due_by": null
+    }
+  ]
+}

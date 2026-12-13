@@ -1,0 +1,1 @@
+Original TableCue scheduling software and harmless discussion-timing fixture. No participants, exercise scripts, operational controls, endpoints or simulated adversaries. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

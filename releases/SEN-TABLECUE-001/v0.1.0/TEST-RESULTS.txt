@@ -1,0 +1,1 @@
+12 CLI tests cover dependency ordering, fork/join, timeline boundaries, local constraints, error handling, and a 10,000-cue chain. Extracted tests and example passed.
