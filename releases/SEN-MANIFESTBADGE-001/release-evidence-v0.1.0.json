@@ -1,0 +1,23 @@
+{
+  "id": "SEN-MANIFESTBADGE-001",
+  "workstream": "MOBILE",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Application manifest review",
+  "catalogue_ids": [
+    "SEN-CY-13-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip",
+  "package_sha256": "f2d29ea21cb6397d46b0d7232a6fd32253d99e6ce227a106005fe8ff9227b8cf",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks explicitly declared Android application-level build, backup and cleartext flags in a local merged text manifest without resolving resources or opening an APK.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3652371bbdcd5227c919a60dc34b3e6e3fae54b3",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T22:26:47Z",
+  "expected_base_commit": "1423d1e6776c4f9ca7b78bba1a156bcd8239cec8",
+  "package_git_blob": "93f499d510716306a40185c61a5a7d8b126b21bb",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

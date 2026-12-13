@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **MinuteBinder Exercise Evidence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/SENTINEL-SEN-MINUTEBINDER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.93.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ManifestBadge Android Release Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.94.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -355,3 +355,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **MinuteBinder Exercise Evidence (SEN-CY-04-04) v0.1.0**: Reconciles inert tabletop documentary records with authorized witness observations, flags mismatched recorded digests, and checks independent witness and evidence coverage. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/SENTINEL-SEN-MINUTEBINDER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `7dc247a8e496c1f84f889892ad88234aeb6bfe028a3f13f26eca57c436e5373d`.
 
 [Current catalogue v0.2.93](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.93.json)
+
+- **ManifestBadge Android Release Review (SEN-CY-13-01) v0.1.0**: Checks explicitly declared Android application-level build, backup and cleartext flags in a local merged text manifest without resolving resources or opening an APK. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f2d29ea21cb6397d46b0d7232a6fd32253d99e6ce227a106005fe8ff9227b8cf`.
+
+[Current catalogue v0.2.94](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.94.json)

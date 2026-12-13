@@ -4,7 +4,7 @@
   "creator": "Adam Joseph Rivers",
   "repository": "https://github.com/mitty93-lang/SENTINEL",
   "branch": "main",
-  "catalogue": "catalogue/manifest-v0.2.93.json",
+  "catalogue": "catalogue/manifest-v0.2.94.json",
   "license": "LicenseRef-NULLIFY-Attribution-1.0",
   "requested_interval_seconds": 1800,
   "scope": [
