@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **LeaseLine** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/SENTINEL-SEN-LEASELINE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.66.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **LabBounds** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.67.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -247,3 +247,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **LeaseLine (SEN-CY-11-03) v0.1.0**: Reviews exported temporary cloud permission records against approved tickets, exact leases, expiry windows and independent approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/SENTINEL-SEN-LEASELINE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `911240614bde927d5a9348d57c033b0f5f84f85db7085fda018addce32f651bb`.
 
 [Current catalogue v0.2.66](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.66.json)
+
+- **LabBounds (SEN-CY-05-01) v0.1.0**: Reviews declared classroom lab isolation, sharing, baseline snapshots and resource budgets from offline metadata. [Source](https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip) · 12 tests passed. SHA-256 `addd4b70b833c7b9049b4522adc8453edf720753f5924428262a4b9ee6bbbc00`.
+
+[Current catalogue v0.2.67](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.67.json)

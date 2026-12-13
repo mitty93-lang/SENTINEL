@@ -1,0 +1,23 @@
+{
+  "id": "SEN-LABBOUNDS-001",
+  "workstream": "RANGE",
+  "category": "Cyber ranges and training infrastructure",
+  "objective": "Lab configuration",
+  "catalogue_ids": [
+    "SEN-CY-05-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip",
+  "package_sha256": "addd4b70b833c7b9049b4522adc8453edf720753f5924428262a4b9ee6bbbc00",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews declared classroom lab isolation, sharing, baseline snapshots and resource budgets from offline metadata.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "62b80e5a8f8039a77726cead302eabc368db5126",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T15:40:00Z",
+  "expected_base_commit": "49dae0e7d2e370a1f980816739e1c7f995834e7f",
+  "package_git_blob": "04168b93c38694dfa28461b58bad3a1020b316f5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
