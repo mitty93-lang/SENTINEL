@@ -1,0 +1,12 @@
+{
+  "id": "SEN-REPORT-001",
+  "version": "0.1.0",
+  "name": "ReportTempo Reporting Metrics",
+  "summary": "Aggregate existing report-channel SLA and triage metrics offline",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

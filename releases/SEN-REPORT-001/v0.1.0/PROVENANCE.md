@@ -1,0 +1,1 @@
+ReportTempo is original SENTINEL source by Synthicsoft Labs LLC. The included CSV is a benign queue fixture with invented opaque identifiers. It is not a record of real reports. The program uses only Python's standard library and processes supplied exports without network calls or data collection.

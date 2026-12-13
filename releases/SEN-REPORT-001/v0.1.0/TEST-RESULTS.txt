@@ -1,0 +1,1 @@
+12 tests passed on Python 3.12. Covered exact denominator and boundary rules, duplicate and future event rejection, timezone equivalence, small channel omission, CSV output, CLI entry behavior, and a 10,000-record rollup.
