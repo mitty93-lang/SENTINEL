@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **CaseHandoff** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/SENTINEL-SEN-CASEHANDOFF-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.71.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AnchorTrace** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.72.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -267,3 +267,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CaseHandoff (SEN-CY-23-01) v0.1.0**: Reconstructs a defensive assessment queue from saved administrative handoffs and flags invalid or non-independent transitions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/SENTINEL-SEN-CASEHANDOFF-001-v0.1.0.zip) · 12 tests passed. SHA-256 `c72c6a573cdb57f2fc7544dc2f5ca83c11206cfddbeac7b418fa5fe21236d623`.
 
 [Current catalogue v0.2.71](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.71.json)
+
+- **AnchorTrace (SEN-CY-22-01) v0.1.0**: Checks an ordered evidence metadata snapshot against a separately trusted digest and count, detecting changes, insertion, truncation and reordering. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `15450b7bb857999948da16f8f72e361df3e58d2442bdf374606ed49c6b063591`.
+
+[Current catalogue v0.2.72](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.72.json)

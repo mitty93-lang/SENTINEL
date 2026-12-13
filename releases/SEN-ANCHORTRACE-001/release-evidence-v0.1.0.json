@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ANCHORTRACE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Assessment evidence integrity",
+  "catalogue_ids": [
+    "SEN-CY-22-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip",
+  "package_sha256": "15450b7bb857999948da16f8f72e361df3e58d2442bdf374606ed49c6b063591",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks an ordered evidence metadata snapshot against a separately trusted digest and count, detecting changes, insertion, truncation and reordering.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T16:56:47Z",
+  "expected_base_commit": "ca422596c68749bc54eabb1bbb4334b5ec80c00f",
+  "package_git_blob": "1cf95eb4ff7771ad33197d17584a1125ea6b9607",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
