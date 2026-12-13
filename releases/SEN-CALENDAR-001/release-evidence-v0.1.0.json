@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CALENDAR-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-21-03",
+  "built_at_utc": "2026-12-12T20:12:27.360989+00:00",
+  "tests_passed": 10,
+  "package_sha256": "1307b46fe2a00e6a3dd6a64d74b50514164f94933d8b4b3c0e691d8ec4574e95",
+  "package_git_blob": "5769b1590c395c3e11ea62c2239e20b01905b6d6",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/SENTINEL-SEN-CALENDAR-001-v0.1.0.zip",
+  "artifact_commit": "2630c70c32f9d3c02d589aadd671263476b6584d",
+  "catalogue": "catalogue/manifest-v0.2.26.json",
+  "expected_base_commit": "975e63be4f546497e1a1e6526159c6c9b7b9381d",
+  "sample": {
+    "parsed_events": 3,
+    "independent_parser": "icalendar 6.3.1",
+    "dates": [
+      "2026-12-10",
+      "2026-12-16",
+      "2026-12-18"
+    ]
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
