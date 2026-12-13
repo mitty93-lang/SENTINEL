@@ -1,0 +1,20 @@
+{
+  "id": "SEN-TRACE-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-22-02",
+  "built_at_utc": "2026-12-13T01:11:28.529169+00:00",
+  "tests_passed": 9,
+  "package_sha256": "9f3bd0ad3da6b5c598f57e14164a06210217270e5c77b7c3c06867724f29e0fb",
+  "package_git_blob": "c2c8e0e57354e6061e143bbaff5bd3d5b54f54a1",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/SENTINEL-SEN-TRACE-001-v0.1.0.zip",
+  "artifact_commit": "2a4d8e553d6d6f9060cf333a1ea173edd1bc327f",
+  "catalogue": "catalogue/manifest-v0.2.27.json",
+  "expected_base_commit": "202547fda5edbd90ccb25da4778976897a49cc5a",
+  "sample": {
+    "links": 3,
+    "requirements_without_tests": 1,
+    "tests_without_requirements": 1
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
