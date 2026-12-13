@@ -1,0 +1,12 @@
+{
+  "id": "SEN-GRANT-001",
+  "version": "0.1.0",
+  "name": "Permission Change Reconciler",
+  "summary": "Reconcile direct grant changes against recorded approvals that cover the observation window",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

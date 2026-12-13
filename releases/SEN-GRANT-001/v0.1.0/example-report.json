@@ -1,0 +1,54 @@
+{
+  "after": "2026-12-12T11:00:00Z",
+  "after_grants": 3,
+  "before": "2026-12-12T10:00:00Z",
+  "before_grants": 2,
+  "counts": {
+    "approval_does_not_cover_window": 1,
+    "approved_change_not_observed": 1,
+    "matched": 1,
+    "out_of_window_no_change": 0,
+    "unexplained_change": 1
+  },
+  "input_sha256": {
+    "after": "33a91433085333fc500033ab40cafdc15f9fff56d2fd90a6716e885c4b052bb5",
+    "approvals": "34853ae370fea953ef54b73155a6b2224c5c53f2838eb2dea7c65e821699cb8d",
+    "before": "b8efa0c93abe24ba2b494de666306d2cdfb59946d6a3037ddcf2bd7c11c68dc5"
+  },
+  "observed_changes": 3,
+  "records": [
+    {
+      "action": "grant",
+      "permission": "edit",
+      "principal": "demo-c",
+      "resource": "archive",
+      "status": "approval_does_not_cover_window",
+      "ticket": "C-2"
+    },
+    {
+      "action": "grant",
+      "permission": "read",
+      "principal": "demo-d",
+      "resource": "archive",
+      "status": "unexplained_change"
+    },
+    {
+      "action": "grant",
+      "permission": "read",
+      "principal": "demo-e",
+      "resource": "archive",
+      "status": "approved_change_not_observed",
+      "ticket": "C-3"
+    },
+    {
+      "action": "revoke",
+      "permission": "read",
+      "principal": "demo-a",
+      "resource": "archive",
+      "status": "matched",
+      "ticket": "C-1"
+    }
+  ],
+  "schema_version": 1,
+  "scope": "demo"
+}

@@ -1,0 +1,15 @@
+test_ambiguous_approvals (test_tool.ReviewTests.test_ambiguous_approvals) ... ok
+test_cli_evidence_and_gate (test_tool.ReviewTests.test_cli_evidence_and_gate) ... ok
+test_duplicate_grants (test_tool.ReviewTests.test_duplicate_grants) ... ok
+test_duplicate_json_keys (test_tool.ReviewTests.test_duplicate_json_keys) ... ok
+test_exact_action_and_tuple (test_tool.ReviewTests.test_exact_action_and_tuple) ... ok
+test_out_of_window_no_change_ignored_by_gate (test_tool.ReviewTests.test_out_of_window_no_change_ignored_by_gate) ... ok
+test_permutations (test_tool.ReviewTests.test_permutations) ... ok
+test_sample_statuses (test_tool.ReviewTests.test_sample_statuses) ... ok
+test_scope_and_order (test_tool.ReviewTests.test_scope_and_order) ... ok
+test_window_expiry (test_tool.ReviewTests.test_window_expiry) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.082s
+
+OK

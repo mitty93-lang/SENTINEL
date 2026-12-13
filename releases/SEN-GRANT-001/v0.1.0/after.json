@@ -1,0 +1,1 @@
+{"scope":"demo","captured_at":"2026-12-12T11:00:00Z","grants":[{"principal":"demo-b","resource":"archive","permission":"read"},{"principal":"demo-c","resource":"archive","permission":"edit"},{"principal":"demo-d","resource":"archive","permission":"read"}]}
