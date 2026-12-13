@@ -1,0 +1,9 @@
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"LabBounds",
+  "version":"0.1.0",
+  "description":"Review saved classroom virtualization plans against isolation and recovery policy.",
+  "author":{"@type":"Person","name":"Adam Joseph Rivers"},
+  "codeRepository":"https://github.com/mitty93-lang/SENTINEL"
+}
