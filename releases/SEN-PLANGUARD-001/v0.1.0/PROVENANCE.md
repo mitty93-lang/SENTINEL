@@ -1,0 +1,1 @@
+Original PlanGuard RDS implementation and illustrative JSON fixture. No actual plans, provider accounts, database addresses, credentials or sensitive attributes are supplied. Documentation: https://developer.hashicorp.com/terraform/internals/json-format . Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

@@ -1,0 +1,22 @@
+{
+  "format_version": "1.2",
+  "resource_changes": [
+    {
+      "type": "aws_db_instance",
+      "mode": "managed",
+      "address": "private-fixture-address",
+      "change": {
+        "actions": [
+          "update"
+        ],
+        "after": {
+          "backup_retention_period": 7,
+          "storage_encrypted": true,
+          "deletion_protection": true
+        },
+        "after_unknown": {},
+        "after_sensitive": {}
+      }
+    }
+  ]
+}
