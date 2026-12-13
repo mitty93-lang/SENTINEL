@@ -1,0 +1,24 @@
+{
+  "id": "SEN-RULECHECK-001",
+  "workstream": "EROSION",
+  "category": "Detection engineering validation",
+  "objective": "Validate standalone defensive Sigma rule syntax and selection references",
+  "catalogue_ids": [
+    "SEN-CY-19-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/SENTINEL-SEN-RULECHECK-001-v0.1.0.zip",
+  "package_sha256": "9849b269a582c5eb769b23fa10888bcaa41902a28bf787da82fa7893e26d8cc1",
+  "tests": "12 tests passed from source and extracted ZIP; one additional pinned upstream SigmaHQ rule passed",
+  "coverage": "Offline static syntax, exact selection references, Boolean conditions and grouped wildcard selection validation for authorized standalone Sigma rule packs.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9f38099c10c111ab26ad41fd8a1a8bd931bd4365",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T06:10:00Z",
+  "expected_base_commit": "dc127d3f2dc9334fa9b73bfff751c0663cffd459",
+  "package_git_blob": "82bfaee347c30750032c70704daf1949b42f544b",
+  "built_at_utc": "2026-12-13T06:13:10.311164+00:00",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
