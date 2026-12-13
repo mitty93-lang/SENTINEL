@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RASTERRECEIPT-001",
+  "workstream": "REVERSE",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Binary format inspection",
+  "catalogue_ids": [
+    "SEN-CY-07-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/SENTINEL-SEN-RASTERRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "88b29d8e2e9f73ed2013963e7bf25dea8ee37a65f915c480f79569d9377f922f",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Inspects a local PNG's container metadata, chunk bounds and integrity checks without decoding, rendering, extracting metadata contents or executing files.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "24f302a8f65c53eb60f0ed4023ff833a26f6a172",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T22:56:47Z",
+  "expected_base_commit": "4df03b934180b5f636822ab5b21436a9e2e8dea6",
+  "package_git_blob": "333afe64bebba28dcfbf3c894d102a838de377c2",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
