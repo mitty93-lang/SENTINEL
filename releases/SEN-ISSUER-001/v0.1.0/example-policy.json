@@ -1,0 +1,6 @@
+{
+  "issuer": "https://login.example.org/oidc",
+  "allowed_endpoint_hosts": ["login.example.org", "keys.example.org"],
+  "allowed_signing_algorithms": ["RS256"],
+  "require_pkce_s256": true
+}

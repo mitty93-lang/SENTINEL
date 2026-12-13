@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12. Verified the real CLI's pass, policy-finding and malformed-input exits; issuer, host, code response, grant, signing and PKCE checks; strict URL handling; and input/output redaction behavior.

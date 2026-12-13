@@ -1,0 +1,1 @@
+Independent original SENTINEL implementation of SEN-CY-10-03. Example metadata and policy use example.org and are synthetic. Input bytes are reviewed locally and output reports typed findings without returning endpoint or issuer data. No code, dependencies, or external provider data bundled.
