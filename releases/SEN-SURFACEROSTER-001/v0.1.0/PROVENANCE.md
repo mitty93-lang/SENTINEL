@@ -1,0 +1,1 @@
+Original SurfaceRoster implementation and an abstract validation fixture. No hosts, endpoint configuration, customer or target data. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

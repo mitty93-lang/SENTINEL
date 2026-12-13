@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "on": "2026-12-31",
+  "refresh_days": 16,
+  "inventory": [
+    {
+      "id": "internal-service",
+      "owner": "service-team",
+      "registered": "2026-12-01",
+      "retired": null
+    }
+  ],
+  "attestations": [
+    {
+      "id": "receipt-a",
+      "service_id": "internal-service",
+      "reviewer": "service-team",
+      "date": "2026-12-15",
+      "disposition": "active"
+    }
+  ]
+}
