@@ -1,0 +1,23 @@
+{
+  "id": "SEN-INTAKEDESK-001",
+  "workstream": "DISCLOSURE",
+  "category": "Vulnerability disclosure and bug bounty services",
+  "objective": "Report intake",
+  "catalogue_ids": [
+    "SEN-CY-21-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip",
+  "package_sha256": "9dc0891f3e60caaaab7a83d7bae1bc9e319c70acf86cbcaccef463136611b51a",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Evaluates redacted report intake queue metadata as of a supplied date, identifies routing and acknowledgement issues, and calculates calendar deadlines.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bebbe5409330c37b2bddd5727a4c348dd9f515ad",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T19:40:00Z",
+  "expected_base_commit": "409ad515a7aeadc134b453d91cbcf117074053a0",
+  "package_git_blob": "1f60edb6759b14cbf7af31bd66786179641bba93",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

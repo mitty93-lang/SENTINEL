@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ResolveTally DNS Evidence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.82.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **IntakeDesk Report Intake** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.83.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -311,3 +311,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ResolveTally DNS Evidence (SEN-CY-09-02) v0.1.0**: Summarizes de-identified saved DNS outcome counters using exact observation-weighted rates, separates name errors from infrastructure failures, and identifies low-evidence cohorts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip) · 12 tests passed. SHA-256 `34ee9d1a48f049cef6b46a26f4dc61578f586b1872c2f6fe367da07a61b3069e`.
 
 [Current catalogue v0.2.82](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.82.json)
+
+- **IntakeDesk Report Intake (SEN-CY-21-01) v0.1.0**: Evaluates redacted report intake queue metadata as of a supplied date, identifies routing and acknowledgement issues, and calculates calendar deadlines. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `9dc0891f3e60caaaab7a83d7bae1bc9e319c70acf86cbcaccef463136611b51a`.
+
+[Current catalogue v0.2.83](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.83.json)
