@@ -1,0 +1,22 @@
+{
+  "id": "SEN-ESTIMATE-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Assessment cost modeling",
+  "catalogue_ids": [
+    "SEN-CY-20-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/SENTINEL-SEN-ESTIMATE-001-v0.1.0.zip",
+  "package_sha256": "58534364bda1908892286e1c71d02505f0f6182827718effd1203f1cdb1052eb",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Local low/base/high labor, fixed cost, contingency, and budget variance modeling from operator-supplied estimates.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ff265a74cf10602cf4d63894ec19a34480e1ae80",
+  "test_count": 11,
+  "expected_base_commit": "9317521c7af9cab1a11e58f0aad8958f8f0d6947",
+  "package_git_blob": "8ed3525ea4659c8c9451437ac5f9c84215fc11bd",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
