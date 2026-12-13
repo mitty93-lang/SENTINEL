@@ -1,0 +1,9 @@
+{
+ "id":"SEN-GRANTRECEIPT-001",
+ "name":"GrantReceipt Agent Authorization Review",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-15-03",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
