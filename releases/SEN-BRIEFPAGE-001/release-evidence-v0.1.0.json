@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BRIEFPAGE-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Report generation",
+  "catalogue_ids": [
+    "SEN-CY-23-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip",
+  "package_sha256": "5615bdec5e4c76468c6a9e5c30e9b9600e364d9a86e02704cda067254ea3972a",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Creates a self-contained HTML assessment briefing that distinguishes planned checks without an outcome from explicit not-applicable decisions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d0353a1e3c25d90f860d056982213ccef30a3e07",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T12:10:00Z",
+  "expected_base_commit": "ae41f7150e4ea8d7c8d5d5fff8c938f30a37df6e",
+  "package_git_blob": "019acd22e59ea5dd7fe5d4bff9391a0a1955e9e9",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

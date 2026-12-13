@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RoleFold** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/SENTINEL-SEN-ROLEFOLD-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.52.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **BriefPage** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.53.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -191,3 +191,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RoleFold (SEN-CY-10-02) v0.1.0**: Reviews direct and inherited permissions in saved role records against owner-approved limits and separation of duties. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/SENTINEL-SEN-ROLEFOLD-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fa78fad0b6863a39150a85bc88ddbfb8f1ea8dde7f6ae29b0dbbc68fdfe12007`.
 
 [Current catalogue v0.2.52](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.52.json)
+
+- **BriefPage (SEN-CY-23-03) v0.1.0**: Creates a self-contained HTML assessment briefing that distinguishes planned checks without an outcome from explicit not-applicable decisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `5615bdec5e4c76468c6a9e5c30e9b9600e364d9a86e02704cda067254ea3972a`.
+
+[Current catalogue v0.2.53](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.53.json)
