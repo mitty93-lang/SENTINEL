@@ -1,0 +1,1 @@
+Original RasterReceipt tool; the fixture is an internally generated static grayscale one-pixel image. No executable material, decompression or renderer invocation. Spec: https://www.w3.org/TR/png/ . Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
