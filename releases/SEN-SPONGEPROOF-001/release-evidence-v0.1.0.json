@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SPONGEPROOF-001",
+  "workstream": "CIPHER",
+  "category": "Cryptographic implementation assessment",
+  "objective": "Known-answer testing",
+  "catalogue_ids": [
+    "SEN-CY-14-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/SENTINEL-SEN-SPONGEPROOF-001-v0.1.0.zip",
+  "package_sha256": "134336662e054b34df437ba1f6197166b8525c5a090571cb8a2ccbb55b609b5d",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Tests all six SHA-3 and SHAKE algorithms against frozen known answers, fixed update chunk patterns and extended-output prefix behavior without key material.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5aafcde36e9a72acc26d0eefd538c06c10bbf4ec",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T20:56:47Z",
+  "expected_base_commit": "8c0608e4ba12cb231e5914e030d843e08334c3c5",
+  "package_git_blob": "130f378827d47d2537a3b21c38a73b380affabca",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

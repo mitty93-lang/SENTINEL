@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **SurfaceRoster Service Ownership** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.87.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SpongeProof SHA-3 Runtime KAT** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/SENTINEL-SEN-SPONGEPROOF-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.88.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -331,3 +331,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SurfaceRoster Service Ownership (SEN-CY-01-04) v0.1.0**: Reconciles redacted service inventory against dated owner attestations and documented service retirement records without reading endpoints or contacting services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `90b5165c074fe9c8c1441b4f0f05f8d19807dcfd0dadb6f53f12154ad6746dc9`.
 
 [Current catalogue v0.2.87](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.87.json)
+
+- **SpongeProof SHA-3 Runtime KAT (SEN-CY-14-02) v0.1.0**: Tests all six SHA-3 and SHAKE algorithms against frozen known answers, fixed update chunk patterns and extended-output prefix behavior without key material. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/SENTINEL-SEN-SPONGEPROOF-001-v0.1.0.zip) · 12 tests passed. SHA-256 `134336662e054b34df437ba1f6197166b8525c5a090571cb8a2ccbb55b609b5d`.
+
+[Current catalogue v0.2.88](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.88.json)
