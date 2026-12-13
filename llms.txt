@@ -154,3 +154,7 @@
 - **EvalScribe (SEN-CY-15-02) v0.1.0**: Audits paired saved classification records on identical labeled samples and identifies per-class regressions hidden by aggregate scores. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/SENTINEL-SEN-EVALREC-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f8613c504c2442554a69c0e625c9f592d1b339eee099c15012ed38b417a68985`.
 
 [Current catalogue v0.2.50](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.50.json)
+
+- **LotTally (SEN-CY-24-03) v0.1.0**: Reconciles supplied security procurement lots and checks combined approval ceilings and independent oversight before the first recorded commitment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/SENTINEL-SEN-PROCURE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `332a93ade0fd6a3f96e5b0235e31387fcba69d369f5fb3be791b1fef1f4ad2eb`.
+
+[Current catalogue v0.2.51](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.51.json)

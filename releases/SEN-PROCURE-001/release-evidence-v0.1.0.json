@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PROCURE-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Procurement oversight",
+  "catalogue_ids": [
+    "SEN-CY-24-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/SENTINEL-SEN-PROCURE-001-v0.1.0.zip",
+  "package_sha256": "332a93ade0fd6a3f96e5b0235e31387fcba69d369f5fb3be791b1fef1f4ad2eb",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles supplied security procurement lots and checks combined approval ceilings and independent oversight before the first recorded commitment.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "18585228bbcd24700aedbc4cf92b17dfc32855e1",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T11:40:00Z",
+  "expected_base_commit": "5083a042d6fc76f1c188f547d372699416607649",
+  "package_git_blob": "180056d2e8b6ae9135bc6940c69b752a862a14f4",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
