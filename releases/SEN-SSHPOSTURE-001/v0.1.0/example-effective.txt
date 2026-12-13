@@ -1,0 +1,2 @@
+ciphers chacha20-poly1305@openssh.com,aes256-gcm@openssh.com
+kexalgorithms curve25519-sha256

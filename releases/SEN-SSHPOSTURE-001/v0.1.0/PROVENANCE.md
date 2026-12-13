@@ -1,0 +1,1 @@
+CipherLedger is independent SENTINEL source and does not bundle OpenSSH. The example algorithm subset was captured locally with OpenSSH ssh -G against the supplied non-networked fixture. See https://man.openbsd.org/ssh#G and https://man.openbsd.org/ssh_config for format and option meanings. Ownership: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

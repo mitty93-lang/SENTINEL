@@ -1,0 +1,12 @@
+{
+  "id": "SEN-SSHPOSTURE-001",
+  "version": "0.1.0",
+  "name": "CipherLedger OpenSSH Policy Review",
+  "summary": "Compare exported OpenSSH client algorithm preferences with an approved policy",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

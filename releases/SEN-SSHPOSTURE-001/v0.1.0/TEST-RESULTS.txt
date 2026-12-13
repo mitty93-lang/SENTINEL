@@ -1,0 +1,1 @@
+11 tests passed with Python 3.12 and OpenSSH 10.0p2. The production entry point accepted the verified example. Retest covered real ssh -G exports, approved and changed preference, missing/unknown algorithms, baseline diffs, malformed inputs and non-algorithm redaction. No host contacted.

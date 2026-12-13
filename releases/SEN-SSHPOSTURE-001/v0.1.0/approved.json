@@ -1,0 +1,11 @@
+{
+  "profile": "example-operator-policy",
+  "families": {
+    "ciphers": {
+      "allow": ["chacha20-poly1305@openssh.com","aes256-gcm@openssh.com"],
+      "require_any": ["aes256-gcm@openssh.com"],
+      "preferred_first": ["chacha20-poly1305@openssh.com"]
+    },
+    "kexalgorithms": {"allow": ["curve25519-sha256"]}
+  }
+}
