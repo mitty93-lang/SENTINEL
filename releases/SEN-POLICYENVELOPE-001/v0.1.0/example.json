@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "id": "records",
+      "operations": [
+        "summarize-text"
+      ],
+      "classes": [
+        "public",
+        "internal"
+      ],
+      "preview": true,
+      "approval": true,
+      "max_records": 20,
+      "retention_days": 7
+    }
+  ],
+  "declarations": [
+    {
+      "id": "summary-a",
+      "profile": "records",
+      "operation": "summarize-text",
+      "classes": [
+        "public"
+      ],
+      "preview": true,
+      "approval": true,
+      "max_records": 20,
+      "retention_days": 7
+    }
+  ]
+}
