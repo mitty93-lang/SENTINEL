@@ -1,0 +1,12 @@
+{
+  "id": "SEN-FILEPROV-001",
+  "version": "0.1.0",
+  "name": "OriginSpool",
+  "catalogue_id": "SEN-CY-07-02",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "runtime": "Python 3.10+ on POSIX (Linux or macOS), standard library",
+  "tests": 12,
+  "summary": "Offline release file provenance and received-copy verification"
+}

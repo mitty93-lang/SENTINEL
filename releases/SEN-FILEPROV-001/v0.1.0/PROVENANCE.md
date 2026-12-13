@@ -1,0 +1,3 @@
+# OriginSpool provenance
+
+SENTINEL File provenance (SEN-CY-07-02), under Reverse engineering and binary analysis. Original implementation and qualification by Synthicsoft Labs LLC with engineering assistance from Clueweld. The artifact/receipt distinction follows the public [in-toto Statement reference](https://github.com/in-toto/attestation/blob/main/spec/v1/statement.md); OriginSpool uses its own plain JSON receipt format. See Python's [descriptor-relative file operations](https://docs.python.org/3.12/library/os.html#os.open) for the standard-library interface. No third-party code or fixtures are bundled. Tests generate benign text and byte files locally.
