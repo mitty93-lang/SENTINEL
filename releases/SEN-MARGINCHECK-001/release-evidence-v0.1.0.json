@@ -1,0 +1,23 @@
+{
+  "id": "SEN-MARGINCHECK-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Validation evidence",
+  "catalogue_ids": [
+    "SEN-CY-17-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/SENTINEL-SEN-MARGINCHECK-001-v0.1.0.zip",
+  "package_sha256": "98ae8de644d63cf91fdb22dc121378b871808c5230e483af96118b4e9fc671ba",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved timing measurements, remaining evidence freshness, and interval overlap against approved control limits without collecting new measurements.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "138884bce09b0818d4300cb570eaa1781de33fa1",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T18:40:00Z",
+  "expected_base_commit": "d615869c7c93201fa38bec0109a8ed7856891842",
+  "package_git_blob": "f6d38c5a0600336df735800f70abff6518e5c7e4",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
