@@ -1,0 +1,21 @@
+{
+  "id": "SEN-COVERAGE-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-06-02",
+  "built_at_utc": "2026-12-13T03:10:27.597858+00:00",
+  "tests_passed": 9,
+  "package_sha256": "acea67fc14bdf085b334420717850ab33b4173e7bcb9741b59460c37127b9894",
+  "package_git_blob": "08673a902689245facca0ac489ae687b30a34db0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3ba19f5bcca607e20f0a4119775a93944596c624/releases/SEN-COVERAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3ba19f5bcca607e20f0a4119775a93944596c624/releases/SEN-COVERAGE-001/SENTINEL-SEN-COVERAGE-001-v0.1.0.zip",
+  "artifact_commit": "3ba19f5bcca607e20f0a4119775a93944596c624",
+  "catalogue": "catalogue/manifest-v0.2.31.json",
+  "expected_base_commit": "a999ee790a7e6086dd6a44e419cb3fb97005b303",
+  "sample": {
+    "input_reports": 2,
+    "combined_files": 2,
+    "declared_lines": 5,
+    "covered_lines": 3
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
