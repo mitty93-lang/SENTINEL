@@ -338,3 +338,7 @@
 - **RasterReceipt PNG Container Review (SEN-CY-07-01) v0.1.0**: Inspects a local PNG's container metadata, chunk bounds and integrity checks without decoding, rendering, extracting metadata contents or executing files. [Source](https://github.com/mitty93-lang/SENTINEL/tree/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/SENTINEL-SEN-RASTERRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `88b29d8e2e9f73ed2013963e7bf25dea8ee37a65f915c480f79569d9377f922f`.
 
 [Current catalogue v0.2.96](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.96.json)
+
+- **PatchLedger Patch Metadata Comparison (SEN-CY-03-04) v0.1.0**: Compares local saved package-member digest and size manifests to a preapproved exact transition list without examining binaries, diffs or vulnerability data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/SENTINEL-SEN-PATCHLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `dae6a41e78fc510fd874de24d9b926d819bc5992e07922b32560a7c008ef25eb`.
+
+[Current catalogue v0.2.97](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.97.json)

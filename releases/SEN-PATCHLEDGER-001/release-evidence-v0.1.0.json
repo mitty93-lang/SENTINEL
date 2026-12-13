@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PATCHLEDGER-001",
+  "workstream": "VECTOR",
+  "category": "Vulnerability research",
+  "objective": "Patch comparison",
+  "catalogue_ids": [
+    "SEN-CY-03-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/SENTINEL-SEN-PATCHLEDGER-001-v0.1.0.zip",
+  "package_sha256": "dae6a41e78fc510fd874de24d9b926d819bc5992e07922b32560a7c008ef25eb",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares local saved package-member digest and size manifests to a preapproved exact transition list without examining binaries, diffs or vulnerability data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a7448f71c9f763ffab1a03021b913b40706e408c",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T23:10:00Z",
+  "expected_base_commit": "39893f0b2e95223e92861a99f9fdb5ceec4b19d6",
+  "package_git_blob": "b100e401760e60cb0ccb1e696a7777e1dbdc920b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
