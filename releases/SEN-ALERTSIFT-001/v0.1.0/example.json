@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "start": "2026-12-01T00:00:00Z",
+  "end": "2026-12-02T00:00:00Z",
+  "records": [
+    {
+      "id": "case-a",
+      "queue": "general",
+      "opened": "2026-12-01T00:00:00Z",
+      "reviewed": "2026-12-01T00:02:00Z",
+      "disposition": "confirmed",
+      "evidence": "receipt-a"
+    }
+  ]
+}
