@@ -1,0 +1,6 @@
+----------------------------------------------------------------------
+Ran 11 tests in 0.101s
+
+OK
+
+Source and actual CLI checks include a 10,000-row batch, exact-case grouping, canonical tie ordering, and no implicit report updates.

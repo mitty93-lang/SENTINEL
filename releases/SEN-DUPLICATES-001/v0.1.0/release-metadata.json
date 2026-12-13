@@ -1,0 +1,12 @@
+{
+  "id": "SEN-DUPLICATES-001",
+  "version": "0.1.0",
+  "name": "ReportKin",
+  "catalogue_id": "SEN-CY-21-02",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "runtime": "Python 3.10+ standard library",
+  "tests": 11,
+  "summary": "Deterministic duplicate triage from exact operator-declared grouping keys"
+}

@@ -1,0 +1,6 @@
+report_id,asset_id,finding_type,root_cause_key,received_at,state
+REPORT-001,docs,accessibility,missing-heading,2026-12-01T09:00:00Z,open
+REPORT-002,docs,accessibility,missing-heading,2026-12-01T09:30:00Z,open
+REPORT-003,docs,accessibility,missing-heading,2026-12-01T10:00:00Z,resolved
+REPORT-004,help,accessibility,missing-heading,2026-12-01T10:15:00Z,open
+REPORT-005,docs,accessibility,missing-heading,2026-12-01T08:30:00Z,withdrawn

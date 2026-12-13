@@ -1,0 +1,4 @@
+[
+  {"report_id":"REPORT-002","decision":"confirm_duplicate","canonical":"REPORT-001"},
+  {"report_id":"REPORT-003","decision":"keep_separate","canonical":"REPORT-001"}
+]
