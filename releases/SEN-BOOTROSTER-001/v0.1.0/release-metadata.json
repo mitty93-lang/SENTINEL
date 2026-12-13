@@ -1,0 +1,9 @@
+{
+ "id":"SEN-BOOTROSTER-001",
+ "name":"BootRoster Boot Configuration Assessment",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-12-02",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
