@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-31",
+  "findings": [
+    {
+      "id": "finding-a",
+      "created": "2026-12-01",
+      "owner": "owner-team"
+    }
+  ],
+  "events": [
+    {
+      "id": "event-1",
+      "finding": "finding-a",
+      "date": "2026-12-05",
+      "seq": 1,
+      "kind": "ready",
+      "actor": "owner-team",
+      "new_owner": null
+    },
+    {
+      "id": "event-2",
+      "finding": "finding-a",
+      "date": "2026-12-05",
+      "seq": 2,
+      "kind": "approve",
+      "actor": "review-team",
+      "new_owner": null
+    },
+    {
+      "id": "event-3",
+      "finding": "finding-a",
+      "date": "2026-12-05",
+      "seq": 3,
+      "kind": "close",
+      "actor": "owner-team",
+      "new_owner": null
+    }
+  ]
+}

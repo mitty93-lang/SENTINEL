@@ -1,0 +1,1 @@
+Original FindingTrail code and illustrative redacted administrative records. No vulnerability details, exploitation steps, operational controls or targets. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
