@@ -1,0 +1,24 @@
+{
+  "id": "SEN-WLAN-001",
+  "workstream": "WLAN",
+  "category": "Network and protocol assessment",
+  "objective": "Review explicit authorized hostapd personal Wi-Fi settings per access point",
+  "catalogue_ids": [
+    "SEN-CY-09-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f292248c10e7801facd648946828ab13115e5ae0/releases/SEN-WLAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f292248c10e7801facd648946828ab13115e5ae0/releases/SEN-WLAN-001/SENTINEL-SEN-WLAN-001-v0.1.0.zip",
+  "package_sha256": "b433c1064cd77196e1b0eae9fb8e0e37d46c28a9c59bcaec9be1f5b8cfdaa69e",
+  "tests": "12 tests passed from source and extracted ZIP, including an upstream hostapd configuration",
+  "coverage": "Local multi-BSS SAE policy and configuration reporting without credential or network identifiers.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f292248c10e7801facd648946828ab13115e5ae0",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T05:40:00Z",
+  "expected_base_commit": "ad2d5c32e5a174a97d792e816549aba57a34a251",
+  "package_git_blob": "ff769fd6e1793984d7cd0d0a6495591c988dd8fc",
+  "built_at_utc": "2026-12-13T05:43:07.191062+00:00",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
