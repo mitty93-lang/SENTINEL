@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-09","controls":[{"id":"restore-check","min":0,"max":5,"unit":"s","age_days":7}],"evidence":[{"control":"restore-check","date":"2026-12-02","receipt":"run-a","duration":4900,"uncertainty":100,"unit":"ms"}]}
