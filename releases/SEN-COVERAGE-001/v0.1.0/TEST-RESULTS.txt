@@ -1,0 +1,4 @@
+SEN-COVERAGE-001 / v0.1.0
+Nine tests passed. Two sample reports yielded three covered lines out of five declared lines across two files. Duplicate hits and method-level records did not inflate the counts. Tests also cover deterministic union, repeated input, strict path labels, XML declaration handling, bounds, LCOV representation and the CLI digest.
+Rebuild with python package.py; verify SHA256SUMS and run python -m unittest -q after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

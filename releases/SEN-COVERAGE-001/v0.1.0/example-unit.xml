@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<!DOCTYPE coverage SYSTEM "http://cobertura.sourceforge.net/xml/coverage-04.dtd">
+<coverage><packages><package name="demo"><classes>
+  <class name="example" filename="src/example.py"><methods><method name="work"><lines><line number="2" hits="99"/></lines></method></methods><lines>
+    <line number="1" hits="2"/><line number="2" hits="0"/><line number="3" hits="0"/>
+  </lines></class>
+</classes></package></packages></coverage>
