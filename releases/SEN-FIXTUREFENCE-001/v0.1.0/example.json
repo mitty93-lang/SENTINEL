@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "required_families": [
+    "backup-heartbeat"
+  ],
+  "minimum_holdout": 2,
+  "fixtures": [
+    {
+      "id": "tune-a",
+      "group": "source-a",
+      "sha256": "2faea9fae0e492462347d0f7b060393db336ac15c24512c2d3348216a9ce6809",
+      "family": "backup-heartbeat",
+      "split": "tuning"
+    },
+    {
+      "id": "hold-a",
+      "group": "source-b",
+      "sha256": "46a462959ec248843d82e19f9e336ade9f1e73356621942424f003ed71e8b7b6",
+      "family": "backup-heartbeat",
+      "split": "holdout"
+    },
+    {
+      "id": "hold-b",
+      "group": "source-c",
+      "sha256": "056f44f6c9d22eced79c33742e18247b13a561d26fbac01f545d07120e551b0b",
+      "family": "backup-heartbeat",
+      "split": "holdout"
+    }
+  ]
+}
