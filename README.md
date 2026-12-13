@@ -126,6 +126,8 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 
 - **OrchardScope Package Metadata Inventory (SEN-ORCHARD-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/SENTINEL-SEN-ORCHARD-001-v0.1.0.zip) · 12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.36.json) · [Release integrity verifier](tools/verify_releases.py)
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.37.json) · [Release integrity verifier](tools/verify_releases.py)
 
 - **CipherLedger OpenSSH Policy Review (SEN-SSHPOSTURE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/SENTINEL-SEN-SSHPOSTURE-001-v0.1.0.zip) · compares saved client algorithm settings with an approved policy.
+
+- **ReportTempo Reporting Metrics (SEN-REPORT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/SENTINEL-SEN-REPORT-001-v0.1.0.zip) · summarizes triage timing, SLA attainment and open backlog by channel.

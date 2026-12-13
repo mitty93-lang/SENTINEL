@@ -1,0 +1,23 @@
+{
+  "id": "SEN-REPORT-001",
+  "workstream": "HUMAN",
+  "category": "Human-factor security assessment",
+  "objective": "Measure the speed and backlog of an authorized reporting queue by channel",
+  "catalogue_ids": [
+    "SEN-CY-16-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/SENTINEL-SEN-REPORT-001-v0.1.0.zip",
+  "package_sha256": "c6050f1849e9e4a2322b6c10276661b5f8e46e6a96548dcf7b7b55b3ae0e4156",
+  "tests": "12 Python tests; includes a 10,000-report input and CLI output",
+  "coverage": "Offline reporting SLA, triage percentiles, queue age and channel-level summaries; no credentials or message contents.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4e5d0b65baeb3cfc715658fafd1794578e7147aa",
+  "test_count": 12,
+  "expected_base_commit": "2f196b86456c478a4c35ebedceb0ed5b865f7611",
+  "package_git_blob": "6a90c0a305ccd1d070349de36e7818c0bc811335",
+  "built_at_utc": "2026-12-13T05:21:26.939Z",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
