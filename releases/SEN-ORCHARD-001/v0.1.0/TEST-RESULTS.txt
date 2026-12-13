@@ -1,0 +1,17 @@
+test_binary_and_xml (test_tool.OrchardTests.test_binary_and_xml) ... ok
+test_component_ids_are_unique (test_tool.OrchardTests.test_component_ids_are_unique) ... ok
+test_csv_and_credit (test_tool.OrchardTests.test_csv_and_credit) ... ok
+test_duplicate_plist_key (test_tool.OrchardTests.test_duplicate_plist_key) ... ok
+test_file_cap (test_tool.OrchardTests.test_file_cap) ... ok
+test_invalid_batch_no_partial_output (test_tool.OrchardTests.test_invalid_batch_no_partial_output) ... ok
+test_ipa_and_order (test_tool.OrchardTests.test_ipa_and_order) ... ok
+test_multiple_roots_rejected (test_tool.OrchardTests.test_multiple_roots_rejected) ... ok
+test_selected_fields_only (test_tool.OrchardTests.test_selected_fields_only) ... ok
+test_symlink_member (test_tool.OrchardTests.test_symlink_member) ... ok
+test_traversal_members_not_extracted (test_tool.OrchardTests.test_traversal_members_not_extracted) ... ok
+test_unknown_dtd_and_bad_format (test_tool.OrchardTests.test_unknown_dtd_and_bad_format) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.092s
+
+OK

@@ -1,0 +1,43 @@
+{
+  "catalogue_id": "SEN-CY-13-03",
+  "inputs": [
+    {
+      "bundles": [
+        {
+          "build_version": "12",
+          "bundle_id": "org.example.orchard",
+          "info_sha256": "b9b32f98f4d9fb4e578f2c39ae94dc111e2136513e2b51b641fc82a0cec2a8a7",
+          "kind": "app",
+          "member": "Payload/Orchard.app/Info.plist",
+          "minimum_os": "17.0",
+          "platforms": [
+            "iPhoneOS"
+          ],
+          "release_version": "1.2.0",
+          "usage_description_keys": [
+            "NSCameraUsageDescription"
+          ]
+        },
+        {
+          "build_version": "12",
+          "bundle_id": "org.example.orchard.share",
+          "info_sha256": "0fea092638487d17841cc6a4f672b2843484edc626884cce1c8ee86bbc6f8c9c",
+          "kind": "extension",
+          "member": "Payload/Orchard.app/PlugIns/Share.appex/Info.plist",
+          "minimum_os": "17.0",
+          "platforms": [
+            "iPhoneOS"
+          ],
+          "release_version": "1.2.0",
+          "usage_description_keys": [
+            "NSCameraUsageDescription"
+          ]
+        }
+      ],
+      "input_bytes": 1221,
+      "input_name": "demo.ipa",
+      "input_sha256": "871075c5b161165a42443703d51746807bc080443b2c510ed0e0f872ae9c3eeb"
+    }
+  ],
+  "schema_version": 1
+}
