@@ -1,0 +1,44 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "SENTINEL RuleLoom",
+      "version": "0.1.0",
+      "bom-ref": "ruleloom",
+      "licenses": [
+        {
+          "license": {
+            "name": "LicenseRef-NULLIFY-Attribution-1.0"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "PyYAML",
+      "version": "6.0.3",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "ruleloom",
+      "dependsOn": [
+        "pkg:pypi/pyyaml@6.0.3"
+      ]
+    }
+  ]
+}

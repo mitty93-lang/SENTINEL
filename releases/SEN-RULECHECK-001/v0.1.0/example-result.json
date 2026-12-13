@@ -1,0 +1,1 @@
+{"attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC", "failed": 0, "passed": 1, "rules": [{"conditions": 1, "file": "example-service.yaml", "selections": 3, "sha256": "b4428577de7e64c24341cefd0b89b0f60fd71f5be7c018dba8bbc7cda1f706f9", "unused_selections": [], "valid": true}], "schema": "sentinel.ruleloom.v1"}

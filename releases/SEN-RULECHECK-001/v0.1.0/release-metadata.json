@@ -1,0 +1,13 @@
+{
+  "id": "SEN-RULECHECK-001",
+  "version": "0.1.0",
+  "name": "RuleLoom",
+  "catalogue_id": "SEN-CY-19-01",
+  "summary": "Offline static syntax and selection-reference checking for standalone Sigma rules",
+  "runtime": "Python 3.10+ with PyYAML 6.0.3",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "repository": "https://github.com/mitty93-lang/SENTINEL",
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}

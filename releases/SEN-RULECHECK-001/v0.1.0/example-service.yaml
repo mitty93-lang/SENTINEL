@@ -1,0 +1,14 @@
+title: Time Synchronization Service Warnings
+status: test
+logsource:
+  product: linux
+  service: chrony
+detection:
+  selection_warning:
+    Message|contains: time synchronization degraded
+  selection_step:
+    Message|contains: clock correction scheduled
+  filter_maintenance:
+    Environment: scheduled-maintenance
+  condition: (1 of selection_*) and not filter_maintenance
+level: low
