@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **BootRoster** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.76.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **DepLanes** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/SENTINEL-SEN-DEPLANES-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.77.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -287,3 +287,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **BootRoster (SEN-CY-12-02) v0.1.0**: Checks saved boot priority, one-time boot intent, Secure Boot and approved local recovery aliases without accessing firmware. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `93c77a323586b9d0b149c951423b60054e3780153c03589b56d92b27b61eb526`.
 
 [Current catalogue v0.2.76](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.76.json)
+
+- **DepLanes (SEN-CY-07-03) v0.1.0**: Checks saved component dependency declarations for incomplete or disconnected components and direct versus transitive approvals without inspecting any binaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/SENTINEL-SEN-DEPLANES-001-v0.1.0.zip) · 12 tests passed. SHA-256 `30063d95cc62c941325bc7e33cd45b4a547cf13af0f7376ee865d65cabf288b3`.
+
+[Current catalogue v0.2.77](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.77.json)
