@@ -1,0 +1,1 @@
+Original ManifestBadge code and a minimal illustration of a merged Android manifest. No APK, target identities or internal app configuration. Reference https://developer.android.com/guide/topics/manifest/application-element . Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

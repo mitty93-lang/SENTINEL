@@ -1,0 +1,1 @@
+12 CLI tests cover exact attributes, prefix equivalence, mismatches, missing literals, context/privacy, XML restrictions, malformed policy and 10,000 inert XML children. Extracted tests and example passed.

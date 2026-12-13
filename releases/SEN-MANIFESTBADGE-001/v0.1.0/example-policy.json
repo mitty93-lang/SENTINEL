@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "declarations": {
+    "debuggable": false,
+    "allowBackup": false,
+    "usesCleartextTraffic": false,
+    "testOnly": false
+  }
+}
