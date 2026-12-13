@@ -1,0 +1,1 @@
+{"schema":1,"root":"document-viewer","nodes":["document-viewer","reader","formatter"],"edges":[["document-viewer","reader"],["reader","formatter"]],"approvals":[{"node":"reader","mode":"direct","receipt":"approved-a"},{"node":"formatter","mode":"transitive","receipt":"approved-b"}]}
