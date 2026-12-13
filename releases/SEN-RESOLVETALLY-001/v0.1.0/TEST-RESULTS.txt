@@ -1,0 +1,1 @@
+12 CLI tests cover exact thresholds, separate outcomes, weighting, insufficient and zero evidence, dates, duplication, input validation, and 10,000 groups. Extracted package tests and example passed.

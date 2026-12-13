@@ -1,0 +1,1 @@
+Original ResolveTally tool and illustrative de-identified counter fixture. No hostnames, IP addresses, packet captures or measured client records are included. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

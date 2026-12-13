@@ -1,0 +1,9 @@
+{
+ "id":"SEN-RESOLVETALLY-001",
+ "name":"ResolveTally DNS Evidence",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-09-02",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}

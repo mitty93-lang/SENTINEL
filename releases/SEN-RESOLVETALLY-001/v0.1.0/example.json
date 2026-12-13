@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "from_date": "2026-12-01",
+  "through_date": "2026-12-31",
+  "policy": {
+    "min_observations": 10,
+    "max_failure_bps": 400,
+    "max_name_error_bps": 600
+  },
+  "rows": [
+    {
+      "day": "2026-12-01",
+      "cohort": "service-a",
+      "success": 90,
+      "name_error": 6,
+      "server_error": 2,
+      "refused": 1,
+      "timeout": 1
+    }
+  ]
+}
