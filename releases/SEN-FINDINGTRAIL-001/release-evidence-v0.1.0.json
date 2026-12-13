@@ -1,0 +1,23 @@
+{
+  "id": "SEN-FINDINGTRAIL-001",
+  "workstream": "AUDIT",
+  "category": "Penetration testing and security assessment",
+  "objective": "Finding management",
+  "catalogue_ids": [
+    "SEN-CY-02-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/SENTINEL-SEN-FINDINGTRAIL-001-v0.1.0.zip",
+  "package_sha256": "53d9c9092fd9ab6f12212ce18229d6e555d2171be822d5978da72c2c7e601556",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconstructs redacted administrative control-finding workflow, verifies independent approval before closure and resets approvals on ownership transfer or reopening.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T21:40:00Z",
+  "expected_base_commit": "6b9351ea3f4b076921ca57a40e844cd5571c53c6",
+  "package_git_blob": "a69b04a87960de1949815689b9acb104467794fb",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -314,3 +314,7 @@
 - **PlanGuard RDS (SEN-CY-11-01) v0.1.0**: Checks backup retention, encryption, deletion protection and destructive change declarations for RDS in saved Terraform JSON plans without connecting to Terraform or AWS. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/SENTINEL-SEN-PLANGUARD-001-v0.1.0.zip) · 12 tests passed. SHA-256 `a44db60329d040f0c9520487f92694019a4d7d912826e8a33c2ea3c6a0e6799a`.
 
 [Current catalogue v0.2.90](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.90.json)
+
+- **FindingTrail Finding Workflow (SEN-CY-02-03) v0.1.0**: Reconstructs redacted administrative control-finding workflow, verifies independent approval before closure and resets approvals on ownership transfer or reopening. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/SENTINEL-SEN-FINDINGTRAIL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `53d9c9092fd9ab6f12212ce18229d6e555d2171be822d5978da72c2c7e601556`.
+
+[Current catalogue v0.2.91](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.91.json)
