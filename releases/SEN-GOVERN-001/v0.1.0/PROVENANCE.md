@@ -1,0 +1,1 @@
+Independent original SENTINEL implementation of SEN-CY-16-03. The example governance packet is invented and contains no identifiers for real participants. No simulation content, third-party data, dependencies, or network calls.

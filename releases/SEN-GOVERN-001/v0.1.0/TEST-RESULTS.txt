@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12. Includes real CLI success, governance-block and invalid-input paths; identity redaction; separate roles; control and retention checks; decline/pending and timestamp boundaries; and malformed or duplicate records.

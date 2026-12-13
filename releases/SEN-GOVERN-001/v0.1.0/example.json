@@ -1,0 +1,43 @@
+{
+  "id": "continuity-tabletop",
+  "start": "2026-12-13T14:00:00Z",
+  "end": "2026-12-13T15:00:00Z",
+  "roles": {
+    "facilitator": "p-1",
+    "observer": "p-2",
+    "stop_owner": "p-3"
+  },
+  "controls": {
+    "explicit_fiction_notice": true,
+    "stop_available": true,
+    "no_real_systems": true,
+    "no_external_contact": true
+  },
+  "retention_days": 14,
+  "participants": [
+    {
+      "id": "p-1",
+      "decision": "consented",
+      "recorded_at": "2026-12-13T10:00:00Z",
+      "valid_through": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "p-2",
+      "decision": "consented",
+      "recorded_at": "2026-12-13T10:00:00Z",
+      "valid_through": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "p-3",
+      "decision": "consented",
+      "recorded_at": "2026-12-13T10:00:00Z",
+      "valid_through": "2026-12-13T15:00:00Z"
+    },
+    {
+      "id": "p-4",
+      "decision": "consented",
+      "recorded_at": "2026-12-13T10:00:00Z",
+      "valid_through": "2026-12-13T15:00:00Z"
+    }
+  ]
+}
