@@ -1,0 +1,7 @@
+Python 3.12.16
+----------------------------------------------------------------------
+Ran 12 tests in 1.568s
+
+OK
+
+CLI cases cover artifact hashes, mismatch causes, supported formats, malformed records, and 10000 items.
