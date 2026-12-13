@@ -1,0 +1,1 @@
+Original SampleDock code and illustrative benign document metadata. No document content is included or fetched. Standard-library dependencies only. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

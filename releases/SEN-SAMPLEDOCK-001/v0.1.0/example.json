@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "licenses": [
+    "cc-by-4"
+  ],
+  "records": [
+    {
+      "id": "a",
+      "sha256": "91eff1748d1e7bb991872306760b4bd308f3f4faa09a02182b920eb1261e0605",
+      "size": 14,
+      "media": "text-plain",
+      "partition": "practice",
+      "source": "handbook",
+      "license": "cc-by-4",
+      "approved": true
+    },
+    {
+      "id": "b",
+      "sha256": "91eff1748d1e7bb991872306760b4bd308f3f4faa09a02182b920eb1261e0605",
+      "size": 14,
+      "media": "text-plain",
+      "partition": "practice",
+      "source": "archive",
+      "license": "cc-by-4",
+      "approved": true
+    }
+  ]
+}

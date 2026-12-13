@@ -1,0 +1,1 @@
+12 CLI tests cover approval, duplicate lineage, unapproved records, partition and metadata conflicts, duplicate IDs and JSON fields, hash and size type, mixed outcomes, order and 10,000 records. Example and extracted CLI tests passed.
