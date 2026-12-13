@@ -1,0 +1,24 @@
+{
+  "id": "SEN-DUPLICATES-001",
+  "workstream": "DISCLOSURE",
+  "category": "Vulnerability disclosure and bug bounty services",
+  "objective": "Group duplicate submissions and record independent reviewer decisions",
+  "catalogue_ids": [
+    "SEN-CY-21-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/SENTINEL-SEN-DUPLICATES-001-v0.1.0.zip",
+  "package_sha256": "6001df6a943441e1142603edf8d20cabd9e6c4794564634b0a7a97e65f27adf5",
+  "tests": "11 tests passed from source and extracted ZIP, including 10,000 reports",
+  "coverage": "Exact metadata grouping, stable canonical IDs and explicit reviewed link decisions; no ticket updates.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9025c0b812c051bb1de4cdb6825322d453a9474c",
+  "test_count": 11,
+  "scheduled_for": "2026-12-13T06:40:00Z",
+  "expected_base_commit": "544da8e7524cf28913b9bb4d2adc60acfeba087e",
+  "package_git_blob": "501868548f8bea262123f6b908e5bda35264061f",
+  "built_at_utc": "2026-12-13T06:41:16.780558+00:00",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -126,7 +126,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 
 - **OrchardScope Package Metadata Inventory (SEN-ORCHARD-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/SENTINEL-SEN-ORCHARD-001-v0.1.0.zip) · 12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.39.json) · [Release integrity verifier](tools/verify_releases.py)
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.40.json) · [Release integrity verifier](tools/verify_releases.py)
 
 - **CipherLedger OpenSSH Policy Review (SEN-SSHPOSTURE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/SENTINEL-SEN-SSHPOSTURE-001-v0.1.0.zip) · compares saved client algorithm settings with an approved policy.
 
@@ -137,3 +137,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 ### RuleLoom: defensive Sigma rule syntax (SEN-CY-19-01)
 
 Checks YAML structure, Boolean conditions and missing selection references in local rule packs before review. [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/SENTINEL-SEN-RULECHECK-001-v0.1.0.zip) · [Verification receipt](releases/SEN-RULECHECK-001/release-evidence-v0.1.0.json). SHA-256 `9849b269a582c5eb769b23fa10888bcaa41902a28bf787da82fa7893e26d8cc1`.
+
+### ReportKin: duplicate report management (SEN-CY-21-02)
+
+Groups locally supplied report metadata by exact root-cause keys and tracks reviewer decisions without changing tickets. [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/SENTINEL-SEN-DUPLICATES-001-v0.1.0.zip) · [Verification receipt](releases/SEN-DUPLICATES-001/release-evidence-v0.1.0.json). SHA-256 `6001df6a943441e1142603edf8d20cabd9e6c4794564634b0a7a97e65f27adf5`.
