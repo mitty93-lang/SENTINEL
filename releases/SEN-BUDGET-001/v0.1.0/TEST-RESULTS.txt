@@ -1,0 +1,4 @@
+SEN-BUDGET-001 / v0.1.0
+10 tests passed. The sample reserved 20 analyst minutes, then selected two 40-minute reviews for 122 total benefit points within 100 minutes. Selecting the highest-benefit individually feasible optional item would give 100 total points. Exhaustive enumeration agreed across all 141 tested budgets. Tests also cover required shortfalls, replay order, tie-breaking, item reuse, invalid types and the CLI.
+Rebuild using python package.py and verify SHA256SUMS after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

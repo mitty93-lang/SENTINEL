@@ -1,0 +1,11 @@
+{
+  "schema":"sentinel.review-budget.v1",
+  "budget_minutes":100,
+  "tasks":[
+    {"id":"mandatory-intake","minutes":20,"benefit":10,"required":true},
+    {"id":"long-review","minutes":60,"benefit":90,"required":false},
+    {"id":"identity-evidence","minutes":40,"benefit":56,"required":false},
+    {"id":"backup-evidence","minutes":40,"benefit":56,"required":false},
+    {"id":"extended-review","minutes":95,"benefit":110,"required":false}
+  ]
+}
