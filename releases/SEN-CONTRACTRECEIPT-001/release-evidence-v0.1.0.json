@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CONTRACTRECEIPT-001",
+  "workstream": "WEB",
+  "category": "Web application and API security testing",
+  "objective": "OpenAPI assessment",
+  "catalogue_ids": [
+    "SEN-CY-08-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/SENTINEL-SEN-CONTRACTRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "ca902de771feb68b6da46010ce3e3e18459d3615336f8d8b32c42f228e196ac8",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks declared local OpenAPI methods, exact response status and media, descriptions, and schema presence without fetching external references or making API requests.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7a3cced8b0135765ef7a9c8684ae51ebfb839df0",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T21:10:00Z",
+  "expected_base_commit": "deddc7995fef193899114c6844d468f8665de998",
+  "package_git_blob": "36bc13dc1bad2669b6f2bd2e816d4e1c400a88aa",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

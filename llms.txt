@@ -306,3 +306,7 @@
 - **SpongeProof SHA-3 Runtime KAT (SEN-CY-14-02) v0.1.0**: Tests all six SHA-3 and SHAKE algorithms against frozen known answers, fixed update chunk patterns and extended-output prefix behavior without key material. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/SENTINEL-SEN-SPONGEPROOF-001-v0.1.0.zip) · 12 tests passed. SHA-256 `134336662e054b34df437ba1f6197166b8525c5a090571cb8a2ccbb55b609b5d`.
 
 [Current catalogue v0.2.88](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.88.json)
+
+- **ContractReceipt OpenAPI Response Review (SEN-CY-08-02) v0.1.0**: Checks declared local OpenAPI methods, exact response status and media, descriptions, and schema presence without fetching external references or making API requests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/SENTINEL-SEN-CONTRACTRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `ca902de771feb68b6da46010ce3e3e18459d3615336f8d8b32c42f228e196ac8`.
+
+[Current catalogue v0.2.89](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.89.json)
