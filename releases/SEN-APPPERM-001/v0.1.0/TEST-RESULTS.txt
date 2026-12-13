@@ -1,0 +1,18 @@
+test_app_defined_permission_not_request (test_tool.ReviewTests.test_app_defined_permission_not_request) ... ok
+test_approval (test_tool.ReviewTests.test_approval) ... ok
+test_disjoint_and_split (test_tool.ReviewTests.test_disjoint_and_split) ... ok
+test_dtd (test_tool.ReviewTests.test_dtd) ... ok
+test_duplicates_union (test_tool.ReviewTests.test_duplicates_union) ... ok
+test_invalid_max (test_tool.ReviewTests.test_invalid_max) ... ok
+test_large_manifest (test_tool.ReviewTests.test_large_manifest) ... ok
+test_package_mismatch (test_tool.ReviewTests.test_package_mismatch) ... ok
+test_public_example (test_tool.ReviewTests.test_public_example) ... ok
+test_removed_range (test_tool.ReviewTests.test_removed_range) ... ok
+test_sdk23_and_min (test_tool.ReviewTests.test_sdk23_and_min) ... ok
+test_unresolved (test_tool.ReviewTests.test_unresolved) ... ok
+test_wider_api_range_gates (test_tool.ReviewTests.test_wider_api_range_gates) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests
+
+OK

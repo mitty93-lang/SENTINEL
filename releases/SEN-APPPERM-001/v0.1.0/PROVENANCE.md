@@ -1,0 +1,1 @@
+Original implementation by Synthicsoft Labs LLC. Test manifests are benign hand-written fixtures. Android Developers documentation specifies request declaration and API cap behavior: https://developer.android.com/training/permissions/declaring and https://developer.android.com/guide/topics/manifest/uses-permission-sdk-23-element . No third-party code is included.

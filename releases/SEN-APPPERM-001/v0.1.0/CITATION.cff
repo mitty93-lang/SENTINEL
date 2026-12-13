@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "SENTINEL GrantWeave"
+message: "Cite Adam Joseph Rivers when using this release."
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+version: 0.1.0
+repository-code: https://github.com/mitty93-lang/SENTINEL
+license-url: https://github.com/mitty93-lang/SENTINEL/blob/main/LICENSE

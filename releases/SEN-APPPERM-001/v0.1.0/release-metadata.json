@@ -1,0 +1,12 @@
+{
+  "id": "SEN-APPPERM-001",
+  "version": "0.1.0",
+  "name": "GrantWeave",
+  "catalogue_id": "SEN-CY-13-02",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "runtime": "Python 3.10+ standard library",
+  "tests": 13,
+  "summary": "Offline Android release permission range comparison and approval gate"
+}
