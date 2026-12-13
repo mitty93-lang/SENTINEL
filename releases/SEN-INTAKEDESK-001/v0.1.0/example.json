@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-05",
+  "channels": [
+    {
+      "id": "mailbox",
+      "team": "response",
+      "acknowledgement_days": 2
+    }
+  ],
+  "cases": [
+    {
+      "id": "case-a",
+      "channel": "mailbox",
+      "received": "2026-12-01",
+      "acknowledged": "2026-12-02",
+      "team": "response"
+    }
+  ]
+}
