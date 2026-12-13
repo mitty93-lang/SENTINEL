@@ -1,0 +1,57 @@
+{
+  "schema": "sentinel.firmware-lineage.v1",
+  "releases": [
+    {
+      "id": "rel-3",
+      "family": "demo-board",
+      "channel": "stable",
+      "version": "3.0",
+      "sha256": "9872c6df5e9f1b52e0e1955b30d8483d6d2b6fb282ef7c9a380dd9c30ad749eb",
+      "evidence": "TICKET-3",
+      "predecessor": {
+        "id": "rel-2",
+        "sha256": "603d549800bcba023213d3f68f66cf864e2796efe545edb0ee9d34f99734187a"
+      }
+    },
+    {
+      "id": "rel-1",
+      "family": "demo-board",
+      "channel": "stable",
+      "version": "1.0",
+      "sha256": "71c221cdf2e7a196e3b8d1622d1a861e5a3500f969b9f7fa2e26a5539b1d4cc8",
+      "evidence": "TICKET-1",
+      "predecessor": null
+    },
+    {
+      "id": "rel-2",
+      "family": "demo-board",
+      "channel": "stable",
+      "version": "2.0",
+      "sha256": "603d549800bcba023213d3f68f66cf864e2796efe545edb0ee9d34f99734187a",
+      "evidence": "TICKET-2",
+      "predecessor": {
+        "id": "rel-1",
+        "sha256": "71c221cdf2e7a196e3b8d1622d1a861e5a3500f969b9f7fa2e26a5539b1d4cc8"
+      }
+    },
+    {
+      "id": "rel-4",
+      "family": "demo-board",
+      "channel": "stable",
+      "version": "4.0",
+      "sha256": "ae05ad6b71592f24facc81736b564745d5df901fccc0ade5d867ca4a59fceeb3",
+      "evidence": "TICKET-4",
+      "predecessor": {
+        "id": "rel-99",
+        "sha256": "f59c308dad76a5e1b1c1877a295e6a3fddbbad0fe98944e29c5266b547be7933"
+      }
+    }
+  ],
+  "anchors": [
+    {
+      "id": "rel-1",
+      "sha256": "71c221cdf2e7a196e3b8d1622d1a861e5a3500f969b9f7fa2e26a5539b1d4cc8",
+      "evidence": "ANCHOR-TICKET"
+    }
+  ]
+}

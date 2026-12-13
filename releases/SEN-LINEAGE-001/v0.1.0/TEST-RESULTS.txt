@@ -1,0 +1,4 @@
+SEN-LINEAGE-001 / v0.1.0.
+Nine tests passed from source and a fresh ZIP. The sample linked three declared releases back to a supplied anchor and found a missing predecessor for a fourth release. Tests also cover mismatched digests, cross-channel records, cycles, absent or mismatching anchors, order invariance, and CLI provenance.
+Rebuild using python package.py. Verify SHA256SUMS and run python -m unittest -q in a clean extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.
