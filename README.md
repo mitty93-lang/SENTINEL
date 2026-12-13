@@ -122,4 +122,6 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 
 - **TLS Certificate Evidence Auditor (SEN-CERT-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/1cc112240db9bf5366512a8e4b2f7464bff41fdd/releases/SEN-CERT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1cc112240db9bf5366512a8e4b2f7464bff41fdd/releases/SEN-CERT-001/SENTINEL-SEN-CERT-001-v0.1.0.zip) · 12 tests passed.
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.33.json) · [Release integrity verifier](tools/verify_releases.py)
+- **Compose Hardening Inventory (SEN-COMPOSE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/261335947e8dac638cfab0fa8c9859bdfff74f1e/releases/SEN-COMPOSE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/261335947e8dac638cfab0fa8c9859bdfff74f1e/releases/SEN-COMPOSE-001/SENTINEL-SEN-COMPOSE-001-v0.1.0.zip) · 12 tests passed.
+
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.34.json) · [Release integrity verifier](tools/verify_releases.py)
