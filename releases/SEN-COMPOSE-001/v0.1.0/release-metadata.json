@@ -1,0 +1,12 @@
+{
+  "id": "SEN-COMPOSE-001",
+  "version": "0.1.0",
+  "name": "Compose Hardening Inventory",
+  "summary": "Inventory offline Compose hardening settings without reading secrets or contacting Docker",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

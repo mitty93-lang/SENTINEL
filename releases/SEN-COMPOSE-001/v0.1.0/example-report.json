@@ -1,0 +1,77 @@
+{
+  "counts": {
+    "priority": 2,
+    "review": 4
+  },
+  "export_sha256": "5c3cc09404251ad89a0deec5d5f031249f4c25beb6e4d20d6bc4e4d6d6d70cab",
+  "schema_version": 1,
+  "services": [
+    {
+      "declared_user_mode": "explicit_other",
+      "findings": [],
+      "no_new_privileges": true,
+      "read_only_rootfs": true,
+      "service": "isolated-worker",
+      "writable_bind_count": 0
+    },
+    {
+      "declared_user_mode": "root",
+      "findings": [
+        {
+          "fields": [
+            "privileged"
+          ],
+          "level": "priority",
+          "rule": "privileged",
+          "summary": "Declares privileged mode."
+        },
+        {
+          "fields": [
+            "network_mode"
+          ],
+          "level": "priority",
+          "rule": "host_namespace",
+          "summary": "Shares at least one declared host namespace."
+        },
+        {
+          "fields": [
+            "user"
+          ],
+          "level": "review",
+          "rule": "root_user",
+          "summary": "Declares root or numeric user 0."
+        },
+        {
+          "fields": [
+            "read_only"
+          ],
+          "level": "review",
+          "rule": "rootfs_not_read_only",
+          "summary": "Read-only root filesystem not explicitly enabled."
+        },
+        {
+          "fields": [
+            "volumes[].type",
+            "volumes[].read_only"
+          ],
+          "level": "review",
+          "rule": "writable_bind",
+          "summary": "Declares at least one writable host bind."
+        },
+        {
+          "fields": [
+            "security_opt"
+          ],
+          "level": "review",
+          "rule": "privilege_growth_not_disabled",
+          "summary": "No explicit no-new-privileges setting."
+        }
+      ],
+      "no_new_privileges": false,
+      "read_only_rootfs": false,
+      "service": "queue-review",
+      "writable_bind_count": 1
+    }
+  ],
+  "services_with_findings": 1
+}

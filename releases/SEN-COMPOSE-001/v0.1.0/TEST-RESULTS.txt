@@ -1,0 +1,17 @@
+test_caps_and_namespaces (test_tool.ComposeTests.test_caps_and_namespaces) ... ok
+test_cli_gate_and_hash (test_tool.ComposeTests.test_cli_gate_and_hash) ... ok
+test_conflicting_security_options_and_profile (test_tool.ComposeTests.test_conflicting_security_options_and_profile) ... ok
+test_duplicate_input (test_tool.ComposeTests.test_duplicate_input) ... ok
+test_image_default_unknown (test_tool.ComposeTests.test_image_default_unknown) ... ok
+test_input_has_no_partial_output (test_tool.ComposeTests.test_input_has_no_partial_output) ... ok
+test_mount_types (test_tool.ComposeTests.test_mount_types) ... ok
+test_no_raw_evidence_values (test_tool.ComposeTests.test_no_raw_evidence_values) ... ok
+test_numeric_root_spellings (test_tool.ComposeTests.test_numeric_root_spellings) ... ok
+test_project_at_bound (test_tool.ComposeTests.test_project_at_bound) ... ok
+test_sample (test_tool.ComposeTests.test_sample) ... ok
+test_short_syntax_and_bad_bool (test_tool.ComposeTests.test_short_syntax_and_bad_bool) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.200s
+
+OK

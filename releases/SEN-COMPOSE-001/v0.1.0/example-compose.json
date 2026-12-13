@@ -1,0 +1,7 @@
+{
+  "name":"sen-demo",
+  "services":{
+    "isolated-worker":{"image":"example.invalid/test/worker:1","user":"10001:10001","read_only":true,"security_opt":["no-new-privileges:true"],"volumes":[{"type":"bind","source":"/demo/input","target":"/input","read_only":true}]},
+    "queue-review":{"image":"example.invalid/test/worker:1","privileged":true,"read_only":false,"network_mode":"host","user":"00:101","environment":{"DEMO":"placeholder-not-a-secret"},"volumes":[{"type":"bind","source":"/demo/output","target":"/output"}]}
+  }
+}
