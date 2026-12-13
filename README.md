@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **FixtureFence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.63.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **TopicSignal** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/SENTINEL-SEN-TOPICSIGNAL-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.64.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -235,3 +235,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **FixtureFence (SEN-CY-19-02) v0.1.0**: Checks benign detection-fixture metadata for exact duplicate content and shared provenance across tuning and holdout splits. [Source](https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `710fea9e266e13c0d97ff1feebe30d470d6a16e78cf72ffdb3c136798e77664c`.
 
 [Current catalogue v0.2.63](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.63.json)
+
+- **TopicSignal (SEN-CY-16-01) v0.1.0**: Summarizes anonymous awareness-question totals with Wilson intervals, finite response counts and skipped-answer thresholds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/SENTINEL-SEN-TOPICSIGNAL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0dd41e7b94d6a2943d83c8f684fd5ea915b15c52381c5e146c24f6bee329d010`.
+
+[Current catalogue v0.2.64](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.64.json)
