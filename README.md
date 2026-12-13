@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **LabBounds** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.67.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **HeaderReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.68.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -251,3 +251,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **LabBounds (SEN-CY-05-01) v0.1.0**: Reviews declared classroom lab isolation, sharing, baseline snapshots and resource budgets from offline metadata. [Source](https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip) · 12 tests passed. SHA-256 `addd4b70b833c7b9049b4522adc8453edf720753f5924428262a4b9ee6bbbc00`.
 
 [Current catalogue v0.2.67](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.67.json)
+
+- **HeaderReceipt (SEN-CY-08-01) v0.1.0**: Checks four selected defensive response headers in pre-collected HTTPS evidence against local policy without making requests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `090b8e40e54c74ab27896558505a603ef379662d40cd9141d9e446bc306a3146`.
+
+[Current catalogue v0.2.68](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.68.json)

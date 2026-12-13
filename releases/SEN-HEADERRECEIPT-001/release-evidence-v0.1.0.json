@@ -1,0 +1,23 @@
+{
+  "id": "SEN-HEADERRECEIPT-001",
+  "workstream": "WEB",
+  "category": "Web application and API security testing",
+  "objective": "HTTP security configuration review",
+  "catalogue_ids": [
+    "SEN-CY-08-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "090b8e40e54c74ab27896558505a603ef379662d40cd9141d9e446bc306a3146",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks four selected defensive response headers in pre-collected HTTPS evidence against local policy without making requests.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9fb049e61317b052aed8ea3bb87d0dbc70b64517",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T15:56:47Z",
+  "expected_base_commit": "340a525d72cbfe75ad9f73dadb35a9d0c389dfaf",
+  "package_git_blob": "69ef8d9fad88723ec779fa3ce031a2a29bba6e87",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
