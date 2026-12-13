@@ -1,0 +1,1 @@
+12 CLI tests cover all six algorithms, 12 frozen vectors, SHAKE lengths and prefix, varied chunk modes, corrupted answers/messages and malformed inputs. Extracted tests passed.

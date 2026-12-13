@@ -1,0 +1,9 @@
+{
+ "id":"SEN-SPONGEPROOF-001",
+ "name":"SpongeProof SHA-3 Runtime KAT",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-14-02",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
