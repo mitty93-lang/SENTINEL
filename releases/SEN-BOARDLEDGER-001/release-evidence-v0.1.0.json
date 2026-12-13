@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BOARDLEDGER-001",
+  "workstream": "SILICON",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Firmware metadata inspection",
+  "catalogue_ids": [
+    "SEN-CY-12-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/SENTINEL-SEN-BOARDLEDGER-001-v0.1.0.zip",
+  "package_sha256": "8293be72dcc6456a80124ff8ed1fba9fa43f4eb629fb30e260aae6f75d3d08aa",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks declared firmware versions, package digests and support dates against exact authorized board, revision and release-channel combinations without reading firmware.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a51e13ec9f6ad425529043fb52f5b58a503a6d2d",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T20:26:47Z",
+  "expected_base_commit": "135a6ebce23c19d9eebd3d266e70f8f5048b0ab4",
+  "package_git_blob": "1df273b0932fcdd8deba44a4f28d26a26afa4a3b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
