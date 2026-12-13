@@ -30,6 +30,7 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 
 - **Training Outcome Chart (SEN-LEARN-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/SENTINEL-SEN-LEARN-001-v0.1.0.zip) · 9 tests passed.
 
+- **Review Capacity Planner (SEN-BUDGET-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10/releases/SEN-BUDGET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10/releases/SEN-BUDGET-001/SENTINEL-SEN-BUDGET-001-v0.1.0.zip) · 10 tests passed.
 - **Firmware Lineage Receipt (SEN-LINEAGE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/8d967327a79f48557295985cc380785fcd3355c4/releases/SEN-LINEAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8d967327a79f48557295985cc380785fcd3355c4/releases/SEN-LINEAGE-001/SENTINEL-SEN-LINEAGE-001-v0.1.0.zip) · 9 tests passed.
 - **Requirements Trace Matrix (SEN-TRACE-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/SENTINEL-SEN-TRACE-001-v0.1.0.zip) · 9 tests passed.
 - **Disclosure Milestone Calendar (SEN-CALENDAR-001) v0.1.0**: [source](https://github.com/mitty93-lang/SENTINEL/tree/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/SENTINEL-SEN-CALENDAR-001-v0.1.0.zip) · 10 tests passed.
@@ -115,4 +116,4 @@ SENTINEL uses the same catalogue-first development methodology as NULLIFY, with 
 [Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.20.json)
 
 
-[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.28.json) · [Release integrity verifier](tools/verify_releases.py)
+[Current catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.29.json) · [Release integrity verifier](tools/verify_releases.py)
