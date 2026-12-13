@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "prior_version": "v1",
+  "next_version": "v2",
+  "prior": [
+    {
+      "id": "manifest-note",
+      "metadata": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bytes": 10
+      }
+    }
+  ],
+  "next": [
+    {
+      "id": "manifest-note",
+      "metadata": {
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bytes": 20
+      }
+    }
+  ],
+  "approved": [
+    {
+      "id": "manifest-note",
+      "from": {
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "bytes": 10
+      },
+      "to": {
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "bytes": 20
+      },
+      "receipt": "approval-a"
+    }
+  ]
+}

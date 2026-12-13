@@ -1,0 +1,1 @@
+Original PatchLedger code and illustrative package member metadata. No releases or binary artifacts were used as input, no technical vulnerability or remediation details. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

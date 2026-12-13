@@ -1,0 +1,1 @@
+12 CLI tests cover additions, removals, exact digest receipts, mismatches, unobserved approvals, duplicate validation and 10,000 manifest members. Extracted tests and example passed.

@@ -1,0 +1,9 @@
+{
+ "id":"SEN-PATCHLEDGER-001",
+ "name":"PatchLedger Patch Metadata Comparison",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-03-04",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
