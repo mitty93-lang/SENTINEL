@@ -250,3 +250,7 @@
 - **DrillTempo (SEN-CY-05-03) v0.1.0**: Scores saved fictional recovery exercise milestones against explicit timing and evidence requirements without executing a scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2`.
 
 [Current catalogue v0.2.74](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.74.json)
+
+- **ClaimLedger (SEN-CY-15-04) v0.1.0**: Verifies reported binary classification metrics and sample sizes against saved counts for the exact model digest, cohort and split. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/SENTINEL-SEN-CLAIMLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `de9d42644a047a6d3696a589c438eab56d7527045ef5d8d03090d65a917afa2d`.
+
+[Current catalogue v0.2.75](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.75.json)

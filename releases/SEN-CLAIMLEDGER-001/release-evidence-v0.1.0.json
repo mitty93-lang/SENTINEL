@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CLAIMLEDGER-001",
+  "workstream": "AGENT",
+  "category": "AI and agent security evaluation",
+  "objective": "AI security assurance",
+  "catalogue_ids": [
+    "SEN-CY-15-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/SENTINEL-SEN-CLAIMLEDGER-001-v0.1.0.zip",
+  "package_sha256": "de9d42644a047a6d3696a589c438eab56d7527045ef5d8d03090d65a917afa2d",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Verifies reported binary classification metrics and sample sizes against saved counts for the exact model digest, cohort and split.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c2f606b12f62a1d39159a951e82245ebfe0d9fe6",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T17:40:00Z",
+  "expected_base_commit": "53835958c7c12070f4631dca427d2e1519361c36",
+  "package_git_blob": "50b599bedbd5cad63e80c5b80f479fcf20bb7717",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
