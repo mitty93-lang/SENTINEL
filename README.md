@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **FixReceipt Remediation Verification** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.99.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **TableCue Recovery Tabletop Planner** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/SENTINEL-SEN-TABLECUE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.100.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -379,3 +379,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **FixReceipt Remediation Verification (SEN-CY-21-04) v0.1.0**: Reconciles saved independent verification receipts for the declared exact release digest and required rollout cohorts without running the change or retest. [Source](https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fd43407420461e23bb2008f426272a2cf6e5a2969ceb7e0077cefeb01268432c`.
 
 [Current catalogue v0.2.99](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.99.json)
+
+- **TableCue Recovery Tabletop Planner (SEN-CY-05-02) v0.1.0**: Builds a dependency-aware cue sheet for benign recovery discussions, showing earliest and latest feasible cue times, deadline conflicts, and elapsed duration without running any scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/SENTINEL-SEN-TABLECUE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `d10ada6d0ce7840dd196a2cfb485967acbfc58dacc5d81cfbf803cf9a985c65d`.
+
+[Current catalogue v0.2.100](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.100.json)
