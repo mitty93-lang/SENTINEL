@@ -1,0 +1,9 @@
+{
+ "id":"SEN-SIGNOFF-001",
+ "name":"EvidenceQuorum Quality Review Gate",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-22-04",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}

@@ -1,0 +1,43 @@
+{
+  "assessment": "recovery-assessment",
+  "as_of": "2026-12-13T14:00:00Z",
+  "reviewers": [
+    "Author",
+    "Reviewer-1",
+    "Reviewer-2"
+  ],
+  "evidence": [
+    {
+      "id": "recovery-summary",
+      "authors": [
+        "Author"
+      ],
+      "sha256": "7f0b8d768135a93decb3f10521851ccf58b2df4dd1c6a757dd020cbe30640947",
+      "ready_at": "2026-12-13T13:00:00Z",
+      "quorum": 2
+    }
+  ],
+  "reviews": [
+    {
+      "evidence": "recovery-summary",
+      "reviewer": "AUTHOR",
+      "sha256": "7f0b8d768135a93decb3f10521851ccf58b2df4dd1c6a757dd020cbe30640947",
+      "at": "2026-12-13T13:30:00Z",
+      "decision": "approve"
+    },
+    {
+      "evidence": "recovery-summary",
+      "reviewer": "Reviewer-1",
+      "sha256": "7f0b8d768135a93decb3f10521851ccf58b2df4dd1c6a757dd020cbe30640947",
+      "at": "2026-12-13T13:30:00Z",
+      "decision": "approve"
+    },
+    {
+      "evidence": "recovery-summary",
+      "reviewer": "Reviewer-2",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "at": "2026-12-13T13:30:00Z",
+      "decision": "approve"
+    }
+  ]
+}

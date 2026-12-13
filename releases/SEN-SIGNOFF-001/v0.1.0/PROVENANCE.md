@@ -1,0 +1,1 @@
+Independent original SENTINEL implementation of SEN-CY-22-04. The bundled assessment and evidence are synthetic, created to test the distinction between stale reviews, self-review and current independent approvals. The release code uses only the Python standard library.

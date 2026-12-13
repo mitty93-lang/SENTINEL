@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12; exercised actual subprocess status/output, hash consistency, independent review requirements, time/offset boundary cases, stale revisions, current rejection, roster and author checks, and malformed or repeated receipts.
