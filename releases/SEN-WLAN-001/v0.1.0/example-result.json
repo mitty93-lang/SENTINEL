@@ -1,0 +1,18 @@
+{
+  "attribution": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "bss": [
+    {
+      "bss_ordinal": 1,
+      "findings": [],
+      "passed": true
+    },
+    {
+      "bss_ordinal": 2,
+      "findings": [],
+      "passed": true
+    }
+  ],
+  "pass": true,
+  "profile": "sae-transition",
+  "schema": "sentinel.radio-policy.v1"
+}
