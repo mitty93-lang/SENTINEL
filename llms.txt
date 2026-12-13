@@ -150,3 +150,7 @@
 - **ClockTally (SEN-CY-09-01) v0.1.0**: Reviews local Chrony source declarations, NTS, and client-only policy without accessing the network. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/SENTINEL-SEN-TIMEPOLICY-001-v0.1.0.zip) · 11 tests passed. SHA-256 `76e586fdcfc4e384977672f8060e1ad692f20646262aa74aa0aecd0fb086cf9a`.
 
 [Current catalogue v0.2.49](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.49.json)
+
+- **EvalScribe (SEN-CY-15-02) v0.1.0**: Audits paired saved classification records on identical labeled samples and identifies per-class regressions hidden by aggregate scores. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/SENTINEL-SEN-EVALREC-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f8613c504c2442554a69c0e625c9f592d1b339eee099c15012ed38b417a68985`.
+
+[Current catalogue v0.2.50](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.50.json)

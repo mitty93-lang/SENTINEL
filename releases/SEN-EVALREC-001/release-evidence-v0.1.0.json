@@ -1,0 +1,23 @@
+{
+  "id": "SEN-EVALREC-001",
+  "workstream": "AGENT",
+  "category": "AI and agent security evaluation",
+  "objective": "Model evaluation records",
+  "catalogue_ids": [
+    "SEN-CY-15-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/SENTINEL-SEN-EVALREC-001-v0.1.0.zip",
+  "package_sha256": "f8613c504c2442554a69c0e625c9f592d1b339eee099c15012ed38b417a68985",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Audits paired saved classification records on identical labeled samples and identifies per-class regressions hidden by aggregate scores.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3bf482fb41a2e6c65424ce9759fdfac53a4611b1",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T11:26:47Z",
+  "expected_base_commit": "bc98ad806a9d78f780dbeff643a55f44ac59fbe9",
+  "package_git_blob": "eb50c3cf075e995dd7736a8304783e65ee184fb3",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
