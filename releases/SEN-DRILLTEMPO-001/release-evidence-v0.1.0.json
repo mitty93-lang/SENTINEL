@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DRILLTEMPO-001",
+  "workstream": "RANGE",
+  "category": "Cyber ranges and training infrastructure",
+  "objective": "Exercise scoring",
+  "catalogue_ids": [
+    "SEN-CY-05-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip",
+  "package_sha256": "bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Scores saved fictional recovery exercise milestones against explicit timing and evidence requirements without executing a scenario.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T17:26:47Z",
+  "expected_base_commit": "0a6a975382eeea1f498f738aa4a781dd808b85a5",
+  "package_git_blob": "fdbd3ddddf6dbe7a295509f048d7c21720e2e093",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **SpendFrame** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.73.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **DrillTempo** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.74.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -275,3 +275,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SpendFrame (SEN-CY-18-03) v0.1.0**: Summarizes supplied quarterly expenditure by currency and preserves missing or suppressed cells instead of estimating unreported totals. [Source](https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip) · 12 tests passed. SHA-256 `992a5e6cc445dfe85d6fe0e5b64ce617ffd8887a3b5a6d64e871f3bffcad4424`.
 
 [Current catalogue v0.2.73](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.73.json)
+
+- **DrillTempo (SEN-CY-05-03) v0.1.0**: Scores saved fictional recovery exercise milestones against explicit timing and evidence requirements without executing a scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2`.
+
+[Current catalogue v0.2.74](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.74.json)
