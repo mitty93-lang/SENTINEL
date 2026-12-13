@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RetestDesk** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/SENTINEL-SEN-RETESTDESK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.55.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **TrustParcel** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.56.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -203,3 +203,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RetestDesk (SEN-CY-22-03) v0.1.0**: Reconciles already-recorded defensive control retests with current revisions and deadlines, and surfaces conflicting outcomes without rerunning tests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/SENTINEL-SEN-RETESTDESK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `5035f1577c40157e5e581eeb330f0e2dcf6a8c8831291839e8ad03b42035645b`.
 
 [Current catalogue v0.2.55](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.55.json)
+
+- **TrustParcel (SEN-CY-12-03) v0.1.0**: Checks saved measured-boot evidence summaries for approved verifier, freshness, Secure Boot and PCR profiles without collecting from devices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `cf42c03b300d18effbe54abac30a6af9facf4be3118bc4879556ecd768a9cea6`.
+
+[Current catalogue v0.2.56](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.56.json)

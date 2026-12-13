@@ -1,0 +1,23 @@
+{
+  "id": "SEN-TRUSTPARCEL-001",
+  "workstream": "SILICON",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Hardware trust evidence review",
+  "catalogue_ids": [
+    "SEN-CY-12-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip",
+  "package_sha256": "cf42c03b300d18effbe54abac30a6af9facf4be3118bc4879556ecd768a9cea6",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved measured-boot evidence summaries for approved verifier, freshness, Secure Boot and PCR profiles without collecting from devices.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "eba5af74b8ac66424105b781d60d9b4df2c474d0",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T12:56:47Z",
+  "expected_base_commit": "ff740720d901cebe4fb00c1d713daeaa27ec0b04",
+  "package_git_blob": "76a02e33bf530cd822235602767fb95386f78d19",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
