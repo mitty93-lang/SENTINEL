@@ -1,0 +1,12 @@
+{
+  "id": "SEN-CERT-001",
+  "version": "0.1.0",
+  "name": "TLS Certificate Evidence Auditor",
+  "summary": "Verify offline TLS certificate evidence against expected identities and declared trust roots",
+  "runtime": "Python 3.11+ with cryptography 50.0.0",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clue (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

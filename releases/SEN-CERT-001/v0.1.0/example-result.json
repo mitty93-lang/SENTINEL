@@ -1,0 +1,54 @@
+{
+  "checked_at": "2026-12-13T00:00:00Z",
+  "manifest_sha256": "0019a22e216fd8cb3b0ff04d48f281a7c0c40722c8d22dc630a69606e88b0c28",
+  "renewal_days": 30,
+  "schema_version": 1,
+  "services": [
+    {
+      "chain_length": 3,
+      "expected_identity": "demo.example",
+      "id": "inventory",
+      "intermediate_input_sha256": "40e848a94629c7f2404b59b2cab8147aecda50125901d695717846799f199b32",
+      "leaf_input_sha256": "4ab7ff516d4fcdb1a2bcfe333268d25d9f701cbd45d58cc53cf10fc81385c37b",
+      "leaf_sha256": "8eb0cbe4f2c8fb5a5ed27fc97c76b8020030cc11ba9f81af15205f4ddbcd5c09",
+      "renewal_due": true,
+      "seconds_left": 1987200,
+      "status": "verified",
+      "trust_anchor_sha256": "2e5b90680977b331608c58bb4f2bf13bcd79be8ca208862d48e57848ae191c78",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-05T00:00:00Z"
+    },
+    {
+      "chain_length": 3,
+      "expected_identity": "192.0.2.9",
+      "id": "inventory-ip",
+      "intermediate_input_sha256": "40e848a94629c7f2404b59b2cab8147aecda50125901d695717846799f199b32",
+      "leaf_input_sha256": "4ab7ff516d4fcdb1a2bcfe333268d25d9f701cbd45d58cc53cf10fc81385c37b",
+      "leaf_sha256": "8eb0cbe4f2c8fb5a5ed27fc97c76b8020030cc11ba9f81af15205f4ddbcd5c09",
+      "renewal_due": true,
+      "seconds_left": 1987200,
+      "status": "verified",
+      "trust_anchor_sha256": "2e5b90680977b331608c58bb4f2bf13bcd79be8ca208862d48e57848ae191c78",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-05T00:00:00Z"
+    },
+    {
+      "expected_identity": "other.example",
+      "id": "wrong-name",
+      "intermediate_input_sha256": "40e848a94629c7f2404b59b2cab8147aecda50125901d695717846799f199b32",
+      "leaf_input_sha256": "4ab7ff516d4fcdb1a2bcfe333268d25d9f701cbd45d58cc53cf10fc81385c37b",
+      "leaf_sha256": "8eb0cbe4f2c8fb5a5ed27fc97c76b8020030cc11ba9f81af15205f4ddbcd5c09",
+      "renewal_due": true,
+      "seconds_left": 1987200,
+      "status": "path_or_identity_failed",
+      "valid_from": "2026-12-01T00:00:00Z",
+      "valid_until": "2027-01-05T00:00:00Z"
+    }
+  ],
+  "totals": {
+    "needs_renewal": 2,
+    "services": 3,
+    "verified": 2
+  },
+  "trust_roots_sha256": "88a0323707a873103a56273ea001467ff66059207e0aeb5471111a1dee7fdc4d"
+}

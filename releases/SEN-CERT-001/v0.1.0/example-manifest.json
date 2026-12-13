@@ -1,0 +1,8 @@
+{
+  "trust_roots": "example-ca.pem",
+  "services": [
+    {"id": "inventory", "identity": "demo.example", "leaf": "example-leaf.pem", "intermediates": "example-chain.pem"},
+    {"id": "inventory-ip", "identity": "192.0.2.9", "leaf": "example-leaf.pem", "intermediates": "example-chain.pem"},
+    {"id": "wrong-name", "identity": "other.example", "leaf": "example-leaf.pem", "intermediates": "example-chain.pem"}
+  ]
+}

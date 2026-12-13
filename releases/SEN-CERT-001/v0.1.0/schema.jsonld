@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL TLS Certificate Evidence Auditor",
+  "version": "0.1.0",
+  "description": "Verify offline TLS certificate evidence against expected identities and declared trust roots",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}
