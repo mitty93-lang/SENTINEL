@@ -138,3 +138,7 @@
 - **EvidenceQuorum (SEN-CY-22-04) v0.1.0**: Checks whether current assessment artifacts have independent approvals and no eligible rejection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/SENTINEL-SEN-SIGNOFF-001-v0.1.0.zip) · 11 tests passed. SHA-256 `d70562899b77ff3648897bb9ab37ff8238fabac928b312224aee712bda614eb6`.
 
 [Current catalogue v0.2.46](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.46.json)
+
+- **IssuerPin (SEN-CY-10-03) v0.1.0**: Checks saved OpenID Provider metadata against approved issuer, endpoint, signing and PKCE settings, with no network access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/SENTINEL-SEN-ISSUER-001-v0.1.0.zip) · 11 tests passed. SHA-256 `213a90f20fe726aeb2dbeb84d6bb272def4509f4f48843fd53c6218aec90aa05`.
+
+[Current catalogue v0.2.47](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.47.json)

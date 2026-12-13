@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ISSUER-001",
+  "workstream": "IDENTITY",
+  "category": "Identity and access security assessment",
+  "objective": "Authentication configuration review",
+  "catalogue_ids": [
+    "SEN-CY-10-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/SENTINEL-SEN-ISSUER-001-v0.1.0.zip",
+  "package_sha256": "213a90f20fe726aeb2dbeb84d6bb272def4509f4f48843fd53c6218aec90aa05",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved OpenID Provider metadata against approved issuer, endpoint, signing and PKCE settings, with no network access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68",
+  "test_count": 11,
+  "scheduled_for": "2026-12-13T10:26:47Z",
+  "expected_base_commit": "eac05c10f77b5d1e7d5648e39f4742e6eb6ab1ad",
+  "package_git_blob": "60997beb54f5fc7c048076142f24712629e34698",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
