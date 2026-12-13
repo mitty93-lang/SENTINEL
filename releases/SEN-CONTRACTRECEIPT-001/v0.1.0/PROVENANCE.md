@@ -1,0 +1,1 @@
+Original ContractReceipt code and illustrative documentation fixture. Policy rules are intentionally exact and narrower than full OpenAPI compliance. Reference https://spec.openapis.org/oas/v3.1.html . Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

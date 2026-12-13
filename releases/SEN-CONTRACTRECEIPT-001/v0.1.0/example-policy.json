@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "checks": [
+    {
+      "operation_id": "listCards",
+      "method": "get",
+      "status": "200",
+      "media": "application/json",
+      "require_schema": true
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "openapi": "3.1.2",
+  "paths": {
+    "/cards": {
+      "get": {
+        "operationId": "listCards",
+        "responses": {
+          "200": {
+            "description": "Published cards",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
