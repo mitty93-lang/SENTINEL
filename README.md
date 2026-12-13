@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ContractReceipt OpenAPI Response Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/SENTINEL-SEN-CONTRACTRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.89.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PlanGuard RDS** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/SENTINEL-SEN-PLANGUARD-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.90.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -339,3 +339,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ContractReceipt OpenAPI Response Review (SEN-CY-08-02) v0.1.0**: Checks declared local OpenAPI methods, exact response status and media, descriptions, and schema presence without fetching external references or making API requests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/SENTINEL-SEN-CONTRACTRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `ca902de771feb68b6da46010ce3e3e18459d3615336f8d8b32c42f228e196ac8`.
 
 [Current catalogue v0.2.89](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.89.json)
+
+- **PlanGuard RDS (SEN-CY-11-01) v0.1.0**: Checks backup retention, encryption, deletion protection and destructive change declarations for RDS in saved Terraform JSON plans without connecting to Terraform or AWS. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/SENTINEL-SEN-PLANGUARD-001-v0.1.0.zip) · 12 tests passed. SHA-256 `a44db60329d040f0c9520487f92694019a4d7d912826e8a33c2ea3c6a0e6799a`.
+
+[Current catalogue v0.2.90](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.90.json)

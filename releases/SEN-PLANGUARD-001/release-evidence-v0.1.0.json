@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PLANGUARD-001",
+  "workstream": "CLOUD",
+  "category": "Cloud and container security assessment",
+  "objective": "Infrastructure-as-code review",
+  "catalogue_ids": [
+    "SEN-CY-11-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/SENTINEL-SEN-PLANGUARD-001-v0.1.0.zip",
+  "package_sha256": "a44db60329d040f0c9520487f92694019a4d7d912826e8a33c2ea3c6a0e6799a",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks backup retention, encryption, deletion protection and destructive change declarations for RDS in saved Terraform JSON plans without connecting to Terraform or AWS.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6add25f00e9d5fa3c73bdaf23b911c164ee631fc",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T21:26:47Z",
+  "expected_base_commit": "8178dc2dc57650ce4c9c4da0df539d1da0bc8287",
+  "package_git_blob": "487b99e1684214dba6a433c5275b379d26933ccb",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
