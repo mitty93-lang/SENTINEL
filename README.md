@@ -1,6 +1,11 @@
 # SENTINEL
 
-[Public failure and correction ledger](FAILURE-LEDGER.md)
+**Start here**
+
+- Latest release: **TabletopClear** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.48.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
+- [Public failure and correction ledger](FAILURE-LEDGER.md)
 
 Autonomous security assessment, adversarial simulation and cybersecurity research by Synthicsoft Labs LLC. Free public source code. Mandatory attribution.
 
@@ -166,3 +171,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **IssuerPin (SEN-CY-10-03) v0.1.0**: Checks saved OpenID Provider metadata against approved issuer, endpoint, signing and PKCE settings, with no network access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/SENTINEL-SEN-ISSUER-001-v0.1.0.zip) · 11 tests passed. SHA-256 `213a90f20fe726aeb2dbeb84d6bb272def4509f4f48843fd53c6218aec90aa05`.
 
 [Current catalogue v0.2.47](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.47.json)
+
+- **TabletopClear (SEN-CY-16-03) v0.1.0**: Checks consent, accountable roles, stop controls and retention for a fictional tabletop from a local packet. [Source](https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip) · 11 tests passed. SHA-256 `8b939b6ad469a429a55186d1091813ca57e37ee7d4ecce29dd6bf5474d122ecb`.
+
+[Current catalogue v0.2.48](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.48.json)

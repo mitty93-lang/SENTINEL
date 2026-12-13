@@ -1,0 +1,23 @@
+{
+  "id": "SEN-GOVERN-001",
+  "workstream": "HUMAN",
+  "category": "Human-factor security assessment",
+  "objective": "Exercise governance",
+  "catalogue_ids": [
+    "SEN-CY-16-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip",
+  "package_sha256": "8b939b6ad469a429a55186d1091813ca57e37ee7d4ecce29dd6bf5474d122ecb",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks consent, accountable roles, stop controls and retention for a fictional tabletop from a local packet.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5",
+  "test_count": 11,
+  "scheduled_for": "2026-12-13T10:40:00Z",
+  "expected_base_commit": "4c29efc2478d959fb0dd070d2a3aca9cc4cf8cac",
+  "package_git_blob": "e11fe0677146f564c5ccb7e0f023e5f074002860",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
