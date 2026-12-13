@@ -230,3 +230,7 @@
 - **BoundaryGrid (SEN-CY-09-04) v0.1.0**: Compares abstract, direction-specific zone and service policy tuples with an approved baseline and time-limited exceptions without contacting networks. [Source](https://github.com/mitty93-lang/SENTINEL/tree/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/SENTINEL-SEN-BOUNDARYGRID-001-v0.1.0.zip) · 12 tests passed. SHA-256 `c4a03fdb3bfa3f822990e9cc73d52dcccd244ce0a120661e37633a70e13dc32f`.
 
 [Current catalogue v0.2.69](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.69.json)
+
+- **CheckReceipt (SEN-CY-17-04) v0.1.0**: Reconciles expected defensive control checks with pre-recorded JUnit XML, distinguishing passed, skipped, failed, duplicate, and missing evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/SENTINEL-SEN-CHECKRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `903d7315c3b038db762c1d00435b97b9648de16b80952cbc02e033fe20f4e620`.
+
+[Current catalogue v0.2.70](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.70.json)

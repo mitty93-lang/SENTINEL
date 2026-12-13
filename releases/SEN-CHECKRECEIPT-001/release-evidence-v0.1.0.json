@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CHECKRECEIPT-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Control test reporting",
+  "catalogue_ids": [
+    "SEN-CY-17-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/SENTINEL-SEN-CHECKRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "903d7315c3b038db762c1d00435b97b9648de16b80952cbc02e033fe20f4e620",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles expected defensive control checks with pre-recorded JUnit XML, distinguishing passed, skipped, failed, duplicate, and missing evidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d021a2ac4730a9a0e95542b39292cef0cce4e697",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T16:26:47Z",
+  "expected_base_commit": "0e9a698acdabb9d48f171085b0f4b69f0acd44ce",
+  "package_git_blob": "a5ab979bd6950aed021e2da9941966ed9b901379",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
