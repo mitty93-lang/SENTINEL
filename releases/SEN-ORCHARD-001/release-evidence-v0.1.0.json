@@ -1,0 +1,19 @@
+{
+  "id": "SEN-ORCHARD-001",
+  "version": "0.1.0",
+  "market_capability": "SEN-CY-13-03",
+  "built_at_utc": "2026-12-13T04:43:08.020890+00:00",
+  "tests_passed": 12,
+  "package_sha256": "8d5e70e2ca67fefa27c4d1f71874135d96419e10881e459460332459c790026c",
+  "package_git_blob": "273d57d29cf95563b7734ae44b594f0530344c88",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/SENTINEL-SEN-ORCHARD-001-v0.1.0.zip",
+  "artifact_commit": "f201993f8164a7a921934dd60e8cb2eee55cc3a8",
+  "catalogue": "catalogue/manifest-v0.2.35.json",
+  "expected_base_commit": "463490fc75a201254c4ec895a2cf67eaac85f664",
+  "sample": {
+    "apps": 1,
+    "extensions": 1
+  },
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
