@@ -1,0 +1,24 @@
+{
+  "id": "SEN-APPPERM-001",
+  "workstream": "MOBILE",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Permission review",
+  "catalogue_ids": [
+    "SEN-CY-13-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/daebf85979de657ec25fe306213f3996927abc0b/releases/SEN-APPPERM-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/daebf85979de657ec25fe306213f3996927abc0b/releases/SEN-APPPERM-001/SENTINEL-SEN-APPPERM-001-v0.1.0.zip",
+  "package_sha256": "0945807fde3d7b06f887cea7eb6fc286d607a078dbfcaa75b7337eca99ccd807",
+  "tests": "13 tests passed from source and extracted reproducible ZIP, including a 10,000-permission fixture",
+  "coverage": "Offline Android release permission changes and approval gate across API ranges.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "daebf85979de657ec25fe306213f3996927abc0b",
+  "test_count": 13,
+  "scheduled_for": "2026-12-13T08:10:00Z",
+  "expected_base_commit": "9921f28a7dd0e8b1b7092fabd23bd23bdfeb5357",
+  "package_git_blob": "642443ded11bddf9c319808f1ab4bf44abdefda8",
+  "built_at_utc": "2026-12-13T08:09:34.316072+00:00",
+  "attribution": "Adam Joseph Rivers \u2014 CEO & Founder, Synthicsoft Labs LLC"
+}
