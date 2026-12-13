@@ -1,0 +1,22 @@
+{
+  "id": "SEN-CHRONICLE-001",
+  "workstream": "LEDGER",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Historical policy analysis",
+  "catalogue_ids": [
+    "SEN-CY-18-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-CHRONICLE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-CHRONICLE-001/SENTINEL-SEN-CHRONICLE-001-v0.1.0.zip",
+  "package_sha256": "6ff326fffe036790c67df8d7df5c1f9f8910a015093d6aad5fdcce39fd0ba6b9",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Offline cited historical-policy snapshot differences with separate effective and observation dates",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cc255aa70eed92bcf8e4f215c49f804f718a0702",
+  "test_count": 11,
+  "expected_base_commit": "2a579dca2722ffb0090e8093a9ef4402c9333516",
+  "package_git_blob": "4c502ccd6df8dfe9ac4fc0e4bababa7bc2913add",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

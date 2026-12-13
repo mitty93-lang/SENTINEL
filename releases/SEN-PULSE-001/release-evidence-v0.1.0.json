@@ -1,0 +1,22 @@
+{
+  "id": "SEN-PULSE-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Telemetry evidence review",
+  "catalogue_ids": [
+    "SEN-CY-17-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-PULSE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-PULSE-001/SENTINEL-SEN-PULSE-001-v0.1.0.zip",
+  "package_sha256": "1d5d2b974783c380e312a82ef37fa6dc61f3c048c484f07595d6902277528ab5",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Offline heartbeat cadence and evidence-gap review from locally supplied timestamps",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cc255aa70eed92bcf8e4f215c49f804f718a0702",
+  "test_count": 11,
+  "expected_base_commit": "2a579dca2722ffb0090e8093a9ef4402c9333516",
+  "package_git_blob": "9b53b11fe32d4e623e9e661886abd6e5cd1aede0",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

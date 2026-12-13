@@ -152,5 +152,6 @@
       "objective": "Compare assessment coverage and cost from user-supplied data",
       "state": "planned"
     }
-  ]
+  ],
+  "current_manifest": "catalogue/manifest-v0.2.44.json"
 }
