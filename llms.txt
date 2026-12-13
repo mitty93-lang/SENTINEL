@@ -270,3 +270,7 @@
 - **MarginCheck (SEN-CY-17-03) v0.1.0**: Checks saved timing measurements, remaining evidence freshness, and interval overlap against approved control limits without collecting new measurements. [Source](https://github.com/mitty93-lang/SENTINEL/tree/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/SENTINEL-SEN-MARGINCHECK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `98ae8de644d63cf91fdb22dc121378b871808c5230e483af96118b4e9fc671ba`.
 
 [Current catalogue v0.2.79](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.79.json)
+
+- **ScopeSlate (SEN-CY-02-01) v0.1.0**: Validates proposed administrative document-review scope against approved record bundles, dates, work categories, classifications and retention limits. [Source](https://github.com/mitty93-lang/SENTINEL/tree/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/SENTINEL-SEN-SCOPESLATE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `b777914e7f7066cbd00aacff606c555a08f4b0c56533bf73fe4e25de32cb30ec`.
+
+[Current catalogue v0.2.80](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.80.json)

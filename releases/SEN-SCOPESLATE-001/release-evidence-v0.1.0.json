@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SCOPESLATE-001",
+  "workstream": "AUDIT",
+  "category": "Penetration testing and security assessment",
+  "objective": "Assessment scoping",
+  "catalogue_ids": [
+    "SEN-CY-02-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/SENTINEL-SEN-SCOPESLATE-001-v0.1.0.zip",
+  "package_sha256": "b777914e7f7066cbd00aacff606c555a08f4b0c56533bf73fe4e25de32cb30ec",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Validates proposed administrative document-review scope against approved record bundles, dates, work categories, classifications and retention limits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "281e1fac0e3009722bfe848ea6a0fce3e183536f",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T18:56:47Z",
+  "expected_base_commit": "cc53d8f8198c542ea1671ee137cdea453ed04e51",
+  "package_git_blob": "65d35e348bcfe49a425d7348b3f7e9cc9f237285",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
