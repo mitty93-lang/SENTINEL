@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "on": "2026-12-31",
+  "cases": [
+    {
+      "id": "sample-one",
+      "category": "document-policy"
+    }
+  ],
+  "baseline": [
+    {
+      "case": "sample-one",
+      "decision": "retain",
+      "record": "baseline-a"
+    }
+  ],
+  "candidate": [
+    {
+      "case": "sample-one",
+      "decision": "retain",
+      "record": "candidate-a"
+    }
+  ],
+  "approvals": []
+}

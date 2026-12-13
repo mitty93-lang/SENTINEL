@@ -1,0 +1,1 @@
+Original GateDelta tool and an inert administrative document-retention example. No detector rules, attack material, live evidence or endpoints. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
