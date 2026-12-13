@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PAIRMOTION-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Coverage comparison",
+  "catalogue_ids": [
+    "SEN-CY-20-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/SENTINEL-SEN-PAIRMOTION-001-v0.1.0.zip",
+  "package_sha256": "0843fabaec114688f62703ccbe5530ff761bcb828e964d3a8ae87b65824f0376",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares matched defensive assessment coverage from two dated records, excluding scope and method changes, missing evidence and expired observations from the paired denominator.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6836b317730d06ef87e08b2cc8d5113e20be63ae",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T21:56:47Z",
+  "expected_base_commit": "7fcc09e1a97ed6666f9dc32896e34335e8d646f5",
+  "package_git_blob": "96f75487fcb6f9a0454a863545d49468ad5c949e",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

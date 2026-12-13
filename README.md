@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **FindingTrail Finding Workflow** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/SENTINEL-SEN-FINDINGTRAIL-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.91.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PairMotion Coverage Comparison** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/SENTINEL-SEN-PAIRMOTION-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.92.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -347,3 +347,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **FindingTrail Finding Workflow (SEN-CY-02-03) v0.1.0**: Reconstructs redacted administrative control-finding workflow, verifies independent approval before closure and resets approvals on ownership transfer or reopening. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/SENTINEL-SEN-FINDINGTRAIL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `53d9c9092fd9ab6f12212ce18229d6e555d2171be822d5978da72c2c7e601556`.
 
 [Current catalogue v0.2.91](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.91.json)
+
+- **PairMotion Coverage Comparison (SEN-CY-20-02) v0.1.0**: Compares matched defensive assessment coverage from two dated records, excluding scope and method changes, missing evidence and expired observations from the paired denominator. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/SENTINEL-SEN-PAIRMOTION-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0843fabaec114688f62703ccbe5530ff761bcb828e964d3a8ae87b65824f0376`.
+
+[Current catalogue v0.2.92](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.92.json)
