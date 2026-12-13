@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "collection": "backup-review",
+  "entries": [
+    {
+      "position": 1,
+      "id": "evidence-1",
+      "sha256": "cc86862fbf2a731526083b17499fab9b1506ec76fa801596dba76bb671e06bae"
+    },
+    {
+      "position": 2,
+      "id": "evidence-2",
+      "sha256": "8ca08169262c56142080bc82651441b0a8a689209bbbcb28f7f8170ce7b5c4c0"
+    },
+    {
+      "position": 3,
+      "id": "evidence-3",
+      "sha256": "6b9e901b5a2a06ba0745bee37cf76b8ab16fd1b6bedc912fec730375ad642436"
+    }
+  ]
+}
