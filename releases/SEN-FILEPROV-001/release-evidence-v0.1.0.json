@@ -1,0 +1,24 @@
+{
+  "id": "SEN-FILEPROV-001",
+  "workstream": "REVERSE",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "File provenance",
+  "catalogue_ids": [
+    "SEN-CY-07-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e1412f04c17abe90b73de527ec15a5fd74b42679/releases/SEN-FILEPROV-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e1412f04c17abe90b73de527ec15a5fd74b42679/releases/SEN-FILEPROV-001/SENTINEL-SEN-FILEPROV-001-v0.1.0.zip",
+  "package_sha256": "9a4d8130d85c27b5b3aad23c59b8ecea74ac26bd554207e036bb0cc21bcae3f2",
+  "tests": "12 tests passed from source and extracted reproducible ZIP, including 10,000 files",
+  "coverage": "Local unsigned, deterministic SHA-256 file receipts and received-copy verification.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e1412f04c17abe90b73de527ec15a5fd74b42679",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T07:10:00Z",
+  "expected_base_commit": "7566383548f6cd2339b2647fe12245343bff86e3",
+  "package_git_blob": "4b9d1dee2f522f9c94d12c7741344ff3e09282cb",
+  "built_at_utc": "2026-12-13T07:07:28.955610+00:00",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
