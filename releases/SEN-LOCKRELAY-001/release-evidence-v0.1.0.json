@@ -1,0 +1,23 @@
+{
+  "id": "SEN-LOCKRELAY-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Release and dependency integrity",
+  "catalogue_ids": [
+    "SEN-CY-23-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/SENTINEL-SEN-LOCKRELAY-001-v0.1.0.zip",
+  "package_sha256": "f766acf43d7e047e5c163ae19903384f7f2d0851fa24461cb74cfa7c12c91f23",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles saved CycloneDX Python library inventories with approved package names, versions and artifact hashes without fetching or running dependencies.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b03d95dc67260825c005b2f58113c202c65a9b30",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T15:10:00Z",
+  "expected_base_commit": "46169b18769a244352b6db492671f9faaddd2aca",
+  "package_git_blob": "716ca3bd80ceed3a5d84abe85f42d7c8183b092e",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

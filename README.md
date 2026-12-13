@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **TopicSignal** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/SENTINEL-SEN-TOPICSIGNAL-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.64.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **LockRelay** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/SENTINEL-SEN-LOCKRELAY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.65.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -239,3 +239,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **TopicSignal (SEN-CY-16-01) v0.1.0**: Summarizes anonymous awareness-question totals with Wilson intervals, finite response counts and skipped-answer thresholds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/SENTINEL-SEN-TOPICSIGNAL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0dd41e7b94d6a2943d83c8f684fd5ea915b15c52381c5e146c24f6bee329d010`.
 
 [Current catalogue v0.2.64](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.64.json)
+
+- **LockRelay (SEN-CY-23-04) v0.1.0**: Reconciles saved CycloneDX Python library inventories with approved package names, versions and artifact hashes without fetching or running dependencies. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/SENTINEL-SEN-LOCKRELAY-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f766acf43d7e047e5c163ae19903384f7f2d0851fa24461cb74cfa7c12c91f23`.
+
+[Current catalogue v0.2.65](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.65.json)
