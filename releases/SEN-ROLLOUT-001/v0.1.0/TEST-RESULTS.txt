@@ -1,0 +1,4 @@
+SEN-ROLLOUT-001 / v0.1.0
+Nine tests passed from source and a fresh archive. In the sample, one target showed a missing replica, a different digest and an unknown digest. A separate unplanned target remained visible. Tests cover exact digest comparison, zero and extra replicas, stable ordering, repeated identities, tag rejection and invalid input without partial output.
+Rebuild using python package.py; check SHA256SUMS and run python -m unittest -q.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.

@@ -1,0 +1,68 @@
+{
+  "schema": "sentinel.rollout-evidence.v1",
+  "expected": [
+    {
+      "scope": "demo",
+      "workload": "docs",
+      "container": "app",
+      "expected_digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "expected_replicas": 1
+    },
+    {
+      "scope": "demo",
+      "workload": "reporting",
+      "container": "app",
+      "expected_digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "expected_replicas": 4
+    },
+    {
+      "scope": "demo",
+      "workload": "idle",
+      "container": "app",
+      "expected_digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "expected_replicas": 0
+    }
+  ],
+  "observed": [
+    {
+      "scope": "demo",
+      "workload": "docs",
+      "container": "app",
+      "replica": "r1",
+      "digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "evidence": "export-r1"
+    },
+    {
+      "scope": "demo",
+      "workload": "reporting",
+      "container": "app",
+      "replica": "r1",
+      "digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "evidence": "export-r1"
+    },
+    {
+      "scope": "demo",
+      "workload": "reporting",
+      "container": "app",
+      "replica": "r2",
+      "digest": "sha256:59f8d2b58327ac3e16002a24adbf787c920b4eeb2dba360332b3e1bef0b75e78",
+      "evidence": "export-r2"
+    },
+    {
+      "scope": "demo",
+      "workload": "reporting",
+      "container": "app",
+      "replica": "r3",
+      "digest": null,
+      "evidence": "export-r3"
+    },
+    {
+      "scope": "demo",
+      "workload": "unexpected",
+      "container": "app",
+      "replica": "r1",
+      "digest": "sha256:84a81164a52e88aa10402c46d03f71417c42e28aa08644cb9797d628052c924e",
+      "evidence": "export-r1"
+    }
+  ]
+}
