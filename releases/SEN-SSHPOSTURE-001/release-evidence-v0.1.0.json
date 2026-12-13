@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SSHPOSTURE-001",
+  "workstream": "SSHPOSTURE",
+  "category": "Cryptographic implementation assessment",
+  "objective": "Compare authorized OpenSSH client exports with explicit algorithm policy",
+  "catalogue_ids": [
+    "SEN-CY-14-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/SENTINEL-SEN-SSHPOSTURE-001-v0.1.0.zip",
+  "package_sha256": "ee5c4861ab4234aee2f81521265cfa27e24b0571b82549598e6124729cf3273c",
+  "tests": "11 tests passed from source and extracted ZIP, including a real OpenSSH export",
+  "coverage": "Local effective-client algorithm allowlists and preferences with baseline comparison and input SHA-256.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "348e9db38d0873ce0530b5cb03e5df48a199e2a6",
+  "test_count": 11,
+  "expected_base_commit": "d3fb155731e1a70972a6fa9e069bd282ace86d3f",
+  "package_git_blob": "f5b73e0712804b5e9999c3292f6d739f06e5fed2",
+  "built_at_utc": "2026-12-13T05:11:38.362049+00:00",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
