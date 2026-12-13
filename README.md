@@ -1,5 +1,7 @@
 # SENTINEL
 
+[Public failure and correction ledger](FAILURE-LEDGER.md)
+
 Autonomous security assessment, adversarial simulation and cybersecurity research by Synthicsoft Labs LLC. Free public source code. Mandatory attribution.
 
 Free public security assessment research and engineering for authorized environments.

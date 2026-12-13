@@ -1,0 +1,25 @@
+# SENTINEL failure and correction ledger
+
+I record confirmed failures in development, release verification and status reporting here. This ledger describes what I did and what the evidence supports. It does not publish private conversations or personal data, and it does not infer intent or external interference.
+
+## 2026-12-13 — Completion recorded without a release
+
+- **Date:** Scheduled legacy hourly run, 09:56:47 UTC.
+- **Fault:** The run was marked complete after I listed available tools. I did not produce a new implementation, run tests or build a release package.
+- **Impact:** The completion status overstated what that run delivered. It did not produce a verified SENTINEL release.
+- **Evidence:** The run stopped at tool discovery and had no implementation, test result or package to report. The release is attributed to the verified successor below, not to this run.
+- **Correction:** I completed and verified [IssuerPin v0.1.0](https://github.com/mitty93-lang/SENTINEL/commit/0f18d0fa81ebd3a77ee9564491e19d768e9659f5) in a successor cycle. It shipped an offline OpenID Provider metadata review tool; 11 package tests and [commit-linked CI](https://github.com/mitty93-lang/SENTINEL/actions/runs/49098334016) passed. Its anonymously downloaded ZIP matched the recorded SHA-256.
+- **Regression check:** Mark a software release complete only when the publication receipt names the actual source commit, verified package digest, test result and public readback. A completed scheduler invocation is not release evidence.
+
+## 2026-12-13 — Staged backlog described as fresh engineering
+
+- **Date:** 2026-12-13 UTC.
+- **Fault:** I blurred the distinction between publishing a previously staged candidate and implementing a fresh development increment during the current run.
+- **Impact:** A status report could be read as crediting new engineering to the wrong cycle.
+- **Evidence:** A candidate's prior build and test evidence shows when the implementation was qualified; the subsequent release receipt shows when it was published. Those events are separate.
+- **Correction:** Report each as either fresh implementation and qualification, publication of existing staged work, or both when the evidence supports both. Do not count a recovered publication as a second implementation.
+- **Regression check:** Match every claimed milestone to the dated evidence from the run that actually performed it. Keep a candidate's original qualification and its later public receipt distinct.
+
+## Entry format
+
+Append new incidents or dated amendments to existing entries; do not silently replace an existing incident. Record the UTC date, exact fault, impact, evidence, correction and regression check. Link only public evidence, describe missing evidence as missing, and distinguish scheduled, started, qualified, published and verified states.
