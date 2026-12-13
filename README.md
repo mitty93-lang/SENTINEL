@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ScopeSlate** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/SENTINEL-SEN-SCOPESLATE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.80.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SampleDock Corpus Register** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/SENTINEL-SEN-SAMPLEDOCK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.81.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -303,3 +303,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ScopeSlate (SEN-CY-02-01) v0.1.0**: Validates proposed administrative document-review scope against approved record bundles, dates, work categories, classifications and retention limits. [Source](https://github.com/mitty93-lang/SENTINEL/tree/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/SENTINEL-SEN-SCOPESLATE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `b777914e7f7066cbd00aacff606c555a08f4b0c56533bf73fe4e25de32cb30ec`.
 
 [Current catalogue v0.2.80](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.80.json)
+
+- **SampleDock Corpus Register (SEN-CY-06-01) v0.1.0**: Reconciles authorized benign sample-document inventories, deduplicates by recorded digest, and holds records with conflicting partitions, metadata, license labels or approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/SENTINEL-SEN-SAMPLEDOCK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0fbf92242afb74e1ba0460959f7e0b6a0a4260c64eef0b5fe3714b310bf84db2`.
+
+[Current catalogue v0.2.81](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.81.json)
