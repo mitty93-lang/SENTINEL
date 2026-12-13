@@ -182,3 +182,7 @@
 - **ReviewSlot (SEN-CY-20-03) v0.1.0**: Checks proposed defensive assessment agendas for skill coverage, availability, overlapping assignments and prerequisites without modifying calendars. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/SENTINEL-SEN-REVIEWSLOT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f313c07a90ab9e5176bbe268114663be54f61a0e224202e2dc929e6f71f25517`.
 
 [Current catalogue v0.2.57](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.57.json)
+
+- **ControlGrid (SEN-CY-17-01) v0.1.0**: Reconciles declared control coverage from saved evidence, keeping covered classes distinct from dated exemptions and untested requirements. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/SENTINEL-SEN-CONTROLGRID-001-v0.1.0.zip) · 12 tests passed. SHA-256 `58bb1bbf88f49a956be58b42d09a53a5d5a4d8ce1e950680b16e1b7fc4adb6ad`.
+
+[Current catalogue v0.2.58](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.58.json)

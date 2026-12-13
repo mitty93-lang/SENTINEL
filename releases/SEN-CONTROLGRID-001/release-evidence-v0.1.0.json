@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CONTROLGRID-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Control coverage analysis",
+  "catalogue_ids": [
+    "SEN-CY-17-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/SENTINEL-SEN-CONTROLGRID-001-v0.1.0.zip",
+  "package_sha256": "58bb1bbf88f49a956be58b42d09a53a5d5a4d8ce1e950680b16e1b7fc4adb6ad",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles declared control coverage from saved evidence, keeping covered classes distinct from dated exemptions and untested requirements.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2e6e2189ca7cf9488acc46908a54dc9993fe076f",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T13:26:47Z",
+  "expected_base_commit": "a8b023d82c7fb9696b83b58c20e0d8fb5febc840",
+  "package_git_blob": "aa39491e7a008c53712ea26be9a15e860466c359",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
