@@ -322,3 +322,7 @@
 - **PairMotion Coverage Comparison (SEN-CY-20-02) v0.1.0**: Compares matched defensive assessment coverage from two dated records, excluding scope and method changes, missing evidence and expired observations from the paired denominator. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/SENTINEL-SEN-PAIRMOTION-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0843fabaec114688f62703ccbe5530ff761bcb828e964d3a8ae87b65824f0376`.
 
 [Current catalogue v0.2.92](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.92.json)
+
+- **MinuteBinder Exercise Evidence (SEN-CY-04-04) v0.1.0**: Reconciles inert tabletop documentary records with authorized witness observations, flags mismatched recorded digests, and checks independent witness and evidence coverage. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/SENTINEL-SEN-MINUTEBINDER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `7dc247a8e496c1f84f889892ad88234aeb6bfe028a3f13f26eca57c436e5373d`.
+
+[Current catalogue v0.2.93](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.93.json)
