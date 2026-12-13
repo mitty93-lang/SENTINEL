@@ -1,0 +1,9 @@
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"ImpactLedger",
+  "version":"0.1.0",
+  "description":"Review saved rights-impact assessment milestones and their evidence.",
+  "author":{"@type":"Person","name":"Adam Joseph Rivers"},
+  "codeRepository":"https://github.com/mitty93-lang/SENTINEL"
+}

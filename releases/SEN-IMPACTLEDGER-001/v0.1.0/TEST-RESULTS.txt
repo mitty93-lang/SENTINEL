@@ -1,0 +1,7 @@
+Python 3.12.16
+----------------------------------------------------------------------
+Ran 12 tests in 0.778s
+
+OK
+
+CLI cases cover sequencing, independence, future records, remedy, due dates, rejection and a 2000-case queue.
