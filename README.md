@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ToolEpoch** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.62.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **FixtureFence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.63.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -231,3 +231,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ToolEpoch (SEN-CY-01-03) v0.1.0**: Matches saved software inventory with approved support lifecycle dates by product, channel, and version without scanning or contacting devices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bfe299ab06f1a93432bd59ddf208de0f5273988348edd0ef6bc749cb511393d9`.
 
 [Current catalogue v0.2.62](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.62.json)
+
+- **FixtureFence (SEN-CY-19-02) v0.1.0**: Checks benign detection-fixture metadata for exact duplicate content and shared provenance across tuning and holdout splits. [Source](https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `710fea9e266e13c0d97ff1feebe30d470d6a16e78cf72ffdb3c136798e77664c`.
+
+[Current catalogue v0.2.63](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.63.json)

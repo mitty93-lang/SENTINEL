@@ -1,0 +1,23 @@
+{
+  "id": "SEN-FIXTUREFENCE-001",
+  "workstream": "EROSION",
+  "category": "Detection engineering validation",
+  "objective": "Test corpus management",
+  "catalogue_ids": [
+    "SEN-CY-19-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip",
+  "package_sha256": "710fea9e266e13c0d97ff1feebe30d470d6a16e78cf72ffdb3c136798e77664c",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks benign detection-fixture metadata for exact duplicate content and shared provenance across tuning and holdout splits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "86371da9e0e87f6e612319de45c4f2ff622b212d",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T14:40:00Z",
+  "expected_base_commit": "2e389a3d91270a36ed9f49115b2a5ee0e2489977",
+  "package_git_blob": "1524d07346d60e0770b9edb148ebead0a4feee85",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
