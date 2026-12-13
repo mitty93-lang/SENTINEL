@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ImpactLedger** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/SENTINEL-SEN-IMPACTLEDGER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.61.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ToolEpoch** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.62.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -227,3 +227,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ImpactLedger (SEN-CY-24-02) v0.1.0**: Checks saved human rights oversight evidence for milestone ordering, independent verification, remediation records and deadlines without contacting stakeholders or services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/SENTINEL-SEN-IMPACTLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `b831fee062b282b73bac9ca774349a7bd3905ba4245b08842635daacbabbd656`.
 
 [Current catalogue v0.2.61](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.61.json)
+
+- **ToolEpoch (SEN-CY-01-03) v0.1.0**: Matches saved software inventory with approved support lifecycle dates by product, channel, and version without scanning or contacting devices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bfe299ab06f1a93432bd59ddf208de0f5273988348edd0ef6bc749cb511393d9`.
+
+[Current catalogue v0.2.62](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.62.json)

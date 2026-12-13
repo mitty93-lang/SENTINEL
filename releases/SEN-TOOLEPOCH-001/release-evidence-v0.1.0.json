@@ -1,0 +1,23 @@
+{
+  "id": "SEN-TOOLEPOCH-001",
+  "workstream": "RECON",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "Technology inventory",
+  "catalogue_ids": [
+    "SEN-CY-01-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip",
+  "package_sha256": "bfe299ab06f1a93432bd59ddf208de0f5273988348edd0ef6bc749cb511393d9",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Matches saved software inventory with approved support lifecycle dates by product, channel, and version without scanning or contacting devices.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2386b870014b01f3f97172a1faafeb3d49a06548",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T14:26:47Z",
+  "expected_base_commit": "d011b980cde0072ac5080c9a14bee9e61b03e614",
+  "package_git_blob": "3f101f851d829cdedba7682d0e7c4334881c77e0",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
