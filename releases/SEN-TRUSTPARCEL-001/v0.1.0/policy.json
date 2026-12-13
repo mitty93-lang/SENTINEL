@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "max_age_seconds": 3600,
+  "profiles": [
+    {
+      "id": "desktop-v1",
+      "verifiers": [
+        "attest-lab"
+      ],
+      "approved_sha256_pcrs": {
+        "0": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        ],
+        "7": [
+          "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+        ]
+      },
+      "secure_boot": true
+    }
+  ],
+  "assets": [
+    {
+      "asset": "workstation-01",
+      "profile": "desktop-v1"
+    }
+  ]
+}
