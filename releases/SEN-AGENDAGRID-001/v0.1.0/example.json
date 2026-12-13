@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "required": [
+    {
+      "objective": "service-continuity",
+      "roles": [
+        "operations",
+        "support"
+      ],
+      "min_sessions": 1
+    }
+  ],
+  "sessions": [
+    {
+      "id": "discussion-one",
+      "minutes": 30,
+      "roles": [
+        "operations",
+        "support"
+      ],
+      "objectives": [
+        "service-continuity"
+      ]
+    }
+  ]
+}

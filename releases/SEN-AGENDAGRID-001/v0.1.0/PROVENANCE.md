@@ -1,0 +1,1 @@
+Original AgendaGrid code and an inert service continuity discussion fixture. No operational adversary material, participants, networks or targets. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

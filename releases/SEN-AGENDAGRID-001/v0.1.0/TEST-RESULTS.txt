@@ -1,0 +1,1 @@
+12 CLI tests: exact roles, no pooling, just-enough and missing coverage, multiple objectives, invalid input and 10,000 agenda sessions. Extracted CLI tests and example passed.
