@@ -1,0 +1,9 @@
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"ControlGrid",
+  "version":"0.1.0",
+  "description":"Reconcile declared control coverage against evidence and dated exemptions.",
+  "author":{"@type":"Person","name":"Adam Joseph Rivers"},
+  "codeRepository":"https://github.com/mitty93-lang/SENTINEL"
+}
