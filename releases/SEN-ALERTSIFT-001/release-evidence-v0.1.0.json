@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ALERTSIFT-001",
+  "workstream": "EROSION",
+  "category": "Detection engineering validation",
+  "objective": "Detection evidence metrics",
+  "catalogue_ids": [
+    "SEN-CY-19-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/SENTINEL-SEN-ALERTSIFT-001-v0.1.0.zip",
+  "package_sha256": "900ca304ac852ba94b0e41e4cb4067f03b91ec43a0f7993c9c8c6c2b282c89f6",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Summarizes review coverage, referenced evidence, and nearest-rank review lags by queue from redacted saved review records.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "713779e1a5984cffdae011d12419a332dc3f2dad",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T19:56:47Z",
+  "expected_base_commit": "99211257aa3fa30918ccf9ba396b62d62e266069",
+  "package_git_blob": "362397cc31729b84bc724db3ef12c17ca19c8ac8",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

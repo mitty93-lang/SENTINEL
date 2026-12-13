@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **IntakeDesk Report Intake** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.83.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AlertSift Evidence Metrics** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/SENTINEL-SEN-ALERTSIFT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.84.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -315,3 +315,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **IntakeDesk Report Intake (SEN-CY-21-01) v0.1.0**: Evaluates redacted report intake queue metadata as of a supplied date, identifies routing and acknowledgement issues, and calculates calendar deadlines. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `9dc0891f3e60caaaab7a83d7bae1bc9e319c70acf86cbcaccef463136611b51a`.
 
 [Current catalogue v0.2.83](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.83.json)
+
+- **AlertSift Evidence Metrics (SEN-CY-19-04) v0.1.0**: Summarizes review coverage, referenced evidence, and nearest-rank review lags by queue from redacted saved review records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/SENTINEL-SEN-ALERTSIFT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `900ca304ac852ba94b0e41e4cb4067f03b91ec43a0f7993c9c8c6c2b282c89f6`.
+
+[Current catalogue v0.2.84](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.84.json)
