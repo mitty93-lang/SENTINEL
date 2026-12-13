@@ -234,3 +234,7 @@
 - **CheckReceipt (SEN-CY-17-04) v0.1.0**: Reconciles expected defensive control checks with pre-recorded JUnit XML, distinguishing passed, skipped, failed, duplicate, and missing evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/SENTINEL-SEN-CHECKRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `903d7315c3b038db762c1d00435b97b9648de16b80952cbc02e033fe20f4e620`.
 
 [Current catalogue v0.2.70](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.70.json)
+
+- **CaseHandoff (SEN-CY-23-01) v0.1.0**: Reconstructs a defensive assessment queue from saved administrative handoffs and flags invalid or non-independent transitions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/SENTINEL-SEN-CASEHANDOFF-001-v0.1.0.zip) · 12 tests passed. SHA-256 `c72c6a573cdb57f2fc7544dc2f5ca83c11206cfddbeac7b418fa5fe21236d623`.
+
+[Current catalogue v0.2.71](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.71.json)

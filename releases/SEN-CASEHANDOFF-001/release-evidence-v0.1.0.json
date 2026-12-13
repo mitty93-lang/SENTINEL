@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CASEHANDOFF-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Assessment workflow management",
+  "catalogue_ids": [
+    "SEN-CY-23-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/SENTINEL-SEN-CASEHANDOFF-001-v0.1.0.zip",
+  "package_sha256": "c72c6a573cdb57f2fc7544dc2f5ca83c11206cfddbeac7b418fa5fe21236d623",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconstructs a defensive assessment queue from saved administrative handoffs and flags invalid or non-independent transitions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3cddae060f8f4a941399dbd88a3a1bab04df601b",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T16:40:00Z",
+  "expected_base_commit": "519cf5f95506cb72487087562eb9878802be5a27",
+  "package_git_blob": "f865254ee8d89b1bd9e8dffd19da0cd749dbef96",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
