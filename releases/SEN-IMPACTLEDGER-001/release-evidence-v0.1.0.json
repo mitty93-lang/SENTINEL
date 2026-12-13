@@ -1,0 +1,23 @@
+{
+  "id": "SEN-IMPACTLEDGER-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Human rights due diligence",
+  "catalogue_ids": [
+    "SEN-CY-24-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/SENTINEL-SEN-IMPACTLEDGER-001-v0.1.0.zip",
+  "package_sha256": "b831fee062b282b73bac9ca774349a7bd3905ba4245b08842635daacbabbd656",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved human rights oversight evidence for milestone ordering, independent verification, remediation records and deadlines without contacting stakeholders or services.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "eba825070dcdde8c81bde3792587ddeb1dd833f5",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T14:10:00Z",
+  "expected_base_commit": "db41def51e68ab533895dc2b26039940eab0d7ac",
+  "package_git_blob": "6e19a888deb2a861c7d42fc006fb102fde1d7eb5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

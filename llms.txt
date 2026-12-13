@@ -194,3 +194,7 @@
 - **AppLabelCheck (SEN-CY-13-04) v0.1.0**: Compares reviewed mobile data-use records against a normalized Google Play store-label draft without opening apps, collecting data or changing store listings. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/SENTINEL-SEN-APPLABEL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `603e719ec59011793fb154ed6f706e6e1bd56d60aaf06410646cc096c426b7c5`.
 
 [Current catalogue v0.2.60](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.60.json)
+
+- **ImpactLedger (SEN-CY-24-02) v0.1.0**: Checks saved human rights oversight evidence for milestone ordering, independent verification, remediation records and deadlines without contacting stakeholders or services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/SENTINEL-SEN-IMPACTLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `b831fee062b282b73bac9ca774349a7bd3905ba4245b08842635daacbabbd656`.
+
+[Current catalogue v0.2.61](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.61.json)
