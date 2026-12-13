@@ -1,0 +1,1 @@
+Original PairMotion implementation and illustrative administrative control records. No assessment targets, systems, personal data or technical finding detail. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

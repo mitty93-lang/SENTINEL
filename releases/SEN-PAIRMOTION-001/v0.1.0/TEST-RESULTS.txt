@@ -1,0 +1,1 @@
+12 CLI tests for matched gains and losses, scope drift, missing and stale evidence, dates, strict validation and 10,000 pairs. Extracted tests and example passed.

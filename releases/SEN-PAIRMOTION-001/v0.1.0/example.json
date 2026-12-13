@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "max_evidence_days": 30,
+  "before": {
+    "on": "2026-12-01",
+    "controls": [
+      {
+        "id": "review-a",
+        "scope": "class-a",
+        "method": "walkthrough",
+        "status": "covered",
+        "observed": "2026-12-01",
+        "evidence": "receipt-a"
+      }
+    ]
+  },
+  "after": {
+    "on": "2026-12-31",
+    "controls": [
+      {
+        "id": "review-a",
+        "scope": "class-a",
+        "method": "walkthrough",
+        "status": "covered",
+        "observed": "2026-12-31",
+        "evidence": "receipt-a"
+      }
+    ]
+  }
+}
