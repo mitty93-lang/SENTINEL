@@ -1,0 +1,1 @@
+Original FixReceipt code and an illustrative administrative rollout verification record. No host, system, defect details or live records included. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

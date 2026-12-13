@@ -1,0 +1,9 @@
+{
+ "id":"SEN-FIXRECEIPT-001",
+ "name":"FixReceipt Remediation Verification",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-21-04",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}

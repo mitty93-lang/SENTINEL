@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-30",
+  "implemented": "2026-12-10",
+  "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "implementer": "release-team",
+  "cohorts": [
+    {
+      "id": "cohort-a",
+      "max_age_days": 10
+    }
+  ],
+  "receipts": [
+    {
+      "id": "review-a",
+      "cohort": "cohort-a",
+      "reviewer": "assurance-team",
+      "reviewed": "2026-12-20",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "outcome": "verified"
+    }
+  ]
+}
