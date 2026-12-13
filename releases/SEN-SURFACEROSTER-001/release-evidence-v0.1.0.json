@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SURFACEROSTER-001",
+  "workstream": "RECON",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "Attack-surface management",
+  "catalogue_ids": [
+    "SEN-CY-01-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip",
+  "package_sha256": "90b5165c074fe9c8c1441b4f0f05f8d19807dcfd0dadb6f53f12154ad6746dc9",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles redacted service inventory against dated owner attestations and documented service retirement records without reading endpoints or contacting services.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ff340270252d150860959f8246884ae621542d6a",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T20:40:00Z",
+  "expected_base_commit": "452209648a01d30dd4d0ba6ffbf814f2edaf5068",
+  "package_git_blob": "21c0845c23d8dd0c3a63d545f77a90db77ca2209",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

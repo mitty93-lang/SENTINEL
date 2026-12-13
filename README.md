@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **BoardLedger Firmware Metadata** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/SENTINEL-SEN-BOARDLEDGER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.86.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SurfaceRoster Service Ownership** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.87.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -327,3 +327,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **BoardLedger Firmware Metadata (SEN-CY-12-01) v0.1.0**: Checks declared firmware versions, package digests and support dates against exact authorized board, revision and release-channel combinations without reading firmware. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/SENTINEL-SEN-BOARDLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `8293be72dcc6456a80124ff8ed1fba9fa43f4eb629fb30e260aae6f75d3d08aa`.
 
 [Current catalogue v0.2.86](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.86.json)
+
+- **SurfaceRoster Service Ownership (SEN-CY-01-04) v0.1.0**: Reconciles redacted service inventory against dated owner attestations and documented service retirement records without reading endpoints or contacting services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `90b5165c074fe9c8c1441b4f0f05f8d19807dcfd0dadb6f53f12154ad6746dc9`.
+
+[Current catalogue v0.2.87](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.87.json)
