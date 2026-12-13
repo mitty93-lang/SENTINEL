@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BOOTROSTER-001",
+  "workstream": "SILICON",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Boot configuration assessment",
+  "catalogue_ids": [
+    "SEN-CY-12-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip",
+  "package_sha256": "93c77a323586b9d0b149c951423b60054e3780153c03589b56d92b27b61eb526",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks saved boot priority, one-time boot intent, Secure Boot and approved local recovery aliases without accessing firmware.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bff4f293ef9002fa1f21f7cf997fef5badcb4fbd",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T17:56:47Z",
+  "expected_base_commit": "bcde2f4515cd02397b85da01596473df22cf1bd3",
+  "package_git_blob": "1d98104ff59d698cc713cd415b91c00ea4eacdfe",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

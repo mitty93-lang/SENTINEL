@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ClaimLedger** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/SENTINEL-SEN-CLAIMLEDGER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.75.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **BootRoster** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.76.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -283,3 +283,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ClaimLedger (SEN-CY-15-04) v0.1.0**: Verifies reported binary classification metrics and sample sizes against saved counts for the exact model digest, cohort and split. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/SENTINEL-SEN-CLAIMLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `de9d42644a047a6d3696a589c438eab56d7527045ef5d8d03090d65a917afa2d`.
 
 [Current catalogue v0.2.75](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.75.json)
+
+- **BootRoster (SEN-CY-12-02) v0.1.0**: Checks saved boot priority, one-time boot intent, Secure Boot and approved local recovery aliases without accessing firmware. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `93c77a323586b9d0b149c951423b60054e3780153c03589b56d92b27b61eb526`.
+
+[Current catalogue v0.2.76](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.76.json)
