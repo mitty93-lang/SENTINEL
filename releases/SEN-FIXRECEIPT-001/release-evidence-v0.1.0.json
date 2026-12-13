@@ -1,0 +1,23 @@
+{
+  "id": "SEN-FIXRECEIPT-001",
+  "workstream": "DISCLOSURE",
+  "category": "Vulnerability disclosure and bug bounty services",
+  "objective": "Remediation verification",
+  "catalogue_ids": [
+    "SEN-CY-21-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "fd43407420461e23bb2008f426272a2cf6e5a2969ceb7e0077cefeb01268432c",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reconciles saved independent verification receipts for the declared exact release digest and required rollout cohorts without running the change or retest.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "20f0f336d80b3ea6a1179018676926f3ae98f02c",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T23:40:00Z",
+  "expected_base_commit": "b7117d0d55d86b8bf504ba1d980a112f35516b38",
+  "package_git_blob": "b005cde5ea353d4f04d78b067583cf49753ba873",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

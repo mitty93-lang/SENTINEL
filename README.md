@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **PolicyEnvelope Clerical Tool Policy** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/SENTINEL-SEN-POLICYENVELOPE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.98.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **FixReceipt Remediation Verification** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.99.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -375,3 +375,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **PolicyEnvelope Clerical Tool Policy (SEN-CY-15-01) v0.1.0**: Checks saved benign clerical tool declarations for allowed operations and data classes, required previews and approvals, and record and retention bounds without invoking tools or agents. [Source](https://github.com/mitty93-lang/SENTINEL/tree/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/SENTINEL-SEN-POLICYENVELOPE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bdebad1bb4da8b340f2f69fb2fa8b5e3a981dcea2e68ce2f80ea030eb672f605`.
 
 [Current catalogue v0.2.98](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.98.json)
+
+- **FixReceipt Remediation Verification (SEN-CY-21-04) v0.1.0**: Reconciles saved independent verification receipts for the declared exact release digest and required rollout cohorts without running the change or retest. [Source](https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fd43407420461e23bb2008f426272a2cf6e5a2969ceb7e0077cefeb01268432c`.
+
+[Current catalogue v0.2.99](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.99.json)
