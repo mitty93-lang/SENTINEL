@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "on": "2026-12-31",
+  "policy": [
+    {
+      "board": "board-a",
+      "revision": "rev-b",
+      "channel": "stable",
+      "minimum": "1.9.0",
+      "maximum": "1.10.1",
+      "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "support_until": "2026-12-31"
+    }
+  ],
+  "metadata": [
+    {
+      "board": "board-a",
+      "revision": "rev-b",
+      "channel": "stable",
+      "id": "publication-a",
+      "version": "1.10.1",
+      "sha256": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "issued": "2026-12-01"
+    }
+  ]
+}

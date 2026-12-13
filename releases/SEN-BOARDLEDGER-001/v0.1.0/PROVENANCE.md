@@ -1,0 +1,1 @@
+Original BoardLedger implementation and illustrative metadata-only fixture. No firmware images, device identities or external records. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

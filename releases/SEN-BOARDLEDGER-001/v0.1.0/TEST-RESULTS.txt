@@ -1,0 +1,1 @@
+12 CLI tests cover version comparisons and boundaries, declared digest, exact compatibility, support and issue dates, duplicate/invalid data and 10,000 rows. Extracted tests and example passed.

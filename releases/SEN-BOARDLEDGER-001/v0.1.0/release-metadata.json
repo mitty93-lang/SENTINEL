@@ -1,0 +1,9 @@
+{
+ "id":"SEN-BOARDLEDGER-001",
+ "name":"BoardLedger Firmware Metadata",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-12-01",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
