@@ -1,0 +1,1 @@
+Independent original SENTINEL implementation of SEN-CY-09-01. The examples are synthetic, use example.org, and are never contacted. No code or data from Chrony is bundled. The release uses Python's standard library.

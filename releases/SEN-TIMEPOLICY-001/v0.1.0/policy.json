@@ -1,0 +1,6 @@
+{
+ "allowed_sources":[{"mode":"server","host":"time-primary.example.org"},{"mode":"pool","host":"time-pool.example.org"}],
+ "minimum_sources":2,
+ "require_nts":true,
+ "client_only":true
+}

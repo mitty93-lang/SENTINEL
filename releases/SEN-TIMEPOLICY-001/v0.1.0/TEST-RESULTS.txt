@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12. Actual CLI pass, findings and malformed-input exits; normalized sources; nonstandalone configurations; duplicates; NTS and client-only policy; malformed options; redacted output.

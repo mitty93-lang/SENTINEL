@@ -1,0 +1,9 @@
+{
+ "id":"SEN-TIMEPOLICY-001",
+ "name":"ClockTally Chrony Configuration Review",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-09-01",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
