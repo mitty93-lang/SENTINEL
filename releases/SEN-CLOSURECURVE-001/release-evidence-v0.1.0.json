@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CLOSURECURVE-001",
+  "workstream": "LEDGER",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Disclosure lifecycle statistics",
+  "catalogue_ids": [
+    "SEN-CY-18-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip",
+  "package_sha256": "f634e8a2a134986ab163cf868811a43198731d7c5b67eac3522cde51fa3c2caa",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Estimates disclosure-case closure timelines using aggregate observed and still-open case counts, without importing case or target records.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6b5416fb8419a8f5a87d8604258d4261c8cc6a0f",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T13:40:00Z",
+  "expected_base_commit": "53c7f0e3ec3390f16cb4b94f04d1d91f1dc0210d",
+  "package_git_blob": "0f57ead249ca724bf3d5dcda51b4183fd68f91af",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

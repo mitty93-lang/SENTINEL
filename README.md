@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ControlGrid** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/SENTINEL-SEN-CONTROLGRID-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.58.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ClosureCurve** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.59.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -215,3 +215,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ControlGrid (SEN-CY-17-01) v0.1.0**: Reconciles declared control coverage from saved evidence, keeping covered classes distinct from dated exemptions and untested requirements. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/SENTINEL-SEN-CONTROLGRID-001-v0.1.0.zip) · 12 tests passed. SHA-256 `58bb1bbf88f49a956be58b42d09a53a5d5a4d8ce1e950680b16e1b7fc4adb6ad`.
 
 [Current catalogue v0.2.58](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.58.json)
+
+- **ClosureCurve (SEN-CY-18-04) v0.1.0**: Estimates disclosure-case closure timelines using aggregate observed and still-open case counts, without importing case or target records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f634e8a2a134986ab163cf868811a43198731d7c5b67eac3522cde51fa3c2caa`.
+
+[Current catalogue v0.2.59](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.59.json)
