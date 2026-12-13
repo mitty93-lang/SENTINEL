@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **SampleDock Corpus Register** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/SENTINEL-SEN-SAMPLEDOCK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.81.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ResolveTally DNS Evidence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.82.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -307,3 +307,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SampleDock Corpus Register (SEN-CY-06-01) v0.1.0**: Reconciles authorized benign sample-document inventories, deduplicates by recorded digest, and holds records with conflicting partitions, metadata, license labels or approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/SENTINEL-SEN-SAMPLEDOCK-001-v0.1.0.zip) · 12 tests passed. SHA-256 `0fbf92242afb74e1ba0460959f7e0b6a0a4260c64eef0b5fe3714b310bf84db2`.
 
 [Current catalogue v0.2.81](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.81.json)
+
+- **ResolveTally DNS Evidence (SEN-CY-09-02) v0.1.0**: Summarizes de-identified saved DNS outcome counters using exact observation-weighted rates, separates name errors from infrastructure failures, and identifies low-evidence cohorts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip) · 12 tests passed. SHA-256 `34ee9d1a48f049cef6b46a26f4dc61578f586b1872c2f6fe367da07a61b3069e`.
+
+[Current catalogue v0.2.82](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.82.json)

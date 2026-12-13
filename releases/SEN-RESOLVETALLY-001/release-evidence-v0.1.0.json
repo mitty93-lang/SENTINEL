@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RESOLVETALLY-001",
+  "workstream": "WIRE",
+  "category": "Network and protocol assessment",
+  "objective": "Protocol evidence analysis",
+  "catalogue_ids": [
+    "SEN-CY-09-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip",
+  "package_sha256": "34ee9d1a48f049cef6b46a26f4dc61578f586b1872c2f6fe367da07a61b3069e",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Summarizes de-identified saved DNS outcome counters using exact observation-weighted rates, separates name errors from infrastructure failures, and identifies low-evidence cohorts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ea549792fe988216719355800aa7b8c2880b2b80",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T19:26:47Z",
+  "expected_base_commit": "07f7d721e69a95e2683c5e235707bd3cbfaf9ec1",
+  "package_git_blob": "87100544df2e0c56f9f9f2db6fc1a8817f96b01a",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
