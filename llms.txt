@@ -214,3 +214,7 @@
 - **LockRelay (SEN-CY-23-04) v0.1.0**: Reconciles saved CycloneDX Python library inventories with approved package names, versions and artifact hashes without fetching or running dependencies. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/SENTINEL-SEN-LOCKRELAY-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f766acf43d7e047e5c163ae19903384f7f2d0851fa24461cb74cfa7c12c91f23`.
 
 [Current catalogue v0.2.65](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.65.json)
+
+- **LeaseLine (SEN-CY-11-03) v0.1.0**: Reviews exported temporary cloud permission records against approved tickets, exact leases, expiry windows and independent approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/SENTINEL-SEN-LEASELINE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `911240614bde927d5a9348d57c033b0f5f84f85db7085fda018addce32f651bb`.
+
+[Current catalogue v0.2.66](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.66.json)
