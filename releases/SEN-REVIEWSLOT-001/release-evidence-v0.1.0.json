@@ -1,0 +1,23 @@
+{
+  "id": "SEN-REVIEWSLOT-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Engagement planning",
+  "catalogue_ids": [
+    "SEN-CY-20-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/SENTINEL-SEN-REVIEWSLOT-001-v0.1.0.zip",
+  "package_sha256": "f313c07a90ab9e5176bbe268114663be54f61a0e224202e2dc929e6f71f25517",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks proposed defensive assessment agendas for skill coverage, availability, overlapping assignments and prerequisites without modifying calendars.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5431b4d0e4954743fc27ca74fcd39cc73d7ea16e",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T13:10:00Z",
+  "expected_base_commit": "3a5134d13fbfd9fd9d6c3bfb7920ae30f4f8a3c1",
+  "package_git_blob": "2af606d013fdab76f2228a2e590af4a4a0db1034",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

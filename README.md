@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **TrustParcel** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.56.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ReviewSlot** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/SENTINEL-SEN-REVIEWSLOT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.57.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -207,3 +207,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **TrustParcel (SEN-CY-12-03) v0.1.0**: Checks saved measured-boot evidence summaries for approved verifier, freshness, Secure Boot and PCR profiles without collecting from devices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `cf42c03b300d18effbe54abac30a6af9facf4be3118bc4879556ecd768a9cea6`.
 
 [Current catalogue v0.2.56](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.56.json)
+
+- **ReviewSlot (SEN-CY-20-03) v0.1.0**: Checks proposed defensive assessment agendas for skill coverage, availability, overlapping assignments and prerequisites without modifying calendars. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/SENTINEL-SEN-REVIEWSLOT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f313c07a90ab9e5176bbe268114663be54f61a0e224202e2dc929e6f71f25517`.
+
+[Current catalogue v0.2.57](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.57.json)
