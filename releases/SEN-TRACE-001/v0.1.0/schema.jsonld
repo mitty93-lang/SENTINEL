@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL Requirements Trace Matrix",
+  "version": "0.1.0",
+  "description": "Export bidirectional requirement and test-evidence links as JSON or CSV",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}
