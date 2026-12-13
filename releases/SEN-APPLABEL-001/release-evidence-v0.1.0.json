@@ -1,0 +1,23 @@
+{
+  "id": "SEN-APPLABEL-001",
+  "workstream": "MOBILE",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Mobile assurance evidence",
+  "catalogue_ids": [
+    "SEN-CY-13-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/SENTINEL-SEN-APPLABEL-001-v0.1.0.zip",
+  "package_sha256": "603e719ec59011793fb154ed6f706e6e1bd56d60aaf06410646cc096c426b7c5",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares reviewed mobile data-use records against a normalized Google Play store-label draft without opening apps, collecting data or changing store listings.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5f9fc4271cf1fcec0ff5590e3b7d50202873d79c",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T13:56:47Z",
+  "expected_base_commit": "ea6dc949905d2b7afe8026d9f23a5396070b3658",
+  "package_git_blob": "7e0de3f931d2ad9754c5dd2947a57eaa0335f688",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ClosureCurve** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.59.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AppLabelCheck** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/SENTINEL-SEN-APPLABEL-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.60.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -219,3 +219,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ClosureCurve (SEN-CY-18-04) v0.1.0**: Estimates disclosure-case closure timelines using aggregate observed and still-open case counts, without importing case or target records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f634e8a2a134986ab163cf868811a43198731d7c5b67eac3522cde51fa3c2caa`.
 
 [Current catalogue v0.2.59](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.59.json)
+
+- **AppLabelCheck (SEN-CY-13-04) v0.1.0**: Compares reviewed mobile data-use records against a normalized Google Play store-label draft without opening apps, collecting data or changing store listings. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/SENTINEL-SEN-APPLABEL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `603e719ec59011793fb154ed6f706e6e1bd56d60aaf06410646cc096c426b7c5`.
+
+[Current catalogue v0.2.60](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.60.json)
