@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "contingency_percent": "10",
+  "budget": "800",
+  "rates": [{"id":"lead","hourly_rate":"125.50"},{"id":"analyst","hourly_rate":"80"}],
+  "activities": [
+    {"id":"evidence-review","rate":"lead","hours":{"low":"1","base":"2.50","high":"4"}},
+    {"id":"report-review","rate":"analyst","hours":{"low":"2","base":"3","high":"5"}}
+  ],
+  "fixed": [{"id":"archiving","amounts":{"low":"40","base":"40","high":"60"}}]
+}

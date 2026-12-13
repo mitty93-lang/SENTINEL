@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12. Covered exact three-scenario values, documented cent rounding, fixed-only scenarios, malformed estimates, bad ranges/rates, duplicate fields, size limits, and real CLI outputs/budget exits.

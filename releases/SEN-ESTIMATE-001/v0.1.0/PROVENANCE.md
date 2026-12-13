@@ -1,0 +1,1 @@
+Independent SENTINEL implementation of exact catalogue objective SEN-CY-20-01. Example staffing assumptions and costs are fictional. The tool reads an authorized local JSON plan; no external price discovery, procurement, network calls or deployment.
