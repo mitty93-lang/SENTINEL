@@ -156,3 +156,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SurveyCost (SEN-CY-20-01) v0.1.0**: Models low, base and high defensive assessment costs from supplied rates and workloads. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/SENTINEL-SEN-ESTIMATE-001-v0.1.0.zip) · 11 tests passed. SHA-256 `58534364bda1908892286e1c71d02505f0f6182827718effd1203f1cdb1052eb`.
 
 [Current catalogue v0.2.45](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.45.json)
+
+- **EvidenceQuorum (SEN-CY-22-04) v0.1.0**: Checks whether current assessment artifacts have independent approvals and no eligible rejection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/SENTINEL-SEN-SIGNOFF-001-v0.1.0.zip) · 11 tests passed. SHA-256 `d70562899b77ff3648897bb9ab37ff8238fabac928b312224aee712bda614eb6`.
+
+[Current catalogue v0.2.46](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.46.json)

@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SIGNOFF-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Quality review",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/SENTINEL-SEN-SIGNOFF-001-v0.1.0.zip",
+  "package_sha256": "d70562899b77ff3648897bb9ab37ff8238fabac928b312224aee712bda614eb6",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Offline independent approval quorum, stale-artifact receipt and current rejection checks from trusted review metadata.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e71ea63b3f633d7b2a192a3efc3a155b596af418",
+  "test_count": 11,
+  "scheduled_for": "2026-12-13T10:10:00Z",
+  "expected_base_commit": "df75f59d6c7e889d2922153a5dc7fa40c480681c",
+  "package_git_blob": "b6519158c6102535adee79de22dbc6aaf8537141",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
