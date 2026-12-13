@@ -1,0 +1,1 @@
+{"schema":1,"checks":[{"control":"restores","check":"archive-restores","classname":"backup.archive","name":"restores_from_copy"},{"control":"restores","check":"restore-timing","classname":"backup.archive","name":"records_restore_time"}]}

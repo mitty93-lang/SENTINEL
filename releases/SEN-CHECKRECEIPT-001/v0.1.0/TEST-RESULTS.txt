@@ -1,0 +1,7 @@
+Python 3.12.16
+----------------------------------------------------------------------
+Ran 12 tests in 0.955s
+
+OK
+
+CLI cases cover imports, coverage states, invalid XML, retry/duplicates, and 20000 extra results.

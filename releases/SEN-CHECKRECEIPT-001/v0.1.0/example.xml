@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites><testsuite name="backup">
+  <testcase classname="backup.archive" name="restores_from_copy"/>
+  <testcase classname="backup.archive" name="records_restore_time"><skipped message="not recorded"/></testcase>
+</testsuite></testsuites>
