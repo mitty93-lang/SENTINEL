@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **HeaderReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.68.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **BoundaryGrid** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/SENTINEL-SEN-BOUNDARYGRID-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.69.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -255,3 +255,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **HeaderReceipt (SEN-CY-08-01) v0.1.0**: Checks four selected defensive response headers in pre-collected HTTPS evidence against local policy without making requests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `090b8e40e54c74ab27896558505a603ef379662d40cd9141d9e446bc306a3146`.
 
 [Current catalogue v0.2.68](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.68.json)
+
+- **BoundaryGrid (SEN-CY-09-04) v0.1.0**: Compares abstract, direction-specific zone and service policy tuples with an approved baseline and time-limited exceptions without contacting networks. [Source](https://github.com/mitty93-lang/SENTINEL/tree/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/SENTINEL-SEN-BOUNDARYGRID-001-v0.1.0.zip) · 12 tests passed. SHA-256 `c4a03fdb3bfa3f822990e9cc73d52dcccd244ce0a120661e37633a70e13dc32f`.
+
+[Current catalogue v0.2.69](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.69.json)

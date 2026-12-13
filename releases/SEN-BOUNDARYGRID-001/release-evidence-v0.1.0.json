@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BOUNDARYGRID-001",
+  "workstream": "WIRE",
+  "category": "Network and protocol assessment",
+  "objective": "Network segmentation review",
+  "catalogue_ids": [
+    "SEN-CY-09-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/SENTINEL-SEN-BOUNDARYGRID-001-v0.1.0.zip",
+  "package_sha256": "c4a03fdb3bfa3f822990e9cc73d52dcccd244ce0a120661e37633a70e13dc32f",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares abstract, direction-specific zone and service policy tuples with an approved baseline and time-limited exceptions without contacting networks.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T16:10:00Z",
+  "expected_base_commit": "2b2af1d52853ac8084789af3499356935ac9c925",
+  "package_git_blob": "be4d48337ac38b16fe13673c872ea6edf2b7d378",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
