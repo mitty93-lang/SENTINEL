@@ -1,0 +1,9 @@
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"AppLabelCheck",
+  "version":"0.1.0",
+  "description":"Compare normalized mobile inventory and disclosure records.",
+  "author":{"@type":"Person","name":"Adam Joseph Rivers"},
+  "codeRepository":"https://github.com/mitty93-lang/SENTINEL"
+}
