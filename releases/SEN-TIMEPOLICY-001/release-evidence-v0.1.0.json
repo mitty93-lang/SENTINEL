@@ -1,0 +1,23 @@
+{
+  "id": "SEN-TIMEPOLICY-001",
+  "workstream": "WIRE",
+  "category": "Network and protocol assessment",
+  "objective": "Network configuration assessment",
+  "catalogue_ids": [
+    "SEN-CY-09-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/SENTINEL-SEN-TIMEPOLICY-001-v0.1.0.zip",
+  "package_sha256": "76e586fdcfc4e384977672f8060e1ad692f20646262aa74aa0aecd0fb086cf9a",
+  "tests": "11 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews local Chrony source declarations, NTS, and client-only policy without accessing the network.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0812608594ed120d0700018d54ed0def88950acc",
+  "test_count": 11,
+  "scheduled_for": "2026-12-13T11:10:00Z",
+  "expected_base_commit": "803062eed405bd0bbb21d2b0275c8ace75115612",
+  "package_git_blob": "26b68b87fbe1aa9e79424ce4d2ccb3ae3161c9e5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
