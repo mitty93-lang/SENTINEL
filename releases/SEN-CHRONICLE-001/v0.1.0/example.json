@@ -1,0 +1,76 @@
+{
+  "schema": "sentinel.policy-snapshots.v1",
+  "scope": "Fictional transparency records",
+  "snapshots": [
+    {
+      "observed_on": "2026-09-01",
+      "entries": [
+        {
+          "id": "transparency",
+          "title": "Example transparency",
+          "jurisdiction": "Fictional locality",
+          "version": "R1",
+          "status": "proposal",
+          "effective_on": "2026-10-01",
+          "summary": "Training-only record about reported procurement transparency.",
+          "sources": [
+            {
+              "url": "https://example.org/public/transparency",
+              "retrieved_on": "2026-08-30"
+            }
+          ]
+        },
+        {
+          "id": "archive",
+          "title": "Example archive",
+          "jurisdiction": "Fictional locality",
+          "version": "R1",
+          "status": "adopted",
+          "effective_on": "2026-10-01",
+          "summary": "Training-only record about reported procurement transparency.",
+          "sources": [
+            {
+              "url": "https://example.org/public/archive",
+              "retrieved_on": "2026-08-30"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "observed_on": "2026-10-05",
+      "entries": [
+        {
+          "id": "transparency",
+          "title": "Example transparency",
+          "jurisdiction": "Fictional locality",
+          "version": "R2",
+          "status": "adopted",
+          "effective_on": "2026-10-01",
+          "summary": "Training-only record about reported procurement transparency.",
+          "sources": [
+            {
+              "url": "https://example.org/public/transparency",
+              "retrieved_on": "2026-10-03"
+            }
+          ]
+        },
+        {
+          "id": "review",
+          "title": "Example review",
+          "jurisdiction": "Fictional locality",
+          "version": "R1",
+          "status": "proposal",
+          "effective_on": "2026-10-01",
+          "summary": "Training-only record about reported procurement transparency.",
+          "sources": [
+            {
+              "url": "https://example.org/public/review",
+              "retrieved_on": "2026-10-03"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

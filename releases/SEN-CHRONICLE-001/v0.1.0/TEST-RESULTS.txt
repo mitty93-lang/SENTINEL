@@ -1,0 +1,1 @@
+ChronicleSlate v0.1.0: 11 tests passed on Python 3.12, including real subprocess output for diff CSV and timeline JSON, date ordering and cutoff semantics, evidence-only changes, invalid date/URL/duplicates, missing observations, and source byte digests.

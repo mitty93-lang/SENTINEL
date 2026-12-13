@@ -1,0 +1,1 @@
+ChronicleSlate implements SENTINEL's existing SEN-CY-18-02 catalogue entry, within its aggregate public historical and policy evidence boundary. Implementation and examples are original. The example is fictional and example.org links are placeholders. No source documents, credentials or third-party code are bundled. No egress is required.

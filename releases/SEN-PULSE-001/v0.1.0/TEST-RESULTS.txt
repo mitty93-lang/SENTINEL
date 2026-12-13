@@ -1,0 +1,1 @@
+11 tests passed on Python 3.12. Coverage includes actual CLI output and nonzero gap/invalid statuses, UTC offset equivalence, boundary tolerance and end time, duplicate and distinct timestamps, missing intervals, invalid rows/configuration, complete cadence, and 10,000-row evidence replay.
