@@ -1,0 +1,23 @@
+{
+  "id": "SEN-COUNTVEIL-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Transparency reporting",
+  "catalogue_ids": [
+    "SEN-CY-24-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/SENTINEL-SEN-COUNTVEIL-001-v0.1.0.zip",
+  "package_sha256": "8b45ae59e80bbab91eafeb8e76368932d5e28260705eb039f9eec4da2cd3ffec",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Prepares flat governance transparency tables with template-bound categories, low-count suppression and an optional earlier-period change check.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b690d203d8bcb621b3806416c5fee9b4a5f109c1",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T12:26:47Z",
+  "expected_base_commit": "dbdf25865b699a69f889db58f8a1252594151690",
+  "package_git_blob": "8a295f497fa0a1a25835e0cc9a9bb387b13190f5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

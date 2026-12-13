@@ -166,3 +166,7 @@
 - **BriefPage (SEN-CY-23-03) v0.1.0**: Creates a self-contained HTML assessment briefing that distinguishes planned checks without an outcome from explicit not-applicable decisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `5615bdec5e4c76468c6a9e5c30e9b9600e364d9a86e02704cda067254ea3972a`.
 
 [Current catalogue v0.2.53](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.53.json)
+
+- **CountVeil (SEN-CY-24-04) v0.1.0**: Prepares flat governance transparency tables with template-bound categories, low-count suppression and an optional earlier-period change check. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/SENTINEL-SEN-COUNTVEIL-001-v0.1.0.zip) · 12 tests passed. SHA-256 `8b45ae59e80bbab91eafeb8e76368932d5e28260705eb039f9eec4da2cd3ffec`.
+
+[Current catalogue v0.2.54](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.54.json)
