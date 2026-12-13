@@ -1,0 +1,9 @@
+{
+  "@context":"https://schema.org",
+  "@type":"SoftwareSourceCode",
+  "name":"RetestDesk",
+  "version":"0.1.0",
+  "description":"Reconcile saved follow-up assessment records by revision and timing.",
+  "author":{"@type":"Person","name":"Adam Joseph Rivers"},
+  "codeRepository":"https://github.com/mitty93-lang/SENTINEL"
+}
