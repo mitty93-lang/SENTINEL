@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "starts": "2026-12-02",
+  "closes": "2026-12-05",
+  "cutoff": "2026-12-10",
+  "required": [
+    {
+      "kind": "minutes",
+      "min_witnesses": 1
+    }
+  ],
+  "documents": [
+    {
+      "id": "notes-a",
+      "kind": "minutes",
+      "recorded": "2026-12-05",
+      "owner": "facilitator",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "witnesses": [
+    {
+      "id": "witness-a",
+      "document": "notes-a",
+      "reviewer": "scribe",
+      "observed": "2026-12-06",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "outcome": "confirm"
+    }
+  ]
+}

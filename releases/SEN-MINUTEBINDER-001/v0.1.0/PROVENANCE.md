@@ -1,0 +1,1 @@
+Original MinuteBinder code and inert exercise documentary metadata. No scenario tactics, real evidence contents, participants or targets. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

@@ -1,0 +1,1 @@
+12 CLI tests for witness independence and collision handling, exact cutoff/window, digest mismatches, validation and 10,000 documents. Extracted tests and example passed.
