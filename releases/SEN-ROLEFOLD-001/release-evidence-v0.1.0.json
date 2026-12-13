@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ROLEFOLD-001",
+  "workstream": "IDENTITY",
+  "category": "Identity and access security assessment",
+  "objective": "Role review",
+  "catalogue_ids": [
+    "SEN-CY-10-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/SENTINEL-SEN-ROLEFOLD-001-v0.1.0.zip",
+  "package_sha256": "fa78fad0b6863a39150a85bc88ddbfb8f1ea8dde7f6ae29b0dbbc68fdfe12007",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews direct and inherited permissions in saved role records against owner-approved limits and separation of duties.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d90f70026755494f10c1814275b191b9645f5258",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T11:56:47Z",
+  "expected_base_commit": "cc73a3131f718bbb8d55c01ff5591e40591b7fd4",
+  "package_git_blob": "dabd08b56a4f52584c82fb06ee93118b6fa8e109",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

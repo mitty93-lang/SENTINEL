@@ -158,3 +158,7 @@
 - **LotTally (SEN-CY-24-03) v0.1.0**: Reconciles supplied security procurement lots and checks combined approval ceilings and independent oversight before the first recorded commitment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/SENTINEL-SEN-PROCURE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `332a93ade0fd6a3f96e5b0235e31387fcba69d369f5fb3be791b1fef1f4ad2eb`.
 
 [Current catalogue v0.2.51](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.51.json)
+
+- **RoleFold (SEN-CY-10-02) v0.1.0**: Reviews direct and inherited permissions in saved role records against owner-approved limits and separation of duties. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/SENTINEL-SEN-ROLEFOLD-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fa78fad0b6863a39150a85bc88ddbfb8f1ea8dde7f6ae29b0dbbc68fdfe12007`.
+
+[Current catalogue v0.2.52](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.52.json)
