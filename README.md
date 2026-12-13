@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DepLanes** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/SENTINEL-SEN-DEPLANES-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.77.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **GrantReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/SENTINEL-SEN-GRANTRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.78.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -291,3 +291,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DepLanes (SEN-CY-07-03) v0.1.0**: Checks saved component dependency declarations for incomplete or disconnected components and direct versus transitive approvals without inspecting any binaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/SENTINEL-SEN-DEPLANES-001-v0.1.0.zip) · 12 tests passed. SHA-256 `30063d95cc62c941325bc7e33cd45b4a547cf13af0f7376ee865d65cabf288b3`.
 
 [Current catalogue v0.2.77](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.77.json)
+
+- **GrantReceipt (SEN-CY-15-03) v0.1.0**: Reviews saved benign clerical action receipts against approved agent, task, capability, expiry, revocation and single-use boundaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/SENTINEL-SEN-GRANTRECEIPT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `1d50dbb5525054ee3b06733b1d18ef8786e52164be0cd37a1d037a642b9c33a3`.
+
+[Current catalogue v0.2.78](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.78.json)

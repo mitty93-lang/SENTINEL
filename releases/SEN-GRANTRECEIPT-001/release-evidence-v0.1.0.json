@@ -1,0 +1,23 @@
+{
+  "id": "SEN-GRANTRECEIPT-001",
+  "workstream": "AGENT",
+  "category": "AI and agent security evaluation",
+  "objective": "Agent authorization review",
+  "catalogue_ids": [
+    "SEN-CY-15-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/SENTINEL-SEN-GRANTRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "1d50dbb5525054ee3b06733b1d18ef8786e52164be0cd37a1d037a642b9c33a3",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews saved benign clerical action receipts against approved agent, task, capability, expiry, revocation and single-use boundaries.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d57b6532db375281880beb73305eca99b4fbb2e5",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T18:26:47Z",
+  "expected_base_commit": "10b16c641285171283647604facb1f2a5a6ea0d1",
+  "package_git_blob": "2281225dfac798a2744a1aae3ad7bd445169154d",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
