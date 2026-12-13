@@ -1,0 +1,23 @@
+{
+  "id": "SEN-GATEDELTA-001",
+  "workstream": "EROSION",
+  "category": "Detection engineering validation",
+  "objective": "Rule regression analysis",
+  "catalogue_ids": [
+    "SEN-CY-19-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/SENTINEL-SEN-GATEDELTA-001-v0.1.0.zip",
+  "package_sha256": "755f7949e0d0d20f6d4982403936571f83564d0464c6b076ffef4b8840db471c",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares saved benign administrative policy decisions against an agreed example register and exact dated change receipts, without running rules.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T22:40:00Z",
+  "expected_base_commit": "a9fcef4aed653f266b207b46478a62bacfb94507",
+  "package_git_blob": "4bfd3c517bb54a8130f2b20591ac1c0a754e4275",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ManifestBadge Android Release Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.94.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **GateDelta Rule Decision Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/SENTINEL-SEN-GATEDELTA-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.95.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -359,3 +359,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ManifestBadge Android Release Review (SEN-CY-13-01) v0.1.0**: Checks explicitly declared Android application-level build, backup and cleartext flags in a local merged text manifest without resolving resources or opening an APK. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `f2d29ea21cb6397d46b0d7232a6fd32253d99e6ce227a106005fe8ff9227b8cf`.
 
 [Current catalogue v0.2.94](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.94.json)
+
+- **GateDelta Rule Decision Review (SEN-CY-19-03) v0.1.0**: Compares saved benign administrative policy decisions against an agreed example register and exact dated change receipts, without running rules. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/SENTINEL-SEN-GATEDELTA-001-v0.1.0.zip) · 12 tests passed. SHA-256 `755f7949e0d0d20f6d4982403936571f83564d0464c6b076ffef4b8840db471c`.
+
+[Current catalogue v0.2.95](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.95.json)
