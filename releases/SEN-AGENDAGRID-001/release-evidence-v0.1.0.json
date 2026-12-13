@@ -1,0 +1,23 @@
+{
+  "id": "SEN-AGENDAGRID-001",
+  "workstream": "MIRROR",
+  "category": "Red teaming and adversary emulation",
+  "objective": "Scenario coverage",
+  "catalogue_ids": [
+    "SEN-CY-04-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/SENTINEL-SEN-AGENDAGRID-001-v0.1.0.zip",
+  "package_sha256": "7a8177a6910d3b0a8f60aa46dc4a069921e6a143d2ff649c00753cea073db8aa",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Checks staffing and topic coverage of benign discussion-only resilience tabletop agendas, with session-level role and repeat requirements.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "99734680ed47c93290d85f9e250f6a89b433254e",
+  "test_count": 12,
+  "scheduled_for": "2026-12-13T20:10:00Z",
+  "expected_base_commit": "58ddaa31d082de0043dfe554d633a9f70a05eb81",
+  "package_git_blob": "0c82e3b5aae2e6aad52ff76591fa06ef01c7674d",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

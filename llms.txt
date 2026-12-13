@@ -290,3 +290,7 @@
 - **AlertSift Evidence Metrics (SEN-CY-19-04) v0.1.0**: Summarizes review coverage, referenced evidence, and nearest-rank review lags by queue from redacted saved review records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/SENTINEL-SEN-ALERTSIFT-001-v0.1.0.zip) · 12 tests passed. SHA-256 `900ca304ac852ba94b0e41e4cb4067f03b91ec43a0f7993c9c8c6c2b282c89f6`.
 
 [Current catalogue v0.2.84](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.84.json)
+
+- **AgendaGrid Scenario Coverage (SEN-CY-04-02) v0.1.0**: Checks staffing and topic coverage of benign discussion-only resilience tabletop agendas, with session-level role and repeat requirements. [Source](https://github.com/mitty93-lang/SENTINEL/tree/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/SENTINEL-SEN-AGENDAGRID-001-v0.1.0.zip) · 12 tests passed. SHA-256 `7a8177a6910d3b0a8f60aa46dc4a069921e6a143d2ff649c00753cea073db8aa`.
+
+[Current catalogue v0.2.85](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.85.json)
