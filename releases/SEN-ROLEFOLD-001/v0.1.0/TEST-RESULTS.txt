@@ -1,0 +1,7 @@
+Python 3.12.16
+----------------------------------------------------------------------
+Ran 12 tests in 1.068s
+
+OK
+
+Real CLI tests: inheritance, policy regressions, graph validation, and 2000 linked roles.
