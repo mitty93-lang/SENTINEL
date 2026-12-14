@@ -1,0 +1,1 @@
+Original VisibilityLedger code and illustrative publishing metadata. No asset contents, endpoint, target or organizational data included. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

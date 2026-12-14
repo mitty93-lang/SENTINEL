@@ -1,0 +1,1 @@
+12 CLI tests for exact continuous approvals, distinct unlisted state, missing/stale/future evidence, strict validation and 10,000 records. Extracted tests and example passed.
