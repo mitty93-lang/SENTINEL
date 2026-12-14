@@ -1,0 +1,24 @@
+{
+  "id": "SEN-INVENTORYJOIN-001",
+  "workstream": "RECON",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "Asset inventory discovery",
+  "catalogue_ids": [
+    "SEN-CY-01-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/SENTINEL-SEN-INVENTORYJOIN-001-v0.1.0.zip",
+  "package_sha256": "30a711712c093d91b8fe15474b6c1f09e42d0eeb7f2c428570b1fbb3507bf87b",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles approved opaque inventory exports, flagging new and unseen IDs and conflicting recorded fingerprints without network discovery.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8aa278a68f2f648ca76a2a21d95cc14738d65a74",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T01:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "28a0f2a2ddf5d2768fd45731a2a814345f0059da",
+  "package_git_blob": "9d6ae3d5edbf574ff5b09fbe1b5b459caf066212",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

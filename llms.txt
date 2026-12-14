@@ -378,3 +378,7 @@
 - **FacilitatorLog (SEN-CY-04-01) v0.1.0**: Reviews duty assignment gaps and overlapping team ownership in discussion-only tabletop agendas without scheduling or contacting anybody. [Source](https://github.com/mitty93-lang/SENTINEL/tree/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/SENTINEL-SEN-FACILITATORLOG-001-v0.1.0.zip) · SHA-256 `65c2e4d50345987766ebe3b44ff671ca4cdac408a4040aa6f57ffbcb0a1aaaca`.
 
 [Current catalogue v0.2.106](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.106.json)
+
+- **InventoryJoin (SEN-CY-01-01) v0.1.0**: Reconciles approved opaque inventory exports, flagging new and unseen IDs and conflicting recorded fingerprints without network discovery. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/SENTINEL-SEN-INVENTORYJOIN-001-v0.1.0.zip) · SHA-256 `30a711712c093d91b8fe15474b6c1f09e42d0eeb7f2c428570b1fbb3507bf87b`.
+
+[Current catalogue v0.2.107](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.107.json)
