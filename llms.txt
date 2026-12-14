@@ -658,3 +658,7 @@
 - **StrataPlan (SEN-OF-22-03) v0.1.0**: Offline fixed-budget stratified documentary review allocation with explicit minimums and exact proportional remainder. Extends existing coverage, no additional catalogue ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/SENTINEL-SEN-STRATAPLAN-001-v0.1.0.zip) · SHA-256 `5646800710a3bdcc93e170083fe0cc6b4126ce76dafe3e3048d0517394a8ccdb`.
 
 [Current catalogue v0.2.176](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.176.json)
+
+- **DeadlineQueue (SEN-CY-17-02) v0.1.0**: Offline capacity simulation of a documentary review queue, with explicit earliest-deadline ordering, late assignments and unscheduled work. Extends existing ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/SENTINEL-SEN-DEADLINEQUEUE-001-v0.1.0.zip) · SHA-256 `44e003f613cb582b36ca724b6a4ffc11edbffb12317982e56a1f53b105f22378`.
+
+[Current catalogue v0.2.177](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.177.json)

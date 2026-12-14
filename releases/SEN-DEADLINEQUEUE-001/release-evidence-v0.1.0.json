@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DEADLINEQUEUE-001",
+  "workstream": "SEN-D17",
+  "category": "Security control validation",
+  "objective": "Reporting channel validation",
+  "catalogue_ids": [
+    "SEN-CY-17-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/SENTINEL-SEN-DEADLINEQUEUE-001-v0.1.0.zip",
+  "package_sha256": "44e003f613cb582b36ca724b6a4ffc11edbffb12317982e56a1f53b105f22378",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline capacity simulation of a documentary review queue, with explicit earliest-deadline ordering, late assignments and unscheduled work. Extends existing ID.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8bea7443277cb1accd5337830058ef7a70ceb371",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T19:10:00Z",
+  "expected_base_commit": "66dd0be4ffd12add0654442fa6a3c77881a853f8",
+  "package_git_blob": "4cb3452df3c2e327637f6b19ac6d8dc03f82bdc6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
