@@ -1,0 +1,23 @@
+{
+  "id": "SEN-VDPDUTY-001",
+  "workstream": "SEN-21",
+  "category": "Vulnerability disclosure and bug bounty services",
+  "objective": "VDP administration",
+  "catalogue_ids": [
+    "SEN-OF-21-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f8fb16b9a7459f5251dfc29e77bd43aeefa112d3/releases/SEN-VDPDUTY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f8fb16b9a7459f5251dfc29e77bd43aeefa112d3/releases/SEN-VDPDUTY-001/SENTINEL-SEN-VDPDUTY-001-v0.1.0.zip",
+  "package_sha256": "873ee85a71f34f28b374623dc100621274e89688095d08eaded6cb9ab9bb72a0",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline disclosure-program duty roster qualification with independent backup and fresh, revision-specific administrative receipts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f8fb16b9a7459f5251dfc29e77bd43aeefa112d3",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T10:40:00Z",
+  "expected_base_commit": "675634c0a853455493baad9615b88c16f27e824a",
+  "package_git_blob": "7468e115ece9823334f50b772ddb1258dfec5ea6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

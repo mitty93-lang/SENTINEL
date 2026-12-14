@@ -522,3 +522,7 @@
 - **FirmwareRehearsal (SEN-OF-12-02) v0.1.0**: Reconciles a declared firmware release's staged quality and recovery paperwork from existing aggregate receipt records, without reading firmware, accessing devices or deploying anything. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/SENTINEL-SEN-FIRMWAREREHEARSAL-001-v0.1.0.zip) · SHA-256 `9c6bb1e0aa5ee0fe18bac12637ab8da8d809ee3a1b9d9e223d417c87fafe8f34`.
 
 [Current catalogue v0.2.142](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.142.json)
+
+- **VDPDuty (SEN-OF-21-02) v0.1.0**: Offline disclosure-program duty roster qualification with independent backup and fresh, revision-specific administrative receipts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f8fb16b9a7459f5251dfc29e77bd43aeefa112d3/releases/SEN-VDPDUTY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8fb16b9a7459f5251dfc29e77bd43aeefa112d3/releases/SEN-VDPDUTY-001/SENTINEL-SEN-VDPDUTY-001-v0.1.0.zip) · SHA-256 `873ee85a71f34f28b374623dc100621274e89688095d08eaded6cb9ab9bb72a0`.
+
+[Current catalogue v0.2.143](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.143.json)
