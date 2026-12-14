@@ -554,3 +554,7 @@
 - **IndependenceSlate (SEN-OF-22-01) v0.1.0**: Offline engagement assurance for review-window declared interest overlaps and revision-bound independent scope approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/SENTINEL-SEN-INDEPENDENCESLATE-001-v0.1.0.zip) · SHA-256 `c41e65810250b20ae487f57c094a58c3a6b2c913278cae576f5c7373a47b4e12`.
 
 [Current catalogue v0.2.150](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.150.json)
+
+- **RoleDelta (SEN-OF-10-03) v0.1.0**: Offline proposed role-function matrix comparison with exact per-change reviewed evidence, ownership transfer holds and self-approval detection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/SENTINEL-SEN-ROLEDELTA-001-v0.1.0.zip) · SHA-256 `380b0dbf226ae2f44b75a23d6f5c6d7457ce11cd68e0fc6ba16ddec97bfc3e40`.
+
+[Current catalogue v0.2.151](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.151.json)

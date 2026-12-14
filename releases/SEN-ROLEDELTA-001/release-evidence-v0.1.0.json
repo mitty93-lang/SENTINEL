@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ROLEDELTA-001",
+  "workstream": "SEN-D10",
+  "category": "Identity and access security assessment",
+  "objective": "Access-control assessment",
+  "catalogue_ids": [
+    "SEN-OF-10-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/SENTINEL-SEN-ROLEDELTA-001-v0.1.0.zip",
+  "package_sha256": "380b0dbf226ae2f44b75a23d6f5c6d7457ce11cd68e0fc6ba16ddec97bfc3e40",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline proposed role-function matrix comparison with exact per-change reviewed evidence, ownership transfer holds and self-approval detection.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T12:40:00Z",
+  "expected_base_commit": "3db90a5c7c56121e5b8d03b4bcd19410f172daa5",
+  "package_git_blob": "ff7f462f3fd17388cebc6b9d5bbd8bdf7c7847fa",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
