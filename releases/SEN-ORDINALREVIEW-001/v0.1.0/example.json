@@ -1,0 +1,1 @@
+{"schema":1,"minimum_pairs":20,"minimum_quadratic_percent":80,"labels":["low","medium","high"],"studies":[{"study":"review-a","reviewer_a":"human-a","reviewer_b":"human-b","assigned":28,"matrix":[[8,1,0],[1,8,1],[0,1,8]]}]}
