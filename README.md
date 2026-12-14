@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RequestMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.110.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ClassReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.111.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -423,3 +423,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RequestMatrix (SEN-CY-08-03) v0.1.0**: Compares saved administrative authorization decisions to explicit role/action rules without contacting an application. [Source](https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip) · SHA-256 `03c8fdae6ff2eaa6fe14c2948fc544e1a7d49c87aa643d936b6902a92030c3a6`.
 
 [Current catalogue v0.2.110](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.110.json)
+
+- **ClassReceipt (SEN-CY-03-01) v0.1.0**: Checks redacted administrative finding categories and queue assignment against a supplied classification catalogue without technical findings or target data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip) · SHA-256 `12c85cd3b9e10edfddc0619fb21c601845e88672a8f5a12fe1af63d13f7ae2ef`.
+
+[Current catalogue v0.2.111](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.111.json)

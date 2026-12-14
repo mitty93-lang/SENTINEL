@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CLASSRECEIPT-001",
+  "workstream": "VECTOR",
+  "category": "Vulnerability research",
+  "objective": "Vulnerability classification",
+  "catalogue_ids": [
+    "SEN-CY-03-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "12c85cd3b9e10edfddc0619fb21c601845e88672a8f5a12fe1af63d13f7ae2ef",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Checks redacted administrative finding categories and queue assignment against a supplied classification catalogue without technical findings or target data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "398151492d6bcbe79547342f246960e413e14a2e",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T02:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "2c63c792fc7463a7205290cb3441f95f33e6b587",
+  "package_git_blob": "e3281dd084190a133da26c1fcf9a44cf2539daf5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
