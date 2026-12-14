@@ -1,0 +1,1 @@
+{"contract":{"openapi":"3.1.0","info":{"title":"Local artwork viewer","version":"1"},"components":{"securitySchemes":{"session":{"type":"http","scheme":"bearer"}}},"security":[{"session":[]}],"paths":{"/preview":{"get":{"operationId":"preview","responses":{"200":{"description":"OK"}}}}}},"policy":[{"operationId":"preview","anonymous_allowed":false}]}
