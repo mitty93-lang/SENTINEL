@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PUBLICATIONWINDOW-001",
+  "workstream": "SEN-D01",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "Continuous exposure review",
+  "catalogue_ids": [
+    "SEN-OF-01-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b5a499453b7e208761e0251be09568291ee16085/releases/SEN-PUBLICATIONWINDOW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b5a499453b7e208761e0251be09568291ee16085/releases/SEN-PUBLICATIONWINDOW-001/SENTINEL-SEN-PUBLICATIONWINDOW-001-v0.1.0.zip",
+  "package_sha256": "25da63517540e8e3f3b550636805d0f6f1c6c45d2a026a886a58fc5f491f6fac",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline publication review for overlapping public document revision windows and stale or non-independent approval receipts, with no discovery, scanning or technical data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b5a499453b7e208761e0251be09568291ee16085",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T17:26:47Z",
+  "expected_base_commit": "d14d71102b07b2db3b2f0e0248b8073ef541f9de",
+  "package_git_blob": "75d4ad00a602764716bb721bb8d297211f781a95",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -630,3 +630,7 @@
 - **SeatWindow (SEN-OF-05-01) v0.1.0**: Offline aggregate supervised classroom booking overlap with distinct total and accessible seat limits, exact shortfall intervals and no lab or technical controls. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6d02e5f60dde3e4f4b54cc37b5a2ea29087a2739/releases/SEN-SEATWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6d02e5f60dde3e4f4b54cc37b5a2ea29087a2739/releases/SEN-SEATWINDOW-001/SENTINEL-SEN-SEATWINDOW-001-v0.1.0.zip) · SHA-256 `ffe81db1429e250c79b618d830f795e49f65fb3443a389a6b5fed7af2c30c004`.
 
 [Current catalogue v0.2.169](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.169.json)
+
+- **PublicationWindow (SEN-OF-01-03) v0.1.0**: Offline publication review for overlapping public document revision windows and stale or non-independent approval receipts, with no discovery, scanning or technical data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b5a499453b7e208761e0251be09568291ee16085/releases/SEN-PUBLICATIONWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b5a499453b7e208761e0251be09568291ee16085/releases/SEN-PUBLICATIONWINDOW-001/SENTINEL-SEN-PUBLICATIONWINDOW-001-v0.1.0.zip) · SHA-256 `25da63517540e8e3f3b550636805d0f6f1c6c45d2a026a886a58fc5f491f6fac`.
+
+[Current catalogue v0.2.170](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.170.json)
