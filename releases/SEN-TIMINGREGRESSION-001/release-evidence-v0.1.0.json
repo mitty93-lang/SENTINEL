@@ -1,0 +1,23 @@
+{
+  "id": "SEN-TIMINGREGRESSION-001",
+  "workstream": "SEN-D17",
+  "category": "Security control validation",
+  "objective": "Control test reporting",
+  "catalogue_ids": [
+    "SEN-CY-17-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/SENTINEL-SEN-TIMINGREGRESSION-001-v0.1.0.zip",
+  "package_sha256": "87aea7726dd0b0edc870b3ec845d47690175ac22fa6d231b5b0810404ac456af",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline paired JUnit timing review with exact dual thresholds and separate missing or unsuccessful evidence. Existing catalogue extension; no test execution.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e939b55a90804b9bc5083c597c09ab1983bcaecf",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T21:56:47Z",
+  "expected_base_commit": "21c63415d09aad5aac7af6af6673053f34e3f365",
+  "package_git_blob": "5e37191fa1e80d5ee60153d72555766f8c41be40",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

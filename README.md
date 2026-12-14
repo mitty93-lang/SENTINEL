@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DirectorySnapshotReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/SENTINEL-SEN-DIRECTORYSNAPSHOTREVIEW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.187.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **TimingRegression** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/SENTINEL-SEN-TIMINGREGRESSION-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.188.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -731,3 +731,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DirectorySnapshotReview (SEN-OF-10-02) v0.1.0**: Offline complete redacted SCIM user/group snapshot reconciliation of direct user-only membership, with inactive and unmatched reference counts; no live access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/SENTINEL-SEN-DIRECTORYSNAPSHOTREVIEW-001-v0.1.0.zip) · SHA-256 `795e72b2671aca07002053a748375717ae56c0c8ad4d16afc2a9910b8f0ffaa2`.
 
 [Current catalogue v0.2.187](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.187.json)
+
+- **TimingRegression (SEN-CY-17-04) v0.1.0**: Offline paired JUnit timing review with exact dual thresholds and separate missing or unsuccessful evidence. Existing catalogue extension; no test execution. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/SENTINEL-SEN-TIMINGREGRESSION-001-v0.1.0.zip) · SHA-256 `87aea7726dd0b0edc870b3ec845d47690175ac22fa6d231b5b0810404ac456af`.
+
+[Current catalogue v0.2.188](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.188.json)
