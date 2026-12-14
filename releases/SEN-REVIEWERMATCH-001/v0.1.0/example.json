@@ -1,0 +1,1 @@
+{"schema":1,"portfolios":[{"portfolio":"p","reviewers":[{"reviewer":"a","capacity":1,"skills":["forms","notes"]},{"reviewer":"b","capacity":1,"skills":["forms"]}],"engagements":[{"engagement":"first","skill":"forms","excluded":[]},{"engagement":"second","skill":"notes","excluded":[]}]}]}
