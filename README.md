@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **EvidenceBoard** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.116.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PortfolioFit** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/SENTINEL-SEN-PORTFOLIOFIT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.117.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -447,3 +447,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **EvidenceBoard (SEN-OF-17-03) v0.1.0**: Produces a release-readiness evidence and independent sign-off report across required documentary deliverables, exact artifact receipts, freshness and approval quorum, without running systems or releasing anything. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip) · SHA-256 `42ed0cc50073a0eaaf4b73784af9c5df2b34e0744ce24f3686ee797aa9a3db32`.
 
 [Current catalogue v0.2.116](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.116.json)
+
+- **PortfolioFit (SEN-OF-20-01) v0.1.0**: Joins assessment programme dependencies, period labour limits and team capacity to identify infeasible planning allocations without operating systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/SENTINEL-SEN-PORTFOLIOFIT-001-v0.1.0.zip) · SHA-256 `7d11580005f9e7e0a6e7bf7bde494b25103ea7edf7be98925e7d7045db4d61d7`.
+
+[Current catalogue v0.2.117](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.117.json)

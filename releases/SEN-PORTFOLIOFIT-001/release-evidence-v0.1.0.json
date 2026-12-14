@@ -1,0 +1,24 @@
+{
+  "id": "SEN-PORTFOLIOFIT-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Assessment programme planning",
+  "catalogue_ids": [
+    "SEN-OF-20-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/SENTINEL-SEN-PORTFOLIOFIT-001-v0.1.0.zip",
+  "package_sha256": "7d11580005f9e7e0a6e7bf7bde494b25103ea7edf7be98925e7d7045db4d61d7",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Joins assessment programme dependencies, period labour limits and team capacity to identify infeasible planning allocations without operating systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a16210cd7ca03fde128e7536ea7521a8cc4b0aec",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T03:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "67e4c439ac2c46f3fed06ea32d3281f436aaf803",
+  "package_git_blob": "bcbd42f716b0a58efc77fb08353a1d94382b9470",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
