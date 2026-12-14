@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **NoticeMarkupAudit** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/SENTINEL-SEN-NOTICEMARKUPAUDIT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.191.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ChangeOwnerReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/SENTINEL-SEN-CHANGEOWNERRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.192.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -747,3 +747,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **NoticeMarkupAudit (SEN-OF-08-01) v0.1.0**: Offline static privacy notice HTML language, title and required unique anchor assessment. Existing catalogue extension; no browser, network or legal interpretation. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/SENTINEL-SEN-NOTICEMARKUPAUDIT-001-v0.1.0.zip) · SHA-256 `683ad6e02f8f87042247ff58f441cd28375ce2cb6b38df0d4f741f202a9f6200`.
 
 [Current catalogue v0.2.191](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.191.json)
+
+- **ChangeOwnerReceipt (SEN-OF-08-03) v0.1.0**: Offline changed-path ownership and independent revision-bound review receipt checks; no repository access or source reading. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/SENTINEL-SEN-CHANGEOWNERRECEIPT-001-v0.1.0.zip) · SHA-256 `b84fdae75edc14a7b76bf08e2f6717d66a7db6916d1e38c2c4276ef7d689060e`.
+
+[Current catalogue v0.2.192](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.192.json)

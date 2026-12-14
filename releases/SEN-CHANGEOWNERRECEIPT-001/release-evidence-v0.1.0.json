@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CHANGEOWNERRECEIPT-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "Application source review",
+  "catalogue_ids": [
+    "SEN-OF-08-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/SENTINEL-SEN-CHANGEOWNERRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "b84fdae75edc14a7b76bf08e2f6717d66a7db6916d1e38c2c4276ef7d689060e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline changed-path ownership and independent revision-bound review receipt checks; no repository access or source reading.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4873c8a782d2482b71c72db1a773527b6472f271",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T22:56:47Z",
+  "expected_base_commit": "0143b8168611c76649ecb92ce7a8f66183bca71c",
+  "package_git_blob": "e7b921ff2c8c9ee6f29092d7e577807c992d36bc",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
