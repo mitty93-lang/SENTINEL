@@ -1,0 +1,23 @@
+{
+  "id": "SEN-UPDATETRACE-001",
+  "workstream": "MOBILE",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Mobile application security review",
+  "catalogue_ids": [
+    "SEN-OF-13-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1f5d320adf37180bf2549ef0182d705be90998fb/releases/SEN-UPDATETRACE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1f5d320adf37180bf2549ef0182d705be90998fb/releases/SEN-UPDATETRACE-001/SENTINEL-SEN-UPDATETRACE-001-v0.1.0.zip",
+  "package_sha256": "c40f638c754bf5cf7acc1d124a9ebbbfd6feeb585be2c0bafc7d4b623ec2419d",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares offline mobile update attempts against pre/post observed build records and identifies corroborated transitions, documented noncompletion, or evidence gaps without contacting devices.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1f5d320adf37180bf2549ef0182d705be90998fb",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T06:26:47Z",
+  "expected_base_commit": "bdc418ccfa82219843bfc4cf6edb5bf17507564c",
+  "package_git_blob": "d6545ad59689a1bcb87f647530b03ef413952b17",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

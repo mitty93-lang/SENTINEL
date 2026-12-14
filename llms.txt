@@ -438,3 +438,7 @@
 - **UseWindow (SEN-OF-24-01) v0.1.0**: Reviews offline administrative policy windows against expiry and independence requirements without touching any application, setting, service or target. [Source](https://github.com/mitty93-lang/SENTINEL/tree/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/SENTINEL-SEN-USEWINDOW-001-v0.1.0.zip) · SHA-256 `9e817151c0f30b7352d09eb97abe9fc0a9523b021c7510c6be88f1b162185f14`.
 
 [Current catalogue v0.2.121](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.121.json)
+
+- **UpdateTrace (SEN-OF-13-03) v0.1.0**: Compares offline mobile update attempts against pre/post observed build records and identifies corroborated transitions, documented noncompletion, or evidence gaps without contacting devices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1f5d320adf37180bf2549ef0182d705be90998fb/releases/SEN-UPDATETRACE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1f5d320adf37180bf2549ef0182d705be90998fb/releases/SEN-UPDATETRACE-001/SENTINEL-SEN-UPDATETRACE-001-v0.1.0.zip) · SHA-256 `c40f638c754bf5cf7acc1d124a9ebbbfd6feeb585be2c0bafc7d4b623ec2419d`.
+
+[Current catalogue v0.2.122](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.122.json)
