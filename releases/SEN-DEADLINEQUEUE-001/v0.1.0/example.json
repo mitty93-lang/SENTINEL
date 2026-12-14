@@ -1,0 +1,1 @@
+{"schema":1,"queues":[{"queue":"forms","days":[{"day":"2026-12-15","review_slots":1},{"day":"2026-12-16","review_slots":1}],"items":[{"case":"card-a","available_from":"2026-12-15","deadline":"2026-12-16"},{"case":"card-z","available_from":"2026-12-15","deadline":"2026-12-15"}]}]}
