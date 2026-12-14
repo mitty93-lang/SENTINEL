@@ -1,0 +1,23 @@
+{
+  "id": "SEN-JWKTRANSITION-001",
+  "workstream": "SEN-D10",
+  "category": "Identity and access security assessment",
+  "objective": "Authentication configuration review",
+  "catalogue_ids": [
+    "SEN-CY-10-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/SENTINEL-SEN-JWKTRANSITION-001-v0.1.0.zip",
+  "package_sha256": "f4063491f5b72f9ed06443fc97541a20bd02e89414ff4c5fcc3b2b714ce95a42",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline RSA public-only JWK Set rotation review by public-key thumbprint and key-ID reuse. Existing catalogue extension without network or token/key use.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2b9242fe85e768ec248ac44666c989bfb039b66f",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T22:26:47Z",
+  "expected_base_commit": "e1f6164cbbe8532943c04d430f82a5a2df74e2f4",
+  "package_git_blob": "dd7bb6d52e8d9b8b9b095e4d9a7e6e9892421e43",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

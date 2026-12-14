@@ -710,3 +710,7 @@
 - **AndroidReleaseContract (SEN-OF-13-01) v0.1.0**: Offline merged Android release manifest authoring checks for package, SDK declarations, increasing version and release-only flags, no APK/device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/SENTINEL-SEN-ANDROIDRELEASECONTRACT-001-v0.1.0.zip) · SHA-256 `035bda584bccc2646a297b543e421fca13f119d9e839fc209be06fb251c8a96d`.
 
 [Current catalogue v0.2.189](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.189.json)
+
+- **JwkTransition (SEN-CY-10-03) v0.1.0**: Offline RSA public-only JWK Set rotation review by public-key thumbprint and key-ID reuse. Existing catalogue extension without network or token/key use. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/SENTINEL-SEN-JWKTRANSITION-001-v0.1.0.zip) · SHA-256 `f4063491f5b72f9ed06443fc97541a20bd02e89414ff4c5fcc3b2b714ce95a42`.
+
+[Current catalogue v0.2.190](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.190.json)
