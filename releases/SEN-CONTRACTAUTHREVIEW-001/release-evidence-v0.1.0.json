@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CONTRACTAUTHREVIEW-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "API assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/SENTINEL-SEN-CONTRACTAUTHREVIEW-001-v0.1.0.zip",
+  "package_sha256": "1ae331189d34118b68b9437f5832cc5648ef632eeacff76a246d0800d44c2e39",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline OpenAPI 3.1 authoring review for inherited and overridden security declarations against explicit local policy. No network, address reporting, or access tests.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6be9153e5aed341c4ac2a9902ac291f3f700c47b",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T20:40:00Z",
+  "expected_base_commit": "75a5af7fa4102acf2ddd74040b0a32c7cedd2dde",
+  "package_git_blob": "a43db81f7c411dec6cd3ac2a638a532baaab5940",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

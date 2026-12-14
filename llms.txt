@@ -682,3 +682,7 @@
 - **GraphInventory (SEN-OF-07-02) v0.1.0**: Offline CycloneDX dependency graph comparison, direct/transitive/unlinked package-URL changes and unresolved-record validation. Existing catalogue extension; no software execution or remote lookup. [Source](https://github.com/mitty93-lang/SENTINEL/tree/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/SENTINEL-SEN-GRAPHINVENTORY-001-v0.1.0.zip) · SHA-256 `330ef7a94a8cdb35b0c93693fd7566d2f9d67dafac0bedf2e63542122940b191`.
 
 [Current catalogue v0.2.182](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.182.json)
+
+- **ContractAuthReview (SEN-OF-08-02) v0.1.0**: Offline OpenAPI 3.1 authoring review for inherited and overridden security declarations against explicit local policy. No network, address reporting, or access tests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/SENTINEL-SEN-CONTRACTAUTHREVIEW-001-v0.1.0.zip) · SHA-256 `1ae331189d34118b68b9437f5832cc5648ef632eeacff76a246d0800d44c2e39`.
+
+[Current catalogue v0.2.183](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.183.json)
