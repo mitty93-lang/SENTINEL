@@ -410,3 +410,7 @@
 - **BidReceipt (SEN-OF-20-02) v0.1.0**: Checks saved defensive assessment procurement bids for the required document labels without making purchasing decisions or contacting suppliers. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/SENTINEL-SEN-BIDRECEIPT-001-v0.1.0.zip) · SHA-256 `8c2b3f72cb4ccfe506b058a1e7bd41fa119f8620b46b5043b6a58fe2ba85047d`.
 
 [Current catalogue v0.2.114](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.114.json)
+
+- **ControlCrosswalk (SEN-OF-23-02) v0.1.0**: Checks receipt control labels against an explicit administrative crosswalk without accessing evidence contents or third-party platforms. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/SENTINEL-SEN-CONTROLCROSSWALK-001-v0.1.0.zip) · SHA-256 `29f99c27c07914fa30019633f63ab8343e93557de1939ce12513a1d95a9731e4`.
+
+[Current catalogue v0.2.115](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.115.json)

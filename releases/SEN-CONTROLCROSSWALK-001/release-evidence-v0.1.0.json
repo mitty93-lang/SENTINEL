@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CONTROLCROSSWALK-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Assessment integration",
+  "catalogue_ids": [
+    "SEN-OF-23-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/SENTINEL-SEN-CONTROLCROSSWALK-001-v0.1.0.zip",
+  "package_sha256": "29f99c27c07914fa30019633f63ab8343e93557de1939ce12513a1d95a9731e4",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Checks receipt control labels against an explicit administrative crosswalk without accessing evidence contents or third-party platforms.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9736921d5a7ff36a3584c2102542d8303839bd4a",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T03:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "3b8ef4b6412974b205de900528b048bef4998c2c",
+  "package_git_blob": "bf73be0653df8368e0dcce73766324ca5d5f9f2b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
