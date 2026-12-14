@@ -1,0 +1,24 @@
+{
+  "id": "SEN-ROSTERREVIEW-001",
+  "workstream": "IDENTITY",
+  "category": "Identity and access security assessment",
+  "objective": "Directory security review",
+  "catalogue_ids": [
+    "SEN-OF-10-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/SENTINEL-SEN-ROSTERREVIEW-001-v0.1.0.zip",
+  "package_sha256": "1c5c641b1bda1f239142eba9e884004e4daea2957bb31eeebf8da9a3cfa709d7",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles independent offline roster, role, binding and recertification exports to route inactive, missing, expired, conflicting and revoke-recommended declarations to accountable owners.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "aef14221c92cff263ed4cf04cbc9fdc1511f25e1",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T08:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "a21739f1ed7abf82449fb7192106dca9bc49dd18",
+  "package_git_blob": "8d3c951cd92e55231243c65e5c9be62498066056",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

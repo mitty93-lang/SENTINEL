@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestoreTopology** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/SENTINEL-SEN-RESTORETOPOLOGY-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.133.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RosterReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/SENTINEL-SEN-ROSTERREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.134.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -515,3 +515,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RestoreTopology (SEN-OF-11-03) v0.1.0**: Compares saved resilience architecture and backup restore receipts for declared failure-domain separation, freshness, and recovery time without deploying, contacting systems, or collecting infrastructure data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/SENTINEL-SEN-RESTORETOPOLOGY-001-v0.1.0.zip) · SHA-256 `fcc051bae9f349c7f2d841c0f6af3a73546bf437619942d5b0194cafed86690e`.
 
 [Current catalogue v0.2.133](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.133.json)
+
+- **RosterReview (SEN-OF-10-02) v0.1.0**: Reconciles independent offline roster, role, binding and recertification exports to route inactive, missing, expired, conflicting and revoke-recommended declarations to accountable owners. [Source](https://github.com/mitty93-lang/SENTINEL/tree/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/aef14221c92cff263ed4cf04cbc9fdc1511f25e1/releases/SEN-ROSTERREVIEW-001/SENTINEL-SEN-ROSTERREVIEW-001-v0.1.0.zip) · SHA-256 `1c5c641b1bda1f239142eba9e884004e4daea2957bb31eeebf8da9a3cfa709d7`.
+
+[Current catalogue v0.2.134](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.134.json)
