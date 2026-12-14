@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ProfileAction** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/SENTINEL-SEN-PROFILEACTION-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.164.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PacketClearance** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/SENTINEL-SEN-PACKETCLEARANCE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.165.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -639,3 +639,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ProfileAction (SEN-OF-18-03) v0.1.0**: Offline current-versus-target profile document reconciliation with evidence age, priority, and each owner's action due date; no legal assessment or technical data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/SENTINEL-SEN-PROFILEACTION-001-v0.1.0.zip) · SHA-256 `f34307947a9e432055dc559eed2ad75eeac64d03308e1947a01f38f1f91dad0e`.
 
 [Current catalogue v0.2.164](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.164.json)
+
+- **PacketClearance (SEN-OF-03-03) v0.1.0**: Offline exact packet digest/revision and chronology checks for independent redaction, accessibility and publication review receipts. No notice contents, recipient records or messaging. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/SENTINEL-SEN-PACKETCLEARANCE-001-v0.1.0.zip) · SHA-256 `c7eb7b447f50fbf3fd0f9792627cb05f302428e547a1da76f85fa71c8f02f812`.
+
+[Current catalogue v0.2.165](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.165.json)

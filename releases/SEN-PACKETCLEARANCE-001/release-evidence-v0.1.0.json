@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PACKETCLEARANCE-001",
+  "workstream": "SEN-D03",
+  "category": "Vulnerability research",
+  "objective": "Coordinated disclosure support",
+  "catalogue_ids": [
+    "SEN-OF-03-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/SENTINEL-SEN-PACKETCLEARANCE-001-v0.1.0.zip",
+  "package_sha256": "c7eb7b447f50fbf3fd0f9792627cb05f302428e547a1da76f85fa71c8f02f812",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline exact packet digest/revision and chronology checks for independent redaction, accessibility and publication review receipts. No notice contents, recipient records or messaging.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3e8b3b37b20556b3f6ba7d5693c52fdde32c541a",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T16:10:00Z",
+  "expected_base_commit": "455915110f24028054c4a58d69bba1ba0b57b99e",
+  "package_git_blob": "bb2d11c226c05456665afb2f72234121d36f01a3",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
