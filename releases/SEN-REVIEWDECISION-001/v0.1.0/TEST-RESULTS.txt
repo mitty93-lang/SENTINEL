@@ -1,0 +1,1 @@
+Three CLI tests, including report, review and malformed paths, passed from source and extracted archive.
