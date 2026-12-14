@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DataPurposeSlate** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/SENTINEL-SEN-DATAPURPOSESLATE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.152.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RobustnessReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/SENTINEL-SEN-ROBUSTNESSRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.153.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -591,3 +591,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DataPurposeSlate (SEN-OF-15-02) v0.1.0**: Offline declared documentation-assistant data-purpose and retention policy reconciliation with current independent release review receipts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/SENTINEL-SEN-DATAPURPOSESLATE-001-v0.1.0.zip) · SHA-256 `3756630709425d5935fea38ec2a8f4c05a0eed1fe6ab440576d2cc3982032d8d`.
 
 [Current catalogue v0.2.152](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.152.json)
+
+- **RobustnessReceipt (SEN-OF-06-01) v0.1.0**: Offline comparison of saved ordinary acceptance test summaries against expected outcomes and declared timing ceilings, with no generation, reproduction, or execution of inputs. [Source](https://github.com/mitty93-lang/SENTINEL/tree/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/SENTINEL-SEN-ROBUSTNESSRECEIPT-001-v0.1.0.zip) · SHA-256 `b23d3551bfa86f21a5227f8bbd6819812803c71333964990b50d97645e6f9292`.
+
+[Current catalogue v0.2.153](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.153.json)

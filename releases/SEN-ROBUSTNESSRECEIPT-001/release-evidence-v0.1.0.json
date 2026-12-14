@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ROBUSTNESSRECEIPT-001",
+  "workstream": "SEN-D06",
+  "category": "Software robustness and fuzz testing",
+  "objective": "Software robustness assessment",
+  "catalogue_ids": [
+    "SEN-OF-06-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/SENTINEL-SEN-ROBUSTNESSRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "b23d3551bfa86f21a5227f8bbd6819812803c71333964990b50d97645e6f9292",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline comparison of saved ordinary acceptance test summaries against expected outcomes and declared timing ceilings, with no generation, reproduction, or execution of inputs.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "90f11ff3353e1fb1a86c38f647ec07668b947978",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T13:10:00Z",
+  "expected_base_commit": "64c61a05b74f93ccc752379f5ee3be0a565c5f79",
+  "package_git_blob": "a6a396bb3ed8b1471a22324490a1c5f2937376db",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
