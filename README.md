@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AccessExpiry** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.109.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RequestMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.110.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -419,3 +419,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AccessExpiry (SEN-CY-10-01) v0.1.0**: Checks dated exceptions from an authorized administrative document access register against recorded role entitlement expiry without interacting with accounts or services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip) · SHA-256 `a9c3cd7a67edba4c5da6b9dc63a4beba7e7d85fd0a656c388bda3b95acc5674c`.
 
 [Current catalogue v0.2.109](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.109.json)
+
+- **RequestMatrix (SEN-CY-08-03) v0.1.0**: Compares saved administrative authorization decisions to explicit role/action rules without contacting an application. [Source](https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip) · SHA-256 `03c8fdae6ff2eaa6fe14c2948fc544e1a7d49c87aa643d936b6902a92030c3a6`.
+
+[Current catalogue v0.2.110](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.110.json)

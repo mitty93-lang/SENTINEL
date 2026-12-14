@@ -1,0 +1,24 @@
+{
+  "id": "SEN-REQUESTMATRIX-001",
+  "workstream": "WEB",
+  "category": "Web application and API security testing",
+  "objective": "Application authorization review",
+  "catalogue_ids": [
+    "SEN-CY-08-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip",
+  "package_sha256": "03c8fdae6ff2eaa6fe14c2948fc544e1a7d49c87aa643d936b6902a92030c3a6",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares saved administrative authorization decisions to explicit role/action rules without contacting an application.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "131ea1716db2ceb4cd7150eda102121ec0584ec4",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T02:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "43074ec21241b9ea26bf5752a56ab46ea0289478",
+  "package_git_blob": "20f110bcd1c7bf3099467231c679644b8f8ee1eb",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
