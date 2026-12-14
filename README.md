@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **PodQuotaProjection** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/SENTINEL-SEN-PODQUOTAPROJECTION-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.193.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SchemaInputContinuity** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/SENTINEL-SEN-SCHEMAINPUTCONTINUITY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.194.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -755,3 +755,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **PodQuotaProjection (SEN-OF-11-02) v0.1.0**: Offline authored Pod CPU/memory budget projection for replicas using sequential init peak, app sum and explicit overhead, not cluster admission or load testing. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/SENTINEL-SEN-PODQUOTAPROJECTION-001-v0.1.0.zip) · SHA-256 `76637f08d46d9ad15750abbffbd95aad76873a3c2b3a44eecb4f1e5239f723c9`.
 
 [Current catalogue v0.2.193](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.193.json)
+
+- **SchemaInputContinuity (SEN-OF-08-02) v0.1.0**: Offline backward input compatibility for bounded flat closed JSON Schema subset. Existing catalogue extension; no APIs, requests or data collection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/SENTINEL-SEN-SCHEMAINPUTCONTINUITY-001-v0.1.0.zip) · SHA-256 `051af67168013c1c668dd5424c84b40efde5080764563e2ab0ab06e3522806c1`.
+
+[Current catalogue v0.2.194](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.194.json)

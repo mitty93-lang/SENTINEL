@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SCHEMAINPUTCONTINUITY-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "API assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/SENTINEL-SEN-SCHEMAINPUTCONTINUITY-001-v0.1.0.zip",
+  "package_sha256": "051af67168013c1c668dd5424c84b40efde5080764563e2ab0ab06e3522806c1",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline backward input compatibility for bounded flat closed JSON Schema subset. Existing catalogue extension; no APIs, requests or data collection.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "99683d0c12c580856c5181e250cdaa24548cbd57",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T23:26:47Z",
+  "expected_base_commit": "11a909afdde399289c41fa69d18457e784c1775f",
+  "package_git_blob": "fc209c70eee866a1fbdf11f948779535dcf59f04",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
