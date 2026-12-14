@@ -462,3 +462,7 @@
 - **CitableChange (SEN-OF-24-03) v0.1.0**: Compares supplied public governance aggregates only when definitions, units, nonoverlapping dates and minimum publication thresholds permit the comparison. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/SENTINEL-SEN-CITABLECHANGE-001-v0.1.0.zip) · SHA-256 `61b824f2fedd13bb078a1f8b0e43d57df62cf56060a8400f42bac3d9cd9758c0`.
 
 [Current catalogue v0.2.127](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.127.json)
+
+- **ModelReviewGate (SEN-OF-15-03) v0.1.0**: Compares saved baseline/candidate model quality aggregate measurements with freshness, adequate denominators, exact rate thresholds and allowed regression policy, without executing models or accessing records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/SENTINEL-SEN-MODELREVIEWGATE-001-v0.1.0.zip) · SHA-256 `a88510e0edd1e6d1a81eebef2ca8f4a580e40f66c835b89bd2690c1f28c0f9ac`.
+
+[Current catalogue v0.2.128](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.128.json)

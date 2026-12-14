@@ -1,0 +1,23 @@
+{
+  "id": "SEN-MODELREVIEWGATE-001",
+  "workstream": "AGENT",
+  "category": "AI and agent security evaluation",
+  "objective": "AI assurance engagement",
+  "catalogue_ids": [
+    "SEN-OF-15-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/SENTINEL-SEN-MODELREVIEWGATE-001-v0.1.0.zip",
+  "package_sha256": "a88510e0edd1e6d1a81eebef2ca8f4a580e40f66c835b89bd2690c1f28c0f9ac",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares saved baseline/candidate model quality aggregate measurements with freshness, adequate denominators, exact rate thresholds and allowed regression policy, without executing models or accessing records.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "455d21079f158cee956c6d95926911409801c687",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T06:56:47Z",
+  "expected_base_commit": "d5b22e6fb2cef1fc49127a1864f093ececcc9188",
+  "package_git_blob": "33f7d49b787c216ab11c96c66b1b0584222d46ba",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
