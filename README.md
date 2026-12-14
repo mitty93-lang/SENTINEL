@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DeadlineQueue** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/SENTINEL-SEN-DEADLINEQUEUE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.177.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ReviewerMatch** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4ef237297e011296bed3a1c8b8057a8ef1ad0a48/releases/SEN-REVIEWERMATCH-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ef237297e011296bed3a1c8b8057a8ef1ad0a48/releases/SEN-REVIEWERMATCH-001/SENTINEL-SEN-REVIEWERMATCH-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.178.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -691,3 +691,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DeadlineQueue (SEN-CY-17-02) v0.1.0**: Offline capacity simulation of a documentary review queue, with explicit earliest-deadline ordering, late assignments and unscheduled work. Extends existing ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8bea7443277cb1accd5337830058ef7a70ceb371/releases/SEN-DEADLINEQUEUE-001/SENTINEL-SEN-DEADLINEQUEUE-001-v0.1.0.zip) · SHA-256 `44e003f613cb582b36ca724b6a4ffc11edbffb12317982e56a1f53b105f22378`.
 
 [Current catalogue v0.2.177](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.177.json)
+
+- **ReviewerMatch (SEN-OF-22-01) v0.1.0**: Offline portfolio capacity matching with explicit conflict exclusions and skill requirements. Substantive extension of an existing catalogue ID, no actions or personnel data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4ef237297e011296bed3a1c8b8057a8ef1ad0a48/releases/SEN-REVIEWERMATCH-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ef237297e011296bed3a1c8b8057a8ef1ad0a48/releases/SEN-REVIEWERMATCH-001/SENTINEL-SEN-REVIEWERMATCH-001-v0.1.0.zip) · SHA-256 `ac2d595a8a648e94810a20ac109a3103a6f8f600ce70dc2563263fbd09fa66f4`.
+
+[Current catalogue v0.2.178](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.178.json)
