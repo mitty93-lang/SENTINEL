@@ -530,3 +530,7 @@
 - **RotationProof (SEN-OF-14-01) v0.1.0**: Offline cryptographic implementation handoff review using generation-labeled stage receipts, defined overlap windows, and independent retirement attestation. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2bc8aeacc65eb004b4df10677fba00a225a27855/releases/SEN-ROTATIONPROOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2bc8aeacc65eb004b4df10677fba00a225a27855/releases/SEN-ROTATIONPROOF-001/SENTINEL-SEN-ROTATIONPROOF-001-v0.1.0.zip) · SHA-256 `0f14a92f56c583d3980bc971958cbcc08e9f255a00243249b2c425f2447c98b2`.
 
 [Current catalogue v0.2.144](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.144.json)
+
+- **DepartureProof (SEN-OF-10-01) v0.1.0**: Offline identity-offboarding closure reconciliation from declared system assignments, deadlines and verified independent administrative receipts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/SENTINEL-SEN-DEPARTUREPROOF-001-v0.1.0.zip) · SHA-256 `1d8e39258259235091fdc1f5a382a37d7d6071f6c6a34c4135011d3974d0954a`.
+
+[Current catalogue v0.2.145](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.145.json)

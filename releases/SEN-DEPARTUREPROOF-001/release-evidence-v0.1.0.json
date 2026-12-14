@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DEPARTUREPROOF-001",
+  "workstream": "SEN-D10",
+  "category": "Identity and access security assessment",
+  "objective": "Identity security assessment",
+  "catalogue_ids": [
+    "SEN-OF-10-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/SENTINEL-SEN-DEPARTUREPROOF-001-v0.1.0.zip",
+  "package_sha256": "1d8e39258259235091fdc1f5a382a37d7d6071f6c6a34c4135011d3974d0954a",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline identity-offboarding closure reconciliation from declared system assignments, deadlines and verified independent administrative receipts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e6174d8ec44f8ec57477f8c0e853c5472dc56224",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T11:10:00Z",
+  "expected_base_commit": "dc323052dbe566e6f160b6397b2051dace062f5c",
+  "package_git_blob": "d12dca7d0b203f072bdf46131e69606bbf1d121a",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
