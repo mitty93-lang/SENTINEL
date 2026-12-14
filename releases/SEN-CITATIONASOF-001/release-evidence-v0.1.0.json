@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CITATIONASOF-001",
+  "workstream": "SEN-D24",
+  "category": "Commercial intrusion market governance",
+  "objective": "Export-control policy research",
+  "catalogue_ids": [
+    "SEN-CY-24-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/SENTINEL-SEN-CITATIONASOF-001-v0.1.0.zip",
+  "package_sha256": "d0636bc81cefa7a594b7db6744b5e09d3d4649ea687ccf0c029536155f1084ac",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Local historical policy citation metadata reconciliation using as-of dates and declared archives; no legal interpretation, trade actions, technology classification or live access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4883e575802d33122789841c2f5a9b30e5233cad",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T17:40:00Z",
+  "expected_base_commit": "ac26924d3750b5838f6f2ffaa3e0172782812995",
+  "package_git_blob": "27792fe1aa8c2590b64791b9f16824f90c63358c",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
