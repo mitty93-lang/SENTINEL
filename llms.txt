@@ -374,3 +374,7 @@
 - **RecheckVault (SEN-CY-02-04) v0.1.0**: Checks saved documentary retest receipt metadata for the intended revised artifact and specific case, without running tests or opening artifacts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/SENTINEL-SEN-RECHECKVAULT-001-v0.1.0.zip) · SHA-256 `c8ca5d4c4762a28cfd7c84da85c17a5b4dd11c544e391beb06bb8f6a65aaed95`.
 
 [Current catalogue v0.2.105](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.105.json)
+
+- **FacilitatorLog (SEN-CY-04-01) v0.1.0**: Reviews duty assignment gaps and overlapping team ownership in discussion-only tabletop agendas without scheduling or contacting anybody. [Source](https://github.com/mitty93-lang/SENTINEL/tree/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/SENTINEL-SEN-FACILITATORLOG-001-v0.1.0.zip) · SHA-256 `65c2e4d50345987766ebe3b44ff671ca4cdac408a4040aa6f57ffbcb0a1aaaca`.
+
+[Current catalogue v0.2.106](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.106.json)

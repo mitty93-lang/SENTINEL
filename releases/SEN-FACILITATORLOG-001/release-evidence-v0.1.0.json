@@ -1,0 +1,24 @@
+{
+  "id": "SEN-FACILITATORLOG-001",
+  "workstream": "MIRROR",
+  "category": "Red teaming and adversary emulation",
+  "objective": "Exercise management",
+  "catalogue_ids": [
+    "SEN-CY-04-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/SENTINEL-SEN-FACILITATORLOG-001-v0.1.0.zip",
+  "package_sha256": "65c2e4d50345987766ebe3b44ff671ca4cdac408a4040aa6f57ffbcb0a1aaaca",
+  "tests": "1 extracted CLI test with 3 separate entrypoint executions",
+  "coverage": "Reviews duty assignment gaps and overlapping team ownership in discussion-only tabletop agendas without scheduling or contacting anybody.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "06e6b7040887551648f1bca2d52ddd17320eb714",
+  "test_count": 1,
+  "scheduled_for": "2026-12-14T01:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "3aef94d04242f51339607f17ae4ac2ac1bf13f31",
+  "package_git_blob": "8477cff1ecb9ad8740012787a8e702344e7b9620",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
