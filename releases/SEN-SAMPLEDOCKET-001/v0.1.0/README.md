@@ -1,0 +1,5 @@
+# SampleDocket 0.1.0
+
+Reconcile an independent administrative review sample against its recorded population. Supply a snapshot date, pools with required independent accepted samples and an owner, population labels and approved SHA-256 fingerprints, and saved review records. Per population member, count one accepted eligible review at most. Owner-authored reviews and reviews after the snapshot do not count; the most recent review date takes precedence, with same-day rejection or wrong digest blocking qualification. The payoff is a pool-by-pool shortfall and explicit excluded evidence, without running security tests, reading files, or accessing systems.
+
+Run `python tool.py example.json` with Python 3.10+. Supply the saved JSON shape in the example. Exit 0 means no declared coverage issue; 1 means review; 2 means invalid input. The maximum input is 8 MiB. This is an offline administrative report, not a system test. Catalogue SEN-OF-22-03. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
