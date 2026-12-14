@@ -1,0 +1,5 @@
+# MigrationLedger 0.1.0
+
+Reconcile a cryptographic migration plan with already saved independent review records. Each policy names a former and replacement profile label, retirement date, and observation age allowance; service rows name a policy and accountable role label. Independent review rows name only service, profile, reviewer, date and receipt ID. The report identifies due migrations, overdue former profiles, unrecognized declarations, owner-only evidence and contradictory latest records. Actual algorithm suitability and deadline choices belong to the supplied policy. No key material, cryptographic operation, remote connection or production access is accepted.
+
+Run `python tool.py example.json` with Python 3.10+. Supply the saved JSON shape in the example. Exit 0 means no declared coverage issue; 1 means review; 2 means invalid input. The maximum input is 8 MiB. This is an offline administrative report, not a system test. Catalogue SEN-OF-14-03. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

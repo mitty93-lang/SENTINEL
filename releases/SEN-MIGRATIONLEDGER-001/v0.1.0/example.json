@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","policies":[{"id":"digest-transition","from":"legacy-digest","to":"approved-digest","deadline":"2026-12-20","max_age_days":14}],"services":[{"id":"documentation","policy":"digest-transition","owner":"release-team"}],"observations":[{"id":"new-profile","service":"documentation","profile":"approved-digest","reviewer":"assurance","on":"2026-12-12"}]}
