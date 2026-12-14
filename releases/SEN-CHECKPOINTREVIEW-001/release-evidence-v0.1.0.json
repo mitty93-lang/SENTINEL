@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CHECKPOINTREVIEW-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "Application source review",
+  "catalogue_ids": [
+    "SEN-OF-08-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/SENTINEL-SEN-CHECKPOINTREVIEW-001-v0.1.0.zip",
+  "package_sha256": "449e6a8b179f518b5a112101059667de1c7b4760444d9ab285035af9b20be4d2",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline component source-review checkpoint evidence reconciliation for exact candidate revisions and independent reviewer metadata without source or live assessment.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "343d865680329d78013a8fa6eb2fe8122ad793f6",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T14:10:00Z",
+  "expected_base_commit": "2adf170909d3d19634ef606bb9227a3116be500d",
+  "package_git_blob": "00e2e0f5b6f3839477a0b4c9bd6f64846d6b79f2",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

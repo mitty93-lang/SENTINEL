@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DisclosureCalendar** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/SENTINEL-SEN-DISCLOSURECALENDAR-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.156.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **CheckpointReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/SENTINEL-SEN-CHECKPOINTREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.157.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -607,3 +607,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DisclosureCalendar (SEN-OF-18-02) v0.1.0**: Offline declared aggregate public accountability reporting completeness; separates zero from suppressed, uncollected, pending, overdue and late without technical records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/SENTINEL-SEN-DISCLOSURECALENDAR-001-v0.1.0.zip) · SHA-256 `dfe59f727715678b60555390ce273e5760b2442b23df0b7151114e072e2ab462`.
 
 [Current catalogue v0.2.156](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.156.json)
+
+- **CheckpointReview (SEN-OF-08-03) v0.1.0**: Offline component source-review checkpoint evidence reconciliation for exact candidate revisions and independent reviewer metadata without source or live assessment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/343d865680329d78013a8fa6eb2fe8122ad793f6/releases/SEN-CHECKPOINTREVIEW-001/SENTINEL-SEN-CHECKPOINTREVIEW-001-v0.1.0.zip) · SHA-256 `449e6a8b179f518b5a112101059667de1c7b4760444d9ab285035af9b20be4d2`.
+
+[Current catalogue v0.2.157](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.157.json)
