@@ -690,3 +690,7 @@
 - **ArchiveCoverage (SEN-OF-11-01) v0.1.0**: Offline retention window evidence reconciliation across distinct source labels, with exact coverage gaps and duplicate overlap suppression. Existing catalogue extension, no archive or system access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/SENTINEL-SEN-ARCHIVECOVERAGE-001-v0.1.0.zip) · SHA-256 `4a3fca404c48b1af57a7eaa60432bd6618c1b03ce4eb174d504363343f3fc51f`.
 
 [Current catalogue v0.2.184](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.184.json)
+
+- **CertificateWindow (SEN-OF-14-02) v0.1.0**: Offline actual local X.509 public PEM bytes to dates and hash; explicit renewal threshold without trust testing, host contact or keys. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5c2f8dc158ec0310fed7ccb3bc7b416eb4e76f38/releases/SEN-CERTIFICATEWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5c2f8dc158ec0310fed7ccb3bc7b416eb4e76f38/releases/SEN-CERTIFICATEWINDOW-001/SENTINEL-SEN-CERTIFICATEWINDOW-001-v0.1.0.zip) · SHA-256 `2f244bdfda8f7e0bf527a97460830d55f0f287b49e000dc78c401e8a1c00ca51`.
+
+[Current catalogue v0.2.185](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.185.json)
