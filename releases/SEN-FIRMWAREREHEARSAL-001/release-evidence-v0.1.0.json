@@ -1,0 +1,24 @@
+{
+  "id": "SEN-FIRMWAREREHEARSAL-001",
+  "workstream": "SILICON",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Firmware security assessment",
+  "catalogue_ids": [
+    "SEN-OF-12-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/SENTINEL-SEN-FIRMWAREREHEARSAL-001-v0.1.0.zip",
+  "package_sha256": "9c6bb1e0aa5ee0fe18bac12637ab8da8d809ee3a1b9d9e223d417c87fafe8f34",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles a declared firmware release's staged quality and recovery paperwork from existing aggregate receipt records, without reading firmware, accessing devices or deploying anything.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6bde028b4e011eda7aecf1753d882610cfd50824",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T10:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "bc5001e7b8bdd6b064e71ddfd2ec6c839044f5c0",
+  "package_git_blob": "4b2a088b8d0c0e3c67c2ed8598875bcbe5548cd1",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

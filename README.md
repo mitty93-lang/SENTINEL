@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ChannelRenewal** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/SENTINEL-SEN-CHANNELRENEWAL-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.141.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **FirmwareRehearsal** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/SENTINEL-SEN-FIRMWAREREHEARSAL-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.142.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -547,3 +547,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ChannelRenewal (SEN-OF-14-02) v0.1.0**: Joins declared transport-floor policy, documented certificate renewal windows and already recorded observations into an owner-routed review without any protocol, endpoint, private key or network access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/SENTINEL-SEN-CHANNELRENEWAL-001-v0.1.0.zip) · SHA-256 `d5e86a7f84cfc51b20a97369f6a925e6c43feac6f8122a9d68beaa90e116864a`.
 
 [Current catalogue v0.2.141](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.141.json)
+
+- **FirmwareRehearsal (SEN-OF-12-02) v0.1.0**: Reconciles a declared firmware release's staged quality and recovery paperwork from existing aggregate receipt records, without reading firmware, accessing devices or deploying anything. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bde028b4e011eda7aecf1753d882610cfd50824/releases/SEN-FIRMWAREREHEARSAL-001/SENTINEL-SEN-FIRMWAREREHEARSAL-001-v0.1.0.zip) · SHA-256 `9c6bb1e0aa5ee0fe18bac12637ab8da8d809ee3a1b9d9e223d417c87fafe8f34`.
+
+[Current catalogue v0.2.142](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.142.json)
