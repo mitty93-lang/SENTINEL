@@ -478,3 +478,7 @@
 - **MigrationLedger (SEN-OF-14-03) v0.1.0**: Reconciles declared profile migration policy and deadlines with saved independent administrative service attestations, flagging blocked and overdue transitions without handling keys or accessing systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/SENTINEL-SEN-MIGRATIONLEDGER-001-v0.1.0.zip) · SHA-256 `4f938445f9447d2a5d58679636d65aa395b118c8686f38461093d9420792363e`.
 
 [Current catalogue v0.2.131](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.131.json)
+
+- **PanelReconcile (SEN-OF-22-02) v0.1.0**: Joins revision-bound documentary criteria, independent reviewer notes, and note-specific resolutions to produce a defensible offline assurance handoff with missing and unresolved items. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/SENTINEL-SEN-PANELRECONCILE-001-v0.1.0.zip) · SHA-256 `33224dd5ec6517f1638941a4c0eccffc6f70a573990515639cc78c8373fdc586`.
+
+[Current catalogue v0.2.132](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.132.json)

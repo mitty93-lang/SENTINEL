@@ -1,0 +1,24 @@
+{
+  "id": "SEN-PANELRECONCILE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Assurance review",
+  "catalogue_ids": [
+    "SEN-OF-22-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/SENTINEL-SEN-PANELRECONCILE-001-v0.1.0.zip",
+  "package_sha256": "33224dd5ec6517f1638941a4c0eccffc6f70a573990515639cc78c8373fdc586",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Joins revision-bound documentary criteria, independent reviewer notes, and note-specific resolutions to produce a defensible offline assurance handoff with missing and unresolved items.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b6a3dbf8ce465716265b0a1384013a52a3e18785",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T07:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "331a517bb74a3a4c2105c6e12138ad1bbf390745",
+  "package_git_blob": "b121c36bb8ebc525cdeba2306f09e88d67222866",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
