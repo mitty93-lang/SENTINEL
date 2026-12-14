@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","roles":[{"id":"editor","owner":"doc-team","max_review_age":10}],"roster":[{"id":"opaque-a","state":"active"}],"bindings":[{"id":"record-a","role":"editor","member":"opaque-a","entitled_through":"2026-12-21"}],"reviews":[{"id":"review-a","binding":"record-a","reviewer":"audit","date":"2026-12-13","decision":"retain"}]}
