@@ -1,0 +1,5 @@
+# RestoreTopology 0.1.0
+
+Review saved cloud recovery architecture declarations against observed recovery evidence. Service records name only opaque service, owner and primary failure-domain labels, a minimum independent domain count, evidence freshness days, and maximum measured restore duration. Backup-copy records identify service, declared failure domain, measurement date, measured duration and opaque receipt label. Report distinguishes same-domain copies, stale/late measurements and insufficient qualifying independent failure domains without reading infrastructure configuration, credentials, images or endpoints. The recorded domain labels do not establish actual provider independence.
+
+Run `python tool.py example.json` with Python 3.10+. Supply the saved JSON shape in the example. Exit 0 means no declared coverage issue; 1 means review; 2 means invalid input. The maximum input is 8 MiB. This is an offline administrative report, not a system test. Catalogue SEN-OF-11-03. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
