@@ -730,3 +730,7 @@
 - **SchemaInputContinuity (SEN-OF-08-02) v0.1.0**: Offline backward input compatibility for bounded flat closed JSON Schema subset. Existing catalogue extension; no APIs, requests or data collection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/99683d0c12c580856c5181e250cdaa24548cbd57/releases/SEN-SCHEMAINPUTCONTINUITY-001/SENTINEL-SEN-SCHEMAINPUTCONTINUITY-001-v0.1.0.zip) · SHA-256 `051af67168013c1c668dd5424c84b40efde5080764563e2ab0ab06e3522806c1`.
 
 [Current catalogue v0.2.194](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.194.json)
+
+- **AttestationSubjectCoverage (SEN-OF-07-01) v0.1.0**: Offline in-toto Statement v1 subject digest and predicate coverage against local artifact declarations, no artifact execution, signer trust verification or network. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/SENTINEL-SEN-ATTESTATIONSUBJECTCOVERAGE-001-v0.1.0.zip) · SHA-256 `c9356cd1d62a6d8f7471de4a0de7bed5444e6448961d8a7b2e7499eeb1d7a223`.
+
+[Current catalogue v0.2.195](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.195.json)
