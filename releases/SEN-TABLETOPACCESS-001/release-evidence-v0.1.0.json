@@ -1,0 +1,24 @@
+{
+  "id": "SEN-TABLETOPACCESS-001",
+  "workstream": "HUMAN",
+  "category": "Human-factor security assessment",
+  "objective": "Awareness exercise",
+  "catalogue_ids": [
+    "SEN-OF-16-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/SENTINEL-SEN-TABLETOPACCESS-001-v0.1.0.zip",
+  "package_sha256": "999922869739e52942e479ef88e3b0ab39b22cfbf7915664d669264fb7de17fc",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Preflights candidate discussion-only awareness sessions against opaque cohort capacity, prepared accessibility formats and facilitator coverage without contacting staff or running an exercise.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0ad4ac6723bd8a691950cdbf0fd856e73582e17f",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T09:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "e2f73afd4f4edcbbe53cd4583184ffc7100a09a3",
+  "package_git_blob": "e8e6b8877c28f9f7caabb164600e4cde1fa481d7",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -506,3 +506,7 @@
 - **PlatformDossier (SEN-OF-12-03) v0.1.0**: Joins approved posture profiles and independently recorded class observations to an owner-routed platform assurance dossier, without handling device data or accessing systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/SENTINEL-SEN-PLATFORMDOSSIER-001-v0.1.0.zip) · SHA-256 `d3bc0d5a02ed35e4f6e2973f06db08c01110b4bde8a1c399839dde15459db5f4`.
 
 [Current catalogue v0.2.138](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.138.json)
+
+- **TabletopAccess (SEN-OF-16-02) v0.1.0**: Preflights candidate discussion-only awareness sessions against opaque cohort capacity, prepared accessibility formats and facilitator coverage without contacting staff or running an exercise. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/SENTINEL-SEN-TABLETOPACCESS-001-v0.1.0.zip) · SHA-256 `999922869739e52942e479ef88e3b0ab39b22cfbf7915664d669264fb7de17fc`.
+
+[Current catalogue v0.2.139](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.139.json)
