@@ -1,0 +1,23 @@
+{
+  "id": "SEN-HARDWAREINTAKE-001",
+  "workstream": "SEN-D12",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Hardware security review",
+  "catalogue_ids": [
+    "SEN-OF-12-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/dabc4a8391afb80b5f8cf58ead383081bdcaf5f5/releases/SEN-HARDWAREINTAKE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/dabc4a8391afb80b5f8cf58ead383081bdcaf5f5/releases/SEN-HARDWAREINTAKE-001/SENTINEL-SEN-HARDWAREINTAKE-001-v0.1.0.zip",
+  "package_sha256": "0e414cfa54b9c1b3c5a9ae514afc25af0eaa2465466edc148fbbb824b6f741df",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline receiving-lot hardware-assurance workflow joins user-defined inspection policy, declared shipment sizes, dated administrative receipts, independence and sample completeness.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "dabc4a8391afb80b5f8cf58ead383081bdcaf5f5",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T11:26:47Z",
+  "expected_base_commit": "e608dd8997d75c08438b404bf8efb88482d34ef3",
+  "package_git_blob": "e146d9293567a9382d53c36313694c32abdb9e5d",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

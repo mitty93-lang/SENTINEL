@@ -534,3 +534,7 @@
 - **DepartureProof (SEN-OF-10-01) v0.1.0**: Offline identity-offboarding closure reconciliation from declared system assignments, deadlines and verified independent administrative receipts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6174d8ec44f8ec57477f8c0e853c5472dc56224/releases/SEN-DEPARTUREPROOF-001/SENTINEL-SEN-DEPARTUREPROOF-001-v0.1.0.zip) · SHA-256 `1d8e39258259235091fdc1f5a382a37d7d6071f6c6a34c4135011d3974d0954a`.
 
 [Current catalogue v0.2.145](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.145.json)
+
+- **HardwareIntake (SEN-OF-12-01) v0.1.0**: Offline receiving-lot hardware-assurance workflow joins user-defined inspection policy, declared shipment sizes, dated administrative receipts, independence and sample completeness. [Source](https://github.com/mitty93-lang/SENTINEL/tree/dabc4a8391afb80b5f8cf58ead383081bdcaf5f5/releases/SEN-HARDWAREINTAKE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/dabc4a8391afb80b5f8cf58ead383081bdcaf5f5/releases/SEN-HARDWAREINTAKE-001/SENTINEL-SEN-HARDWAREINTAKE-001-v0.1.0.zip) · SHA-256 `0e414cfa54b9c1b3c5a9ae514afc25af0eaa2465466edc148fbbb824b6f741df`.
+
+[Current catalogue v0.2.146](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.146.json)
