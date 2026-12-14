@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","controls":[{"id":"records","owner":"ops","required":["retention","approval"]}],"documents":[{"id":"rec-one","control":"records","kind":"retention","status":"accepted","reviewed":"2026-12-10","expires":"2026-12-31"},{"id":"rec-two","control":"records","kind":"approval","status":"accepted","reviewed":"2026-12-10","expires":"2026-12-31"}]}
