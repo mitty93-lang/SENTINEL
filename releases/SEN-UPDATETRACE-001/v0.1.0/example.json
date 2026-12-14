@@ -1,0 +1,1 @@
+{"schema":1,"readback_hours":24,"attempts":[{"id":"attempt-a","device":"device-a","started":"2026-12-14T06:00:00Z","ended":"2026-12-14T06:05:00Z","offered":"build-b","outcome":"completed"}],"snapshots":[{"device":"device-a","observed":"2026-12-14T05:00:00Z","build":"build-a"},{"device":"device-a","observed":"2026-12-14T06:06:00Z","build":"build-b"}]}
