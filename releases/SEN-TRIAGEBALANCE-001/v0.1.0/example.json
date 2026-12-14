@@ -1,0 +1,1 @@
+{"schema":1,"days":["2026-12-13","2026-12-14"],"families":[{"family":"ops-review","minimum_triage":20,"max_benign_percent":40,"minimum_decided_percent":80}],"reports":[{"day":"2026-12-13","family":"ops-review","received":12,"benign":4,"requires_review":6,"undecided":2},{"day":"2026-12-14","family":"ops-review","received":13,"benign":4,"requires_review":6,"undecided":3}]}
