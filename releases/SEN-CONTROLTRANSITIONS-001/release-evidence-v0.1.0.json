@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CONTROLTRANSITIONS-001",
+  "workstream": "SEN-D17",
+  "category": "Security control validation",
+  "objective": "Control effectiveness assessment",
+  "catalogue_ids": [
+    "SEN-OF-17-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4a02eef986dadb252c5dcfab259708ec7cf1dd3d/releases/SEN-CONTROLTRANSITIONS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4a02eef986dadb252c5dcfab259708ec7cf1dd3d/releases/SEN-CONTROLTRANSITIONS-001/SENTINEL-SEN-CONTROLTRANSITIONS-001-v0.1.0.zip",
+  "package_sha256": "df68abf57b2ccca97192857023c60c9b4217113f7779150c41aa2803b6f1346e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline paired documentary control-status transitions with exact downgrade quota and separate moved, retired and new records; existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4a02eef986dadb252c5dcfab259708ec7cf1dd3d",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T19:40:00Z",
+  "expected_base_commit": "142f0a680ebbc378e5d327424b1db19e50bb627c",
+  "package_git_blob": "8632e79e847a9b5891bf4b9b6bba0e3f892de8dc",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
