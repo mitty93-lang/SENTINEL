@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ARCHIVECOVERAGE-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud security assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/SENTINEL-SEN-ARCHIVECOVERAGE-001-v0.1.0.zip",
+  "package_sha256": "4a3fca404c48b1af57a7eaa60432bd6618c1b03ce4eb174d504363343f3fc51f",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline retention window evidence reconciliation across distinct source labels, with exact coverage gaps and duplicate overlap suppression. Existing catalogue extension, no archive or system access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ffd1c2e64926619e107417c0c7a37506a58f7a5a",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T20:56:47Z",
+  "expected_base_commit": "410b1099e36a7cc8ec1bdc73ac12bd3be80d4ef0",
+  "package_git_blob": "93a1cb605d3a739fbe9e40794e05f96970f5eb9e",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -686,3 +686,7 @@
 - **ContractAuthReview (SEN-OF-08-02) v0.1.0**: Offline OpenAPI 3.1 authoring review for inherited and overridden security declarations against explicit local policy. No network, address reporting, or access tests. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6be9153e5aed341c4ac2a9902ac291f3f700c47b/releases/SEN-CONTRACTAUTHREVIEW-001/SENTINEL-SEN-CONTRACTAUTHREVIEW-001-v0.1.0.zip) · SHA-256 `1ae331189d34118b68b9437f5832cc5648ef632eeacff76a246d0800d44c2e39`.
 
 [Current catalogue v0.2.183](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.183.json)
+
+- **ArchiveCoverage (SEN-OF-11-01) v0.1.0**: Offline retention window evidence reconciliation across distinct source labels, with exact coverage gaps and duplicate overlap suppression. Existing catalogue extension, no archive or system access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ffd1c2e64926619e107417c0c7a37506a58f7a5a/releases/SEN-ARCHIVECOVERAGE-001/SENTINEL-SEN-ARCHIVECOVERAGE-001-v0.1.0.zip) · SHA-256 `4a3fca404c48b1af57a7eaa60432bd6618c1b03ce4eb174d504363343f3fc51f`.
+
+[Current catalogue v0.2.184](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.184.json)
