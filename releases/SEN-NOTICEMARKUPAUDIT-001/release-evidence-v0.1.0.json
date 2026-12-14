@@ -1,0 +1,24 @@
+{
+  "id": "SEN-NOTICEMARKUPAUDIT-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "Web application assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/SENTINEL-SEN-NOTICEMARKUPAUDIT-001-v0.1.0.zip",
+  "package_sha256": "683ad6e02f8f87042247ff58f441cd28375ce2cb6b38df0d4f741f202a9f6200",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline static privacy notice HTML language, title and required unique anchor assessment. Existing catalogue extension; no browser, network or legal interpretation.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ed0530c46786dfd0a3a4d70d03003dc072459575",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T22:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "a539c2c20b47b758e066d3f3a91c510a62ab39b4",
+  "package_git_blob": "7a4bed7b82d302a53ce44331d52f08d24d14f387",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **JwkTransition** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/SENTINEL-SEN-JWKTRANSITION-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.190.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **NoticeMarkupAudit** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/SENTINEL-SEN-NOTICEMARKUPAUDIT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.191.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -743,3 +743,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **JwkTransition (SEN-CY-10-03) v0.1.0**: Offline RSA public-only JWK Set rotation review by public-key thumbprint and key-ID reuse. Existing catalogue extension without network or token/key use. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2b9242fe85e768ec248ac44666c989bfb039b66f/releases/SEN-JWKTRANSITION-001/SENTINEL-SEN-JWKTRANSITION-001-v0.1.0.zip) · SHA-256 `f4063491f5b72f9ed06443fc97541a20bd02e89414ff4c5fcc3b2b714ce95a42`.
 
 [Current catalogue v0.2.190](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.190.json)
+
+- **NoticeMarkupAudit (SEN-OF-08-01) v0.1.0**: Offline static privacy notice HTML language, title and required unique anchor assessment. Existing catalogue extension; no browser, network or legal interpretation. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ed0530c46786dfd0a3a4d70d03003dc072459575/releases/SEN-NOTICEMARKUPAUDIT-001/SENTINEL-SEN-NOTICEMARKUPAUDIT-001-v0.1.0.zip) · SHA-256 `683ad6e02f8f87042247ff58f441cd28375ce2cb6b38df0d4f741f202a9f6200`.
+
+[Current catalogue v0.2.191](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.191.json)
