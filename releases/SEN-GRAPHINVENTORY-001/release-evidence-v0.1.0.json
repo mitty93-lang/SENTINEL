@@ -1,0 +1,23 @@
+{
+  "id": "SEN-GRAPHINVENTORY-001",
+  "workstream": "SEN-D07",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Software composition assessment",
+  "catalogue_ids": [
+    "SEN-OF-07-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/SENTINEL-SEN-GRAPHINVENTORY-001-v0.1.0.zip",
+  "package_sha256": "330ef7a94a8cdb35b0c93693fd7566d2f9d67dafac0bedf2e63542122940b191",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline CycloneDX dependency graph comparison, direct/transitive/unlinked package-URL changes and unresolved-record validation. Existing catalogue extension; no software execution or remote lookup.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "db34785569cd3657055d19674236926ee8270f10",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T20:26:47Z",
+  "expected_base_commit": "71cc6ced2ac36143294101eb7a9c51cc4c87a7de",
+  "package_git_blob": "1b66d05efaa932d5420e5556b215da19b49df555",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

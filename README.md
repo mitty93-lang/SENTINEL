@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestrictedPodReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/SENTINEL-SEN-RESTRICTEDPODREVIEW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.181.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **GraphInventory** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/SENTINEL-SEN-GRAPHINVENTORY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.182.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -707,3 +707,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RestrictedPodReview (SEN-OF-11-02) v0.1.0**: Offline authored Linux Pod JSON checks an explicit subset of Kubernetes Restricted declaration controls across main/init/ephemeral containers. Existing catalogue extension, no cluster or image access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/SENTINEL-SEN-RESTRICTEDPODREVIEW-001-v0.1.0.zip) · SHA-256 `ffb0cb34c23604398ea09a6db526fd981dae0429d27bfbf2eb72b8a2f68c7c1e`.
 
 [Current catalogue v0.2.181](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.181.json)
+
+- **GraphInventory (SEN-OF-07-02) v0.1.0**: Offline CycloneDX dependency graph comparison, direct/transitive/unlinked package-URL changes and unresolved-record validation. Existing catalogue extension; no software execution or remote lookup. [Source](https://github.com/mitty93-lang/SENTINEL/tree/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/db34785569cd3657055d19674236926ee8270f10/releases/SEN-GRAPHINVENTORY-001/SENTINEL-SEN-GRAPHINVENTORY-001-v0.1.0.zip) · SHA-256 `330ef7a94a8cdb35b0c93693fd7566d2f9d67dafac0bedf2e63542122940b191`.
+
+[Current catalogue v0.2.182](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.182.json)
