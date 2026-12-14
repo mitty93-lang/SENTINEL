@@ -1,0 +1,1 @@
+{"schema":1,"groups":[{"id":"records","owner":"assurance","sources":["administrative-log","process-review"]}],"receipts":[{"group":"records","source":"administrative-log","receipt":"a","state":"qualified"},{"group":"records","source":"process-review","receipt":"b","state":"qualified"}]}
