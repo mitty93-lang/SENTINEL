@@ -1,0 +1,24 @@
+{
+  "id": "SEN-REVIEWRUNBOOK-001",
+  "workstream": "AUDIT",
+  "category": "Penetration testing and security assessment",
+  "objective": "Security test orchestration",
+  "catalogue_ids": [
+    "SEN-CY-02-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/SENTINEL-SEN-REVIEWRUNBOOK-001-v0.1.0.zip",
+  "package_sha256": "27aef7a20c1841e4f83876eff28c6fb885d4e4eca5584da3f943f7f8e8e64bd8",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reviews saved administrative evidence handoffs in a defensive test review runbook without executing tests or contacting systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "41b40039888946b1f39176827754d47e59867ed9",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T02:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "49004091ac041f3d4d9658a0a1589d985dffefea",
+  "package_git_blob": "2422c1b398ee3a351a3a18a1f61895de9dcd7da6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

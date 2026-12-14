@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ClassReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.111.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ReviewRunbook** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/SENTINEL-SEN-REVIEWRUNBOOK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.112.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -427,3 +427,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ClassReceipt (SEN-CY-03-01) v0.1.0**: Checks redacted administrative finding categories and queue assignment against a supplied classification catalogue without technical findings or target data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip) · SHA-256 `12c85cd3b9e10edfddc0619fb21c601845e88672a8f5a12fe1af63d13f7ae2ef`.
 
 [Current catalogue v0.2.111](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.111.json)
+
+- **ReviewRunbook (SEN-CY-02-02) v0.1.0**: Reviews saved administrative evidence handoffs in a defensive test review runbook without executing tests or contacting systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/SENTINEL-SEN-REVIEWRUNBOOK-001-v0.1.0.zip) · SHA-256 `27aef7a20c1841e4f83876eff28c6fb885d4e4eca5584da3f943f7f8e8e64bd8`.
+
+[Current catalogue v0.2.112](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.112.json)
