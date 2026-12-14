@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ACCESSEXPIRY-001",
+  "workstream": "IDENTITY",
+  "category": "Identity and access security assessment",
+  "objective": "Access policy evaluation",
+  "catalogue_ids": [
+    "SEN-CY-10-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip",
+  "package_sha256": "a9c3cd7a67edba4c5da6b9dc63a4beba7e7d85fd0a656c388bda3b95acc5674c",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Checks dated exceptions from an authorized administrative document access register against recorded role entitlement expiry without interacting with accounts or services.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8321431ecb06ab7463f2d721f0750ae9706b3c83",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T05:40:00Z",
+  "expected_base_commit": "6bd57cc23c13f7646138d90ac2dedb863044c9ce",
+  "package_git_blob": "f9f7b949a9bd010a26f4014dad120b646835e026",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

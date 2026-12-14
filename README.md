@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RecoveryVote** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.108.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AccessExpiry** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.109.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -415,3 +415,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RecoveryVote (SEN-CY-04-03) v0.1.0**: Evaluates recorded reviewer outcomes for benign recovery tabletop controls without executing scenarios or operating on systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip) · SHA-256 `6d017e57f580aedb2b80492236ed94a5d86103ef39c3f42080ccec71db4af54e`.
 
 [Current catalogue v0.2.108](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.108.json)
+
+- **AccessExpiry (SEN-CY-10-01) v0.1.0**: Checks dated exceptions from an authorized administrative document access register against recorded role entitlement expiry without interacting with accounts or services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip) · SHA-256 `a9c3cd7a67edba4c5da6b9dc63a4beba7e7d85fd0a656c388bda3b95acc5674c`.
+
+[Current catalogue v0.2.109](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.109.json)
