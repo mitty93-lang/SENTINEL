@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ContractSunset** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/SENTINEL-SEN-CONTRACTSUNSET-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.154.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **TriageBalance** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/SENTINEL-SEN-TRIAGEBALANCE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.155.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -599,3 +599,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ContractSunset (SEN-OF-08-02) v0.1.0**: Offline API contract retirement readiness by policy notice time and revision-matched consumer migration acknowledgments, no endpoints or live request data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/SENTINEL-SEN-CONTRACTSUNSET-001-v0.1.0.zip) · SHA-256 `91f93230d52002781e65862de8c880116848e1af76c7d1e86dc4eae5c8571fc4`.
 
 [Current catalogue v0.2.154](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.154.json)
+
+- **TriageBalance (SEN-OF-19-02) v0.1.0**: Anonymized offline workload and disposition-quality review using saved aggregate family-day counts, complete observation windows and integer-exact thresholds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/SENTINEL-SEN-TRIAGEBALANCE-001-v0.1.0.zip) · SHA-256 `0e17135396c230f0ce756202cfe6982ef8089f6108917d9bd8b0b5c0ba92cc77`.
+
+[Current catalogue v0.2.155](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.155.json)

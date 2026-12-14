@@ -1,0 +1,23 @@
+{
+  "id": "SEN-TRIAGEBALANCE-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Rule quality review",
+  "catalogue_ids": [
+    "SEN-OF-19-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/SENTINEL-SEN-TRIAGEBALANCE-001-v0.1.0.zip",
+  "package_sha256": "0e17135396c230f0ce756202cfe6982ef8089f6108917d9bd8b0b5c0ba92cc77",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Anonymized offline workload and disposition-quality review using saved aggregate family-day counts, complete observation windows and integer-exact thresholds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "15e3d530720fae4bc4efb47356ed8749a969d50b",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T13:40:00Z",
+  "expected_base_commit": "de4e21d8b739c7bebe260e4e6c64acca39998b40",
+  "package_git_blob": "85fa6930cc73a2df3b02c56fdb4162ba5fe1a4d5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
