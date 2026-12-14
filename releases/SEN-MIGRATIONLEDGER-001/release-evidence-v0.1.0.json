@@ -1,0 +1,24 @@
+{
+  "id": "SEN-MIGRATIONLEDGER-001",
+  "workstream": "CIPHER",
+  "category": "Cryptographic implementation assessment",
+  "objective": "Cryptographic migration review",
+  "catalogue_ids": [
+    "SEN-OF-14-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/SENTINEL-SEN-MIGRATIONLEDGER-001-v0.1.0.zip",
+  "package_sha256": "4f938445f9447d2a5d58679636d65aa395b118c8686f38461093d9420792363e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles declared profile migration policy and deadlines with saved independent administrative service attestations, flagging blocked and overdue transitions without handling keys or accessing systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "891227eda0117477007f9b024b57958d183a8438",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T07:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "71b2fc855d25ba178ee84b2d5252727d75216893",
+  "package_git_blob": "ad58f03311b5a46b25a0f93dec3ad227d33e223f",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

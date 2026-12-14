@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RetentionClass** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/SENTINEL-SEN-RETENTIONCLASS-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.130.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **MigrationLedger** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/SENTINEL-SEN-MIGRATIONLEDGER-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.131.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -503,3 +503,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RetentionClass (SEN-OF-16-03) v0.1.0**: Reviews whether documentary security training cohorts retained aggregate course outcomes within a defined follow-up window, separating pending and missed reviews, low denominators and exact threshold declines without collecting learner data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/SENTINEL-SEN-RETENTIONCLASS-001-v0.1.0.zip) · SHA-256 `66cf331b45620eabfd8948315409cc9d25b16daf3d41b83b66010d8d2deb3179`.
 
 [Current catalogue v0.2.130](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.130.json)
+
+- **MigrationLedger (SEN-OF-14-03) v0.1.0**: Reconciles declared profile migration policy and deadlines with saved independent administrative service attestations, flagging blocked and overdue transitions without handling keys or accessing systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/891227eda0117477007f9b024b57958d183a8438/releases/SEN-MIGRATIONLEDGER-001/SENTINEL-SEN-MIGRATIONLEDGER-001-v0.1.0.zip) · SHA-256 `4f938445f9447d2a5d58679636d65aa395b118c8686f38461093d9420792363e`.
+
+[Current catalogue v0.2.131](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.131.json)
