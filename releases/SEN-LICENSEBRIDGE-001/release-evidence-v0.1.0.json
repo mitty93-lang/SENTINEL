@@ -1,0 +1,24 @@
+{
+  "id": "SEN-LICENSEBRIDGE-001",
+  "workstream": "REVERSE",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Software composition assessment",
+  "catalogue_ids": [
+    "SEN-OF-07-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/SENTINEL-SEN-LICENSEBRIDGE-001-v0.1.0.zip",
+  "package_sha256": "611258e01f161948f4dc5977ba236075ec38d92bd6e8900a03c3f44e3e8f0af2",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Builds a documentary release-notice checklist from supplied component revisions, exact approved notice receipt digests and time-bound internal license label exceptions, without opening source, artifacts or networks.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "219469cdf642f1dbf265ce5f99d887872201b820",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T09:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "df7d7e11a5af4ad8e1c2ff6e4044db835446eaa2",
+  "package_git_blob": "d826158bd6df13af5d2c4ccd9a07e8c7e19c8297",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

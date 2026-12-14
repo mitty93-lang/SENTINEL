@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **NoticeHandoff** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/SENTINEL-SEN-NOTICEHANDOFF-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.136.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **LicenseBridge** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/SENTINEL-SEN-LICENSEBRIDGE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.137.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -527,3 +527,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **NoticeHandoff (SEN-OF-21-03) v0.1.0**: Joins revision-bound administrative publication notices to required parties and recorded decisions, reporting exact hold evidence, unresolved parties, and deadlines without reading or publishing notices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/SENTINEL-SEN-NOTICEHANDOFF-001-v0.1.0.zip) · SHA-256 `8d03872ba18e4ee4029ba8d5932a6b288c2f9a38ab372b023373c500248612f2`.
 
 [Current catalogue v0.2.136](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.136.json)
+
+- **LicenseBridge (SEN-OF-07-02) v0.1.0**: Builds a documentary release-notice checklist from supplied component revisions, exact approved notice receipt digests and time-bound internal license label exceptions, without opening source, artifacts or networks. [Source](https://github.com/mitty93-lang/SENTINEL/tree/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/SENTINEL-SEN-LICENSEBRIDGE-001-v0.1.0.zip) · SHA-256 `611258e01f161948f4dc5977ba236075ec38d92bd6e8900a03c3f44e3e8f0af2`.
+
+[Current catalogue v0.2.137](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.137.json)
