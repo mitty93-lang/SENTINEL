@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CITABLECHANGE-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Governance research",
+  "catalogue_ids": [
+    "SEN-OF-24-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/SENTINEL-SEN-CITABLECHANGE-001-v0.1.0.zip",
+  "package_sha256": "61b824f2fedd13bb078a1f8b0e43d57df62cf56060a8400f42bac3d9cd9758c0",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares supplied public governance aggregates only when definitions, units, nonoverlapping dates and minimum publication thresholds permit the comparison.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T05:26:47Z",
+  "expected_base_commit": "38e939d987ef4a4e4d19c62387bd60743d4a3aaa",
+  "package_git_blob": "cfe4b1d511352b283b68acbae9f3098d6fb97083",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

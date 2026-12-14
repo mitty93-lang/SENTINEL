@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **OversightChain** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/SENTINEL-SEN-OVERSIGHTCHAIN-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.126.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **CitableChange** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/SENTINEL-SEN-CITABLECHANGE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.127.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -487,3 +487,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **OversightChain (SEN-OF-24-02) v0.1.0**: Audits saved administrative procurement stages for authorized role labels, independence, chronology and required receipts, without accepting bids or contacting suppliers. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/SENTINEL-SEN-OVERSIGHTCHAIN-001-v0.1.0.zip) · SHA-256 `d4648feb73c4c120e7368688c5cc24a9488907c92abdce7080b2e2c357c3c523`.
 
 [Current catalogue v0.2.126](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.126.json)
+
+- **CitableChange (SEN-OF-24-03) v0.1.0**: Compares supplied public governance aggregates only when definitions, units, nonoverlapping dates and minimum publication thresholds permit the comparison. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ccc9cd3e96222c00c59da6c0883f4c28d2a8a64b/releases/SEN-CITABLECHANGE-001/SENTINEL-SEN-CITABLECHANGE-001-v0.1.0.zip) · SHA-256 `61b824f2fedd13bb078a1f8b0e43d57df62cf56060a8400f42bac3d9cd9758c0`.
+
+[Current catalogue v0.2.127](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.127.json)
