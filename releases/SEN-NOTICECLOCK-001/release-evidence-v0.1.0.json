@@ -1,0 +1,24 @@
+{
+  "id": "SEN-NOTICECLOCK-001",
+  "workstream": "VECTOR",
+  "category": "Vulnerability research",
+  "objective": "Disclosure tracking",
+  "catalogue_ids": [
+    "SEN-CY-03-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/SENTINEL-SEN-NOTICECLOCK-001-v0.1.0.zip",
+  "package_sha256": "f49e138b7758663c18944350de139f3be4f4342ba8439a823bab1b8fc3e68987",
+  "tests": "3 CLI tests including 8 workflow subcases and 10,000 records passed from source and extracted ZIP",
+  "coverage": "Checks redacted dated disclosure milestones for overdue review and release without recorded timely approval.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f453c1b03ac41c3a94b1cd642943d236cb780bd3",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T00:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "783af2bd17779c36352f972a4d50118cceec58ab",
+  "package_git_blob": "092e99b9e762e4d39a2dccf56acac3213ff9106d",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

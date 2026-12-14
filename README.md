@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ExportSlate Public Symbol Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.103.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **NoticeClock Disclosure Tracker** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/SENTINEL-SEN-NOTICECLOCK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.104.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -395,3 +395,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ExportSlate Public Symbol Review (SEN-CY-07-04) v0.1.0**: Compares authorized public symbol declarations for each platform and checks dated exact deprecation receipts without reading, disassembling, or running binaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fb4e5a0045efff2682aacd0e9052a3e018a8bb6969d88eb0596b486c237131f6`.
 
 [Current catalogue v0.2.103](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.103.json)
+
+- **NoticeClock Disclosure Tracker (SEN-CY-03-03) v0.1.0**: Checks redacted dated disclosure milestones for overdue review and release without recorded timely approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/SENTINEL-SEN-NOTICECLOCK-001-v0.1.0.zip) · SHA-256 `f49e138b7758663c18944350de139f3be4f4342ba8439a823bab1b8fc3e68987`.
+
+[Current catalogue v0.2.104](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.104.json)
