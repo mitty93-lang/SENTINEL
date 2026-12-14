@@ -470,3 +470,7 @@
 - **SampleDocket (SEN-OF-22-03) v0.1.0**: Reconciles independent documentary sample-review receipts against distinct declared population items, expected fingerprints and sampling goals; flags shortfalls and adverse evidence without executing any tests or connecting to systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/SENTINEL-SEN-SAMPLEDOCKET-001-v0.1.0.zip) · SHA-256 `3f5a555f47978ef2540f5fc8b3523486fc3596a3c4fd5c2fc92b0a37e1465033`.
 
 [Current catalogue v0.2.129](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.129.json)
+
+- **RetentionClass (SEN-OF-16-03) v0.1.0**: Reviews whether documentary security training cohorts retained aggregate course outcomes within a defined follow-up window, separating pending and missed reviews, low denominators and exact threshold declines without collecting learner data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/SENTINEL-SEN-RETENTIONCLASS-001-v0.1.0.zip) · SHA-256 `66cf331b45620eabfd8948315409cc9d25b16daf3d41b83b66010d8d2deb3179`.
+
+[Current catalogue v0.2.130](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.130.json)

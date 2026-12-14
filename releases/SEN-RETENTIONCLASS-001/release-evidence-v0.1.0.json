@@ -1,0 +1,24 @@
+{
+  "id": "SEN-RETENTIONCLASS-001",
+  "workstream": "HUMAN",
+  "category": "Human-factor security assessment",
+  "objective": "Security training evaluation",
+  "catalogue_ids": [
+    "SEN-OF-16-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/36b3ed122afc2cb2f3056b0d4741ac3f74547d1c/releases/SEN-RETENTIONCLASS-001/SENTINEL-SEN-RETENTIONCLASS-001-v0.1.0.zip",
+  "package_sha256": "66cf331b45620eabfd8948315409cc9d25b16daf3d41b83b66010d8d2deb3179",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reviews whether documentary security training cohorts retained aggregate course outcomes within a defined follow-up window, separating pending and missed reviews, low denominators and exact threshold declines without collecting learner data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "36b3ed122afc2cb2f3056b0d4741ac3f74547d1c",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T07:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "4f20d96ceebacf0157910c557b531e497a1419a3",
+  "package_git_blob": "c428fd7cdea32170ad1974ea9a1ad1b780456c0b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
