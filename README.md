@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **NoticeMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/SENTINEL-SEN-NOTICEMATRIX-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.163.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ProfileAction** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/SENTINEL-SEN-PROFILEACTION-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.164.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -635,3 +635,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **NoticeMatrix (SEN-OF-08-01) v0.1.0**: Offline reconciliation of release privacy-notice inventory by screen, language and revision, reporting unreviewed, stale or self-approved declarations without reading pages. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/SENTINEL-SEN-NOTICEMATRIX-001-v0.1.0.zip) · SHA-256 `7e8ad68408de27b868eb7707014cb870723081fb37bbd96405abc3e588ff110c`.
 
 [Current catalogue v0.2.163](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.163.json)
+
+- **ProfileAction (SEN-OF-18-03) v0.1.0**: Offline current-versus-target profile document reconciliation with evidence age, priority, and each owner's action due date; no legal assessment or technical data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/SENTINEL-SEN-PROFILEACTION-001-v0.1.0.zip) · SHA-256 `f34307947a9e432055dc559eed2ad75eeac64d03308e1947a01f38f1f91dad0e`.
+
+[Current catalogue v0.2.164](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.164.json)

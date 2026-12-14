@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PROFILEACTION-001",
+  "workstream": "SEN-D18",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Regulatory compliance research",
+  "catalogue_ids": [
+    "SEN-OF-18-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d8c56e82cec323721af8da8e8a7458c58d6d17ee/releases/SEN-PROFILEACTION-001/SENTINEL-SEN-PROFILEACTION-001-v0.1.0.zip",
+  "package_sha256": "f34307947a9e432055dc559eed2ad75eeac64d03308e1947a01f38f1f91dad0e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline current-versus-target profile document reconciliation with evidence age, priority, and each owner's action due date; no legal assessment or technical data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d8c56e82cec323721af8da8e8a7458c58d6d17ee",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T15:56:47Z",
+  "expected_base_commit": "4e6ebca63df59e8cfe46b7612853b17c520ac561",
+  "package_git_blob": "cba092978e77470e01af4c3615b4f547b97457b6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
