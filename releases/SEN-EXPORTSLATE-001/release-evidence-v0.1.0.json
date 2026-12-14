@@ -1,0 +1,23 @@
+{
+  "id": "SEN-EXPORTSLATE-001",
+  "workstream": "REVERSE",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Symbol metadata analysis",
+  "catalogue_ids": [
+    "SEN-CY-07-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip",
+  "package_sha256": "fb4e5a0045efff2682aacd0e9052a3e018a8bb6969d88eb0596b486c237131f6",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Compares authorized public symbol declarations for each platform and checks dated exact deprecation receipts without reading, disassembling, or running binaries.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883",
+  "test_count": 12,
+  "scheduled_for": "2026-12-14T00:40:00Z",
+  "expected_base_commit": "dcf0f7af05eeed5ecb66700166fea27263428d22",
+  "package_git_blob": "1ab72af556d07cbaeb61e8b0197ff806e9a8bd88",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

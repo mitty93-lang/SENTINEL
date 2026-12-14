@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DigestFence Python Digest Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/SENTINEL-SEN-DIGESTFENCE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.102.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ExportSlate Public Symbol Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.103.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -391,3 +391,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DigestFence Python Digest Review (SEN-CY-08-04) v0.1.0**: Reviews direct standard-library hash calls in authorized Python source for legacy security-sensitive use, ambiguous bindings and unknown algorithms without executing source. [Source](https://github.com/mitty93-lang/SENTINEL/tree/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/SENTINEL-SEN-DIGESTFENCE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `a018766c2f60200f689063b45b21d02a22929ca890c2090ac3a14c5b25dc8184`.
 
 [Current catalogue v0.2.102](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.102.json)
+
+- **ExportSlate Public Symbol Review (SEN-CY-07-04) v0.1.0**: Compares authorized public symbol declarations for each platform and checks dated exact deprecation receipts without reading, disassembling, or running binaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `fb4e5a0045efff2682aacd0e9052a3e018a8bb6969d88eb0596b486c237131f6`.
+
+[Current catalogue v0.2.103](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.103.json)
