@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RetentionRoute** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/SENTINEL-SEN-RETENTIONROUTE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.140.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ChannelRenewal** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/SENTINEL-SEN-CHANNELRENEWAL-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.141.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -543,3 +543,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RetentionRoute (SEN-OF-11-01) v0.1.0**: Reconciles independently supplied cloud record inventory location and retention declarations with approved policies and exact dated location exceptions without accessing cloud infrastructure. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/SENTINEL-SEN-RETENTIONROUTE-001-v0.1.0.zip) · SHA-256 `2f20782ac466983bff89a0e010da54e342942e20fbb7eb99c6ee1bb3e81dd826`.
 
 [Current catalogue v0.2.140](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.140.json)
+
+- **ChannelRenewal (SEN-OF-14-02) v0.1.0**: Joins declared transport-floor policy, documented certificate renewal windows and already recorded observations into an owner-routed review without any protocol, endpoint, private key or network access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/SENTINEL-SEN-CHANNELRENEWAL-001-v0.1.0.zip) · SHA-256 `d5e86a7f84cfc51b20a97369f6a925e6c43feac6f8122a9d68beaa90e116864a`.
+
+[Current catalogue v0.2.141](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.141.json)

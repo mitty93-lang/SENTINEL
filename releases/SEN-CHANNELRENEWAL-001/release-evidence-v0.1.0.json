@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CHANNELRENEWAL-001",
+  "workstream": "CIPHER",
+  "category": "Cryptographic implementation assessment",
+  "objective": "Protocol security assessment",
+  "catalogue_ids": [
+    "SEN-OF-14-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6bf3055b7f478f9cf2191846370cd0d4d00e76d7/releases/SEN-CHANNELRENEWAL-001/SENTINEL-SEN-CHANNELRENEWAL-001-v0.1.0.zip",
+  "package_sha256": "d5e86a7f84cfc51b20a97369f6a925e6c43feac6f8122a9d68beaa90e116864a",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Joins declared transport-floor policy, documented certificate renewal windows and already recorded observations into an owner-routed review without any protocol, endpoint, private key or network access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6bf3055b7f478f9cf2191846370cd0d4d00e76d7",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T10:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "45b1b12f81c207233846aba89eb41e1084a46524",
+  "package_git_blob": "01ecb5b02cb46f637e52db742cec68fd058f7be8",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
