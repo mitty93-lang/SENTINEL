@@ -1,0 +1,1 @@
+{"schema":1,"required":["handoff"],"steps":[{"id":"handoff","phase":"evidence","owner":"review-team","receipt":"record-a"}]}
