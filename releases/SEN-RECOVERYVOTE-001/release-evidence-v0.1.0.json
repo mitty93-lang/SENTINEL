@@ -1,0 +1,24 @@
+{
+  "id": "SEN-RECOVERYVOTE-001",
+  "workstream": "MIRROR",
+  "category": "Red teaming and adversary emulation",
+  "objective": "Control evaluation",
+  "catalogue_ids": [
+    "SEN-CY-04-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip",
+  "package_sha256": "6d017e57f580aedb2b80492236ed94a5d86103ef39c3f42080ccec71db4af54e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Evaluates recorded reviewer outcomes for benign recovery tabletop controls without executing scenarios or operating on systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bee2fe877d9c15615f244cedacc2cc5aad5c5b4d",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T01:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "5b8211a4ac6905acb6d01f64764ca9bb37dd203d",
+  "package_git_blob": "b6ee057f4127a1e089c3227c21c3a429b9abd6b4",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

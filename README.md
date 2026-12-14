@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **InventoryJoin** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/SENTINEL-SEN-INVENTORYJOIN-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.107.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RecoveryVote** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.108.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -411,3 +411,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **InventoryJoin (SEN-CY-01-01) v0.1.0**: Reconciles approved opaque inventory exports, flagging new and unseen IDs and conflicting recorded fingerprints without network discovery. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/SENTINEL-SEN-INVENTORYJOIN-001-v0.1.0.zip) · SHA-256 `30a711712c093d91b8fe15474b6c1f09e42d0eeb7f2c428570b1fbb3507bf87b`.
 
 [Current catalogue v0.2.107](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.107.json)
+
+- **RecoveryVote (SEN-CY-04-03) v0.1.0**: Evaluates recorded reviewer outcomes for benign recovery tabletop controls without executing scenarios or operating on systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip) · SHA-256 `6d017e57f580aedb2b80492236ed94a5d86103ef39c3f42080ccec71db4af54e`.
+
+[Current catalogue v0.2.108](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.108.json)
