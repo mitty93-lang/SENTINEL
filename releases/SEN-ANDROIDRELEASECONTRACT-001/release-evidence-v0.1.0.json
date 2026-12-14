@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ANDROIDRELEASECONTRACT-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Android assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/SENTINEL-SEN-ANDROIDRELEASECONTRACT-001-v0.1.0.zip",
+  "package_sha256": "035bda584bccc2646a297b543e421fca13f119d9e839fc209be06fb251c8a96d",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline merged Android release manifest authoring checks for package, SDK declarations, increasing version and release-only flags, no APK/device interaction.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "75159cf1420fb9706dffabfdb50512cb837f8d43",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T22:10:00Z",
+  "expected_base_commit": "6a3a6a5961ca370ab0d34f18990ff8a540734fbf",
+  "package_git_blob": "ad0e86c1d313e06eec236f54c73201fde6724745",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

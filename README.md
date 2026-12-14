@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **TimingRegression** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/SENTINEL-SEN-TIMINGREGRESSION-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.188.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AndroidReleaseContract** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/SENTINEL-SEN-ANDROIDRELEASECONTRACT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.189.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -735,3 +735,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **TimingRegression (SEN-CY-17-04) v0.1.0**: Offline paired JUnit timing review with exact dual thresholds and separate missing or unsuccessful evidence. Existing catalogue extension; no test execution. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e939b55a90804b9bc5083c597c09ab1983bcaecf/releases/SEN-TIMINGREGRESSION-001/SENTINEL-SEN-TIMINGREGRESSION-001-v0.1.0.zip) · SHA-256 `87aea7726dd0b0edc870b3ec845d47690175ac22fa6d231b5b0810404ac456af`.
 
 [Current catalogue v0.2.188](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.188.json)
+
+- **AndroidReleaseContract (SEN-OF-13-01) v0.1.0**: Offline merged Android release manifest authoring checks for package, SDK declarations, increasing version and release-only flags, no APK/device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/75159cf1420fb9706dffabfdb50512cb837f8d43/releases/SEN-ANDROIDRELEASECONTRACT-001/SENTINEL-SEN-ANDROIDRELEASECONTRACT-001-v0.1.0.zip) · SHA-256 `035bda584bccc2646a297b543e421fca13f119d9e839fc209be06fb251c8a96d`.
+
+[Current catalogue v0.2.189](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.189.json)
