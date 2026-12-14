@@ -1,0 +1,1 @@
+{"schema":1,"required":[{"id":"review","owner":"assurance","sources":["minutes","record"]}],"evidence":[{"id":"item-a","control":"review","source":"minutes","state":"pass"},{"id":"item-b","control":"review","source":"record","state":"pass"}]}
