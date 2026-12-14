@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestoreMeasure** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/SENTINEL-SEN-RESTOREMEASURE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.180.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RestrictedPodReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/SENTINEL-SEN-RESTRICTEDPODREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.181.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -703,3 +703,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RestoreMeasure (SEN-OF-11-03) v0.1.0**: Offline measured documentary RTO/RPO evidence reconciliation from saved authorized UTC drill receipts, no device or service operations. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/SENTINEL-SEN-RESTOREMEASURE-001-v0.1.0.zip) · SHA-256 `6bc4532904fb5555802ad8ae056c30387cca8ab6b28e311e3253eb0d677f131c`.
 
 [Current catalogue v0.2.180](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.180.json)
+
+- **RestrictedPodReview (SEN-OF-11-02) v0.1.0**: Offline authored Linux Pod JSON checks an explicit subset of Kubernetes Restricted declaration controls across main/init/ephemeral containers. Existing catalogue extension, no cluster or image access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0e09bafd95eb68c2d3de1fa9aacb19470c8e2823/releases/SEN-RESTRICTEDPODREVIEW-001/SENTINEL-SEN-RESTRICTEDPODREVIEW-001-v0.1.0.zip) · SHA-256 `ffb0cb34c23604398ea09a6db526fd981dae0429d27bfbf2eb72b8a2f68c7c1e`.
+
+[Current catalogue v0.2.181](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.181.json)
