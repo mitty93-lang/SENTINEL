@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","standards":[{"id":"documentation","locations":["region-a"],"retention_days":30,"replica_required":true}],"stores":[{"id":"public-doc","owner":"docs","standard":"documentation","retention_days":25,"primary":"region-a","replicas":["region-a"]}],"exceptions":[]}
