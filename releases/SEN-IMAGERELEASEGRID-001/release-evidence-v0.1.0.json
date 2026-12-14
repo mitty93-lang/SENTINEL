@@ -1,0 +1,24 @@
+{
+  "id": "SEN-IMAGERELEASEGRID-001",
+  "workstream": "CLOUD",
+  "category": "Cloud and container security assessment",
+  "objective": "Container security review",
+  "catalogue_ids": [
+    "SEN-OF-11-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/SENTINEL-SEN-IMAGERELEASEGRID-001-v0.1.0.zip",
+  "package_sha256": "5d3aa99a2dab1b85027738010a61909c87afe1003ff1ecf3572adf4ed9c159cf",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles a saved multi-platform container release declaration with approved platform digests and fresh validation receipts, surfacing explicit discrepancies without running or contacting any container, deployment or registry.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b27d4bda4bdb603016ba246193dcb8a715ae0a6b",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T08:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "505bd1306ab44fc6beac712473ae7264fa4772ea",
+  "package_git_blob": "e38fbff0cdb71d6c9ae43f0efdb23618d59e9f32",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
