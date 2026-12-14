@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","policies":[{"id":"standard","minimum":"tls12","min_certificate_days":14,"max_age_days":7}],"inventory":[{"id":"archive-service","owner":"docs","policy":"standard"}],"observations":[{"id":"receipt-a","service":"archive-service","on":"2026-12-12","floor":"tls12","certificate_end":"2027-02-01"}]}

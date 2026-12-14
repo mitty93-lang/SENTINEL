@@ -1,0 +1,5 @@
+# ChannelRenewal 0.1.0
+
+Compile a local transport-policy and renewal handoff by comparing pre-existing administrator declarations to owned service policy. No URL, endpoint, private key, certificate body, protocol traffic or system is accessed. Policy rows specify an allowed floor label (tls12 or tls13), certificate renewal reserve in days and evidence age. Service rows join an opaque service and owner to policy; observations supply a saved date, floor and certificate end date. Latest observations must agree. Output separates evidence failures, protocol-floor discrepancies and renewal windows from one another; it is not a protocol test, endorsement of a configuration, or certificate authenticity check.
+
+Run `python tool.py example.json` with Python 3.10+. Supply the saved JSON shape in the example. Exit 0 means no declared coverage issue; 1 means review; 2 means invalid input. The maximum input is 8 MiB. This is an offline administrative report, not a system test. Catalogue SEN-OF-14-02. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
