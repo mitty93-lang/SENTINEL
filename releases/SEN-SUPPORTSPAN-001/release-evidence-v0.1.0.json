@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SUPPORTSPAN-001",
+  "workstream": "SEN-D03",
+  "category": "Vulnerability research",
+  "objective": "Product security review",
+  "catalogue_ids": [
+    "SEN-OF-03-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d16134ecdff12aa44f8dbb4b23f062406135603f/releases/SEN-SUPPORTSPAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d16134ecdff12aa44f8dbb4b23f062406135603f/releases/SEN-SUPPORTSPAN-001/SENTINEL-SEN-SUPPORTSPAN-001-v0.1.0.zip",
+  "package_sha256": "e5058d83840e87fffbdcdb88967b11fd2fa9a898a5a35d096e6cb92c000117c9",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline calendar reconciliation of declared edition support promises against component maintenance intervals, exact gaps and periods, with no product inspection.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d16134ecdff12aa44f8dbb4b23f062406135603f",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T15:10:00Z",
+  "expected_base_commit": "93af3e3c6c1707dbf45554ece47f9607050866c3",
+  "package_git_blob": "b2f18eb04657ed7bc24310b2887aafed93b2dbf1",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
