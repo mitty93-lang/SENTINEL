@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **TabletopAccess** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/SENTINEL-SEN-TABLETOPACCESS-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.139.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RetentionRoute** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/SENTINEL-SEN-RETENTIONROUTE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.140.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -539,3 +539,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **TabletopAccess (SEN-OF-16-02) v0.1.0**: Preflights candidate discussion-only awareness sessions against opaque cohort capacity, prepared accessibility formats and facilitator coverage without contacting staff or running an exercise. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0ad4ac6723bd8a691950cdbf0fd856e73582e17f/releases/SEN-TABLETOPACCESS-001/SENTINEL-SEN-TABLETOPACCESS-001-v0.1.0.zip) · SHA-256 `999922869739e52942e479ef88e3b0ab39b22cfbf7915664d669264fb7de17fc`.
 
 [Current catalogue v0.2.139](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.139.json)
+
+- **RetentionRoute (SEN-OF-11-01) v0.1.0**: Reconciles independently supplied cloud record inventory location and retention declarations with approved policies and exact dated location exceptions without accessing cloud infrastructure. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/SENTINEL-SEN-RETENTIONROUTE-001-v0.1.0.zip) · SHA-256 `2f20782ac466983bff89a0e010da54e342942e20fbb7eb99c6ee1bb3e81dd826`.
+
+[Current catalogue v0.2.140](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.140.json)

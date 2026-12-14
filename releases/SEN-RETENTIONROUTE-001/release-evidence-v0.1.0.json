@@ -1,0 +1,24 @@
+{
+  "id": "SEN-RETENTIONROUTE-001",
+  "workstream": "CLOUD",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud security assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e14714e712f990e717f6c852c08bff95d07e0c8e/releases/SEN-RETENTIONROUTE-001/SENTINEL-SEN-RETENTIONROUTE-001-v0.1.0.zip",
+  "package_sha256": "2f20782ac466983bff89a0e010da54e342942e20fbb7eb99c6ee1bb3e81dd826",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles independently supplied cloud record inventory location and retention declarations with approved policies and exact dated location exceptions without accessing cloud infrastructure.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e14714e712f990e717f6c852c08bff95d07e0c8e",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T09:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "9a20d050b37e5890d2c89677ae424755ffdf2a30",
+  "package_git_blob": "59fd5df273e72e3aec3b4a6775689b2e780d70c3",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
