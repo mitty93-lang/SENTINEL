@@ -1,0 +1,1 @@
+{"schema":1,"plans":[{"plan":"docs","deadline_minutes":15,"stages":[{"stage":"prepare","duration_minutes":5,"depends_on":[]},{"stage":"restore","duration_minutes":7,"depends_on":["prepare"]},{"stage":"inspect","duration_minutes":3,"depends_on":["prepare"]},{"stage":"signoff","duration_minutes":3,"depends_on":["inspect","restore"]}]}]}
