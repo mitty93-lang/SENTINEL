@@ -1,0 +1,1 @@
+12 CLI tests cover direct and aliased imports, binding ambiguity, legacy classification, no-coverage behavior, static parsing without execution and 10,000 direct calls. Extracted tests and example passed.

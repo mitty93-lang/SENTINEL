@@ -1,0 +1,1 @@
+Original DigestFence code and toy standard-library input; no application secrets, targets, operational payloads or vulnerability reproduction. Reference https://docs.python.org/3/library/hashlib.html . Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

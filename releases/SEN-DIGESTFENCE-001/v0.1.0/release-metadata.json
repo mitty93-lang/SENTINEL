@@ -1,0 +1,9 @@
+{
+ "id":"SEN-DIGESTFENCE-001",
+ "name":"DigestFence Python Digest Review",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-CY-08-04",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
