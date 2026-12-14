@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **PanelReconcile** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/SENTINEL-SEN-PANELRECONCILE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.132.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RestoreTopology** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/SENTINEL-SEN-RESTORETOPOLOGY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.133.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -511,3 +511,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **PanelReconcile (SEN-OF-22-02) v0.1.0**: Joins revision-bound documentary criteria, independent reviewer notes, and note-specific resolutions to produce a defensible offline assurance handoff with missing and unresolved items. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b6a3dbf8ce465716265b0a1384013a52a3e18785/releases/SEN-PANELRECONCILE-001/SENTINEL-SEN-PANELRECONCILE-001-v0.1.0.zip) · SHA-256 `33224dd5ec6517f1638941a4c0eccffc6f70a573990515639cc78c8373fdc586`.
 
 [Current catalogue v0.2.132](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.132.json)
+
+- **RestoreTopology (SEN-OF-11-03) v0.1.0**: Compares saved resilience architecture and backup restore receipts for declared failure-domain separation, freshness, and recovery time without deploying, contacting systems, or collecting infrastructure data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c4a928472770c8c47e0cb59adce0eebf45b79acb/releases/SEN-RESTORETOPOLOGY-001/SENTINEL-SEN-RESTORETOPOLOGY-001-v0.1.0.zip) · SHA-256 `fcc051bae9f349c7f2d841c0f6af3a73546bf437619942d5b0194cafed86690e`.
+
+[Current catalogue v0.2.133](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.133.json)
