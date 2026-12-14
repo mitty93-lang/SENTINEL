@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CONTRACTSUNSET-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "API assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/SENTINEL-SEN-CONTRACTSUNSET-001-v0.1.0.zip",
+  "package_sha256": "91f93230d52002781e65862de8c880116848e1af76c7d1e86dc4eae5c8571fc4",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline API contract retirement readiness by policy notice time and revision-matched consumer migration acknowledgments, no endpoints or live request data.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "38287e183e37d7e500657dccd56ccd1299aef763",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T13:26:47Z",
+  "expected_base_commit": "7ff0e5931703b2ba5cff889f2c19c189ada2d00c",
+  "package_git_blob": "afbb54cd9ef2980128eea4802f6c4f48d20446bd",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -566,3 +566,7 @@
 - **RobustnessReceipt (SEN-OF-06-01) v0.1.0**: Offline comparison of saved ordinary acceptance test summaries against expected outcomes and declared timing ceilings, with no generation, reproduction, or execution of inputs. [Source](https://github.com/mitty93-lang/SENTINEL/tree/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/90f11ff3353e1fb1a86c38f647ec07668b947978/releases/SEN-ROBUSTNESSRECEIPT-001/SENTINEL-SEN-ROBUSTNESSRECEIPT-001-v0.1.0.zip) · SHA-256 `b23d3551bfa86f21a5227f8bbd6819812803c71333964990b50d97645e6f9292`.
 
 [Current catalogue v0.2.153](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.153.json)
+
+- **ContractSunset (SEN-OF-08-02) v0.1.0**: Offline API contract retirement readiness by policy notice time and revision-matched consumer migration acknowledgments, no endpoints or live request data. [Source](https://github.com/mitty93-lang/SENTINEL/tree/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/38287e183e37d7e500657dccd56ccd1299aef763/releases/SEN-CONTRACTSUNSET-001/SENTINEL-SEN-CONTRACTSUNSET-001-v0.1.0.zip) · SHA-256 `91f93230d52002781e65862de8c880116848e1af76c7d1e86dc4eae5c8571fc4`.
+
+[Current catalogue v0.2.154](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.154.json)
