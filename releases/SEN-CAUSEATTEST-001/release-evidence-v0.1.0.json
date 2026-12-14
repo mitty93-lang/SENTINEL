@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CAUSEATTEST-001",
+  "workstream": "VECTOR",
+  "category": "Vulnerability research",
+  "objective": "Root-cause analysis",
+  "catalogue_ids": [
+    "SEN-CY-03-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/SENTINEL-SEN-CAUSEATTEST-001-v0.1.0.zip",
+  "package_sha256": "0a284043250f5d3f2acfe426418113c750e4b9430b75971b4e08164260f971cf",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Checks recorded administrative root-cause conclusions for independent review and supporting evidence labels while retaining unconfirmed hypotheses.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6eedb4ed6ab3ae975a34506bdba888abf9036591",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T02:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "3491961938f2a21169527b8b0e9a026612484941",
+  "package_git_blob": "e24ff25f6a7b6d03537a28c9c2777e2315b16ac4",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

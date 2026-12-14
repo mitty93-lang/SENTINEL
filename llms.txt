@@ -402,3 +402,7 @@
 - **ReviewRunbook (SEN-CY-02-02) v0.1.0**: Reviews saved administrative evidence handoffs in a defensive test review runbook without executing tests or contacting systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/SENTINEL-SEN-REVIEWRUNBOOK-001-v0.1.0.zip) · SHA-256 `27aef7a20c1841e4f83876eff28c6fb885d4e4eca5584da3f943f7f8e8e64bd8`.
 
 [Current catalogue v0.2.112](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.112.json)
+
+- **CauseAttest (SEN-CY-03-02) v0.1.0**: Checks recorded administrative root-cause conclusions for independent review and supporting evidence labels while retaining unconfirmed hypotheses. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/SENTINEL-SEN-CAUSEATTEST-001-v0.1.0.zip) · SHA-256 `0a284043250f5d3f2acfe426418113c750e4b9430b75971b4e08164260f971cf`.
+
+[Current catalogue v0.2.113](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.113.json)
