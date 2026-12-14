@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **MarketDenominator** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/SENTINEL-SEN-MARKETDENOMINATOR-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.167.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PairAgreement** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/SENTINEL-SEN-PAIRAGREEMENT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.168.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -651,3 +651,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **MarketDenominator (SEN-OF-18-01) v0.1.0**: Offline aggregate defensive-assurance market measure comparability and exact percentage-point change; excludes suppressed or mismatched measurements and all provider or offensive details. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/SENTINEL-SEN-MARKETDENOMINATOR-001-v0.1.0.zip) · SHA-256 `befde9bf4281baae0a584227128eb815c3aac6521f8524bc1268754dd9fe3fa3`.
 
 [Current catalogue v0.2.167](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.167.json)
+
+- **PairAgreement (SEN-OF-19-01) v0.1.0**: Offline exact paired-reviewer agreement and chance-adjusted kappa from aggregate quality assurance matrices only, rejecting incomplete or non-independent review evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/SENTINEL-SEN-PAIRAGREEMENT-001-v0.1.0.zip) · SHA-256 `6eed1a2829d07317af76c0c82dd34a4695550f5337c8057c57d47c09000f8335`.
+
+[Current catalogue v0.2.168](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.168.json)

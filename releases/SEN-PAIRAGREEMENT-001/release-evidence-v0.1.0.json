@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PAIRAGREEMENT-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Detection validation engagement",
+  "catalogue_ids": [
+    "SEN-OF-19-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2876e67558e03ff4d1269d993658c0e3e7b01d68/releases/SEN-PAIRAGREEMENT-001/SENTINEL-SEN-PAIRAGREEMENT-001-v0.1.0.zip",
+  "package_sha256": "6eed1a2829d07317af76c0c82dd34a4695550f5337c8057c57d47c09000f8335",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline exact paired-reviewer agreement and chance-adjusted kappa from aggregate quality assurance matrices only, rejecting incomplete or non-independent review evidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2876e67558e03ff4d1269d993658c0e3e7b01d68",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T16:56:47Z",
+  "expected_base_commit": "8fefe0d9ddd8a4c1c0b9acf0f636e95536176089",
+  "package_git_blob": "7195aa848b4c4e5de88671ad56a1a4d330abbf60",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
