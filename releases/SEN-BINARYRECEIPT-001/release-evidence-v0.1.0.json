@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BINARYRECEIPT-001",
+  "workstream": "SEN-D07",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Binary security review",
+  "catalogue_ids": [
+    "SEN-OF-07-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/SENTINEL-SEN-BINARYRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "e1403acf0a9345717b1f3f03e672b0013f40c7912d6c3d58094e81c12ab0f380",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline artifact metadata verification across independent build and reviewer receipts, comparing declared size, digest, chronology and reviewer separation without opening software artifacts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9b6a6077c703a8f5e6ee2f982021c6a46b1a8242",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T16:26:47Z",
+  "expected_base_commit": "6da139f15f369598a2a3b862420c7cc4b0b83e32",
+  "package_git_blob": "a302cca6ad37acc9cf7121fd26ae5013bd2cb802",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -614,3 +614,7 @@
 - **PacketClearance (SEN-OF-03-03) v0.1.0**: Offline exact packet digest/revision and chronology checks for independent redaction, accessibility and publication review receipts. No notice contents, recipient records or messaging. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3e8b3b37b20556b3f6ba7d5693c52fdde32c541a/releases/SEN-PACKETCLEARANCE-001/SENTINEL-SEN-PACKETCLEARANCE-001-v0.1.0.zip) · SHA-256 `c7eb7b447f50fbf3fd0f9792627cb05f302428e547a1da76f85fa71c8f02f812`.
 
 [Current catalogue v0.2.165](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.165.json)
+
+- **BinaryReceipt (SEN-OF-07-01) v0.1.0**: Offline artifact metadata verification across independent build and reviewer receipts, comparing declared size, digest, chronology and reviewer separation without opening software artifacts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/SENTINEL-SEN-BINARYRECEIPT-001-v0.1.0.zip) · SHA-256 `e1403acf0a9345717b1f3f03e672b0013f40c7912d6c3d58094e81c12ab0f380`.
+
+[Current catalogue v0.2.166](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.166.json)
