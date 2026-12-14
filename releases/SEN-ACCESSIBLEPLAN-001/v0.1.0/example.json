@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","budgets":[{"id":"community","funds_cents":100000,"staff_hours":30}],"options":[{"id":"program-a","budget":"community","setup_cents":1000,"annual_cents":6000,"hours":20,"years":3,"essential":["records"],"coverage":["records","handoff"]}]}
