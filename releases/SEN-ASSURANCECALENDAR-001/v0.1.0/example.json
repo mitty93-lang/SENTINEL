@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","controls":[{"id":"archive","owner":"custodians","max_age":10}],"receipts":[{"id":"record-one","control":"archive","date":"2026-12-10","reviewer":"assurance","result":"accepted"}],"exceptions":[]}
