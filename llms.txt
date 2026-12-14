@@ -430,3 +430,7 @@
 - **EvidencePack (SEN-OF-23-01) v0.1.0**: Compiles an owner-routed documentary assurance handoff with exact receipt IDs and missing, stale or rejected evidence grouped by control; no access to systems or evidence contents. [Source](https://github.com/mitty93-lang/SENTINEL/tree/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/SENTINEL-SEN-EVIDENCEPACK-001-v0.1.0.zip) · SHA-256 `b28d2b3560df4a6bfa08b6f7c2106bed9d01bb20d9acd64399027b583bcc4eff`.
 
 [Current catalogue v0.2.119](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.119.json)
+
+- **CoverageHandoff (SEN-OF-17-02) v0.1.0**: Builds an owner-routed handoff of declared defensive evidence source coverage, distinguishing absent and unavailable review records without running any detection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/SENTINEL-SEN-COVERAGEHANDOFF-001-v0.1.0.zip) · SHA-256 `d8cd259cd8b8fa8afe0d674b4ff313d7b5c116213a09265365cbc53bd27ffd47`.
+
+[Current catalogue v0.2.120](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.120.json)
