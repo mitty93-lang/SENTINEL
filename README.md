@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **CauseAttest** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/SENTINEL-SEN-CAUSEATTEST-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.113.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **BidReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/SENTINEL-SEN-BIDRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.114.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -435,3 +435,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CauseAttest (SEN-CY-03-02) v0.1.0**: Checks recorded administrative root-cause conclusions for independent review and supporting evidence labels while retaining unconfirmed hypotheses. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/SENTINEL-SEN-CAUSEATTEST-001-v0.1.0.zip) · SHA-256 `0a284043250f5d3f2acfe426418113c750e4b9430b75971b4e08164260f971cf`.
 
 [Current catalogue v0.2.113](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.113.json)
+
+- **BidReceipt (SEN-OF-20-02) v0.1.0**: Checks saved defensive assessment procurement bids for the required document labels without making purchasing decisions or contacting suppliers. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/SENTINEL-SEN-BIDRECEIPT-001-v0.1.0.zip) · SHA-256 `8c2b3f72cb4ccfe506b058a1e7bd41fa119f8620b46b5043b6a58fe2ba85047d`.
+
+[Current catalogue v0.2.114](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.114.json)

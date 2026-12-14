@@ -1,0 +1,24 @@
+{
+  "id": "SEN-BIDRECEIPT-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Procurement evaluation",
+  "catalogue_ids": [
+    "SEN-OF-20-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/SENTINEL-SEN-BIDRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "8c2b3f72cb4ccfe506b058a1e7bd41fa119f8620b46b5043b6a58fe2ba85047d",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Checks saved defensive assessment procurement bids for the required document labels without making purchasing decisions or contacting suppliers.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4c7879c71fc0e49e313a70159159a1afecac55c9",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T03:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "4c5fcfb897908d805776bc15d7bdfb7daf3e1103",
+  "package_git_blob": "782df997e4d138a2bf5d82cbab081f1ff360562c",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
