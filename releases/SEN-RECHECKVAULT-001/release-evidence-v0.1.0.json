@@ -1,0 +1,24 @@
+{
+  "id": "SEN-RECHECKVAULT-001",
+  "workstream": "AUDIT",
+  "category": "Penetration testing and security assessment",
+  "objective": "Retest evidence",
+  "catalogue_ids": [
+    "SEN-CY-02-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/SENTINEL-SEN-RECHECKVAULT-001-v0.1.0.zip",
+  "package_sha256": "c8ca5d4c4762a28cfd7c84da85c17a5b4dd11c544e391beb06bb8f6a65aaed95",
+  "tests": "1 extracted CLI test with 3 separate entrypoint executions",
+  "coverage": "Checks saved documentary retest receipt metadata for the intended revised artifact and specific case, without running tests or opening artifacts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bea633efdecbd0ee9b384631cc38bef15a900a0a",
+  "test_count": 1,
+  "scheduled_for": "2026-12-14T01:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "ae8403673accced60482f9eb5499c529602f2736",
+  "package_git_blob": "54a0cbaca2425076ed25e45012342f3a812cbcdd",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

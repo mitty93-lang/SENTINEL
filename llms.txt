@@ -370,3 +370,7 @@
 - **NoticeClock Disclosure Tracker (SEN-CY-03-03) v0.1.0**: Checks redacted dated disclosure milestones for overdue review and release without recorded timely approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/SENTINEL-SEN-NOTICECLOCK-001-v0.1.0.zip) · SHA-256 `f49e138b7758663c18944350de139f3be4f4342ba8439a823bab1b8fc3e68987`.
 
 [Current catalogue v0.2.104](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.104.json)
+
+- **RecheckVault (SEN-CY-02-04) v0.1.0**: Checks saved documentary retest receipt metadata for the intended revised artifact and specific case, without running tests or opening artifacts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/SENTINEL-SEN-RECHECKVAULT-001-v0.1.0.zip) · SHA-256 `c8ca5d4c4762a28cfd7c84da85c17a5b4dd11c544e391beb06bb8f6a65aaed95`.
+
+[Current catalogue v0.2.105](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.105.json)
