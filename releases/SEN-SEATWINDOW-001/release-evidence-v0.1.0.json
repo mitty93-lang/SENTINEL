@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SEATWINDOW-001",
+  "workstream": "SEN-D05",
+  "category": "Cyber ranges and training infrastructure",
+  "objective": "Cyber range provision",
+  "catalogue_ids": [
+    "SEN-OF-05-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6d02e5f60dde3e4f4b54cc37b5a2ea29087a2739/releases/SEN-SEATWINDOW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6d02e5f60dde3e4f4b54cc37b5a2ea29087a2739/releases/SEN-SEATWINDOW-001/SENTINEL-SEN-SEATWINDOW-001-v0.1.0.zip",
+  "package_sha256": "ffe81db1429e250c79b618d830f795e49f65fb3443a389a6b5fed7af2c30c004",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline aggregate supervised classroom booking overlap with distinct total and accessible seat limits, exact shortfall intervals and no lab or technical controls.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6d02e5f60dde3e4f4b54cc37b5a2ea29087a2739",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T17:10:00Z",
+  "expected_base_commit": "87c2202da32a6c3a350c2492d0e8fced54b2e14b",
+  "package_git_blob": "7aef55f6404b657bf99d5050077a0f1fdb64ec7c",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
