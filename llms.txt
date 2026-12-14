@@ -450,3 +450,7 @@
 - **AccessiblePlan (SEN-OF-20-03) v0.1.0**: Compares declared lifecycle cost, staff hours and essential deliverable gaps of defensive assessment options using local administrative records and exact integer budgets. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/SENTINEL-SEN-ACCESSIBLEPLAN-001-v0.1.0.zip) · SHA-256 `064d45a94e87412c316e858e63204a6d8085eadcaebebac52ae0ffa131edabd8`.
 
 [Current catalogue v0.2.124](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.124.json)
+
+- **iOSPrivacyDesk (SEN-OF-13-02) v0.1.0**: Compares authorized converted iOS privacy declarations from the app and expected SDKs against user-selected data, purpose and API-use policies without opening packages, accessing devices or calling services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/SENTINEL-SEN-IOSPRIVACYDESK-001-v0.1.0.zip) · SHA-256 `558791c1f2c2282c92d01190d4bc27a0e30fffade3df280b6070db847cf0380e`.
+
+[Current catalogue v0.2.125](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.125.json)

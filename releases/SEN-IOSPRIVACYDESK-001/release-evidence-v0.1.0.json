@@ -1,0 +1,23 @@
+{
+  "id": "SEN-IOSPRIVACYDESK-001",
+  "workstream": "MOBILE",
+  "category": "Mobile and embedded application assessment",
+  "objective": "iOS assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/SENTINEL-SEN-IOSPRIVACYDESK-001-v0.1.0.zip",
+  "package_sha256": "558791c1f2c2282c92d01190d4bc27a0e30fffade3df280b6070db847cf0380e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares authorized converted iOS privacy declarations from the app and expected SDKs against user-selected data, purpose and API-use policies without opening packages, accessing devices or calling services.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5d4abe2ca44858bb40a2493b97f47f2b1af4b836",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T06:40:00Z",
+  "expected_base_commit": "7840eec0fa666fcf9a87c3130cda1a89d4b7e588",
+  "package_git_blob": "b704ca041f467f4ca1dc15075c574d9c5707bb11",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
