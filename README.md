@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **CohortCompass** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/SENTINEL-SEN-COHORTCOMPASS-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.158.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ClassBalance** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/SENTINEL-SEN-CLASSBALANCE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.159.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -615,3 +615,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CohortCompass (SEN-OF-05-02) v0.1.0**: Offline administrative verification of defensive training module revisions, cohort completion, deadlines and score thresholds from aggregate summary records only. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/SENTINEL-SEN-COHORTCOMPASS-001-v0.1.0.zip) · SHA-256 `61f85476eaac33d49921e4670d383a34f0d48ea4e9f340d05fe8d940decb53b8`.
 
 [Current catalogue v0.2.158](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.158.json)
+
+- **ClassBalance (SEN-OF-01-02) v0.1.0**: Offline count reconciliation across aggregate inventory classes, movement receipts and stewardship independence; no individual identifiers, scanning or discovery. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/SENTINEL-SEN-CLASSBALANCE-001-v0.1.0.zip) · SHA-256 `bb1c479dc87707e1643b20985ca876395c83623871e32f5d81679b90ebfa8f58`.
+
+[Current catalogue v0.2.159](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.159.json)

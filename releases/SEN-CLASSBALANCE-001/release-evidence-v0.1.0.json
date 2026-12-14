@@ -1,0 +1,23 @@
+{
+  "id": "SEN-CLASSBALANCE-001",
+  "workstream": "SEN-D01",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "Internal asset assessment",
+  "catalogue_ids": [
+    "SEN-OF-01-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb/releases/SEN-CLASSBALANCE-001/SENTINEL-SEN-CLASSBALANCE-001-v0.1.0.zip",
+  "package_sha256": "bb1c479dc87707e1643b20985ca876395c83623871e32f5d81679b90ebfa8f58",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline count reconciliation across aggregate inventory classes, movement receipts and stewardship independence; no individual identifiers, scanning or discovery.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d5ad603799ac2bb74385b5cd7c5bcfd52e53bfeb",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T14:40:00Z",
+  "expected_base_commit": "34a383216cfbb20ed935f62c266ac645a49f314b",
+  "package_git_blob": "eafa83d814d2616f0f7f4deb0cb0b821e9d14cf6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
