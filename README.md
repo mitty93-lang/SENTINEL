@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **TableCue Recovery Tabletop Planner** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/SENTINEL-SEN-TABLECUE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.100.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **VisibilityLedger Publication Review** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/SENTINEL-SEN-VISIBILITYLEDGER-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.101.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -383,3 +383,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **TableCue Recovery Tabletop Planner (SEN-CY-05-02) v0.1.0**: Builds a dependency-aware cue sheet for benign recovery discussions, showing earliest and latest feasible cue times, deadline conflicts, and elapsed duration without running any scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/SENTINEL-SEN-TABLECUE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `d10ada6d0ce7840dd196a2cfb485967acbfc58dacc5d81cfbf803cf9a985c65d`.
 
 [Current catalogue v0.2.100](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.100.json)
+
+- **VisibilityLedger Publication Review (SEN-CY-01-02) v0.1.0**: Reviews redacted documentation publication visibility declarations against independent, dated approvals without collecting assets, endpoint addresses or external evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/SENTINEL-SEN-VISIBILITYLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `31772b19f4305340ddb5b21bdc6e74c5f5bbd17aac6cef7b31be8bb1c7591b73`.
+
+[Current catalogue v0.2.101](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.101.json)

@@ -1,0 +1,23 @@
+{
+  "id": "SEN-VISIBILITYLEDGER-001",
+  "workstream": "RECON",
+  "category": "Asset discovery and attack-surface assessment",
+  "objective": "External exposure assessment",
+  "catalogue_ids": [
+    "SEN-CY-01-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/SENTINEL-SEN-VISIBILITYLEDGER-001-v0.1.0.zip",
+  "package_sha256": "31772b19f4305340ddb5b21bdc6e74c5f5bbd17aac6cef7b31be8bb1c7591b73",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews redacted documentation publication visibility declarations against independent, dated approvals without collecting assets, endpoint addresses or external evidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d58cec0ad1d29611c184eb8e96e18cce052a021d",
+  "test_count": 12,
+  "scheduled_for": "2026-12-14T00:10:00Z",
+  "expected_base_commit": "9dcf0bd4b254463c65db7b8ad7696a7a0bd6507b",
+  "package_git_blob": "b68f041a460067084eb6e2c0e9b1e204f040d801",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
