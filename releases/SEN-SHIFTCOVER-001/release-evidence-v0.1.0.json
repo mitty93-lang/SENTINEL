@@ -1,0 +1,23 @@
+{
+  "id": "SEN-SHIFTCOVER-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Detection engineering assessment",
+  "catalogue_ids": [
+    "SEN-OF-19-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/SENTINEL-SEN-SHIFTCOVER-001-v0.1.0.zip",
+  "package_sha256": "d6925f64ff4f09cf2c7402f46303dd602c7b07c5c055c505c915ddd959e1e1d5",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline human-review staffing reconciliation with exact UTC shortfall windows; deduplicates concurrent assignments per reviewer, no operational detection information.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3e8a7b2974ce4d15821bb832b3350f620cc1ba6f",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T15:26:47Z",
+  "expected_base_commit": "3a4277a2de49f1c9128beaa7132424568e47df1f",
+  "package_git_blob": "1838bd8d69efbc3a709906c39fe8d662e0ee2fe2",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
