@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","licenses":["MIT"],"components":[{"id":"tool-a","version":"v1","license":"MIT","digest":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}],"notices":[{"component":"tool-a","version":"v1","digest":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","receipt":"notice-a","on":"2026-12-12"}],"exceptions":[]}
