@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AttestationSubjectCoverage** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/SENTINEL-SEN-ATTESTATIONSUBJECTCOVERAGE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.195.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **CounterContinuity** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/SENTINEL-SEN-COUNTERCONTINUITY-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.196.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -763,3 +763,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AttestationSubjectCoverage (SEN-OF-07-01) v0.1.0**: Offline in-toto Statement v1 subject digest and predicate coverage against local artifact declarations, no artifact execution, signer trust verification or network. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c93e116d466791263bc639bfd77873f6e370ecad/releases/SEN-ATTESTATIONSUBJECTCOVERAGE-001/SENTINEL-SEN-ATTESTATIONSUBJECTCOVERAGE-001-v0.1.0.zip) · SHA-256 `c9356cd1d62a6d8f7471de4a0de7bed5444e6448961d8a7b2e7499eeb1d7a223`.
 
 [Current catalogue v0.2.195](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.195.json)
+
+- **CounterContinuity (SEN-OF-19-03) v0.1.0**: Offline exact counter delta and evidence completeness for a bounded subset of saved Prometheus counter text. No scraping, rules or target access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/SENTINEL-SEN-COUNTERCONTINUITY-001-v0.1.0.zip) · SHA-256 `41117e22d1a4dfb0e8a8bdf275056f4b8574e62c07a3c90e60a43eb0910d2b40`.
+
+[Current catalogue v0.2.196](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.196.json)

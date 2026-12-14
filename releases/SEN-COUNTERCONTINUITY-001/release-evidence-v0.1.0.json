@@ -1,0 +1,23 @@
+{
+  "id": "SEN-COUNTERCONTINUITY-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Detection engineering assessment",
+  "catalogue_ids": [
+    "SEN-OF-19-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/SENTINEL-SEN-COUNTERCONTINUITY-001-v0.1.0.zip",
+  "package_sha256": "41117e22d1a4dfb0e8a8bdf275056f4b8574e62c07a3c90e60a43eb0910d2b40",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline exact counter delta and evidence completeness for a bounded subset of saved Prometheus counter text. No scraping, rules or target access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T23:56:47Z",
+  "expected_base_commit": "28a694529f6131385c499d5d771174dbc5542cdf",
+  "package_git_blob": "2ccb2978ffcbbbd82f4ed241969bee2651e3f6b5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
