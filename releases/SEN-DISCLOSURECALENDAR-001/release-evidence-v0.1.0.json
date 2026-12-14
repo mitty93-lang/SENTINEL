@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DISCLOSURECALENDAR-001",
+  "workstream": "SEN-D18",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Public accountability research",
+  "catalogue_ids": [
+    "SEN-OF-18-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/SENTINEL-SEN-DISCLOSURECALENDAR-001-v0.1.0.zip",
+  "package_sha256": "dfe59f727715678b60555390ce273e5760b2442b23df0b7151114e072e2ab462",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline declared aggregate public accountability reporting completeness; separates zero from suppressed, uncollected, pending, overdue and late without technical records.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "47833e38c5264e932c5b64df246671c96c7597fc",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T13:56:47Z",
+  "expected_base_commit": "3e31e598bc5603c18ec5db96ec345d193fe2eebc",
+  "package_git_blob": "ce2ebdc4a91c072dc55ecf4e2423159beeb00ead",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -574,3 +574,7 @@
 - **TriageBalance (SEN-OF-19-02) v0.1.0**: Anonymized offline workload and disposition-quality review using saved aggregate family-day counts, complete observation windows and integer-exact thresholds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/15e3d530720fae4bc4efb47356ed8749a969d50b/releases/SEN-TRIAGEBALANCE-001/SENTINEL-SEN-TRIAGEBALANCE-001-v0.1.0.zip) · SHA-256 `0e17135396c230f0ce756202cfe6982ef8089f6108917d9bd8b0b5c0ba92cc77`.
 
 [Current catalogue v0.2.155](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.155.json)
+
+- **DisclosureCalendar (SEN-OF-18-02) v0.1.0**: Offline declared aggregate public accountability reporting completeness; separates zero from suppressed, uncollected, pending, overdue and late without technical records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/47833e38c5264e932c5b64df246671c96c7597fc/releases/SEN-DISCLOSURECALENDAR-001/SENTINEL-SEN-DISCLOSURECALENDAR-001-v0.1.0.zip) · SHA-256 `dfe59f727715678b60555390ce273e5760b2442b23df0b7151114e072e2ab462`.
+
+[Current catalogue v0.2.156](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.156.json)
