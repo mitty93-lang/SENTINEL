@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **OrdinalReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/SENTINEL-SEN-ORDINALREVIEW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.173.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AssessmentFrontier** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/SENTINEL-SEN-ASSESSMENTFRONTIER-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.174.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -675,3 +675,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **OrdinalReview (SEN-OF-19-01) v0.1.0**: Material extension of existing safe reviewer-agreement coverage from binary to ordinal multicategory aggregate assessment, exact linear and quadratic kappa and disagreement distance counts. No new covered catalogue ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/SENTINEL-SEN-ORDINALREVIEW-001-v0.1.0.zip) · SHA-256 `6f63d4a7761c40df20948ae3c6edecaa18f1777f26d5796a8ea27d55c838531f`.
 
 [Current catalogue v0.2.173](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.173.json)
+
+- **AssessmentFrontier (SEN-OF-20-03) v0.1.0**: Extends existing affordability coverage with exact nondominated composition of full defensive work plans under simultaneous money and staff-minute caps. No new covered catalogue ID or purchasing functionality. [Source](https://github.com/mitty93-lang/SENTINEL/tree/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/SENTINEL-SEN-ASSESSMENTFRONTIER-001-v0.1.0.zip) · SHA-256 `8eb2bf7a60043a7197eef9a6aba37799e35cfacbfc56dde834ea1e26cdb6bfc9`.
+
+[Current catalogue v0.2.174](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.174.json)
