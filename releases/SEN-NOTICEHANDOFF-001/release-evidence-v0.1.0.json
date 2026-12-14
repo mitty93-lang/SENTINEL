@@ -1,0 +1,24 @@
+{
+  "id": "SEN-NOTICEHANDOFF-001",
+  "workstream": "DISCLOSURE",
+  "category": "Vulnerability disclosure and bug bounty services",
+  "objective": "Disclosure coordination",
+  "catalogue_ids": [
+    "SEN-OF-21-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/SENTINEL-SEN-NOTICEHANDOFF-001-v0.1.0.zip",
+  "package_sha256": "8d03872ba18e4ee4029ba8d5932a6b288c2f9a38ab372b023373c500248612f2",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Joins revision-bound administrative publication notices to required parties and recorded decisions, reporting exact hold evidence, unresolved parties, and deadlines without reading or publishing notices.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3759c705e079ab54ee0e03bcfce6f18f218872dd",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T08:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "062e4ee7213f14b68b85829bbe8fa7180a4cc64c",
+  "package_git_blob": "be1a611ed7f679b6005a5ab01f9fbe62bfeb4b92",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

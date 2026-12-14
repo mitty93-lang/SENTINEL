@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ImageReleaseGrid** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/SENTINEL-SEN-IMAGERELEASEGRID-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.135.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **NoticeHandoff** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/SENTINEL-SEN-NOTICEHANDOFF-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.136.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -523,3 +523,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ImageReleaseGrid (SEN-OF-11-02) v0.1.0**: Reconciles a saved multi-platform container release declaration with approved platform digests and fresh validation receipts, surfacing explicit discrepancies without running or contacting any container, deployment or registry. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b27d4bda4bdb603016ba246193dcb8a715ae0a6b/releases/SEN-IMAGERELEASEGRID-001/SENTINEL-SEN-IMAGERELEASEGRID-001-v0.1.0.zip) · SHA-256 `5d3aa99a2dab1b85027738010a61909c87afe1003ff1ecf3572adf4ed9c159cf`.
 
 [Current catalogue v0.2.135](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.135.json)
+
+- **NoticeHandoff (SEN-OF-21-03) v0.1.0**: Joins revision-bound administrative publication notices to required parties and recorded decisions, reporting exact hold evidence, unresolved parties, and deadlines without reading or publishing notices. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3759c705e079ab54ee0e03bcfce6f18f218872dd/releases/SEN-NOTICEHANDOFF-001/SENTINEL-SEN-NOTICEHANDOFF-001-v0.1.0.zip) · SHA-256 `8d03872ba18e4ee4029ba8d5932a6b288c2f9a38ab372b023373c500248612f2`.
+
+[Current catalogue v0.2.136](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.136.json)
