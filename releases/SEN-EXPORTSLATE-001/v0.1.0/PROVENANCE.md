@@ -1,0 +1,1 @@
+Original ExportSlate code with illustrative public interface metadata for a text utility. No binaries, disassembly, vulnerability details or targets. Created by Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.

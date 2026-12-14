@@ -1,0 +1,1 @@
+12 CLI tests for declaration changes, exact deprecation, platform identity, invalid input and 10,000 public declarations. Extracted tests and example passed.

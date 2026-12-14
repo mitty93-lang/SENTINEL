@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-31",
+  "before": [
+    {
+      "symbol": "renderCaption",
+      "platform": "linux",
+      "kind": "function",
+      "signature_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "after": [],
+  "deprecations": [
+    {
+      "symbol": "renderCaption",
+      "platform": "linux",
+      "prior_signature": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "receipt": "approval-a",
+      "starts": "2026-12-01",
+      "ends": "2026-12-31"
+    }
+  ]
+}
