@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ModelReviewGate** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/SENTINEL-SEN-MODELREVIEWGATE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.128.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SampleDocket** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/SENTINEL-SEN-SAMPLEDOCKET-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.129.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -495,3 +495,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ModelReviewGate (SEN-OF-15-03) v0.1.0**: Compares saved baseline/candidate model quality aggregate measurements with freshness, adequate denominators, exact rate thresholds and allowed regression policy, without executing models or accessing records. [Source](https://github.com/mitty93-lang/SENTINEL/tree/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/455d21079f158cee956c6d95926911409801c687/releases/SEN-MODELREVIEWGATE-001/SENTINEL-SEN-MODELREVIEWGATE-001-v0.1.0.zip) · SHA-256 `a88510e0edd1e6d1a81eebef2ca8f4a580e40f66c835b89bd2690c1f28c0f9ac`.
 
 [Current catalogue v0.2.128](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.128.json)
+
+- **SampleDocket (SEN-OF-22-03) v0.1.0**: Reconciles independent documentary sample-review receipts against distinct declared population items, expected fingerprints and sampling goals; flags shortfalls and adverse evidence without executing any tests or connecting to systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/SENTINEL-SEN-SAMPLEDOCKET-001-v0.1.0.zip) · SHA-256 `3f5a555f47978ef2540f5fc8b3523486fc3596a3c4fd5c2fc92b0a37e1465033`.
+
+[Current catalogue v0.2.129](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.129.json)

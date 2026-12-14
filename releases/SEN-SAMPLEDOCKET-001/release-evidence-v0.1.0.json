@@ -1,0 +1,24 @@
+{
+  "id": "SEN-SAMPLEDOCKET-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Security test quality review",
+  "catalogue_ids": [
+    "SEN-OF-22-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/399b444287d2afbc61eda8f5eb076e68410c9a33/releases/SEN-SAMPLEDOCKET-001/SENTINEL-SEN-SAMPLEDOCKET-001-v0.1.0.zip",
+  "package_sha256": "3f5a555f47978ef2540f5fc8b3523486fc3596a3c4fd5c2fc92b0a37e1465033",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles independent documentary sample-review receipts against distinct declared population items, expected fingerprints and sampling goals; flags shortfalls and adverse evidence without executing any tests or connecting to systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "399b444287d2afbc61eda8f5eb076e68410c9a33",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T07:10:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "e6b0908882bd83fe9acc4a9deebb526202fb5e2f",
+  "package_git_blob": "d1febc33152b6c5d8963df990e0ad32cbb3d7d80",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
