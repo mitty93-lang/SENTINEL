@@ -1,0 +1,23 @@
+{
+  "id": "SEN-REVIEWDECISION-001",
+  "workstream": "SEN-D15",
+  "category": "AI and agent security evaluation",
+  "objective": "AI application assessment",
+  "catalogue_ids": [
+    "SEN-OF-15-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0ccd98bb62d738b407e0947ddbad02a79e5e8591/releases/SEN-REVIEWDECISION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0ccd98bb62d738b407e0947ddbad02a79e5e8591/releases/SEN-REVIEWDECISION-001/SENTINEL-SEN-REVIEWDECISION-001-v0.1.0.zip",
+  "package_sha256": "34cf3072fbb3241f9eb4aa63c5c0d304f5ccd59221fa14438bb69fc77eb04b73",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reconciles declared AI application support review decisions, deadlines, reviewer independence and release binding from redacted saved records without AI or services.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0ccd98bb62d738b407e0947ddbad02a79e5e8591",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T11:40:00Z",
+  "expected_base_commit": "792a8735aedbb429a97c2981cfb8cd6f3807322a",
+  "package_git_blob": "ffda16ae31e507b9dc31cad4c64022862078b528",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
