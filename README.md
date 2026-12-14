@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AssuranceCalendar** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/SENTINEL-SEN-ASSURANCECALENDAR-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.118.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **EvidencePack** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/SENTINEL-SEN-EVIDENCEPACK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.119.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -455,3 +455,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AssuranceCalendar (SEN-OF-23-03) v0.1.0**: Builds a defensive reassessment queue from current saved review evidence, control ownership, evidence freshness and independently approved time-limited exceptions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/SENTINEL-SEN-ASSURANCECALENDAR-001-v0.1.0.zip) · SHA-256 `890628a2c3a5a85e807de592706a6a3390cfaa9e5e8cabd39d949f2684afb8e5`.
 
 [Current catalogue v0.2.118](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.118.json)
+
+- **EvidencePack (SEN-OF-23-01) v0.1.0**: Compiles an owner-routed documentary assurance handoff with exact receipt IDs and missing, stale or rejected evidence grouped by control; no access to systems or evidence contents. [Source](https://github.com/mitty93-lang/SENTINEL/tree/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/SENTINEL-SEN-EVIDENCEPACK-001-v0.1.0.zip) · SHA-256 `b28d2b3560df4a6bfa08b6f7c2106bed9d01bb20d9acd64399027b583bcc4eff`.
+
+[Current catalogue v0.2.119](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.119.json)

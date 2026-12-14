@@ -1,0 +1,23 @@
+{
+  "id": "SEN-EVIDENCEPACK-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Managed assessment platform",
+  "catalogue_ids": [
+    "SEN-OF-23-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/SENTINEL-SEN-EVIDENCEPACK-001-v0.1.0.zip",
+  "package_sha256": "b28d2b3560df4a6bfa08b6f7c2106bed9d01bb20d9acd64399027b583bcc4eff",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compiles an owner-routed documentary assurance handoff with exact receipt IDs and missing, stale or rejected evidence grouped by control; no access to systems or evidence contents.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "67478c4553a0dd49d17a005f5462da48de11d52d",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T06:10:00Z",
+  "expected_base_commit": "51f8a48d98a22ac346d0a678c69944df5b7722d0",
+  "package_git_blob": "354e7dba3f1101718a7434a0ca385be07a5a16eb",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
