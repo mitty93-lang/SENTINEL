@@ -1,0 +1,23 @@
+{
+  "id": "SEN-EVIDENCEBOARD-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Independent validation",
+  "catalogue_ids": [
+    "SEN-OF-17-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip",
+  "package_sha256": "42ed0cc50073a0eaaf4b73784af9c5df2b34e0744ce24f3686ee797aa9a3db32",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Produces a release-readiness evidence and independent sign-off report across required documentary deliverables, exact artifact receipts, freshness and approval quorum, without running systems or releasing anything.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T05:56:47Z",
+  "expected_base_commit": "dd38df94ea143c56ac2f8524b2205a4e20bcc203",
+  "package_git_blob": "dc246b967759c18ebe7abf60484e2177c2b5066c",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

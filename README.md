@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ControlCrosswalk** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/SENTINEL-SEN-CONTROLCROSSWALK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.115.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **EvidenceBoard** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.116.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -443,3 +443,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ControlCrosswalk (SEN-OF-23-02) v0.1.0**: Checks receipt control labels against an explicit administrative crosswalk without accessing evidence contents or third-party platforms. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/SENTINEL-SEN-CONTROLCROSSWALK-001-v0.1.0.zip) · SHA-256 `29f99c27c07914fa30019633f63ab8343e93557de1939ce12513a1d95a9731e4`.
 
 [Current catalogue v0.2.115](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.115.json)
+
+- **EvidenceBoard (SEN-OF-17-03) v0.1.0**: Produces a release-readiness evidence and independent sign-off report across required documentary deliverables, exact artifact receipts, freshness and approval quorum, without running systems or releasing anything. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip) · SHA-256 `42ed0cc50073a0eaaf4b73784af9c5df2b34e0744ce24f3686ee797aa9a3db32`.
+
+[Current catalogue v0.2.116](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.116.json)
