@@ -1,0 +1,23 @@
+{
+  "id": "SEN-OCIBLOBRECEIPT-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Container security review",
+  "catalogue_ids": [
+    "SEN-OF-11-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/SENTINEL-SEN-OCIBLOBRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "1399a21a836fb728744933294a6820f9f5709364d358cba9079e11e9f273e251",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline OCI config/layer integrity verification against actual locally supplied opaque bytes, without executing, unpacking or contacting registries. Existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7f1b752aa7161c1c965324e1f149ec1cd978a596",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T21:26:47Z",
+  "expected_base_commit": "7659b435d154526eab8e335dadd1dd158a49abcc",
+  "package_git_blob": "5af129ee8d92ee3ee0d4e84e26a72c607b6ae7a0",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

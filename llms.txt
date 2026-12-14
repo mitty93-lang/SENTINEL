@@ -694,3 +694,7 @@
 - **CertificateWindow (SEN-OF-14-02) v0.1.0**: Offline actual local X.509 public PEM bytes to dates and hash; explicit renewal threshold without trust testing, host contact or keys. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5c2f8dc158ec0310fed7ccb3bc7b416eb4e76f38/releases/SEN-CERTIFICATEWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5c2f8dc158ec0310fed7ccb3bc7b416eb4e76f38/releases/SEN-CERTIFICATEWINDOW-001/SENTINEL-SEN-CERTIFICATEWINDOW-001-v0.1.0.zip) · SHA-256 `2f244bdfda8f7e0bf527a97460830d55f0f287b49e000dc78c401e8a1c00ca51`.
 
 [Current catalogue v0.2.185](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.185.json)
+
+- **OciBlobReceipt (SEN-OF-11-02) v0.1.0**: Offline OCI config/layer integrity verification against actual locally supplied opaque bytes, without executing, unpacking or contacting registries. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/SENTINEL-SEN-OCIBLOBRECEIPT-001-v0.1.0.zip) · SHA-256 `1399a21a836fb728744933294a6820f9f5709364d358cba9079e11e9f273e251`.
+
+[Current catalogue v0.2.186](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.186.json)
