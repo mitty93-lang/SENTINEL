@@ -1,0 +1,23 @@
+{
+  "id": "SEN-MARKETDENOMINATOR-001",
+  "workstream": "SEN-D18",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Market research",
+  "catalogue_ids": [
+    "SEN-OF-18-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/SENTINEL-SEN-MARKETDENOMINATOR-001-v0.1.0.zip",
+  "package_sha256": "befde9bf4281baae0a584227128eb815c3aac6521f8524bc1268754dd9fe3fa3",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline aggregate defensive-assurance market measure comparability and exact percentage-point change; excludes suppressed or mismatched measurements and all provider or offensive details.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4391cd2e099ed91f4050f5e29e2df6bef12c5b06",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T16:40:00Z",
+  "expected_base_commit": "29acd8f7e041f2e4c7122266f05a6b7f9ab7f386",
+  "package_git_blob": "4d4b210c33f382e3418525c9ea28e7b02d755570",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

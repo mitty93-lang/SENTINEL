@@ -618,3 +618,7 @@
 - **BinaryReceipt (SEN-OF-07-01) v0.1.0**: Offline artifact metadata verification across independent build and reviewer receipts, comparing declared size, digest, chronology and reviewer separation without opening software artifacts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9b6a6077c703a8f5e6ee2f982021c6a46b1a8242/releases/SEN-BINARYRECEIPT-001/SENTINEL-SEN-BINARYRECEIPT-001-v0.1.0.zip) · SHA-256 `e1403acf0a9345717b1f3f03e672b0013f40c7912d6c3d58094e81c12ab0f380`.
 
 [Current catalogue v0.2.166](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.166.json)
+
+- **MarketDenominator (SEN-OF-18-01) v0.1.0**: Offline aggregate defensive-assurance market measure comparability and exact percentage-point change; excludes suppressed or mismatched measurements and all provider or offensive details. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4391cd2e099ed91f4050f5e29e2df6bef12c5b06/releases/SEN-MARKETDENOMINATOR-001/SENTINEL-SEN-MARKETDENOMINATOR-001-v0.1.0.zip) · SHA-256 `befde9bf4281baae0a584227128eb815c3aac6521f8524bc1268754dd9fe3fa3`.
+
+[Current catalogue v0.2.167](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.167.json)
