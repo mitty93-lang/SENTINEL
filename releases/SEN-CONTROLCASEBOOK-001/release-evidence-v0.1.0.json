@@ -1,0 +1,24 @@
+{
+  "id": "SEN-CONTROLCASEBOOK-001",
+  "workstream": "PRISM",
+  "category": "Security control validation",
+  "objective": "Control effectiveness assessment",
+  "catalogue_ids": [
+    "SEN-OF-17-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/12812134bff2e5bc302479fd1990446116e9e6ba/releases/SEN-CONTROLCASEBOOK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/12812134bff2e5bc302479fd1990446116e9e6ba/releases/SEN-CONTROLCASEBOOK-001/SENTINEL-SEN-CONTROLCASEBOOK-001-v0.1.0.zip",
+  "package_sha256": "bda21cb971c364d4fc6ad65a912804010d5f3cf8815900b33b108e6c92fbc2d0",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Builds an owner-routed control review casebook joining required source categories and existing documentary outcomes while preserving failed, missing and contradictory evidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "12812134bff2e5bc302479fd1990446116e9e6ba",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T04:40:00Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "8c42f0661e50c5cc9fdb27ac8d86e52378a073f7",
+  "package_git_blob": "51de45ee8238b1bd08d4ae64f12c7632bb54a884",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
