@@ -1,0 +1,23 @@
+{
+  "id": "SEN-COHORTCOMPASS-001",
+  "workstream": "SEN-D05",
+  "category": "Cyber ranges and training infrastructure",
+  "objective": "Hands-on security training",
+  "catalogue_ids": [
+    "SEN-OF-05-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0f815ab6e33505beb22a6f800f109da43d5951b0/releases/SEN-COHORTCOMPASS-001/SENTINEL-SEN-COHORTCOMPASS-001-v0.1.0.zip",
+  "package_sha256": "61f85476eaac33d49921e4670d383a34f0d48ea4e9f340d05fe8d940decb53b8",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline administrative verification of defensive training module revisions, cohort completion, deadlines and score thresholds from aggregate summary records only.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0f815ab6e33505beb22a6f800f109da43d5951b0",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T14:26:47Z",
+  "expected_base_commit": "c6d06e2f3d7b6b3a1b78a4bd75ba65d87e6b7d08",
+  "package_git_blob": "77ef278a6c8582dcad29ca30607a400b6ac79c46",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
