@@ -1,0 +1,1 @@
+{"schema":1,"cohorts":[{"id":"volunteers","minimum_capacity":4,"formats":["large-print"],"required_roles":["facilitator"]}],"sessions":[{"id":"discussion-a","cohort":"volunteers","day":"2026-12-18","capacity":8,"formats":["large-print"],"assignments":[{"role":"facilitator","team":"training"}]}]}
