@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **CitationAsOf** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/SENTINEL-SEN-CITATIONASOF-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.171.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **DebriefFollowup** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/SENTINEL-SEN-DEBRIEFFOLLOWUP-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.172.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -667,3 +667,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CitationAsOf (SEN-CY-24-01) v0.1.0**: Local historical policy citation metadata reconciliation using as-of dates and declared archives; no legal interpretation, trade actions, technology classification or live access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4883e575802d33122789841c2f5a9b30e5233cad/releases/SEN-CITATIONASOF-001/SENTINEL-SEN-CITATIONASOF-001-v0.1.0.zip) · SHA-256 `d0636bc81cefa7a594b7db6744b5e09d3d4649ea687ccf0c029536155f1084ac`.
 
 [Current catalogue v0.2.171](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.171.json)
+
+- **DebriefFollowup (SEN-OF-05-03) v0.1.0**: Offline classroom debrief closure tracking using prerequisite graph validation, owner independence and timing, no operational course content. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/SENTINEL-SEN-DEBRIEFFOLLOWUP-001-v0.1.0.zip) · SHA-256 `e4a97fee5ff037ecbbed8021f6e4e5f9bf0ec4c3c25b5edc658fa4f4326d9673`.
+
+[Current catalogue v0.2.172](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.172.json)

@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DEBRIEFFOLLOWUP-001",
+  "workstream": "SEN-D05",
+  "category": "Cyber ranges and training infrastructure",
+  "objective": "Exercise facilitation",
+  "catalogue_ids": [
+    "SEN-OF-05-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/SENTINEL-SEN-DEBRIEFFOLLOWUP-001-v0.1.0.zip",
+  "package_sha256": "e4a97fee5ff037ecbbed8021f6e4e5f9bf0ec4c3c25b5edc658fa4f4326d9673",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline classroom debrief closure tracking using prerequisite graph validation, owner independence and timing, no operational course content.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d4123f7decfd455beabee98d0edceed7209a50d6",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T17:56:47Z",
+  "expected_base_commit": "6e1c2a17918055af29ce7c35aa5294724ea9e855",
+  "package_git_blob": "3bfe5d240328dba9c1bab656f909e0f1edd5f07a",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
