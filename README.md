@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestoreHorizon** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/SENTINEL-SEN-RESTOREHORIZON-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.175.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **StrataPlan** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/SENTINEL-SEN-STRATAPLAN-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.176.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -683,3 +683,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RestoreHorizon (SEN-OF-11-03) v0.1.0**: Offline tabletop recovery dependency horizon and critical path using declared durations; extension of an existing covered ID without system access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/SENTINEL-SEN-RESTOREHORIZON-001-v0.1.0.zip) · SHA-256 `2a1be93d648ef6032541a98634fe24d1c90abc1bdc48c3aacabbaba0c23ff20a`.
 
 [Current catalogue v0.2.175](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.175.json)
+
+- **StrataPlan (SEN-OF-22-03) v0.1.0**: Offline fixed-budget stratified documentary review allocation with explicit minimums and exact proportional remainder. Extends existing coverage, no additional catalogue ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/SENTINEL-SEN-STRATAPLAN-001-v0.1.0.zip) · SHA-256 `5646800710a3bdcc93e170083fe0cc6b4126ce76dafe3e3048d0517394a8ccdb`.
+
+[Current catalogue v0.2.176](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.176.json)

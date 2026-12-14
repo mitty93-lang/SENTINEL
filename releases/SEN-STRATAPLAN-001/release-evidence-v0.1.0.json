@@ -1,0 +1,23 @@
+{
+  "id": "SEN-STRATAPLAN-001",
+  "workstream": "SEN-D22",
+  "category": "Independent technical assurance",
+  "objective": "Security test quality review",
+  "catalogue_ids": [
+    "SEN-OF-22-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/03ee2f2b5796f38a5d72745645bc65c3aafeff1a/releases/SEN-STRATAPLAN-001/SENTINEL-SEN-STRATAPLAN-001-v0.1.0.zip",
+  "package_sha256": "5646800710a3bdcc93e170083fe0cc6b4126ce76dafe3e3048d0517394a8ccdb",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline fixed-budget stratified documentary review allocation with explicit minimums and exact proportional remainder. Extends existing coverage, no additional catalogue ID.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "03ee2f2b5796f38a5d72745645bc65c3aafeff1a",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T18:56:47Z",
+  "expected_base_commit": "9b7ca7fe46744ac1346da522a6f0ca8a0d25c14a",
+  "package_git_blob": "a9f1dad83ff357be94cdf0c5f94104e68c68c3f7",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
