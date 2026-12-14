@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **DependencyCountersign** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/SENTINEL-SEN-DEPENDENCYCOUNTERSIGN-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.148.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **APIReceiptMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/SENTINEL-SEN-APIRECEIPTMATRIX-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.149.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -575,3 +575,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DependencyCountersign (SEN-OF-09-01) v0.1.0**: Offline evidence reconciliation for abstract inter-zone change dependencies, reviewing revision-matched and unexpired owner and independent approvals without examining network state. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/SENTINEL-SEN-DEPENDENCYCOUNTERSIGN-001-v0.1.0.zip) · SHA-256 `8be61d37477761f876dbe343beab2bdd9308ee0cf5f2e860636335f8714a0277`.
 
 [Current catalogue v0.2.148](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.148.json)
+
+- **APIReceiptMatrix (SEN-OF-13-01) v0.1.0**: Offline Android candidate handoff review joining declared API support bands with saved digest-bound validation receipts and independent approval; no APK or device access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/SENTINEL-SEN-APIRECEIPTMATRIX-001-v0.1.0.zip) · SHA-256 `9c2576de420f7e8a71b7014102429465c5ed7cd5755a93028fc7e5fb20f39345`.
+
+[Current catalogue v0.2.149](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.149.json)

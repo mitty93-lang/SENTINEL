@@ -1,0 +1,23 @@
+{
+  "id": "SEN-APIRECEIPTMATRIX-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Android assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/SENTINEL-SEN-APIRECEIPTMATRIX-001-v0.1.0.zip",
+  "package_sha256": "9c2576de420f7e8a71b7014102429465c5ed7cd5755a93028fc7e5fb20f39345",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline Android candidate handoff review joining declared API support bands with saved digest-bound validation receipts and independent approval; no APK or device access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T12:10:00Z",
+  "expected_base_commit": "c3f6115329ae3285baf790d7999110dce1ff9a4c",
+  "package_git_blob": "5340931ddfd1b4a8389120d373a50207ec2e38e6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
