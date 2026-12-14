@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **iOSPrivacyDesk** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/SENTINEL-SEN-IOSPRIVACYDESK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.125.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **OversightChain** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/SENTINEL-SEN-OVERSIGHTCHAIN-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.126.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -483,3 +483,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **iOSPrivacyDesk (SEN-OF-13-02) v0.1.0**: Compares authorized converted iOS privacy declarations from the app and expected SDKs against user-selected data, purpose and API-use policies without opening packages, accessing devices or calling services. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5d4abe2ca44858bb40a2493b97f47f2b1af4b836/releases/SEN-IOSPRIVACYDESK-001/SENTINEL-SEN-IOSPRIVACYDESK-001-v0.1.0.zip) · SHA-256 `558791c1f2c2282c92d01190d4bc27a0e30fffade3df280b6070db847cf0380e`.
 
 [Current catalogue v0.2.125](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.125.json)
+
+- **OversightChain (SEN-OF-24-02) v0.1.0**: Audits saved administrative procurement stages for authorized role labels, independence, chronology and required receipts, without accepting bids or contacting suppliers. [Source](https://github.com/mitty93-lang/SENTINEL/tree/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/SENTINEL-SEN-OVERSIGHTCHAIN-001-v0.1.0.zip) · SHA-256 `d4648feb73c4c120e7368688c5cc24a9488907c92abdce7080b2e2c357c3c523`.
+
+[Current catalogue v0.2.126](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.126.json)

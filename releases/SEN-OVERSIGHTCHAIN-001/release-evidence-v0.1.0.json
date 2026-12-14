@@ -1,0 +1,23 @@
+{
+  "id": "SEN-OVERSIGHTCHAIN-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Public procurement oversight",
+  "catalogue_ids": [
+    "SEN-OF-24-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/eeb1b6ac3e9c395554c7cd812dc6438162ae833b/releases/SEN-OVERSIGHTCHAIN-001/SENTINEL-SEN-OVERSIGHTCHAIN-001-v0.1.0.zip",
+  "package_sha256": "d4648feb73c4c120e7368688c5cc24a9488907c92abdce7080b2e2c357c3c523",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Audits saved administrative procurement stages for authorized role labels, independence, chronology and required receipts, without accepting bids or contacting suppliers.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "eeb1b6ac3e9c395554c7cd812dc6438162ae833b",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T05:10:00Z",
+  "expected_base_commit": "19a564ede6fa3413323db67b936b19ea02cbd9ac",
+  "package_git_blob": "8234f1e7999b41828ecd2587729125ba7bfa7c57",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
