@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RoleDelta** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/SENTINEL-SEN-ROLEDELTA-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.151.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **DataPurposeSlate** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/SENTINEL-SEN-DATAPURPOSESLATE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.152.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -587,3 +587,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RoleDelta (SEN-OF-10-03) v0.1.0**: Offline proposed role-function matrix comparison with exact per-change reviewed evidence, ownership transfer holds and self-approval detection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fd0aa4a9b983a979e6ab0f0fe9ef0360281ef7c7/releases/SEN-ROLEDELTA-001/SENTINEL-SEN-ROLEDELTA-001-v0.1.0.zip) · SHA-256 `380b0dbf226ae2f44b75a23d6f5c6d7457ce11cd68e0fc6ba16ddec97bfc3e40`.
 
 [Current catalogue v0.2.151](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.151.json)
+
+- **DataPurposeSlate (SEN-OF-15-02) v0.1.0**: Offline declared documentation-assistant data-purpose and retention policy reconciliation with current independent release review receipts. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/SENTINEL-SEN-DATAPURPOSESLATE-001-v0.1.0.zip) · SHA-256 `3756630709425d5935fea38ec2a8f4c05a0eed1fe6ab440576d2cc3982032d8d`.
+
+[Current catalogue v0.2.152](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.152.json)

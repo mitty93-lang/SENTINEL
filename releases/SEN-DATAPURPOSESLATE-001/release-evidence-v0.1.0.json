@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DATAPURPOSESLATE-001",
+  "workstream": "SEN-D15",
+  "category": "AI and agent security evaluation",
+  "objective": "Agent security review",
+  "catalogue_ids": [
+    "SEN-OF-15-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0caf87560a6197e3697e193fbbc7d23b65606a51/releases/SEN-DATAPURPOSESLATE-001/SENTINEL-SEN-DATAPURPOSESLATE-001-v0.1.0.zip",
+  "package_sha256": "3756630709425d5935fea38ec2a8f4c05a0eed1fe6ab440576d2cc3982032d8d",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline declared documentation-assistant data-purpose and retention policy reconciliation with current independent release review receipts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0caf87560a6197e3697e193fbbc7d23b65606a51",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T12:56:47Z",
+  "expected_base_commit": "d0b324141816cbbb2659dde5dee7eadc8cc183bf",
+  "package_git_blob": "92db021194805763d9579a576078b207db945493",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
