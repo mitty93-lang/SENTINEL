@@ -1,0 +1,2131 @@
+{
+  "schema": "sentinel-catalogue-v1",
+  "status": "Additive release catalogue: 121 published verified increments.",
+  "entries": [
+    {
+      "id": "SEN-PRISM-001",
+      "workstream": "PRISM",
+      "category": "Control coverage validation",
+      "objective": "Compare declared expectations with synthetic test results",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip",
+      "package_sha256": "91ddb3069ea522ae5966daf7381b36c882d7cb457d0ca183cdbaa16f376e7870",
+      "tests": "9 unit tests including 3 CLI paths passed",
+      "coverage": "synthetic fixture comparison only",
+      "commit": "6a5a94724f6d86606137464a83fac89a7401a2de",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "integrity": "21/21 publication blobs matched; 14-file ZIP reproduced and verified; public repository visibility confirmed",
+      "indexing_status": "not submitted"
+    },
+    {
+      "id": "SEN-MIRROR-001",
+      "workstream": "MIRROR",
+      "category": "Adversarial simulation",
+      "objective": "Replay synthetic security events in offline fixtures",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7efd0408f2c0f03482b87f98cb2e29df32c43ee7/releases/SEN-MIRROR-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7efd0408f2c0f03482b87f98cb2e29df32c43ee7/releases/SEN-MIRROR-001/SENTINEL-SEN-MIRROR-001-v0.1.0.zip",
+      "package_sha256": "ebc2bc2ffe269cfb1385cb3aaea0e520096b50f8a4d7923728b4535a0d4ad5d8",
+      "tests": "5 executed tests passed from source and extracted ZIP",
+      "coverage": "Operational timed or immediate playback of inert, explicitly synthetic JSONL event records for offline exercises.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "7efd0408f2c0f03482b87f98cb2e29df32c43ee7"
+    },
+    {
+      "id": "SEN-RANGE-001",
+      "workstream": "RANGE",
+      "category": "Cyber range support",
+      "objective": "Validate isolated lab configuration and fixture integrity",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/03fae54c0bf9678aaacef64d0f779cb6002e2e06/releases/SEN-RANGE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/03fae54c0bf9678aaacef64d0f779cb6002e2e06/releases/SEN-RANGE-001/SENTINEL-SEN-RANGE-001-v0.1.0.zip",
+      "package_sha256": "9b7439bbe43a6b740f7eb2126eede2bcdf139dc3f0995153478ed9f2cfcc095c",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline preflight of declared range networking and local fixture hashes; no runtime isolation claims.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "03fae54c0bf9678aaacef64d0f779cb6002e2e06"
+    },
+    {
+      "id": "SEN-AUDIT-001",
+      "workstream": "AUDIT",
+      "category": "Assessment reporting",
+      "objective": "Generate findings from authorized local assessment evidence",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/SENTINEL-SEN-AUDIT-001-v0.1.0.zip",
+      "package_sha256": "c503d8cb377ab6baea97854c14c2553cc1d93069ddb953933bf59083673145a7",
+      "tests": "7 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline typed control findings from supplied JSON observations and policy; separate missing and failed evidence.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "654749f5086ca11c3af120e0a02379982895a590"
+    },
+    {
+      "id": "SEN-RECON-001",
+      "workstream": "RECON",
+      "category": "Asset inventory analysis",
+      "objective": "Normalize user-provided authorized inventory exports",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/da1edd042ffd123f32d3c6689066881645643ee3/releases/SEN-RECON-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/da1edd042ffd123f32d3c6689066881645643ee3/releases/SEN-RECON-001/SENTINEL-SEN-RECON-001-v0.1.0.zip",
+      "package_sha256": "f7e928cdc558733c4afaa6dd7e45e4ed4a6ca3a94397dffb32535706b147f335",
+      "tests": "5 executed tests passed from source and extracted ZIP",
+      "coverage": "Operational transformation of local CSV exports into deterministic inventory JSONL without network access.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "da1edd042ffd123f32d3c6689066881645643ee3"
+    },
+    {
+      "id": "SEN-VECTOR-001",
+      "workstream": "VECTOR",
+      "category": "Vulnerability research support",
+      "objective": "Analyze public vulnerability metadata and local remediation evidence",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f50e65a15852ed3d19fcdf373ead215a455bd546/releases/SEN-VECTOR-001/SENTINEL-SEN-VECTOR-001-v0.1.0.zip",
+      "package_sha256": "7af0bff595411d2d6cdb24190b0cdfa8b18625967aa350da215e6391fa5a5a83",
+      "tests": "7 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline comparison of supplied public advisory identifiers and local closure receipt records; no assets probed or vulnerabilities reproduced.",
+      "artifact_commit": "f50e65a15852ed3d19fcdf373ead215a455bd546",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0"
+    },
+    {
+      "id": "SEN-FUZZ-001",
+      "workstream": "FUZZ",
+      "category": "Robustness testing",
+      "objective": "Test project-owned toy parsers with bounded synthetic input",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2d4286a7f59db5cede05566d6270b3f6b8b38ca7/releases/SEN-FUZZ-001/SENTINEL-SEN-FUZZ-001-v0.1.0.zip",
+      "package_sha256": "32831a0a7296e9278d539582fe4abc400324094da798bb18bd84f5cc29656903",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Bounded local conformance checks for the bundled finite toy color-tile parser, without external targets or corpus input.",
+      "artifact_commit": "2d4286a7f59db5cede05566d6270b3f6b8b38ca7",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0"
+    },
+    {
+      "id": "SEN-REVERSE-001",
+      "workstream": "REVERSE",
+      "category": "Binary evidence inspection",
+      "objective": "Extract hashes and file metadata from user-provided samples without execution",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/83005f3aa4825b2dd410a4b1f4710eff55d6b32a/releases/SEN-REVERSE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/83005f3aa4825b2dd410a4b1f4710eff55d6b32a/releases/SEN-REVERSE-001/SENTINEL-SEN-REVERSE-001-v0.1.0.zip",
+      "package_sha256": "2cd845e0e1c7bba6ead14684d7b975db81629463cf695df3e28c451c5b01e812",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Static SHA-256 and filesystem metadata extraction from explicit local inputs without execution.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "83005f3aa4825b2dd410a4b1f4710eff55d6b32a"
+    },
+    {
+      "id": "SEN-WEB-001",
+      "workstream": "WEB",
+      "category": "Web and API assessment",
+      "objective": "Validate local OpenAPI schemas and fixture-based access policies",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/35e2b3bf5564b3b0c9b4d63ae451580d22d51469/releases/SEN-WEB-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/35e2b3bf5564b3b0c9b4d63ae451580d22d51469/releases/SEN-WEB-001/SENTINEL-SEN-WEB-001-v0.1.0.zip",
+      "package_sha256": "00935f2936e10d27644fdc0ce1be05dfeefb9009d932850fd8f3aedbbd137421",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Check effective OpenAPI 3.0 authentication semantics and operation fixture coverage from local JSON; no network or runtime authorization validation.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "35e2b3bf5564b3b0c9b4d63ae451580d22d51469"
+    },
+    {
+      "id": "SEN-WIRE-001",
+      "workstream": "WIRE",
+      "category": "Network protocol assessment",
+      "objective": "Analyze offline synthetic traffic and configuration evidence",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f7e44c3697de08dc97b74c082e0bf177cc3fff3f/releases/SEN-WIRE-001/SENTINEL-SEN-WIRE-001-v0.1.0.zip",
+      "package_sha256": "a373e9f91c1aa7bd98ddb452c574f5d8759ccfe7f7555649839ed86950ed7617",
+      "tests": "8 executed tests passed from source and extracted ZIP",
+      "coverage": "CSV flow and dual-stack CIDR policy validation; aggregate offline results",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f7e44c3697de08dc97b74c082e0bf177cc3fff3f"
+    },
+    {
+      "id": "SEN-IDENTITY-001",
+      "workstream": "IDENTITY",
+      "category": "Identity security assessment",
+      "objective": "Evaluate exported access-control configuration",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/95aba5091fbd1b3e4a173b7f349d2faf9a534ae3/releases/SEN-IDENTITY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/95aba5091fbd1b3e4a173b7f349d2faf9a534ae3/releases/SEN-IDENTITY-001/SENTINEL-SEN-IDENTITY-001-v0.1.0.zip",
+      "package_sha256": "bbbebcdef9fa9d1bf93bfdfd24f0b5419e9b33ae335bd07171f5234772b22873",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Local recomputation of exact access decisions with nested membership, deny precedence, and expectation comparison.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "95aba5091fbd1b3e4a173b7f349d2faf9a534ae3"
+    },
+    {
+      "id": "SEN-CLOUD-001",
+      "workstream": "CLOUD",
+      "category": "Cloud assessment",
+      "objective": "Inspect exported infrastructure-as-code configuration",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/328b17bc6aeec271dabcc7cc957c3218386f5b57/releases/SEN-CLOUD-001/SENTINEL-SEN-CLOUD-001-v0.1.0.zip",
+      "package_sha256": "2358b7b160eaa9ba74c0732f383c3b3dd23b3ed3480593134384892a9106ae1c",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline JSON inspection for explicit S3 public access block, encryption and versioning.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "328b17bc6aeec271dabcc7cc957c3218386f5b57"
+    },
+    {
+      "id": "SEN-SILICON-001",
+      "workstream": "SILICON",
+      "category": "Firmware assessment",
+      "objective": "Compare authorized acquired firmware evidence",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/68c54955adf13a44b1652bc369b67ed9013dd252/releases/SEN-SILICON-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/68c54955adf13a44b1652bc369b67ed9013dd252/releases/SEN-SILICON-001/SENTINEL-SEN-SILICON-001-v0.1.0.zip",
+      "package_sha256": "e0d1699fc1f1a1d88a3695887dd4fa4ff2088ec1c23e200ff14ef1b8e842928f",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Compare two authorized acquired files by SHA-256, byte-offset differences, and changed block ranges, without executing or decoding contents.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "68c54955adf13a44b1652bc369b67ed9013dd252"
+    },
+    {
+      "id": "SEN-MOBILE-001",
+      "workstream": "MOBILE",
+      "category": "Mobile assessment",
+      "objective": "Evaluate static application permission manifests",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c88b565732e7ab26db240c888172f902a23bc32d/releases/SEN-MOBILE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c88b565732e7ab26db240c888172f902a23bc32d/releases/SEN-MOBILE-001/SENTINEL-SEN-MOBILE-001-v0.1.0.zip",
+      "package_sha256": "5d10eb971da112f8f312b80036e367f1c02cb265d32fad770c66224cc92488fa",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Enforce SDK-specific policy fixtures on permission declarations in local merged Android XML.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "c88b565732e7ab26db240c888172f902a23bc32d"
+    },
+    {
+      "id": "SEN-CIPHER-001",
+      "workstream": "CIPHER",
+      "category": "Cryptographic assessment",
+      "objective": "Check configuration and known-answer test vectors",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3db6fda6a91c0609410fa39982c7796865a21bf4/releases/SEN-CIPHER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3db6fda6a91c0609410fa39982c7796865a21bf4/releases/SEN-CIPHER-001/SENTINEL-SEN-CIPHER-001-v0.1.0.zip",
+      "package_sha256": "139f5378647a15f998793abceb20491e0eed620a23ef3f88038f688042818bc1",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Check HMAC-SHA-2 profile settings and validated known-answer vectors on local runtime.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3db6fda6a91c0609410fa39982c7796865a21bf4"
+    },
+    {
+      "id": "SEN-AGENT-001",
+      "workstream": "AGENT",
+      "category": "AI security assessment",
+      "objective": "Evaluate sandboxed synthetic prompt and tool-policy test cases",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ce671f0739350b0b7f8d152016246bb6749a7366/releases/SEN-AGENT-001/SENTINEL-SEN-AGENT-001-v0.1.0.zip",
+      "package_sha256": "c84be4e5203aa489c9b976789e216ed81985a1887a23ce98f52b8dc3ca2cd137",
+      "tests": "7 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline validation of normalized sandbox tool policy decisions and observed execution, without model or tool invocations.",
+      "artifact_commit": "ce671f0739350b0b7f8d152016246bb6749a7366",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0"
+    },
+    {
+      "id": "SEN-HUMAN-001",
+      "workstream": "HUMAN",
+      "category": "Awareness assessment",
+      "objective": "Generate non-deceptive training and synthetic exercises",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c8f9c7c26d81325d1e5603aac7959e7c4437f26f/releases/SEN-HUMAN-001/SENTINEL-SEN-HUMAN-001-v0.1.0.zip",
+      "package_sha256": "0effa4fbbe33b52d7884efbababdaab7482815fbb7a14e1fb984cfef3e8a8afc",
+      "tests": "6 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline rendering and scoring of labeled non-deceptive tabletop exercises; no participants contacted.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "c8f9c7c26d81325d1e5603aac7959e7c4437f26f"
+    },
+    {
+      "id": "SEN-LEDGER-001",
+      "workstream": "LEDGER",
+      "category": "Market accountability",
+      "objective": "Organize cited public historical aggregate disclosures",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d5f63fc5e5204f3f36710d13c44b41cf449a9fbc/releases/SEN-LEDGER-001/SENTINEL-SEN-LEDGER-001-v0.1.0.zip",
+      "package_sha256": "cc16b57140d42d28c19aa5af1e6c14a3e9d9244f3cca4ed24f10899cc27134b6",
+      "tests": "7 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline grouping and comparison of cited historical annual public aggregates; preserves per-record citations.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d5f63fc5e5204f3f36710d13c44b41cf449a9fbc"
+    },
+    {
+      "id": "SEN-EROSION-001",
+      "workstream": "EROSION",
+      "category": "Detection validation",
+      "objective": "Evaluate rules against benign synthetic telemetry",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955/releases/SEN-EROSION-001/SENTINEL-SEN-EROSION-001-v0.1.0.zip",
+      "package_sha256": "c074d2f90677c05f0a854b473b052f2ee7f9727be50764ad2a5f849f3db42bb1",
+      "tests": "5 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline confusion metrics and case mismatches for labeled benign detector observations.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "b7dc9e1b2ca6cfa9fe5db40c05eef11c00b80955"
+    },
+    {
+      "id": "SEN-EQUITY-001",
+      "workstream": "EQUITY",
+      "category": "Assessment accessibility",
+      "objective": "Compare assessment coverage and cost from user-supplied data",
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4afbde79ec1684f14be50106de4efbd8b23c71d8/releases/SEN-EQUITY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4afbde79ec1684f14be50106de4efbd8b23c71d8/releases/SEN-EQUITY-001/SENTINEL-SEN-EQUITY-001-v0.1.0.zip",
+      "package_sha256": "e84e692c8c00cb1c03117cbc3faa27b34046eec9c1e9d882cf94ee2aa2f04d49",
+      "tests": "7 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline CSV comparison of coverage, unassessed controls and exact costs from authorized user-supplied data",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "4afbde79ec1684f14be50106de4efbd8b23c71d8"
+    },
+    {
+      "id": "SEN-INTAKE-001",
+      "workstream": "LEDGER",
+      "category": "Market corpus audit",
+      "objective": "Validate ATT&CK-derived corpus integrity, mapping coverage, demand-scale comparability, and model provenance without inferring market absence.",
+      "catalogue_ids": [
+        "SEN-CY-18-01",
+        "SEN-LEDGER-001"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_path": "releases/SEN-INTAKE-001/v0.1.0",
+      "package_path": "releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip",
+      "package_sha256": "886dfc4156860a04e9314eb1155a0d1495f492ea96cbc882574b65f29582f05f",
+      "tests": "4 unit tests passed; deterministic package rebuild; clean extraction checksum verification; real archive audit passed",
+      "coverage": "Supplied archive structure only; not a market census, provider inventory, or validated classifier.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0; MITRE ATT&CK terms and exact notice included in candidate package and generated reports.",
+      "publication_state": "published_verified",
+      "public_commit": "8c117f8401552fde53ca870985257368ea278a29",
+      "public_url": "https://github.com/mitty93-lang/SENTINEL/tree/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8c117f8401552fde53ca870985257368ea278a29/releases/SEN-INTAKE-001/SENTINEL-SEN-INTAKE-001-v0.1.0.zip"
+    },
+    {
+      "id": "SEN-IMPORT-001",
+      "workstream": "IMPORT",
+      "category": "Assessment software platforms and integration",
+      "objective": "Normalize and merge authorized local assessment evidence exports",
+      "catalogue_ids": [
+        "SEN-CY-23-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8074a871dd7098d0a672d811518f3280392016c8/releases/SEN-IMPORT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8074a871dd7098d0a672d811518f3280392016c8/releases/SEN-IMPORT-001/SENTINEL-SEN-IMPORT-001-v0.1.0.zip",
+      "package_sha256": "ac4fcc4409f095e603f349f65154e9cfddb353aef1f693bb7af16c544f1e4901",
+      "tests": "11 executed tests passed from source and extracted ZIP",
+      "coverage": "SARIF 2.1.0 subset to normalized JSON; deduplicates matching observations while retaining source hashes and severity conflicts.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "8074a871dd7098d0a672d811518f3280392016c8"
+    },
+    {
+      "id": "SEN-LEARN-001",
+      "workstream": "LEARN",
+      "category": "Human-factor security assessment",
+      "objective": "Compare matched training outcomes using anonymous aggregate counts",
+      "catalogue_ids": [
+        "SEN-CY-16-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6e9608ca48218fa32b66354e4f040b13d60f17a4/releases/SEN-LEARN-001/SENTINEL-SEN-LEARN-001-v0.1.0.zip",
+      "package_sha256": "fcd4e595e5adb91336387e740759fa476a11bd838800abf2197be0674ec5d836",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Produces SVG and JSON pre/post cohort comparisons from aggregate paired outcomes with small-cohort suppression.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6e9608ca48218fa32b66354e4f040b13d60f17a4"
+    },
+    {
+      "id": "SEN-KIT-001",
+      "workstream": "KIT",
+      "category": "Cyber ranges and training infrastructure",
+      "objective": "Reproduce the exact passive materials used in a classroom exercise",
+      "catalogue_ids": [
+        "SEN-CY-05-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/456e3159e7a9b1718b8dae7eeb749c834efe8570/releases/SEN-KIT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/456e3159e7a9b1718b8dae7eeb749c834efe8570/releases/SEN-KIT-001/SENTINEL-SEN-KIT-001-v0.1.0.zip",
+      "package_sha256": "bbf514179980c30c152d6d44d51d0f9a6a79ffe9d46abdaf9054a1c40db7e6a2",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Captures and restores passive classroom materials in a fresh directory using a pinned, content-addressed lock.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "456e3159e7a9b1718b8dae7eeb749c834efe8570"
+    },
+    {
+      "id": "SEN-CRYPTOINV-001",
+      "workstream": "CRYPTOINV",
+      "category": "Cryptographic implementation assessment",
+      "objective": "Inventory declared algorithms, component versions and evidence for migration review",
+      "catalogue_ids": [
+        "SEN-CY-14-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9e63cc3aed97deb96f6d55045bda5d827ac2ebf1/releases/SEN-CRYPTOINV-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9e63cc3aed97deb96f6d55045bda5d827ac2ebf1/releases/SEN-CRYPTOINV-001/SENTINEL-SEN-CRYPTOINV-001-v0.1.0.zip",
+      "package_sha256": "d78d2b243bed87161a20983a0e3d7dc4d5c63678fdfdcc95589617284aa99427",
+      "tests": "11 executed tests passed from source and extracted ZIP",
+      "coverage": "Compiles declared cryptography usage into versioned inventory and policy-directed review rows, retaining source digests and evidence IDs.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "9e63cc3aed97deb96f6d55045bda5d827ac2ebf1"
+    },
+    {
+      "id": "SEN-CALENDAR-001",
+      "workstream": "CALENDAR",
+      "category": "Vulnerability disclosure and bug bounty services",
+      "objective": "Export declared case milestones as an importable all-day calendar",
+      "catalogue_ids": [
+        "SEN-CY-21-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2630c70c32f9d3c02d589aadd671263476b6584d/releases/SEN-CALENDAR-001/SENTINEL-SEN-CALENDAR-001-v0.1.0.zip",
+      "package_sha256": "1307b46fe2a00e6a3dd6a64d74b50514164f94933d8b4b3c0e691d8ec4574e95",
+      "tests": "10 executed tests passed from source and extracted ZIP",
+      "coverage": "Emits RFC 5545 all-day milestones with stable UIDs, explicitly supplied revisions and opaque case IDs.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "2630c70c32f9d3c02d589aadd671263476b6584d"
+    },
+    {
+      "id": "SEN-TRACE-001",
+      "workstream": "TRACE",
+      "category": "Independent technical assurance",
+      "objective": "Convert declared requirements and test evidence references to a bidirectional trace matrix",
+      "catalogue_ids": [
+        "SEN-CY-22-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/SENTINEL-SEN-TRACE-001-v0.1.0.zip",
+      "package_sha256": "9f3bd0ad3da6b5c598f57e14164a06210217270e5c77b7c3c06867724f29e0fb",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Exports stable JSON and CSV trace matrices with both index directions, supplied test outcomes and missing-link rows.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "2a4d8e553d6d6f9060cf333a1ea173edd1bc327f"
+    },
+    {
+      "id": "SEN-LINEAGE-001",
+      "workstream": "LINEAGE",
+      "category": "Hardware, firmware and platform security assessment",
+      "objective": "Create a firmware provenance handoff from declared release metadata",
+      "catalogue_ids": [
+        "SEN-CY-12-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8d967327a79f48557295985cc380785fcd3355c4/releases/SEN-LINEAGE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8d967327a79f48557295985cc380785fcd3355c4/releases/SEN-LINEAGE-001/SENTINEL-SEN-LINEAGE-001-v0.1.0.zip",
+      "package_sha256": "ce897bb1ec9979b078deb30bf0b3f846f99ae3bea85b73854631bc623cbde08d",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Constructs a release-chain receipt with exact predecessor digests, declared anchor evidence, and explicit lineage gaps.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "8d967327a79f48557295985cc380785fcd3355c4"
+    },
+    {
+      "id": "SEN-BUDGET-001",
+      "workstream": "BUDGET",
+      "category": "Assessment economics and accessibility",
+      "objective": "Allocate a fixed analyst-minute budget across user-declared defensive review tasks",
+      "catalogue_ids": [
+        "SEN-CY-20-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10/releases/SEN-BUDGET-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10/releases/SEN-BUDGET-001/SENTINEL-SEN-BUDGET-001-v0.1.0.zip",
+      "package_sha256": "aac942ac7ad45fe6c4e75364702345576436d62596a28d110debea14a1bd3500",
+      "tests": "10 executed tests passed from source and extracted ZIP",
+      "coverage": "Selects the exact highest-value feasible review portfolio after reserving required work, with explicit unused capacity and exclusions.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10"
+    },
+    {
+      "id": "SEN-ROLLOUT-001",
+      "workstream": "ROLLOUT",
+      "category": "Cloud and container security assessment",
+      "objective": "Reconcile intended rollout digests and replica counts against local deployment evidence",
+      "catalogue_ids": [
+        "SEN-CY-11-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1f8c35d8ecdf6791967be473f75cf1f50a6198a5/releases/SEN-ROLLOUT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1f8c35d8ecdf6791967be473f75cf1f50a6198a5/releases/SEN-ROLLOUT-001/SENTINEL-SEN-ROLLOUT-001-v0.1.0.zip",
+      "package_sha256": "9ee16e5867a780b03f44b3ee34b9dbc0132cff59e8b78320b81c74221459d05f",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Emits an offline rollout receipt with matching, changed and unknown digests, replica shortfalls or excess and unplanned targets.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "1f8c35d8ecdf6791967be473f75cf1f50a6198a5"
+    },
+    {
+      "id": "SEN-COVERAGE-001",
+      "workstream": "COVERAGE",
+      "category": "Software robustness and fuzz testing",
+      "objective": "Merge existing test coverage exports without executing software under test",
+      "catalogue_ids": [
+        "SEN-CY-06-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3ba19f5bcca607e20f0a4119775a93944596c624/releases/SEN-COVERAGE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3ba19f5bcca607e20f0a4119775a93944596c624/releases/SEN-COVERAGE-001/SENTINEL-SEN-COVERAGE-001-v0.1.0.zip",
+      "package_sha256": "acea67fc14bdf085b334420717850ab33b4173e7bcb9741b59460c37127b9894",
+      "tests": "9 executed tests passed from source and extracted ZIP",
+      "coverage": "Parses local Cobertura line records into a deterministic coverage union in JSON or LCOV, excluding duplicate hits and method-level line lists.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3ba19f5bcca607e20f0a4119775a93944596c624"
+    },
+    {
+      "id": "SEN-GRANT-001",
+      "workstream": "GRANT",
+      "category": "Identity and access security assessment",
+      "objective": "Reconcile changes between two direct grant exports against exact approved change records",
+      "catalogue_ids": [
+        "SEN-CY-10-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0d8bece306e6eb3e233db291ba2602834f92350b/releases/SEN-GRANT-001/SENTINEL-SEN-GRANT-001-v0.1.0.zip",
+      "package_sha256": "7cb4973d98dc3a27559485a5b7550c56e49f178668b305464056be85d25b5eb8",
+      "tests": "10 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline before/after reconciliation distinguishes exact matches, incomplete approval windows, unexplained changes and approvals not observed.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "0d8bece306e6eb3e233db291ba2602834f92350b"
+    },
+    {
+      "id": "SEN-CERT-001",
+      "workstream": "CERT",
+      "category": "Cryptographic implementation assessment",
+      "objective": "Verify exported TLS server certificate paths, exact service identities, and renewal dates",
+      "catalogue_ids": [
+        "SEN-CY-14-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1cc112240db9bf5366512a8e4b2f7464bff41fdd/releases/SEN-CERT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1cc112240db9bf5366512a8e4b2f7464bff41fdd/releases/SEN-CERT-001/SENTINEL-SEN-CERT-001-v0.1.0.zip",
+      "package_sha256": "b151d677a25478a38d144ca3dfe9d6c9e451074b5b36ac75525a36bb0f21bce0",
+      "tests": "12 executed tests passed from source and extracted ZIP",
+      "coverage": "Offline batch validation uses explicitly supplied CA roots and UTC time. JSON and CSV reports retain evidence fingerprints. No live connections or revocation queries.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "1cc112240db9bf5366512a8e4b2f7464bff41fdd"
+    },
+    {
+      "id": "SEN-COMPOSE-001",
+      "workstream": "COMPOSE",
+      "category": "Cloud and container security assessment",
+      "objective": "Inventory declared privilege, isolation and filesystem settings from Compose JSON exports",
+      "catalogue_ids": [
+        "SEN-CY-11-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/261335947e8dac638cfab0fa8c9859bdfff74f1e/releases/SEN-COMPOSE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/261335947e8dac638cfab0fa8c9859bdfff74f1e/releases/SEN-COMPOSE-001/SENTINEL-SEN-COMPOSE-001-v0.1.0.zip",
+      "package_sha256": "acb1e5c3e05d6fb671299cd60046e4570f85eef51cf6b2b56011527a5a26408e",
+      "tests": "12 executed tests passed from source and extracted ZIP",
+      "coverage": "Deterministic per-service JSON and CSV findings with input checksum, no Docker connection, and no copied secret values or mount paths.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "261335947e8dac638cfab0fa8c9859bdfff74f1e"
+    },
+    {
+      "id": "SEN-ORCHARD-001",
+      "workstream": "ORCHARD",
+      "category": "Mobile and embedded application assessment",
+      "objective": "Inspect declared iOS app and direct extension metadata from local IPA files",
+      "catalogue_ids": [
+        "SEN-CY-13-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f201993f8164a7a921934dd60e8cb2eee55cc3a8/releases/SEN-ORCHARD-001/SENTINEL-SEN-ORCHARD-001-v0.1.0.zip",
+      "package_sha256": "8d5e70e2ca67fefa27c4d1f71874135d96419e10881e459460332459c790026c",
+      "tests": "12 executed tests passed from source and extracted ZIP",
+      "coverage": "JSON and CSV inventory of package metadata, version and minimum operating-system declarations with SHA-256 provenance; no extraction or bundle execution.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f201993f8164a7a921934dd60e8cb2eee55cc3a8"
+    },
+    {
+      "id": "SEN-SSHPOSTURE-001",
+      "workstream": "SSHPOSTURE",
+      "category": "Cryptographic implementation assessment",
+      "objective": "Compare authorized OpenSSH client exports with explicit algorithm policy",
+      "catalogue_ids": [
+        "SEN-CY-14-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/348e9db38d0873ce0530b5cb03e5df48a199e2a6/releases/SEN-SSHPOSTURE-001/SENTINEL-SEN-SSHPOSTURE-001-v0.1.0.zip",
+      "package_sha256": "ee5c4861ab4234aee2f81521265cfa27e24b0571b82549598e6124729cf3273c",
+      "tests": "11 tests passed from source and extracted ZIP, including a real OpenSSH export",
+      "coverage": "Local effective-client algorithm allowlists and preferences with baseline comparison and input SHA-256.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "348e9db38d0873ce0530b5cb03e5df48a199e2a6"
+    },
+    {
+      "id": "SEN-REPORT-001",
+      "workstream": "HUMAN",
+      "category": "Human-factor security assessment",
+      "objective": "Measure the speed and backlog of an authorized reporting queue by channel",
+      "catalogue_ids": [
+        "SEN-CY-16-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4e5d0b65baeb3cfc715658fafd1794578e7147aa/releases/SEN-REPORT-001/SENTINEL-SEN-REPORT-001-v0.1.0.zip",
+      "package_sha256": "c6050f1849e9e4a2322b6c10276661b5f8e46e6a96548dcf7b7b55b3ae0e4156",
+      "tests": "12 Python tests; includes a 10,000-report input and CLI output",
+      "coverage": "Offline reporting SLA, triage percentiles, queue age and channel-level summaries; no credentials or message contents.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "4e5d0b65baeb3cfc715658fafd1794578e7147aa"
+    },
+    {
+      "id": "SEN-WLAN-001",
+      "workstream": "WLAN",
+      "category": "Network and protocol assessment",
+      "objective": "Review explicit authorized hostapd personal Wi-Fi settings per access point",
+      "catalogue_ids": [
+        "SEN-CY-09-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f292248c10e7801facd648946828ab13115e5ae0/releases/SEN-WLAN-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f292248c10e7801facd648946828ab13115e5ae0/releases/SEN-WLAN-001/SENTINEL-SEN-WLAN-001-v0.1.0.zip",
+      "package_sha256": "b433c1064cd77196e1b0eae9fb8e0e37d46c28a9c59bcaec9be1f5b8cfdaa69e",
+      "tests": "12 tests passed from source and extracted ZIP, including an upstream hostapd configuration",
+      "coverage": "Local multi-BSS SAE policy and configuration reporting without credential or network identifiers.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f292248c10e7801facd648946828ab13115e5ae0"
+    },
+    {
+      "id": "SEN-RULECHECK-001",
+      "workstream": "EROSION",
+      "category": "Detection engineering validation",
+      "objective": "Validate standalone defensive Sigma rule syntax and selection references",
+      "catalogue_ids": [
+        "SEN-CY-19-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9f38099c10c111ab26ad41fd8a1a8bd931bd4365/releases/SEN-RULECHECK-001/SENTINEL-SEN-RULECHECK-001-v0.1.0.zip",
+      "package_sha256": "9849b269a582c5eb769b23fa10888bcaa41902a28bf787da82fa7893e26d8cc1",
+      "tests": "12 tests passed from source and extracted ZIP; one additional pinned upstream SigmaHQ rule passed",
+      "coverage": "Offline static syntax, exact selection references, Boolean conditions and grouped wildcard selection validation for authorized standalone Sigma rule packs.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "9f38099c10c111ab26ad41fd8a1a8bd931bd4365"
+    },
+    {
+      "id": "SEN-DUPLICATES-001",
+      "workstream": "DISCLOSURE",
+      "category": "Vulnerability disclosure and bug bounty services",
+      "objective": "Group duplicate submissions and record independent reviewer decisions",
+      "catalogue_ids": [
+        "SEN-CY-21-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9025c0b812c051bb1de4cdb6825322d453a9474c/releases/SEN-DUPLICATES-001/SENTINEL-SEN-DUPLICATES-001-v0.1.0.zip",
+      "package_sha256": "6001df6a943441e1142603edf8d20cabd9e6c4794564634b0a7a97e65f27adf5",
+      "tests": "11 tests passed from source and extracted ZIP, including 10,000 reports",
+      "coverage": "Exact metadata grouping, stable canonical IDs and explicit reviewed link decisions; no ticket updates.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "9025c0b812c051bb1de4cdb6825322d453a9474c"
+    },
+    {
+      "id": "SEN-FILEPROV-001",
+      "workstream": "REVERSE",
+      "category": "Reverse engineering and binary analysis",
+      "objective": "File provenance",
+      "catalogue_ids": [
+        "SEN-CY-07-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e1412f04c17abe90b73de527ec15a5fd74b42679/releases/SEN-FILEPROV-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e1412f04c17abe90b73de527ec15a5fd74b42679/releases/SEN-FILEPROV-001/SENTINEL-SEN-FILEPROV-001-v0.1.0.zip",
+      "package_sha256": "9a4d8130d85c27b5b3aad23c59b8ecea74ac26bd554207e036bb0cc21bcae3f2",
+      "tests": "12 tests passed from source and extracted reproducible ZIP, including 10,000 files",
+      "coverage": "Local unsigned, deterministic SHA-256 file receipts and received-copy verification.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "e1412f04c17abe90b73de527ec15a5fd74b42679"
+    },
+    {
+      "id": "SEN-APPPERM-001",
+      "workstream": "MOBILE",
+      "category": "Mobile and embedded application assessment",
+      "objective": "Permission review",
+      "catalogue_ids": [
+        "SEN-CY-13-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/daebf85979de657ec25fe306213f3996927abc0b/releases/SEN-APPPERM-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/daebf85979de657ec25fe306213f3996927abc0b/releases/SEN-APPPERM-001/SENTINEL-SEN-APPPERM-001-v0.1.0.zip",
+      "package_sha256": "0945807fde3d7b06f887cea7eb6fc286d607a078dbfcaa75b7337eca99ccd807",
+      "tests": "13 tests passed from source and extracted reproducible ZIP, including a 10,000-permission fixture",
+      "coverage": "Offline Android release permission changes and approval gate across API ranges.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "daebf85979de657ec25fe306213f3996927abc0b"
+    },
+    {
+      "id": "SEN-PULSE-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Telemetry evidence review",
+      "catalogue_ids": [
+        "SEN-CY-17-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-PULSE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-PULSE-001/SENTINEL-SEN-PULSE-001-v0.1.0.zip",
+      "package_sha256": "1d5d2b974783c380e312a82ef37fa6dc61f3c048c484f07595d6902277528ab5",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Offline heartbeat cadence and evidence-gap review from locally supplied timestamps",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "cc255aa70eed92bcf8e4f215c49f804f718a0702"
+    },
+    {
+      "id": "SEN-CHRONICLE-001",
+      "workstream": "LEDGER",
+      "category": "Commercial offensive cyber market research",
+      "objective": "Historical policy analysis",
+      "catalogue_ids": [
+        "SEN-CY-18-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-CHRONICLE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cc255aa70eed92bcf8e4f215c49f804f718a0702/releases/SEN-CHRONICLE-001/SENTINEL-SEN-CHRONICLE-001-v0.1.0.zip",
+      "package_sha256": "6ff326fffe036790c67df8d7df5c1f9f8910a015093d6aad5fdcce39fd0ba6b9",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Offline cited historical-policy snapshot differences with separate effective and observation dates",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "cc255aa70eed92bcf8e4f215c49f804f718a0702"
+    },
+    {
+      "id": "SEN-ESTIMATE-001",
+      "workstream": "EQUITY",
+      "category": "Assessment economics and accessibility",
+      "objective": "Assessment cost modeling",
+      "catalogue_ids": [
+        "SEN-CY-20-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ff265a74cf10602cf4d63894ec19a34480e1ae80/releases/SEN-ESTIMATE-001/SENTINEL-SEN-ESTIMATE-001-v0.1.0.zip",
+      "package_sha256": "58534364bda1908892286e1c71d02505f0f6182827718effd1203f1cdb1052eb",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Local low/base/high labor, fixed cost, contingency, and budget variance modeling from operator-supplied estimates.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "ff265a74cf10602cf4d63894ec19a34480e1ae80"
+    },
+    {
+      "id": "SEN-SIGNOFF-001",
+      "workstream": "ASSURANCE",
+      "category": "Independent technical assurance",
+      "objective": "Quality review",
+      "catalogue_ids": [
+        "SEN-CY-22-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e71ea63b3f633d7b2a192a3efc3a155b596af418/releases/SEN-SIGNOFF-001/SENTINEL-SEN-SIGNOFF-001-v0.1.0.zip",
+      "package_sha256": "d70562899b77ff3648897bb9ab37ff8238fabac928b312224aee712bda614eb6",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Offline independent approval quorum, stale-artifact receipt and current rejection checks from trusted review metadata.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "e71ea63b3f633d7b2a192a3efc3a155b596af418"
+    },
+    {
+      "id": "SEN-ISSUER-001",
+      "workstream": "IDENTITY",
+      "category": "Identity and access security assessment",
+      "objective": "Authentication configuration review",
+      "catalogue_ids": [
+        "SEN-CY-10-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68/releases/SEN-ISSUER-001/SENTINEL-SEN-ISSUER-001-v0.1.0.zip",
+      "package_sha256": "213a90f20fe726aeb2dbeb84d6bb272def4509f4f48843fd53c6218aec90aa05",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved OpenID Provider metadata against approved issuer, endpoint, signing and PKCE settings, with no network access.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f0cda4f6cd219d1dbc2ba6fd9ba4972032b58d68"
+    },
+    {
+      "id": "SEN-GOVERN-001",
+      "workstream": "HUMAN",
+      "category": "Human-factor security assessment",
+      "objective": "Exercise governance",
+      "catalogue_ids": [
+        "SEN-CY-16-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip",
+      "package_sha256": "8b939b6ad469a429a55186d1091813ca57e37ee7d4ecce29dd6bf5474d122ecb",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks consent, accountable roles, stop controls and retention for a fictional tabletop from a local packet.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5"
+    },
+    {
+      "id": "SEN-TIMEPOLICY-001",
+      "workstream": "WIRE",
+      "category": "Network and protocol assessment",
+      "objective": "Network configuration assessment",
+      "catalogue_ids": [
+        "SEN-CY-09-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0812608594ed120d0700018d54ed0def88950acc/releases/SEN-TIMEPOLICY-001/SENTINEL-SEN-TIMEPOLICY-001-v0.1.0.zip",
+      "package_sha256": "76e586fdcfc4e384977672f8060e1ad692f20646262aa74aa0aecd0fb086cf9a",
+      "tests": "11 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews local Chrony source declarations, NTS, and client-only policy without accessing the network.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "0812608594ed120d0700018d54ed0def88950acc"
+    },
+    {
+      "id": "SEN-EVALREC-001",
+      "workstream": "AGENT",
+      "category": "AI and agent security evaluation",
+      "objective": "Model evaluation records",
+      "catalogue_ids": [
+        "SEN-CY-15-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3bf482fb41a2e6c65424ce9759fdfac53a4611b1/releases/SEN-EVALREC-001/SENTINEL-SEN-EVALREC-001-v0.1.0.zip",
+      "package_sha256": "f8613c504c2442554a69c0e625c9f592d1b339eee099c15012ed38b417a68985",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Audits paired saved classification records on identical labeled samples and identifies per-class regressions hidden by aggregate scores.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3bf482fb41a2e6c65424ce9759fdfac53a4611b1"
+    },
+    {
+      "id": "SEN-PROCURE-001",
+      "workstream": "GOVERNANCE",
+      "category": "Commercial intrusion market governance",
+      "objective": "Procurement oversight",
+      "catalogue_ids": [
+        "SEN-CY-24-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/18585228bbcd24700aedbc4cf92b17dfc32855e1/releases/SEN-PROCURE-001/SENTINEL-SEN-PROCURE-001-v0.1.0.zip",
+      "package_sha256": "332a93ade0fd6a3f96e5b0235e31387fcba69d369f5fb3be791b1fef1f4ad2eb",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles supplied security procurement lots and checks combined approval ceilings and independent oversight before the first recorded commitment.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "18585228bbcd24700aedbc4cf92b17dfc32855e1"
+    },
+    {
+      "id": "SEN-ROLEFOLD-001",
+      "workstream": "IDENTITY",
+      "category": "Identity and access security assessment",
+      "objective": "Role review",
+      "catalogue_ids": [
+        "SEN-CY-10-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d90f70026755494f10c1814275b191b9645f5258/releases/SEN-ROLEFOLD-001/SENTINEL-SEN-ROLEFOLD-001-v0.1.0.zip",
+      "package_sha256": "fa78fad0b6863a39150a85bc88ddbfb8f1ea8dde7f6ae29b0dbbc68fdfe12007",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews direct and inherited permissions in saved role records against owner-approved limits and separation of duties.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d90f70026755494f10c1814275b191b9645f5258"
+    },
+    {
+      "id": "SEN-BRIEFPAGE-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Report generation",
+      "catalogue_ids": [
+        "SEN-CY-23-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip",
+      "package_sha256": "5615bdec5e4c76468c6a9e5c30e9b9600e364d9a86e02704cda067254ea3972a",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Creates a self-contained HTML assessment briefing that distinguishes planned checks without an outcome from explicit not-applicable decisions.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d0353a1e3c25d90f860d056982213ccef30a3e07"
+    },
+    {
+      "id": "SEN-COUNTVEIL-001",
+      "workstream": "GOVERNANCE",
+      "category": "Commercial intrusion market governance",
+      "objective": "Transparency reporting",
+      "catalogue_ids": [
+        "SEN-CY-24-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b690d203d8bcb621b3806416c5fee9b4a5f109c1/releases/SEN-COUNTVEIL-001/SENTINEL-SEN-COUNTVEIL-001-v0.1.0.zip",
+      "package_sha256": "8b45ae59e80bbab91eafeb8e76368932d5e28260705eb039f9eec4da2cd3ffec",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Prepares flat governance transparency tables with template-bound categories, low-count suppression and an optional earlier-period change check.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "b690d203d8bcb621b3806416c5fee9b4a5f109c1"
+    },
+    {
+      "id": "SEN-RETESTDESK-001",
+      "workstream": "ASSURANCE",
+      "category": "Independent technical assurance",
+      "objective": "Retest management",
+      "catalogue_ids": [
+        "SEN-CY-22-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/SENTINEL-SEN-RETESTDESK-001-v0.1.0.zip",
+      "package_sha256": "5035f1577c40157e5e581eeb330f0e2dcf6a8c8831291839e8ad03b42035645b",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles already-recorded defensive control retests with current revisions and deadlines, and surfaces conflicting outcomes without rerunning tests.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "a435352d091ab59437c787f45a58c8731252f380"
+    },
+    {
+      "id": "SEN-TRUSTPARCEL-001",
+      "workstream": "SILICON",
+      "category": "Hardware, firmware and platform security assessment",
+      "objective": "Hardware trust evidence review",
+      "catalogue_ids": [
+        "SEN-CY-12-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/eba5af74b8ac66424105b781d60d9b4df2c474d0/releases/SEN-TRUSTPARCEL-001/SENTINEL-SEN-TRUSTPARCEL-001-v0.1.0.zip",
+      "package_sha256": "cf42c03b300d18effbe54abac30a6af9facf4be3118bc4879556ecd768a9cea6",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved measured-boot evidence summaries for approved verifier, freshness, Secure Boot and PCR profiles without collecting from devices.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "eba5af74b8ac66424105b781d60d9b4df2c474d0"
+    },
+    {
+      "id": "SEN-REVIEWSLOT-001",
+      "workstream": "EQUITY",
+      "category": "Assessment economics and accessibility",
+      "objective": "Engagement planning",
+      "catalogue_ids": [
+        "SEN-CY-20-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5431b4d0e4954743fc27ca74fcd39cc73d7ea16e/releases/SEN-REVIEWSLOT-001/SENTINEL-SEN-REVIEWSLOT-001-v0.1.0.zip",
+      "package_sha256": "f313c07a90ab9e5176bbe268114663be54f61a0e224202e2dc929e6f71f25517",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks proposed defensive assessment agendas for skill coverage, availability, overlapping assignments and prerequisites without modifying calendars.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "5431b4d0e4954743fc27ca74fcd39cc73d7ea16e"
+    },
+    {
+      "id": "SEN-CONTROLGRID-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Control coverage analysis",
+      "catalogue_ids": [
+        "SEN-CY-17-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2e6e2189ca7cf9488acc46908a54dc9993fe076f/releases/SEN-CONTROLGRID-001/SENTINEL-SEN-CONTROLGRID-001-v0.1.0.zip",
+      "package_sha256": "58bb1bbf88f49a956be58b42d09a53a5d5a4d8ce1e950680b16e1b7fc4adb6ad",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles declared control coverage from saved evidence, keeping covered classes distinct from dated exemptions and untested requirements.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "2e6e2189ca7cf9488acc46908a54dc9993fe076f"
+    },
+    {
+      "id": "SEN-CLOSURECURVE-001",
+      "workstream": "LEDGER",
+      "category": "Commercial offensive cyber market research",
+      "objective": "Disclosure lifecycle statistics",
+      "catalogue_ids": [
+        "SEN-CY-18-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6b5416fb8419a8f5a87d8604258d4261c8cc6a0f/releases/SEN-CLOSURECURVE-001/SENTINEL-SEN-CLOSURECURVE-001-v0.1.0.zip",
+      "package_sha256": "f634e8a2a134986ab163cf868811a43198731d7c5b67eac3522cde51fa3c2caa",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Estimates disclosure-case closure timelines using aggregate observed and still-open case counts, without importing case or target records.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6b5416fb8419a8f5a87d8604258d4261c8cc6a0f"
+    },
+    {
+      "id": "SEN-APPLABEL-001",
+      "workstream": "MOBILE",
+      "category": "Mobile and embedded application assessment",
+      "objective": "Mobile assurance evidence",
+      "catalogue_ids": [
+        "SEN-CY-13-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5f9fc4271cf1fcec0ff5590e3b7d50202873d79c/releases/SEN-APPLABEL-001/SENTINEL-SEN-APPLABEL-001-v0.1.0.zip",
+      "package_sha256": "603e719ec59011793fb154ed6f706e6e1bd56d60aaf06410646cc096c426b7c5",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares reviewed mobile data-use records against a normalized Google Play store-label draft without opening apps, collecting data or changing store listings.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "5f9fc4271cf1fcec0ff5590e3b7d50202873d79c"
+    },
+    {
+      "id": "SEN-IMPACTLEDGER-001",
+      "workstream": "GOVERNANCE",
+      "category": "Commercial intrusion market governance",
+      "objective": "Human rights due diligence",
+      "catalogue_ids": [
+        "SEN-CY-24-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/eba825070dcdde8c81bde3792587ddeb1dd833f5/releases/SEN-IMPACTLEDGER-001/SENTINEL-SEN-IMPACTLEDGER-001-v0.1.0.zip",
+      "package_sha256": "b831fee062b282b73bac9ca774349a7bd3905ba4245b08842635daacbabbd656",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved human rights oversight evidence for milestone ordering, independent verification, remediation records and deadlines without contacting stakeholders or services.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "eba825070dcdde8c81bde3792587ddeb1dd833f5"
+    },
+    {
+      "id": "SEN-TOOLEPOCH-001",
+      "workstream": "RECON",
+      "category": "Asset discovery and attack-surface assessment",
+      "objective": "Technology inventory",
+      "catalogue_ids": [
+        "SEN-CY-01-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2386b870014b01f3f97172a1faafeb3d49a06548/releases/SEN-TOOLEPOCH-001/SENTINEL-SEN-TOOLEPOCH-001-v0.1.0.zip",
+      "package_sha256": "bfe299ab06f1a93432bd59ddf208de0f5273988348edd0ef6bc749cb511393d9",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Matches saved software inventory with approved support lifecycle dates by product, channel, and version without scanning or contacting devices.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "2386b870014b01f3f97172a1faafeb3d49a06548"
+    },
+    {
+      "id": "SEN-FIXTUREFENCE-001",
+      "workstream": "EROSION",
+      "category": "Detection engineering validation",
+      "objective": "Test corpus management",
+      "catalogue_ids": [
+        "SEN-CY-19-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/86371da9e0e87f6e612319de45c4f2ff622b212d/releases/SEN-FIXTUREFENCE-001/SENTINEL-SEN-FIXTUREFENCE-001-v0.1.0.zip",
+      "package_sha256": "710fea9e266e13c0d97ff1feebe30d470d6a16e78cf72ffdb3c136798e77664c",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks benign detection-fixture metadata for exact duplicate content and shared provenance across tuning and holdout splits.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "86371da9e0e87f6e612319de45c4f2ff622b212d"
+    },
+    {
+      "id": "SEN-TOPICSIGNAL-001",
+      "workstream": "HUMAN",
+      "category": "Human-factor security assessment",
+      "objective": "Awareness assessment",
+      "catalogue_ids": [
+        "SEN-CY-16-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/18b1802d647a1228e460999f1c981f96d6efe609/releases/SEN-TOPICSIGNAL-001/SENTINEL-SEN-TOPICSIGNAL-001-v0.1.0.zip",
+      "package_sha256": "0dd41e7b94d6a2943d83c8f684fd5ea915b15c52381c5e146c24f6bee329d010",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Summarizes anonymous awareness-question totals with Wilson intervals, finite response counts and skipped-answer thresholds.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "18b1802d647a1228e460999f1c981f96d6efe609"
+    },
+    {
+      "id": "SEN-LOCKRELAY-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Release and dependency integrity",
+      "catalogue_ids": [
+        "SEN-CY-23-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b03d95dc67260825c005b2f58113c202c65a9b30/releases/SEN-LOCKRELAY-001/SENTINEL-SEN-LOCKRELAY-001-v0.1.0.zip",
+      "package_sha256": "f766acf43d7e047e5c163ae19903384f7f2d0851fa24461cb74cfa7c12c91f23",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles saved CycloneDX Python library inventories with approved package names, versions and artifact hashes without fetching or running dependencies.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "b03d95dc67260825c005b2f58113c202c65a9b30"
+    },
+    {
+      "id": "SEN-LEASELINE-001",
+      "workstream": "CLOUD",
+      "category": "Cloud and container security assessment",
+      "objective": "Cloud permission review",
+      "catalogue_ids": [
+        "SEN-CY-11-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a5cf5d83927cbb75d1fb3765b30343960e6d15ea/releases/SEN-LEASELINE-001/SENTINEL-SEN-LEASELINE-001-v0.1.0.zip",
+      "package_sha256": "911240614bde927d5a9348d57c033b0f5f84f85db7085fda018addce32f651bb",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews exported temporary cloud permission records against approved tickets, exact leases, expiry windows and independent approval.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "a5cf5d83927cbb75d1fb3765b30343960e6d15ea"
+    },
+    {
+      "id": "SEN-LABBOUNDS-001",
+      "workstream": "RANGE",
+      "category": "Cyber ranges and training infrastructure",
+      "objective": "Lab configuration",
+      "catalogue_ids": [
+        "SEN-CY-05-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/62b80e5a8f8039a77726cead302eabc368db5126/releases/SEN-LABBOUNDS-001/SENTINEL-SEN-LABBOUNDS-001-v0.1.0.zip",
+      "package_sha256": "addd4b70b833c7b9049b4522adc8453edf720753f5924428262a4b9ee6bbbc00",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews declared classroom lab isolation, sharing, baseline snapshots and resource budgets from offline metadata.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "62b80e5a8f8039a77726cead302eabc368db5126"
+    },
+    {
+      "id": "SEN-HEADERRECEIPT-001",
+      "workstream": "WEB",
+      "category": "Web application and API security testing",
+      "objective": "HTTP security configuration review",
+      "catalogue_ids": [
+        "SEN-CY-08-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9fb049e61317b052aed8ea3bb87d0dbc70b64517/releases/SEN-HEADERRECEIPT-001/SENTINEL-SEN-HEADERRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "090b8e40e54c74ab27896558505a603ef379662d40cd9141d9e446bc306a3146",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks four selected defensive response headers in pre-collected HTTPS evidence against local policy without making requests.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "9fb049e61317b052aed8ea3bb87d0dbc70b64517"
+    },
+    {
+      "id": "SEN-BOUNDARYGRID-001",
+      "workstream": "WIRE",
+      "category": "Network and protocol assessment",
+      "objective": "Network segmentation review",
+      "catalogue_ids": [
+        "SEN-CY-09-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca/releases/SEN-BOUNDARYGRID-001/SENTINEL-SEN-BOUNDARYGRID-001-v0.1.0.zip",
+      "package_sha256": "c4a03fdb3bfa3f822990e9cc73d52dcccd244ce0a120661e37633a70e13dc32f",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares abstract, direction-specific zone and service policy tuples with an approved baseline and time-limited exceptions without contacting networks.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "98a88ac59f4ea48c9867a5a4f0e8a9040e7937ca"
+    },
+    {
+      "id": "SEN-CHECKRECEIPT-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Control test reporting",
+      "catalogue_ids": [
+        "SEN-CY-17-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d021a2ac4730a9a0e95542b39292cef0cce4e697/releases/SEN-CHECKRECEIPT-001/SENTINEL-SEN-CHECKRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "903d7315c3b038db762c1d00435b97b9648de16b80952cbc02e033fe20f4e620",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles expected defensive control checks with pre-recorded JUnit XML, distinguishing passed, skipped, failed, duplicate, and missing evidence.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d021a2ac4730a9a0e95542b39292cef0cce4e697"
+    },
+    {
+      "id": "SEN-CASEHANDOFF-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Assessment workflow management",
+      "catalogue_ids": [
+        "SEN-CY-23-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3cddae060f8f4a941399dbd88a3a1bab04df601b/releases/SEN-CASEHANDOFF-001/SENTINEL-SEN-CASEHANDOFF-001-v0.1.0.zip",
+      "package_sha256": "c72c6a573cdb57f2fc7544dc2f5ca83c11206cfddbeac7b418fa5fe21236d623",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconstructs a defensive assessment queue from saved administrative handoffs and flags invalid or non-independent transitions.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3cddae060f8f4a941399dbd88a3a1bab04df601b"
+    },
+    {
+      "id": "SEN-ANCHORTRACE-001",
+      "workstream": "ASSURANCE",
+      "category": "Independent technical assurance",
+      "objective": "Assessment evidence integrity",
+      "catalogue_ids": [
+        "SEN-CY-22-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2/releases/SEN-ANCHORTRACE-001/SENTINEL-SEN-ANCHORTRACE-001-v0.1.0.zip",
+      "package_sha256": "15450b7bb857999948da16f8f72e361df3e58d2442bdf374606ed49c6b063591",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks an ordered evidence metadata snapshot against a separately trusted digest and count, detecting changes, insertion, truncation and reordering.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "ee125ad8b00b0ad2187fcaad9c913ed5d6511cb2"
+    },
+    {
+      "id": "SEN-SPENDFRAME-001",
+      "workstream": "LEDGER",
+      "category": "Commercial offensive cyber market research",
+      "objective": "Aggregate expenditure analysis",
+      "catalogue_ids": [
+        "SEN-CY-18-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/638a6030c8e281a8ee8e4f735678e465987378d0/releases/SEN-SPENDFRAME-001/SENTINEL-SEN-SPENDFRAME-001-v0.1.0.zip",
+      "package_sha256": "992a5e6cc445dfe85d6fe0e5b64ce617ffd8887a3b5a6d64e871f3bffcad4424",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Summarizes supplied quarterly expenditure by currency and preserves missing or suppressed cells instead of estimating unreported totals.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "638a6030c8e281a8ee8e4f735678e465987378d0"
+    },
+    {
+      "id": "SEN-DRILLTEMPO-001",
+      "workstream": "RANGE",
+      "category": "Cyber ranges and training infrastructure",
+      "objective": "Exercise scoring",
+      "catalogue_ids": [
+        "SEN-CY-05-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip",
+      "package_sha256": "bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Scores saved fictional recovery exercise milestones against explicit timing and evidence requirements without executing a scenario.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d"
+    },
+    {
+      "id": "SEN-CLAIMLEDGER-001",
+      "workstream": "AGENT",
+      "category": "AI and agent security evaluation",
+      "objective": "AI security assurance",
+      "catalogue_ids": [
+        "SEN-CY-15-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c2f606b12f62a1d39159a951e82245ebfe0d9fe6/releases/SEN-CLAIMLEDGER-001/SENTINEL-SEN-CLAIMLEDGER-001-v0.1.0.zip",
+      "package_sha256": "de9d42644a047a6d3696a589c438eab56d7527045ef5d8d03090d65a917afa2d",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Verifies reported binary classification metrics and sample sizes against saved counts for the exact model digest, cohort and split.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "c2f606b12f62a1d39159a951e82245ebfe0d9fe6"
+    },
+    {
+      "id": "SEN-BOOTROSTER-001",
+      "workstream": "SILICON",
+      "category": "Hardware, firmware and platform security assessment",
+      "objective": "Boot configuration assessment",
+      "catalogue_ids": [
+        "SEN-CY-12-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bff4f293ef9002fa1f21f7cf997fef5badcb4fbd/releases/SEN-BOOTROSTER-001/SENTINEL-SEN-BOOTROSTER-001-v0.1.0.zip",
+      "package_sha256": "93c77a323586b9d0b149c951423b60054e3780153c03589b56d92b27b61eb526",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved boot priority, one-time boot intent, Secure Boot and approved local recovery aliases without accessing firmware.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "bff4f293ef9002fa1f21f7cf997fef5badcb4fbd"
+    },
+    {
+      "id": "SEN-DEPLANES-001",
+      "workstream": "REVERSE",
+      "category": "Reverse engineering and binary analysis",
+      "objective": "Dependency inspection",
+      "catalogue_ids": [
+        "SEN-CY-07-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1ff5c6a777cb4471a35da4f74770bcb3bba078f8/releases/SEN-DEPLANES-001/SENTINEL-SEN-DEPLANES-001-v0.1.0.zip",
+      "package_sha256": "30063d95cc62c941325bc7e33cd45b4a547cf13af0f7376ee865d65cabf288b3",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved component dependency declarations for incomplete or disconnected components and direct versus transitive approvals without inspecting any binaries.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "1ff5c6a777cb4471a35da4f74770bcb3bba078f8"
+    },
+    {
+      "id": "SEN-GRANTRECEIPT-001",
+      "workstream": "AGENT",
+      "category": "AI and agent security evaluation",
+      "objective": "Agent authorization review",
+      "catalogue_ids": [
+        "SEN-CY-15-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d57b6532db375281880beb73305eca99b4fbb2e5/releases/SEN-GRANTRECEIPT-001/SENTINEL-SEN-GRANTRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "1d50dbb5525054ee3b06733b1d18ef8786e52164be0cd37a1d037a642b9c33a3",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews saved benign clerical action receipts against approved agent, task, capability, expiry, revocation and single-use boundaries.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d57b6532db375281880beb73305eca99b4fbb2e5"
+    },
+    {
+      "id": "SEN-MARGINCHECK-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Validation evidence",
+      "catalogue_ids": [
+        "SEN-CY-17-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/138884bce09b0818d4300cb570eaa1781de33fa1/releases/SEN-MARGINCHECK-001/SENTINEL-SEN-MARGINCHECK-001-v0.1.0.zip",
+      "package_sha256": "98ae8de644d63cf91fdb22dc121378b871808c5230e483af96118b4e9fc671ba",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved timing measurements, remaining evidence freshness, and interval overlap against approved control limits without collecting new measurements.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "138884bce09b0818d4300cb570eaa1781de33fa1"
+    },
+    {
+      "id": "SEN-SCOPESLATE-001",
+      "workstream": "AUDIT",
+      "category": "Penetration testing and security assessment",
+      "objective": "Assessment scoping",
+      "catalogue_ids": [
+        "SEN-CY-02-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/281e1fac0e3009722bfe848ea6a0fce3e183536f/releases/SEN-SCOPESLATE-001/SENTINEL-SEN-SCOPESLATE-001-v0.1.0.zip",
+      "package_sha256": "b777914e7f7066cbd00aacff606c555a08f4b0c56533bf73fe4e25de32cb30ec",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Validates proposed administrative document-review scope against approved record bundles, dates, work categories, classifications and retention limits.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "281e1fac0e3009722bfe848ea6a0fce3e183536f"
+    },
+    {
+      "id": "SEN-SAMPLEDOCK-001",
+      "workstream": "FUZZ",
+      "category": "Software robustness and fuzz testing",
+      "objective": "Input corpus management",
+      "catalogue_ids": [
+        "SEN-CY-06-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f75ceb2ea6980949baef948d7a849a67a5a6adec/releases/SEN-SAMPLEDOCK-001/SENTINEL-SEN-SAMPLEDOCK-001-v0.1.0.zip",
+      "package_sha256": "0fbf92242afb74e1ba0460959f7e0b6a0a4260c64eef0b5fe3714b310bf84db2",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles authorized benign sample-document inventories, deduplicates by recorded digest, and holds records with conflicting partitions, metadata, license labels or approval.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f75ceb2ea6980949baef948d7a849a67a5a6adec"
+    },
+    {
+      "id": "SEN-RESOLVETALLY-001",
+      "workstream": "WIRE",
+      "category": "Network and protocol assessment",
+      "objective": "Protocol evidence analysis",
+      "catalogue_ids": [
+        "SEN-CY-09-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ea549792fe988216719355800aa7b8c2880b2b80/releases/SEN-RESOLVETALLY-001/SENTINEL-SEN-RESOLVETALLY-001-v0.1.0.zip",
+      "package_sha256": "34ee9d1a48f049cef6b46a26f4dc61578f586b1872c2f6fe367da07a61b3069e",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Summarizes de-identified saved DNS outcome counters using exact observation-weighted rates, separates name errors from infrastructure failures, and identifies low-evidence cohorts.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "ea549792fe988216719355800aa7b8c2880b2b80"
+    },
+    {
+      "id": "SEN-INTAKEDESK-001",
+      "workstream": "DISCLOSURE",
+      "category": "Vulnerability disclosure and bug bounty services",
+      "objective": "Report intake",
+      "catalogue_ids": [
+        "SEN-CY-21-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bebbe5409330c37b2bddd5727a4c348dd9f515ad/releases/SEN-INTAKEDESK-001/SENTINEL-SEN-INTAKEDESK-001-v0.1.0.zip",
+      "package_sha256": "9dc0891f3e60caaaab7a83d7bae1bc9e319c70acf86cbcaccef463136611b51a",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Evaluates redacted report intake queue metadata as of a supplied date, identifies routing and acknowledgement issues, and calculates calendar deadlines.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "bebbe5409330c37b2bddd5727a4c348dd9f515ad"
+    },
+    {
+      "id": "SEN-ALERTSIFT-001",
+      "workstream": "EROSION",
+      "category": "Detection engineering validation",
+      "objective": "Detection evidence metrics",
+      "catalogue_ids": [
+        "SEN-CY-19-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/713779e1a5984cffdae011d12419a332dc3f2dad/releases/SEN-ALERTSIFT-001/SENTINEL-SEN-ALERTSIFT-001-v0.1.0.zip",
+      "package_sha256": "900ca304ac852ba94b0e41e4cb4067f03b91ec43a0f7993c9c8c6c2b282c89f6",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Summarizes review coverage, referenced evidence, and nearest-rank review lags by queue from redacted saved review records.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "713779e1a5984cffdae011d12419a332dc3f2dad"
+    },
+    {
+      "id": "SEN-AGENDAGRID-001",
+      "workstream": "MIRROR",
+      "category": "Red teaming and adversary emulation",
+      "objective": "Scenario coverage",
+      "catalogue_ids": [
+        "SEN-CY-04-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/99734680ed47c93290d85f9e250f6a89b433254e/releases/SEN-AGENDAGRID-001/SENTINEL-SEN-AGENDAGRID-001-v0.1.0.zip",
+      "package_sha256": "7a8177a6910d3b0a8f60aa46dc4a069921e6a143d2ff649c00753cea073db8aa",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks staffing and topic coverage of benign discussion-only resilience tabletop agendas, with session-level role and repeat requirements.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "99734680ed47c93290d85f9e250f6a89b433254e"
+    },
+    {
+      "id": "SEN-BOARDLEDGER-001",
+      "workstream": "SILICON",
+      "category": "Hardware, firmware and platform security assessment",
+      "objective": "Firmware metadata inspection",
+      "catalogue_ids": [
+        "SEN-CY-12-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a51e13ec9f6ad425529043fb52f5b58a503a6d2d/releases/SEN-BOARDLEDGER-001/SENTINEL-SEN-BOARDLEDGER-001-v0.1.0.zip",
+      "package_sha256": "8293be72dcc6456a80124ff8ed1fba9fa43f4eb629fb30e260aae6f75d3d08aa",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks declared firmware versions, package digests and support dates against exact authorized board, revision and release-channel combinations without reading firmware.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "a51e13ec9f6ad425529043fb52f5b58a503a6d2d"
+    },
+    {
+      "id": "SEN-SURFACEROSTER-001",
+      "workstream": "RECON",
+      "category": "Asset discovery and attack-surface assessment",
+      "objective": "Attack-surface management",
+      "catalogue_ids": [
+        "SEN-CY-01-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ff340270252d150860959f8246884ae621542d6a/releases/SEN-SURFACEROSTER-001/SENTINEL-SEN-SURFACEROSTER-001-v0.1.0.zip",
+      "package_sha256": "90b5165c074fe9c8c1441b4f0f05f8d19807dcfd0dadb6f53f12154ad6746dc9",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles redacted service inventory against dated owner attestations and documented service retirement records without reading endpoints or contacting services.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "ff340270252d150860959f8246884ae621542d6a"
+    },
+    {
+      "id": "SEN-SPONGEPROOF-001",
+      "workstream": "CIPHER",
+      "category": "Cryptographic implementation assessment",
+      "objective": "Known-answer testing",
+      "catalogue_ids": [
+        "SEN-CY-14-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5aafcde36e9a72acc26d0eefd538c06c10bbf4ec/releases/SEN-SPONGEPROOF-001/SENTINEL-SEN-SPONGEPROOF-001-v0.1.0.zip",
+      "package_sha256": "134336662e054b34df437ba1f6197166b8525c5a090571cb8a2ccbb55b609b5d",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Tests all six SHA-3 and SHAKE algorithms against frozen known answers, fixed update chunk patterns and extended-output prefix behavior without key material.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "5aafcde36e9a72acc26d0eefd538c06c10bbf4ec"
+    },
+    {
+      "id": "SEN-CONTRACTRECEIPT-001",
+      "workstream": "WEB",
+      "category": "Web application and API security testing",
+      "objective": "OpenAPI assessment",
+      "catalogue_ids": [
+        "SEN-CY-08-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7a3cced8b0135765ef7a9c8684ae51ebfb839df0/releases/SEN-CONTRACTRECEIPT-001/SENTINEL-SEN-CONTRACTRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "ca902de771feb68b6da46010ce3e3e18459d3615336f8d8b32c42f228e196ac8",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks declared local OpenAPI methods, exact response status and media, descriptions, and schema presence without fetching external references or making API requests.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "7a3cced8b0135765ef7a9c8684ae51ebfb839df0"
+    },
+    {
+      "id": "SEN-PLANGUARD-001",
+      "workstream": "CLOUD",
+      "category": "Cloud and container security assessment",
+      "objective": "Infrastructure-as-code review",
+      "catalogue_ids": [
+        "SEN-CY-11-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6add25f00e9d5fa3c73bdaf23b911c164ee631fc/releases/SEN-PLANGUARD-001/SENTINEL-SEN-PLANGUARD-001-v0.1.0.zip",
+      "package_sha256": "a44db60329d040f0c9520487f92694019a4d7d912826e8a33c2ea3c6a0e6799a",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks backup retention, encryption, deletion protection and destructive change declarations for RDS in saved Terraform JSON plans without connecting to Terraform or AWS.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6add25f00e9d5fa3c73bdaf23b911c164ee631fc"
+    },
+    {
+      "id": "SEN-FINDINGTRAIL-001",
+      "workstream": "AUDIT",
+      "category": "Penetration testing and security assessment",
+      "objective": "Finding management",
+      "catalogue_ids": [
+        "SEN-CY-02-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc/releases/SEN-FINDINGTRAIL-001/SENTINEL-SEN-FINDINGTRAIL-001-v0.1.0.zip",
+      "package_sha256": "53d9c9092fd9ab6f12212ce18229d6e555d2171be822d5978da72c2c7e601556",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconstructs redacted administrative control-finding workflow, verifies independent approval before closure and resets approvals on ownership transfer or reopening.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "cf3dde3c61de1523ec3e59dd125a7e63abfcc9cc"
+    },
+    {
+      "id": "SEN-PAIRMOTION-001",
+      "workstream": "EQUITY",
+      "category": "Assessment economics and accessibility",
+      "objective": "Coverage comparison",
+      "catalogue_ids": [
+        "SEN-CY-20-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6836b317730d06ef87e08b2cc8d5113e20be63ae/releases/SEN-PAIRMOTION-001/SENTINEL-SEN-PAIRMOTION-001-v0.1.0.zip",
+      "package_sha256": "0843fabaec114688f62703ccbe5530ff761bcb828e964d3a8ae87b65824f0376",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares matched defensive assessment coverage from two dated records, excluding scope and method changes, missing evidence and expired observations from the paired denominator.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6836b317730d06ef87e08b2cc8d5113e20be63ae"
+    },
+    {
+      "id": "SEN-MINUTEBINDER-001",
+      "workstream": "MIRROR",
+      "category": "Red teaming and adversary emulation",
+      "objective": "Exercise evidence",
+      "catalogue_ids": [
+        "SEN-CY-04-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b5fa1a5115ae83bc58e4dea84d7145e037e994e5/releases/SEN-MINUTEBINDER-001/SENTINEL-SEN-MINUTEBINDER-001-v0.1.0.zip",
+      "package_sha256": "7dc247a8e496c1f84f889892ad88234aeb6bfe028a3f13f26eca57c436e5373d",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles inert tabletop documentary records with authorized witness observations, flags mismatched recorded digests, and checks independent witness and evidence coverage.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "b5fa1a5115ae83bc58e4dea84d7145e037e994e5"
+    },
+    {
+      "id": "SEN-MANIFESTBADGE-001",
+      "workstream": "MOBILE",
+      "category": "Mobile and embedded application assessment",
+      "objective": "Application manifest review",
+      "catalogue_ids": [
+        "SEN-CY-13-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3652371bbdcd5227c919a60dc34b3e6e3fae54b3/releases/SEN-MANIFESTBADGE-001/SENTINEL-SEN-MANIFESTBADGE-001-v0.1.0.zip",
+      "package_sha256": "f2d29ea21cb6397d46b0d7232a6fd32253d99e6ce227a106005fe8ff9227b8cf",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks explicitly declared Android application-level build, backup and cleartext flags in a local merged text manifest without resolving resources or opening an APK.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3652371bbdcd5227c919a60dc34b3e6e3fae54b3"
+    },
+    {
+      "id": "SEN-GATEDELTA-001",
+      "workstream": "EROSION",
+      "category": "Detection engineering validation",
+      "objective": "Rule regression analysis",
+      "catalogue_ids": [
+        "SEN-CY-19-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6/releases/SEN-GATEDELTA-001/SENTINEL-SEN-GATEDELTA-001-v0.1.0.zip",
+      "package_sha256": "755f7949e0d0d20f6d4982403936571f83564d0464c6b076ffef4b8840db471c",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares saved benign administrative policy decisions against an agreed example register and exact dated change receipts, without running rules.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "2c9fde891b2d8dc5cb9ab751c0162a1adf966fe6"
+    },
+    {
+      "id": "SEN-RASTERRECEIPT-001",
+      "workstream": "REVERSE",
+      "category": "Reverse engineering and binary analysis",
+      "objective": "Binary format inspection",
+      "catalogue_ids": [
+        "SEN-CY-07-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/24f302a8f65c53eb60f0ed4023ff833a26f6a172/releases/SEN-RASTERRECEIPT-001/SENTINEL-SEN-RASTERRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "88b29d8e2e9f73ed2013963e7bf25dea8ee37a65f915c480f79569d9377f922f",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Inspects a local PNG's container metadata, chunk bounds and integrity checks without decoding, rendering, extracting metadata contents or executing files.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "24f302a8f65c53eb60f0ed4023ff833a26f6a172"
+    },
+    {
+      "id": "SEN-PATCHLEDGER-001",
+      "workstream": "VECTOR",
+      "category": "Vulnerability research",
+      "objective": "Patch comparison",
+      "catalogue_ids": [
+        "SEN-CY-03-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a7448f71c9f763ffab1a03021b913b40706e408c/releases/SEN-PATCHLEDGER-001/SENTINEL-SEN-PATCHLEDGER-001-v0.1.0.zip",
+      "package_sha256": "dae6a41e78fc510fd874de24d9b926d819bc5992e07922b32560a7c008ef25eb",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares local saved package-member digest and size manifests to a preapproved exact transition list without examining binaries, diffs or vulnerability data.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "a7448f71c9f763ffab1a03021b913b40706e408c"
+    },
+    {
+      "id": "SEN-POLICYENVELOPE-001",
+      "workstream": "AGENT",
+      "category": "AI and agent security evaluation",
+      "objective": "Tool policy evaluation",
+      "catalogue_ids": [
+        "SEN-CY-15-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/69be10aeb7d15ea872708cb13d5f421ad29eff9a/releases/SEN-POLICYENVELOPE-001/SENTINEL-SEN-POLICYENVELOPE-001-v0.1.0.zip",
+      "package_sha256": "bdebad1bb4da8b340f2f69fb2fa8b5e3a981dcea2e68ce2f80ea030eb672f605",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Checks saved benign clerical tool declarations for allowed operations and data classes, required previews and approvals, and record and retention bounds without invoking tools or agents.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "69be10aeb7d15ea872708cb13d5f421ad29eff9a"
+    },
+    {
+      "id": "SEN-FIXRECEIPT-001",
+      "workstream": "DISCLOSURE",
+      "category": "Vulnerability disclosure and bug bounty services",
+      "objective": "Remediation verification",
+      "catalogue_ids": [
+        "SEN-CY-21-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/20f0f336d80b3ea6a1179018676926f3ae98f02c/releases/SEN-FIXRECEIPT-001/SENTINEL-SEN-FIXRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "fd43407420461e23bb2008f426272a2cf6e5a2969ceb7e0077cefeb01268432c",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reconciles saved independent verification receipts for the declared exact release digest and required rollout cohorts without running the change or retest.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "20f0f336d80b3ea6a1179018676926f3ae98f02c"
+    },
+    {
+      "id": "SEN-TABLECUE-001",
+      "workstream": "RANGE",
+      "category": "Cyber ranges and training infrastructure",
+      "objective": "Scenario orchestration",
+      "catalogue_ids": [
+        "SEN-CY-05-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3070c7c32717d0b98e629f42f00c859a06c1119d/releases/SEN-TABLECUE-001/SENTINEL-SEN-TABLECUE-001-v0.1.0.zip",
+      "package_sha256": "d10ada6d0ce7840dd196a2cfb485967acbfc58dacc5d81cfbf803cf9a985c65d",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Builds a dependency-aware cue sheet for benign recovery discussions, showing earliest and latest feasible cue times, deadline conflicts, and elapsed duration without running any scenario.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "3070c7c32717d0b98e629f42f00c859a06c1119d"
+    },
+    {
+      "id": "SEN-VISIBILITYLEDGER-001",
+      "workstream": "RECON",
+      "category": "Asset discovery and attack-surface assessment",
+      "objective": "External exposure assessment",
+      "catalogue_ids": [
+        "SEN-CY-01-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/SENTINEL-SEN-VISIBILITYLEDGER-001-v0.1.0.zip",
+      "package_sha256": "31772b19f4305340ddb5b21bdc6e74c5f5bbd17aac6cef7b31be8bb1c7591b73",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews redacted documentation publication visibility declarations against independent, dated approvals without collecting assets, endpoint addresses or external evidence.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "d58cec0ad1d29611c184eb8e96e18cce052a021d"
+    },
+    {
+      "id": "SEN-DIGESTFENCE-001",
+      "workstream": "WEB",
+      "category": "Web application and API security testing",
+      "objective": "Secure application code review",
+      "catalogue_ids": [
+        "SEN-CY-08-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/SENTINEL-SEN-DIGESTFENCE-001-v0.1.0.zip",
+      "package_sha256": "a018766c2f60200f689063b45b21d02a22929ca890c2090ac3a14c5b25dc8184",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Reviews direct standard-library hash calls in authorized Python source for legacy security-sensitive use, ambiguous bindings and unknown algorithms without executing source.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "134d5855a5d7df4450c4449d00029a9e15c27fe2"
+    },
+    {
+      "id": "SEN-EXPORTSLATE-001",
+      "workstream": "REVERSE",
+      "category": "Reverse engineering and binary analysis",
+      "objective": "Symbol metadata analysis",
+      "catalogue_ids": [
+        "SEN-CY-07-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883/releases/SEN-EXPORTSLATE-001/SENTINEL-SEN-EXPORTSLATE-001-v0.1.0.zip",
+      "package_sha256": "fb4e5a0045efff2682aacd0e9052a3e018a8bb6969d88eb0596b486c237131f6",
+      "tests": "12 tests passed from source and extracted reproducible ZIP",
+      "coverage": "Compares authorized public symbol declarations for each platform and checks dated exact deprecation receipts without reading, disassembling, or running binaries.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6fdebb9ee8ae90c5a10f57d5ce3028e6c87e8883"
+    },
+    {
+      "id": "SEN-NOTICECLOCK-001",
+      "workstream": "VECTOR",
+      "category": "Vulnerability research",
+      "objective": "Disclosure tracking",
+      "catalogue_ids": [
+        "SEN-CY-03-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f453c1b03ac41c3a94b1cd642943d236cb780bd3/releases/SEN-NOTICECLOCK-001/SENTINEL-SEN-NOTICECLOCK-001-v0.1.0.zip",
+      "package_sha256": "f49e138b7758663c18944350de139f3be4f4342ba8439a823bab1b8fc3e68987",
+      "tests": "3 CLI tests including 8 workflow subcases and 10,000 records passed from source and extracted ZIP",
+      "coverage": "Checks redacted dated disclosure milestones for overdue review and release without recorded timely approval.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "f453c1b03ac41c3a94b1cd642943d236cb780bd3"
+    },
+    {
+      "id": "SEN-RECHECKVAULT-001",
+      "workstream": "AUDIT",
+      "category": "Penetration testing and security assessment",
+      "objective": "Retest evidence",
+      "catalogue_ids": [
+        "SEN-CY-02-04"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bea633efdecbd0ee9b384631cc38bef15a900a0a/releases/SEN-RECHECKVAULT-001/SENTINEL-SEN-RECHECKVAULT-001-v0.1.0.zip",
+      "package_sha256": "c8ca5d4c4762a28cfd7c84da85c17a5b4dd11c544e391beb06bb8f6a65aaed95",
+      "tests": "1 extracted CLI test with 3 separate entrypoint executions",
+      "coverage": "Checks saved documentary retest receipt metadata for the intended revised artifact and specific case, without running tests or opening artifacts.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "bea633efdecbd0ee9b384631cc38bef15a900a0a"
+    },
+    {
+      "id": "SEN-FACILITATORLOG-001",
+      "workstream": "MIRROR",
+      "category": "Red teaming and adversary emulation",
+      "objective": "Exercise management",
+      "catalogue_ids": [
+        "SEN-CY-04-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/06e6b7040887551648f1bca2d52ddd17320eb714/releases/SEN-FACILITATORLOG-001/SENTINEL-SEN-FACILITATORLOG-001-v0.1.0.zip",
+      "package_sha256": "65c2e4d50345987766ebe3b44ff671ca4cdac408a4040aa6f57ffbcb0a1aaaca",
+      "tests": "1 extracted CLI test with 3 separate entrypoint executions",
+      "coverage": "Reviews duty assignment gaps and overlapping team ownership in discussion-only tabletop agendas without scheduling or contacting anybody.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "06e6b7040887551648f1bca2d52ddd17320eb714"
+    },
+    {
+      "id": "SEN-INVENTORYJOIN-001",
+      "workstream": "RECON",
+      "category": "Asset discovery and attack-surface assessment",
+      "objective": "Asset inventory discovery",
+      "catalogue_ids": [
+        "SEN-CY-01-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8aa278a68f2f648ca76a2a21d95cc14738d65a74/releases/SEN-INVENTORYJOIN-001/SENTINEL-SEN-INVENTORYJOIN-001-v0.1.0.zip",
+      "package_sha256": "30a711712c093d91b8fe15474b6c1f09e42d0eeb7f2c428570b1fbb3507bf87b",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Reconciles approved opaque inventory exports, flagging new and unseen IDs and conflicting recorded fingerprints without network discovery.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "8aa278a68f2f648ca76a2a21d95cc14738d65a74"
+    },
+    {
+      "id": "SEN-RECOVERYVOTE-001",
+      "workstream": "MIRROR",
+      "category": "Red teaming and adversary emulation",
+      "objective": "Control evaluation",
+      "catalogue_ids": [
+        "SEN-CY-04-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bee2fe877d9c15615f244cedacc2cc5aad5c5b4d/releases/SEN-RECOVERYVOTE-001/SENTINEL-SEN-RECOVERYVOTE-001-v0.1.0.zip",
+      "package_sha256": "6d017e57f580aedb2b80492236ed94a5d86103ef39c3f42080ccec71db4af54e",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Evaluates recorded reviewer outcomes for benign recovery tabletop controls without executing scenarios or operating on systems.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "bee2fe877d9c15615f244cedacc2cc5aad5c5b4d"
+    },
+    {
+      "id": "SEN-ACCESSEXPIRY-001",
+      "workstream": "IDENTITY",
+      "category": "Identity and access security assessment",
+      "objective": "Access policy evaluation",
+      "catalogue_ids": [
+        "SEN-CY-10-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8321431ecb06ab7463f2d721f0750ae9706b3c83/releases/SEN-ACCESSEXPIRY-001/SENTINEL-SEN-ACCESSEXPIRY-001-v0.1.0.zip",
+      "package_sha256": "a9c3cd7a67edba4c5da6b9dc63a4beba7e7d85fd0a656c388bda3b95acc5674c",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Checks dated exceptions from an authorized administrative document access register against recorded role entitlement expiry without interacting with accounts or services.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "8321431ecb06ab7463f2d721f0750ae9706b3c83"
+    },
+    {
+      "id": "SEN-REQUESTMATRIX-001",
+      "workstream": "WEB",
+      "category": "Web application and API security testing",
+      "objective": "Application authorization review",
+      "catalogue_ids": [
+        "SEN-CY-08-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/131ea1716db2ceb4cd7150eda102121ec0584ec4/releases/SEN-REQUESTMATRIX-001/SENTINEL-SEN-REQUESTMATRIX-001-v0.1.0.zip",
+      "package_sha256": "03c8fdae6ff2eaa6fe14c2948fc544e1a7d49c87aa643d936b6902a92030c3a6",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Compares saved administrative authorization decisions to explicit role/action rules without contacting an application.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "131ea1716db2ceb4cd7150eda102121ec0584ec4"
+    },
+    {
+      "id": "SEN-CLASSRECEIPT-001",
+      "workstream": "VECTOR",
+      "category": "Vulnerability research",
+      "objective": "Vulnerability classification",
+      "catalogue_ids": [
+        "SEN-CY-03-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/398151492d6bcbe79547342f246960e413e14a2e/releases/SEN-CLASSRECEIPT-001/SENTINEL-SEN-CLASSRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "12c85cd3b9e10edfddc0619fb21c601845e88672a8f5a12fe1af63d13f7ae2ef",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Checks redacted administrative finding categories and queue assignment against a supplied classification catalogue without technical findings or target data.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "398151492d6bcbe79547342f246960e413e14a2e"
+    },
+    {
+      "id": "SEN-REVIEWRUNBOOK-001",
+      "workstream": "AUDIT",
+      "category": "Penetration testing and security assessment",
+      "objective": "Security test orchestration",
+      "catalogue_ids": [
+        "SEN-CY-02-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/41b40039888946b1f39176827754d47e59867ed9/releases/SEN-REVIEWRUNBOOK-001/SENTINEL-SEN-REVIEWRUNBOOK-001-v0.1.0.zip",
+      "package_sha256": "27aef7a20c1841e4f83876eff28c6fb885d4e4eca5584da3f943f7f8e8e64bd8",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Reviews saved administrative evidence handoffs in a defensive test review runbook without executing tests or contacting systems.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "41b40039888946b1f39176827754d47e59867ed9"
+    },
+    {
+      "id": "SEN-CAUSEATTEST-001",
+      "workstream": "VECTOR",
+      "category": "Vulnerability research",
+      "objective": "Root-cause analysis",
+      "catalogue_ids": [
+        "SEN-CY-03-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6eedb4ed6ab3ae975a34506bdba888abf9036591/releases/SEN-CAUSEATTEST-001/SENTINEL-SEN-CAUSEATTEST-001-v0.1.0.zip",
+      "package_sha256": "0a284043250f5d3f2acfe426418113c750e4b9430b75971b4e08164260f971cf",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Checks recorded administrative root-cause conclusions for independent review and supporting evidence labels while retaining unconfirmed hypotheses.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "6eedb4ed6ab3ae975a34506bdba888abf9036591"
+    },
+    {
+      "id": "SEN-BIDRECEIPT-001",
+      "workstream": "EQUITY",
+      "category": "Assessment economics and accessibility",
+      "objective": "Procurement evaluation",
+      "catalogue_ids": [
+        "SEN-OF-20-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4c7879c71fc0e49e313a70159159a1afecac55c9/releases/SEN-BIDRECEIPT-001/SENTINEL-SEN-BIDRECEIPT-001-v0.1.0.zip",
+      "package_sha256": "8c2b3f72cb4ccfe506b058a1e7bd41fa119f8620b46b5043b6a58fe2ba85047d",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Checks saved defensive assessment procurement bids for the required document labels without making purchasing decisions or contacting suppliers.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "4c7879c71fc0e49e313a70159159a1afecac55c9"
+    },
+    {
+      "id": "SEN-CONTROLCROSSWALK-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Assessment integration",
+      "catalogue_ids": [
+        "SEN-OF-23-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9736921d5a7ff36a3584c2102542d8303839bd4a/releases/SEN-CONTROLCROSSWALK-001/SENTINEL-SEN-CONTROLCROSSWALK-001-v0.1.0.zip",
+      "package_sha256": "29f99c27c07914fa30019633f63ab8343e93557de1939ce12513a1d95a9731e4",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Checks receipt control labels against an explicit administrative crosswalk without accessing evidence contents or third-party platforms.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "9736921d5a7ff36a3584c2102542d8303839bd4a"
+    },
+    {
+      "id": "SEN-EVIDENCEBOARD-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Independent validation",
+      "catalogue_ids": [
+        "SEN-OF-17-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7/releases/SEN-EVIDENCEBOARD-001/SENTINEL-SEN-EVIDENCEBOARD-001-v0.1.0.zip",
+      "package_sha256": "42ed0cc50073a0eaaf4b73784af9c5df2b34e0744ce24f3686ee797aa9a3db32",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Produces a release-readiness evidence and independent sign-off report across required documentary deliverables, exact artifact receipts, freshness and approval quorum, without running systems or releasing anything.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "7c4f8dc8508b940aa2bb6f415ac7fb55cbd987f7"
+    },
+    {
+      "id": "SEN-PORTFOLIOFIT-001",
+      "workstream": "EQUITY",
+      "category": "Assessment economics and accessibility",
+      "objective": "Assessment programme planning",
+      "catalogue_ids": [
+        "SEN-OF-20-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a16210cd7ca03fde128e7536ea7521a8cc4b0aec/releases/SEN-PORTFOLIOFIT-001/SENTINEL-SEN-PORTFOLIOFIT-001-v0.1.0.zip",
+      "package_sha256": "7d11580005f9e7e0a6e7bf7bde494b25103ea7edf7be98925e7d7045db4d61d7",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Joins assessment programme dependencies, period labour limits and team capacity to identify infeasible planning allocations without operating systems.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "a16210cd7ca03fde128e7536ea7521a8cc4b0aec"
+    },
+    {
+      "id": "SEN-ASSURANCECALENDAR-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Continuous assessment programme",
+      "catalogue_ids": [
+        "SEN-OF-23-03"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/SENTINEL-SEN-ASSURANCECALENDAR-001-v0.1.0.zip",
+      "package_sha256": "890628a2c3a5a85e807de592706a6a3390cfaa9e5e8cabd39d949f2684afb8e5",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Builds a defensive reassessment queue from current saved review evidence, control ownership, evidence freshness and independently approved time-limited exceptions.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "21e30e435eac9dbb4e2526738f99eb4094026cdd"
+    },
+    {
+      "id": "SEN-EVIDENCEPACK-001",
+      "workstream": "PLATFORM",
+      "category": "Assessment software platforms and integration",
+      "objective": "Managed assessment platform",
+      "catalogue_ids": [
+        "SEN-OF-23-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/67478c4553a0dd49d17a005f5462da48de11d52d/releases/SEN-EVIDENCEPACK-001/SENTINEL-SEN-EVIDENCEPACK-001-v0.1.0.zip",
+      "package_sha256": "b28d2b3560df4a6bfa08b6f7c2106bed9d01bb20d9acd64399027b583bcc4eff",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Compiles an owner-routed documentary assurance handoff with exact receipt IDs and missing, stale or rejected evidence grouped by control; no access to systems or evidence contents.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "67478c4553a0dd49d17a005f5462da48de11d52d"
+    },
+    {
+      "id": "SEN-COVERAGEHANDOFF-001",
+      "workstream": "PRISM",
+      "category": "Security control validation",
+      "objective": "Detection coverage review",
+      "catalogue_ids": [
+        "SEN-OF-17-02"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/SENTINEL-SEN-COVERAGEHANDOFF-001-v0.1.0.zip",
+      "package_sha256": "d8cd259cd8b8fa8afe0d674b4ff313d7b5c116213a09265365cbc53bd27ffd47",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Builds an owner-routed handoff of declared defensive evidence source coverage, distinguishing absent and unavailable review records without running any detection.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "fe822e59e51c50dce42a2212c51343a0dbaa2daa"
+    },
+    {
+      "id": "SEN-USEWINDOW-001",
+      "workstream": "GOVERNANCE",
+      "category": "Commercial intrusion market governance",
+      "objective": "Responsible-use policy review",
+      "catalogue_ids": [
+        "SEN-OF-24-01"
+      ],
+      "state": "published_verified",
+      "version": "0.1.0",
+      "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/v0.1.0",
+      "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/SENTINEL-SEN-USEWINDOW-001-v0.1.0.zip",
+      "package_sha256": "9e817151c0f30b7352d09eb97abe9fc0a9523b021c7510c6be88f1b162185f14",
+      "tests": "3 extracted CLI tests",
+      "coverage": "Reviews offline administrative policy windows against expiry and independence requirements without touching any application, setting, service or target.",
+      "license": "LicenseRef-NULLIFY-Attribution-1.0",
+      "artifact_commit": "50ce15abad428ba633adb4669580e83839372255"
+    }
+  ],
+  "version": "0.2.121"
+}

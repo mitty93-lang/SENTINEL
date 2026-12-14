@@ -434,3 +434,7 @@
 - **CoverageHandoff (SEN-OF-17-02) v0.1.0**: Builds an owner-routed handoff of declared defensive evidence source coverage, distinguishing absent and unavailable review records without running any detection. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fe822e59e51c50dce42a2212c51343a0dbaa2daa/releases/SEN-COVERAGEHANDOFF-001/SENTINEL-SEN-COVERAGEHANDOFF-001-v0.1.0.zip) · SHA-256 `d8cd259cd8b8fa8afe0d674b4ff313d7b5c116213a09265365cbc53bd27ffd47`.
 
 [Current catalogue v0.2.120](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.120.json)
+
+- **UseWindow (SEN-OF-24-01) v0.1.0**: Reviews offline administrative policy windows against expiry and independence requirements without touching any application, setting, service or target. [Source](https://github.com/mitty93-lang/SENTINEL/tree/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/SENTINEL-SEN-USEWINDOW-001-v0.1.0.zip) · SHA-256 `9e817151c0f30b7352d09eb97abe9fc0a9523b021c7510c6be88f1b162185f14`.
+
+[Current catalogue v0.2.121](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.121.json)

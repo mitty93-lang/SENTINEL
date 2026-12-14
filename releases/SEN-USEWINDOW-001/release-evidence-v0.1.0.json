@@ -1,0 +1,24 @@
+{
+  "id": "SEN-USEWINDOW-001",
+  "workstream": "GOVERNANCE",
+  "category": "Commercial intrusion market governance",
+  "objective": "Responsible-use policy review",
+  "catalogue_ids": [
+    "SEN-OF-24-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/50ce15abad428ba633adb4669580e83839372255/releases/SEN-USEWINDOW-001/SENTINEL-SEN-USEWINDOW-001-v0.1.0.zip",
+  "package_sha256": "9e817151c0f30b7352d09eb97abe9fc0a9523b021c7510c6be88f1b162185f14",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Reviews offline administrative policy windows against expiry and independence requirements without touching any application, setting, service or target.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "50ce15abad428ba633adb4669580e83839372255",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T04:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "367edc7d3597a2c1da22393e51d3ad8808725e8b",
+  "package_git_blob": "dbf3bc1576b77d443fada58374da6bc0393231f2",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
