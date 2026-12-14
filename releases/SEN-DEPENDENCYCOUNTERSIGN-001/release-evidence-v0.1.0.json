@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DEPENDENCYCOUNTERSIGN-001",
+  "workstream": "SEN-D09",
+  "category": "Network and protocol assessment",
+  "objective": "Internal network assessment",
+  "catalogue_ids": [
+    "SEN-OF-09-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a0b69f979a8fe1bc60db49763fb33f35ae4858d6/releases/SEN-DEPENDENCYCOUNTERSIGN-001/SENTINEL-SEN-DEPENDENCYCOUNTERSIGN-001-v0.1.0.zip",
+  "package_sha256": "8be61d37477761f876dbe343beab2bdd9308ee0cf5f2e860636335f8714a0277",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline evidence reconciliation for abstract inter-zone change dependencies, reviewing revision-matched and unexpired owner and independent approvals without examining network state.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a0b69f979a8fe1bc60db49763fb33f35ae4858d6",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T11:56:47Z",
+  "expected_base_commit": "1504cbe4c35d05f42f55a9ba56cb48d1ece0dae5",
+  "package_git_blob": "e0e52fc92c204159eb5c071f1aec204d2038d29b",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
