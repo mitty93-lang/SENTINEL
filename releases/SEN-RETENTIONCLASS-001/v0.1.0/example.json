@@ -1,0 +1,1 @@
+{"schema":1,"as_of":"2026-12-14","courses":[{"id":"records","minimum_group":5,"min_retention_basis_points":8000,"max_loss_basis_points":1500,"day_min":7,"day_max":30}],"cohorts":[{"id":"winter","course":"records","finished":"2026-12-01","initial":{"on":"2026-12-01","tested":10,"passed":9},"followup":{"on":"2026-12-10","tested":10,"passed":8}}]}
