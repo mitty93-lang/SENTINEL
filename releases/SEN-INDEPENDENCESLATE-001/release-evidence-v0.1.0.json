@@ -1,0 +1,23 @@
+{
+  "id": "SEN-INDEPENDENCESLATE-001",
+  "workstream": "SEN-D22",
+  "category": "Independent technical assurance",
+  "objective": "Independent security assessment",
+  "catalogue_ids": [
+    "SEN-OF-22-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/SENTINEL-SEN-INDEPENDENCESLATE-001-v0.1.0.zip",
+  "package_sha256": "c41e65810250b20ae487f57c094a58c3a6b2c913278cae576f5c7373a47b4e12",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline engagement assurance for review-window declared interest overlaps and revision-bound independent scope approval.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4a8538f64845cf0981e32b06a60e96853067e7c6",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T12:26:47Z",
+  "expected_base_commit": "63e4ad1a36b427c5b74cf18dae9a04e75213368c",
+  "package_git_blob": "de5700d8fd8134806763fb7fb5749659d1287b4e",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

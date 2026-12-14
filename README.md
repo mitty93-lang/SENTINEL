@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **APIReceiptMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/SENTINEL-SEN-APIRECEIPTMATRIX-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.149.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **IndependenceSlate** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/SENTINEL-SEN-INDEPENDENCESLATE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.150.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -579,3 +579,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **APIReceiptMatrix (SEN-OF-13-01) v0.1.0**: Offline Android candidate handoff review joining declared API support bands with saved digest-bound validation receipts and independent approval; no APK or device access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4f95e5ebb19d003d0691f58a2b4d5aa3c70c9fe0/releases/SEN-APIRECEIPTMATRIX-001/SENTINEL-SEN-APIRECEIPTMATRIX-001-v0.1.0.zip) · SHA-256 `9c2576de420f7e8a71b7014102429465c5ed7cd5755a93028fc7e5fb20f39345`.
 
 [Current catalogue v0.2.149](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.149.json)
+
+- **IndependenceSlate (SEN-OF-22-01) v0.1.0**: Offline engagement assurance for review-window declared interest overlaps and revision-bound independent scope approval. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4a8538f64845cf0981e32b06a60e96853067e7c6/releases/SEN-INDEPENDENCESLATE-001/SENTINEL-SEN-INDEPENDENCESLATE-001-v0.1.0.zip) · SHA-256 `c41e65810250b20ae487f57c094a58c3a6b2c913278cae576f5c7373a47b4e12`.
+
+[Current catalogue v0.2.150](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.150.json)
