@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PODQUOTAPROJECTION-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Container security review",
+  "catalogue_ids": [
+    "SEN-OF-11-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/SENTINEL-SEN-PODQUOTAPROJECTION-001-v0.1.0.zip",
+  "package_sha256": "76637f08d46d9ad15750abbffbd95aad76873a3c2b3a44eecb4f1e5239f723c9",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline authored Pod CPU/memory budget projection for replicas using sequential init peak, app sum and explicit overhead, not cluster admission or load testing.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1f197ad8ade466968cd4a1901b5c259a7ec4bcda",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T23:10:00Z",
+  "expected_base_commit": "26cbdf34e30c798594a90ded0398ffe86468097c",
+  "package_git_blob": "d8acc0f330ba3e810ddd8edef54162af21d8b896",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ChangeOwnerReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/SENTINEL-SEN-CHANGEOWNERRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.192.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PodQuotaProjection** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/SENTINEL-SEN-PODQUOTAPROJECTION-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.193.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -751,3 +751,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ChangeOwnerReceipt (SEN-OF-08-03) v0.1.0**: Offline changed-path ownership and independent revision-bound review receipt checks; no repository access or source reading. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4873c8a782d2482b71c72db1a773527b6472f271/releases/SEN-CHANGEOWNERRECEIPT-001/SENTINEL-SEN-CHANGEOWNERRECEIPT-001-v0.1.0.zip) · SHA-256 `b84fdae75edc14a7b76bf08e2f6717d66a7db6916d1e38c2c4276ef7d689060e`.
 
 [Current catalogue v0.2.192](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.192.json)
+
+- **PodQuotaProjection (SEN-OF-11-02) v0.1.0**: Offline authored Pod CPU/memory budget projection for replicas using sequential init peak, app sum and explicit overhead, not cluster admission or load testing. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1f197ad8ade466968cd4a1901b5c259a7ec4bcda/releases/SEN-PODQUOTAPROJECTION-001/SENTINEL-SEN-PODQUOTAPROJECTION-001-v0.1.0.zip) · SHA-256 `76637f08d46d9ad15750abbffbd95aad76873a3c2b3a44eecb4f1e5239f723c9`.
+
+[Current catalogue v0.2.193](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.193.json)
