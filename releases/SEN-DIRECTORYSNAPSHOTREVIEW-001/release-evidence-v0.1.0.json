@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DIRECTORYSNAPSHOTREVIEW-001",
+  "workstream": "SEN-D10",
+  "category": "Identity and access security assessment",
+  "objective": "Directory security review",
+  "catalogue_ids": [
+    "SEN-OF-10-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/SENTINEL-SEN-DIRECTORYSNAPSHOTREVIEW-001-v0.1.0.zip",
+  "package_sha256": "795e72b2671aca07002053a748375717ae56c0c8ad4d16afc2a9910b8f0ffaa2",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline complete redacted SCIM user/group snapshot reconciliation of direct user-only membership, with inactive and unmatched reference counts; no live access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f110465fd390b1515604dd356863ad3518d5d348",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T21:40:00Z",
+  "expected_base_commit": "6b4a6c082fed9f90941c3df38128c06a62c8e494",
+  "package_git_blob": "ebc22670308a21706eabd0c63e9156fef6484f78",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

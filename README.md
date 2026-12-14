@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **OciBlobReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/SENTINEL-SEN-OCIBLOBRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.186.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **DirectorySnapshotReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/SENTINEL-SEN-DIRECTORYSNAPSHOTREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.187.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -727,3 +727,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **OciBlobReceipt (SEN-OF-11-02) v0.1.0**: Offline OCI config/layer integrity verification against actual locally supplied opaque bytes, without executing, unpacking or contacting registries. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/7f1b752aa7161c1c965324e1f149ec1cd978a596/releases/SEN-OCIBLOBRECEIPT-001/SENTINEL-SEN-OCIBLOBRECEIPT-001-v0.1.0.zip) · SHA-256 `1399a21a836fb728744933294a6820f9f5709364d358cba9079e11e9f273e251`.
 
 [Current catalogue v0.2.186](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.186.json)
+
+- **DirectorySnapshotReview (SEN-OF-10-02) v0.1.0**: Offline complete redacted SCIM user/group snapshot reconciliation of direct user-only membership, with inactive and unmatched reference counts; no live access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f110465fd390b1515604dd356863ad3518d5d348/releases/SEN-DIRECTORYSNAPSHOTREVIEW-001/SENTINEL-SEN-DIRECTORYSNAPSHOTREVIEW-001-v0.1.0.zip) · SHA-256 `795e72b2671aca07002053a748375717ae56c0c8ad4d16afc2a9910b8f0ffaa2`.
+
+[Current catalogue v0.2.187](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.187.json)
