@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RESTOREMEASURE-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud architecture assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/SENTINEL-SEN-RESTOREMEASURE-001-v0.1.0.zip",
+  "package_sha256": "6bc4532904fb5555802ad8ae056c30387cca8ab6b28e311e3253eb0d677f131c",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline measured documentary RTO/RPO evidence reconciliation from saved authorized UTC drill receipts, no device or service operations. Existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "56445869b2e26c5763ee8e481db9820f0c9aecc0",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T19:56:47Z",
+  "expected_base_commit": "bfd6b4e167c1be0c5b00ba95f3b80362cb41cf1f",
+  "package_git_blob": "f47c35c4430b7b6a6e6d735f820f01d8c86cacb4",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

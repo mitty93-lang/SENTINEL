@@ -670,3 +670,7 @@
 - **ControlTransitions (SEN-OF-17-01) v0.1.0**: Offline paired documentary control-status transitions with exact downgrade quota and separate moved, retired and new records; existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4a02eef986dadb252c5dcfab259708ec7cf1dd3d/releases/SEN-CONTROLTRANSITIONS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4a02eef986dadb252c5dcfab259708ec7cf1dd3d/releases/SEN-CONTROLTRANSITIONS-001/SENTINEL-SEN-CONTROLTRANSITIONS-001-v0.1.0.zip) · SHA-256 `df68abf57b2ccca97192857023c60c9b4217113f7779150c41aa2803b6f1346e`.
 
 [Current catalogue v0.2.179](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.179.json)
+
+- **RestoreMeasure (SEN-OF-11-03) v0.1.0**: Offline measured documentary RTO/RPO evidence reconciliation from saved authorized UTC drill receipts, no device or service operations. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56445869b2e26c5763ee8e481db9820f0c9aecc0/releases/SEN-RESTOREMEASURE-001/SENTINEL-SEN-RESTOREMEASURE-001-v0.1.0.zip) · SHA-256 `6bc4532904fb5555802ad8ae056c30387cca8ab6b28e311e3253eb0d677f131c`.
+
+[Current catalogue v0.2.180](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.180.json)
