@@ -1,0 +1,1 @@
+{"schema":1,"periods":[{"id":"q-one","limit":30},{"id":"q-two","limit":30}],"teams":[{"id":"assurance","limit":30}],"work":[{"id":"documents","period":"q-one","team":"assurance","hours":12,"needs":[]},{"id":"approval","period":"q-two","team":"assurance","hours":10,"needs":["documents"]}]}
