@@ -1,0 +1,9 @@
+{
+ "id":"SEN-PACKETCLEARANCE-001",
+ "name":"PacketClearance",
+ "version":"0.1.0",
+ "catalogue_id":"SEN-OF-03-03",
+ "creator":"Adam Joseph Rivers",
+ "publisher":"Synthicsoft Labs LLC",
+ "license":"LicenseRef-NULLIFY-Attribution-1.0"
+}
