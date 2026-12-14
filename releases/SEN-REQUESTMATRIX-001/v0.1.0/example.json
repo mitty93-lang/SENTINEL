@@ -1,0 +1,1 @@
+{"schema":1,"rules":[{"role":"editor","action":"preview","decision":"allow"}],"examples":[{"id":"case-a","role":"editor","action":"preview","recorded":"allow"}]}
