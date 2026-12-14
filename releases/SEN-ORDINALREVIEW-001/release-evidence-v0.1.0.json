@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ORDINALREVIEW-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Detection validation engagement",
+  "catalogue_ids": [
+    "SEN-OF-19-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/SENTINEL-SEN-ORDINALREVIEW-001-v0.1.0.zip",
+  "package_sha256": "6f63d4a7761c40df20948ae3c6edecaa18f1777f26d5796a8ea27d55c838531f",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Material extension of existing safe reviewer-agreement coverage from binary to ordinal multicategory aggregate assessment, exact linear and quadratic kappa and disagreement distance counts. No new covered catalogue ID.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ce4cff0f7e0e69e43700789b9e0798f851747540",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T18:10:00Z",
+  "expected_base_commit": "5093ba7cc1a85b9d9e330a5e8dcaf8523e312a01",
+  "package_git_blob": "768b133050167c844935718247b3615848e32b41",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

@@ -642,3 +642,7 @@
 - **DebriefFollowup (SEN-OF-05-03) v0.1.0**: Offline classroom debrief closure tracking using prerequisite graph validation, owner independence and timing, no operational course content. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d4123f7decfd455beabee98d0edceed7209a50d6/releases/SEN-DEBRIEFFOLLOWUP-001/SENTINEL-SEN-DEBRIEFFOLLOWUP-001-v0.1.0.zip) · SHA-256 `e4a97fee5ff037ecbbed8021f6e4e5f9bf0ec4c3c25b5edc658fa4f4326d9673`.
 
 [Current catalogue v0.2.172](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.172.json)
+
+- **OrdinalReview (SEN-OF-19-01) v0.1.0**: Material extension of existing safe reviewer-agreement coverage from binary to ordinal multicategory aggregate assessment, exact linear and quadratic kappa and disagreement distance counts. No new covered catalogue ID. [Source](https://github.com/mitty93-lang/SENTINEL/tree/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/ce4cff0f7e0e69e43700789b9e0798f851747540/releases/SEN-ORDINALREVIEW-001/SENTINEL-SEN-ORDINALREVIEW-001-v0.1.0.zip) · SHA-256 `6f63d4a7761c40df20948ae3c6edecaa18f1777f26d5796a8ea27d55c838531f`.
+
+[Current catalogue v0.2.173](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.173.json)
