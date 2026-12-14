@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ShiftCover** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/SENTINEL-SEN-SHIFTCOVER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.162.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **NoticeMatrix** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/SENTINEL-SEN-NOTICEMATRIX-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.163.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -631,3 +631,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ShiftCover (SEN-OF-19-03) v0.1.0**: Offline human-review staffing reconciliation with exact UTC shortfall windows; deduplicates concurrent assignments per reviewer, no operational detection information. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3e8a7b2974ce4d15821bb832b3350f620cc1ba6f/releases/SEN-SHIFTCOVER-001/SENTINEL-SEN-SHIFTCOVER-001-v0.1.0.zip) · SHA-256 `d6925f64ff4f09cf2c7402f46303dd602c7b07c5c055c505c915ddd959e1e1d5`.
 
 [Current catalogue v0.2.162](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.162.json)
+
+- **NoticeMatrix (SEN-OF-08-01) v0.1.0**: Offline reconciliation of release privacy-notice inventory by screen, language and revision, reporting unreviewed, stale or self-approved declarations without reading pages. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/SENTINEL-SEN-NOTICEMATRIX-001-v0.1.0.zip) · SHA-256 `7e8ad68408de27b868eb7707014cb870723081fb37bbd96405abc3e588ff110c`.
+
+[Current catalogue v0.2.163](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.163.json)

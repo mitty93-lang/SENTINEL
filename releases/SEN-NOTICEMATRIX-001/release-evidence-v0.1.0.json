@@ -1,0 +1,23 @@
+{
+  "id": "SEN-NOTICEMATRIX-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "Web application assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4db28241dccb00e23ecebb9e5e758dd4335edb01/releases/SEN-NOTICEMATRIX-001/SENTINEL-SEN-NOTICEMATRIX-001-v0.1.0.zip",
+  "package_sha256": "7e8ad68408de27b868eb7707014cb870723081fb37bbd96405abc3e588ff110c",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline reconciliation of release privacy-notice inventory by screen, language and revision, reporting unreviewed, stale or self-approved declarations without reading pages.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4db28241dccb00e23ecebb9e5e758dd4335edb01",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T15:40:00Z",
+  "expected_base_commit": "529681bb940da0f9115c2c44acc4cb0ff84f5c80",
+  "package_git_blob": "0423be4ee2c0f006725dccfc0869e6f4d32a4e68",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
