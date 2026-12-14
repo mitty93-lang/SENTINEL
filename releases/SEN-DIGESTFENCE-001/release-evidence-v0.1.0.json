@@ -1,0 +1,23 @@
+{
+  "id": "SEN-DIGESTFENCE-001",
+  "workstream": "WEB",
+  "category": "Web application and API security testing",
+  "objective": "Secure application code review",
+  "catalogue_ids": [
+    "SEN-CY-08-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/SENTINEL-SEN-DIGESTFENCE-001-v0.1.0.zip",
+  "package_sha256": "a018766c2f60200f689063b45b21d02a22929ca890c2090ac3a14c5b25dc8184",
+  "tests": "12 tests passed from source and extracted reproducible ZIP",
+  "coverage": "Reviews direct standard-library hash calls in authorized Python source for legacy security-sensitive use, ambiguous bindings and unknown algorithms without executing source.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "134d5855a5d7df4450c4449d00029a9e15c27fe2",
+  "test_count": 12,
+  "scheduled_for": "2026-12-14T00:26:47Z",
+  "expected_base_commit": "3a2af10bb625f181bb5af0d5138eb93adf9f9ad2",
+  "package_git_blob": "d50b8060bc734806e97832d29f8a6329d91eefb8",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

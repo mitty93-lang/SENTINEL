@@ -358,3 +358,7 @@
 - **VisibilityLedger Publication Review (SEN-CY-01-02) v0.1.0**: Reviews redacted documentation publication visibility declarations against independent, dated approvals without collecting assets, endpoint addresses or external evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d58cec0ad1d29611c184eb8e96e18cce052a021d/releases/SEN-VISIBILITYLEDGER-001/SENTINEL-SEN-VISIBILITYLEDGER-001-v0.1.0.zip) · 12 tests passed. SHA-256 `31772b19f4305340ddb5b21bdc6e74c5f5bbd17aac6cef7b31be8bb1c7591b73`.
 
 [Current catalogue v0.2.101](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.101.json)
+
+- **DigestFence Python Digest Review (SEN-CY-08-04) v0.1.0**: Reviews direct standard-library hash calls in authorized Python source for legacy security-sensitive use, ambiguous bindings and unknown algorithms without executing source. [Source](https://github.com/mitty93-lang/SENTINEL/tree/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/134d5855a5d7df4450c4449d00029a9e15c27fe2/releases/SEN-DIGESTFENCE-001/SENTINEL-SEN-DIGESTFENCE-001-v0.1.0.zip) · 12 tests passed. SHA-256 `a018766c2f60200f689063b45b21d02a22929ca890c2090ac3a14c5b25dc8184`.
+
+[Current catalogue v0.2.102](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.102.json)
