@@ -1,0 +1,1 @@
+{"schema":1,"minimum_pairs":20,"minimum_kappa_percent":80,"studies":[{"study":"desk-review","reviewer_a":"person-a","reviewer_b":"person-b","assigned":20,"pairs":[[9,1],[1,9]]}]}
