@@ -1,0 +1,1 @@
+{"baseline":{"type":"object","properties":{"count":{"type":"integer"},"theme":{"type":"string","enum":["light","dark"]}},"required":["count"],"additionalProperties":false},"candidate":{"type":"object","properties":{"count":{"type":"number"},"theme":{"type":"string","enum":["light","dark","auto"]},"locale":{"type":"string"}},"required":["count"],"additionalProperties":false}}
