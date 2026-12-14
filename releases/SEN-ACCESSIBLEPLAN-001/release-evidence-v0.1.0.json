@@ -1,0 +1,24 @@
+{
+  "id": "SEN-ACCESSIBLEPLAN-001",
+  "workstream": "EQUITY",
+  "category": "Assessment economics and accessibility",
+  "objective": "Security assessment affordability analysis",
+  "catalogue_ids": [
+    "SEN-OF-20-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/SENTINEL-SEN-ACCESSIBLEPLAN-001-v0.1.0.zip",
+  "package_sha256": "064d45a94e87412c316e858e63204a6d8085eadcaebebac52ae0ffa131edabd8",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Compares declared lifecycle cost, staff hours and essential deliverable gaps of defensive assessment options using local administrative records and exact integer budgets.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c7ce90c123fcae77ebfeaadea4957930270ae093",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T04:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "4b4b834f1257e55e4a8fed6dd88d09ed6fa12cd5",
+  "package_git_blob": "8eaf6c406e8ceed04e2e8776b243ed275a66cff5",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

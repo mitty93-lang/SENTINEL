@@ -446,3 +446,7 @@
 - **ControlCasebook (SEN-OF-17-01) v0.1.0**: Builds an owner-routed control review casebook joining required source categories and existing documentary outcomes while preserving failed, missing and contradictory evidence. [Source](https://github.com/mitty93-lang/SENTINEL/tree/12812134bff2e5bc302479fd1990446116e9e6ba/releases/SEN-CONTROLCASEBOOK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/12812134bff2e5bc302479fd1990446116e9e6ba/releases/SEN-CONTROLCASEBOOK-001/SENTINEL-SEN-CONTROLCASEBOOK-001-v0.1.0.zip) · SHA-256 `bda21cb971c364d4fc6ad65a912804010d5f3cf8815900b33b108e6c92fbc2d0`.
 
 [Current catalogue v0.2.123](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.123.json)
+
+- **AccessiblePlan (SEN-OF-20-03) v0.1.0**: Compares declared lifecycle cost, staff hours and essential deliverable gaps of defensive assessment options using local administrative records and exact integer budgets. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c7ce90c123fcae77ebfeaadea4957930270ae093/releases/SEN-ACCESSIBLEPLAN-001/SENTINEL-SEN-ACCESSIBLEPLAN-001-v0.1.0.zip) · SHA-256 `064d45a94e87412c316e858e63204a6d8085eadcaebebac52ae0ffa131edabd8`.
+
+[Current catalogue v0.2.124](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.124.json)
