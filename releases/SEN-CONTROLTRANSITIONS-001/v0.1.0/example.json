@@ -1,0 +1,1 @@
+{"schema":1,"max_downgrade_percent":50,"baseline":[{"control":"gate","group":"desk","status":"closed"},{"control":"log","group":"desk","status":"open"}],"current":[{"control":"gate","group":"desk","status":"partial"},{"control":"log","group":"desk","status":"closed"}]}
