@@ -1,0 +1,24 @@
+{
+  "id": "SEN-ASSURANCECALENDAR-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Continuous assessment programme",
+  "catalogue_ids": [
+    "SEN-OF-23-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/21e30e435eac9dbb4e2526738f99eb4094026cdd/releases/SEN-ASSURANCECALENDAR-001/SENTINEL-SEN-ASSURANCECALENDAR-001-v0.1.0.zip",
+  "package_sha256": "890628a2c3a5a85e807de592706a6a3390cfaa9e5e8cabd39d949f2684afb8e5",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Builds a defensive reassessment queue from current saved review evidence, control ownership, evidence freshness and independently approved time-limited exceptions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "21e30e435eac9dbb4e2526738f99eb4094026cdd",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T03:56:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "38549770c6c881e39382ee3ce18c0290aaeb7d7c",
+  "package_git_blob": "8127f38aed32754126a1ab461c348b02a51dc249",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
