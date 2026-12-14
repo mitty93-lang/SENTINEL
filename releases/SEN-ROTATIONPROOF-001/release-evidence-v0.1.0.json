@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ROTATIONPROOF-001",
+  "workstream": "SEN-D14",
+  "category": "Cryptographic implementation assessment",
+  "objective": "Cryptographic implementation review",
+  "catalogue_ids": [
+    "SEN-OF-14-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2bc8aeacc65eb004b4df10677fba00a225a27855/releases/SEN-ROTATIONPROOF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2bc8aeacc65eb004b4df10677fba00a225a27855/releases/SEN-ROTATIONPROOF-001/SENTINEL-SEN-ROTATIONPROOF-001-v0.1.0.zip",
+  "package_sha256": "0f14a92f56c583d3980bc971958cbcc08e9f255a00243249b2c425f2447c98b2",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline cryptographic implementation handoff review using generation-labeled stage receipts, defined overlap windows, and independent retirement attestation.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2bc8aeacc65eb004b4df10677fba00a225a27855",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T10:56:47Z",
+  "expected_base_commit": "b838ff8c5d398ef3dae76408fc7e2c79166ae01f",
+  "package_git_blob": "67405e814562b8b97ff98937be5c2292fc9180b6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
