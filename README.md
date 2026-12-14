@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AssessmentFrontier** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/SENTINEL-SEN-ASSESSMENTFRONTIER-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.174.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RestoreHorizon** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/SENTINEL-SEN-RESTOREHORIZON-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.175.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -679,3 +679,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AssessmentFrontier (SEN-OF-20-03) v0.1.0**: Extends existing affordability coverage with exact nondominated composition of full defensive work plans under simultaneous money and staff-minute caps. No new covered catalogue ID or purchasing functionality. [Source](https://github.com/mitty93-lang/SENTINEL/tree/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/feee447af426db9a137f9fd598cea34e249e6f71/releases/SEN-ASSESSMENTFRONTIER-001/SENTINEL-SEN-ASSESSMENTFRONTIER-001-v0.1.0.zip) · SHA-256 `8eb2bf7a60043a7197eef9a6aba37799e35cfacbfc56dde834ea1e26cdb6bfc9`.
 
 [Current catalogue v0.2.174](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.174.json)
+
+- **RestoreHorizon (SEN-OF-11-03) v0.1.0**: Offline tabletop recovery dependency horizon and critical path using declared durations; extension of an existing covered ID without system access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/SENTINEL-SEN-RESTOREHORIZON-001-v0.1.0.zip) · SHA-256 `2a1be93d648ef6032541a98634fe24d1c90abc1bdc48c3aacabbaba0c23ff20a`.
+
+[Current catalogue v0.2.175](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.175.json)

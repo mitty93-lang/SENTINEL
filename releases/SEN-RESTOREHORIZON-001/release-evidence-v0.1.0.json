@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RESTOREHORIZON-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud architecture assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621/releases/SEN-RESTOREHORIZON-001/SENTINEL-SEN-RESTOREHORIZON-001-v0.1.0.zip",
+  "package_sha256": "2a1be93d648ef6032541a98634fe24d1c90abc1bdc48c3aacabbaba0c23ff20a",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline tabletop recovery dependency horizon and critical path using declared durations; extension of an existing covered ID without system access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d52b2fdc4a30dcea56bc9758e52bcf1b21b0b621",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T18:40:00Z",
+  "expected_base_commit": "d4cd3a18cf1999f325771f95eac412325722112e",
+  "package_git_blob": "f27db884fae0567ad3762bbda7a5537998bd3960",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
