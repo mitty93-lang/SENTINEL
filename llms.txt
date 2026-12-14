@@ -502,3 +502,7 @@
 - **LicenseBridge (SEN-OF-07-02) v0.1.0**: Builds a documentary release-notice checklist from supplied component revisions, exact approved notice receipt digests and time-bound internal license label exceptions, without opening source, artifacts or networks. [Source](https://github.com/mitty93-lang/SENTINEL/tree/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/219469cdf642f1dbf265ce5f99d887872201b820/releases/SEN-LICENSEBRIDGE-001/SENTINEL-SEN-LICENSEBRIDGE-001-v0.1.0.zip) · SHA-256 `611258e01f161948f4dc5977ba236075ec38d92bd6e8900a03c3f44e3e8f0af2`.
 
 [Current catalogue v0.2.137](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.137.json)
+
+- **PlatformDossier (SEN-OF-12-03) v0.1.0**: Joins approved posture profiles and independently recorded class observations to an owner-routed platform assurance dossier, without handling device data or accessing systems. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/SENTINEL-SEN-PLATFORMDOSSIER-001-v0.1.0.zip) · SHA-256 `d3bc0d5a02ed35e4f6e2973f06db08c01110b4bde8a1c399839dde15459db5f4`.
+
+[Current catalogue v0.2.138](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.138.json)

@@ -1,0 +1,24 @@
+{
+  "id": "SEN-PLATFORMDOSSIER-001",
+  "workstream": "SILICON",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Platform assurance assessment",
+  "catalogue_ids": [
+    "SEN-OF-12-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a1d3884cf23f85d717d9740344ec8ee441711c33/releases/SEN-PLATFORMDOSSIER-001/SENTINEL-SEN-PLATFORMDOSSIER-001-v0.1.0.zip",
+  "package_sha256": "d3bc0d5a02ed35e4f6e2973f06db08c01110b4bde8a1c399839dde15459db5f4",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Joins approved posture profiles and independently recorded class observations to an owner-routed platform assurance dossier, without handling device data or accessing systems.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a1d3884cf23f85d717d9740344ec8ee441711c33",
+  "test_count": 3,
+  "scheduled_for": "2026-12-14T09:26:47Z",
+  "recovered_after_scheduled_slot": true,
+  "expected_base_commit": "9c6a34524689e62da61f05277576fc5359ca9a5b",
+  "package_git_blob": "37ccab74a16bec1d64a0e7afa8e84019cabdb57f",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
