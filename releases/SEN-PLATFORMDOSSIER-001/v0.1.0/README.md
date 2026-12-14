@@ -1,0 +1,5 @@
+# PlatformDossier 0.1.0
+
+Create a reviewable offline platform assurance dossier from approved posture profiles, opaque platform class labels and independent observations. Profiles declare required boot protection and storage encryption booleans, minimum ordinal baseline revision, and age allowance. Class-level observations must match all conditions, and only current, independent receipts are used. Conflicting latest observations are reported. A missing, stale, conflicting or lagging record goes to its accountable owner. It does not open platform artifacts, contact or fingerprint devices, or authenticate observations. Revision ordinals are organization-defined baseline codes, not firmware version strings.
+
+Run `python tool.py example.json` with Python 3.10+. Supply the saved JSON shape in the example. Exit 0 means no declared coverage issue; 1 means review; 2 means invalid input. The maximum input is 8 MiB. This is an offline administrative report, not a system test. Catalogue SEN-OF-12-03. Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
