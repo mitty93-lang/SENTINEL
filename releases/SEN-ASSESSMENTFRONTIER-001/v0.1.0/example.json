@@ -1,0 +1,1 @@
+{"schema":1,"plans":[{"plan":"pilot","currency_minor_cap":130,"staff_minutes_cap":55,"groups":[{"group":"prepare","options":[{"option":"a1","money_minor":60,"staff_minutes":50},{"option":"a2","money_minor":80,"staff_minutes":25}]},{"group":"verify","options":[{"option":"b1","money_minor":50,"staff_minutes":30},{"option":"b2","money_minor":70,"staff_minutes":10}]}]}]}
