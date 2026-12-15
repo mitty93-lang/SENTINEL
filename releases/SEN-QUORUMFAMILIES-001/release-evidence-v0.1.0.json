@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFAMILIES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Group offline observations by source family to prevent repeated reports from inflating corroboration.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/637216288e5cf918ef39bc941774130cbb3703e6/releases/SEN-QUORUMFAMILIES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/637216288e5cf918ef39bc941774130cbb3703e6/releases/SEN-QUORUMFAMILIES-001/SENTINEL-SEN-QUORUMFAMILIES-001-v0.1.0.zip",
+  "package_sha256": "bfb89e31df5df7022af13357a407c75502f0aa1433f39c4bc86026f60b3a7e8a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Group offline observations by source family to prevent repeated reports from inflating corroboration.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "637216288e5cf918ef39bc941774130cbb3703e6",
+  "archive_bytes": 11457
+}
