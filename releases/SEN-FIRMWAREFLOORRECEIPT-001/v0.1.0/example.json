@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "power-controller",
+      "security_floor": 42,
+      "active_counter": 45,
+      "recovery_counter": 42
+    },
+    {
+      "id": "display-controller",
+      "security_floor": 7,
+      "active_counter": 8,
+      "recovery_counter": 8
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+Extracted CLI: exact-floor positive, below-floor recovery negative, duplicate keys rejected. Two rebuilds compared byte for byte.
