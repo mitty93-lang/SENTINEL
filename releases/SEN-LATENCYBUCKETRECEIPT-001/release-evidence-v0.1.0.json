@@ -1,0 +1,23 @@
+{
+  "id": "SEN-LATENCYBUCKETRECEIPT-001",
+  "workstream": "SEN-D19",
+  "category": "Detection engineering validation",
+  "objective": "Detection engineering assessment",
+  "catalogue_ids": [
+    "SEN-OF-19-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "15dbee89c070b6a30347e69ba6640d8b790c76bca26904269dece728dcd34f78",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline bounded cumulative histogram evidence for service latency thresholds; no metric scraping, live target access or detection bypass. Existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "febfa74a412c47818ca13221c761643f8bf1390d",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T08:26:47Z",
+  "expected_base_commit": "ff4b695027e39095bb7768a34fa9d053af634369",
+  "package_git_blob": "632deecb0fa2f4fd655fce9f8d4269400a60d796",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

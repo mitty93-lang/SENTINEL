@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **ArchiveReadinessWindow** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/SENTINEL-SEN-ARCHIVEREADINESSWINDOW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.211.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.212.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -834,3 +834,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **ArchiveReadinessWindow (SEN-OF-14-03) v0.1.0**: Offline independent documentary readability support windows and exact day-gap reconciliation for encrypted archive retention cohorts. Handles no cryptographic material and takes no system action. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/SENTINEL-SEN-ARCHIVEREADINESSWINDOW-001-v0.1.0.zip) · SHA-256 `4a912b097668c599ada76be142cc1faf439a7fe1f550ae69c59c6a6d2feb17b2`.
 
 [Current catalogue v0.2.211](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.211.json)
+
+- **LatencyBucketReceipt (SEN-OF-19-03) v0.1.0**: Offline bounded cumulative histogram evidence for service latency thresholds; no metric scraping, live target access or detection bypass. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip) · SHA-256 `15dbee89c070b6a30347e69ba6640d8b790c76bca26904269dece728dcd34f78`.
+
+[Current catalogue v0.2.212](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.212.json)
