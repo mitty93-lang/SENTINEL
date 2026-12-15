@@ -1,0 +1,1 @@
+Separate clean CLI: 45-minute acknowledgment within 60 and within-window pending pass; overdue receipt flagged; reversed dates rejected. Exact two-build ZIP checked.

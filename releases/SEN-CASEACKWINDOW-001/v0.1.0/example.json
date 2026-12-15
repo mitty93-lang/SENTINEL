@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-15T11:00Z",
+  "cases": [
+    {
+      "id": "record-a",
+      "intake_utc": "2026-12-15T09:00Z",
+      "ack_utc": "2026-12-15T09:45Z",
+      "limit_minutes": 60
+    },
+    {
+      "id": "record-b",
+      "intake_utc": "2026-12-15T10:40Z",
+      "ack_utc": null,
+      "limit_minutes": 60
+    }
+  ]
+}
