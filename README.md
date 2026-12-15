@@ -2,11 +2,11 @@
 
 **Start here**
 
-- Latest release: **PodBaselineRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/2cdf0141cabf88f97f4f5412c7abbc902de7b093/releases/SEN-PODBASELINERECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2cdf0141cabf88f97f4f5412c7abbc902de7b093/releases/SEN-PODBASELINERECHECK-001/SENTINEL-SEN-PODBASELINERECHECK-001-v0.1.0.zip)
+- Latest release: **EdDSA Profile Conformance** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a41c09ef315844ad40d8e320beaf439ebb616e7b/releases/SEN-EDDSAPROFILE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a41c09ef315844ad40d8e320beaf439ebb616e7b/releases/SEN-EDDSAPROFILE-001/SENTINEL-SEN-EDDSAPROFILE-001-v0.1.0.zip)
 - Previous release: **WheelClosure** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/SENTINEL-SEN-WHEELCLOSURE-001-v0.2.0.zip)
 - Previous release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
 - Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.258.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.259.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -1009,3 +1009,5 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **QuorumInfluence** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a4bb1e7e4d803a1970044efe47cbe32c867352a0/releases/SEN-QUORUMINFLUENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a4bb1e7e4d803a1970044efe47cbe32c867352a0/releases/SEN-QUORUMINFLUENCE-001/SENTINEL-SEN-QUORUMINFLUENCE-001-v0.1.0.zip)
 
 - **ResponseReplay** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/63af4a2585dd3e677199216f68ab7a0b576baf6b/releases/SEN-RESPONSEREPLAY-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/63af4a2585dd3e677199216f68ab7a0b576baf6b/releases/SEN-RESPONSEREPLAY-001/SENTINEL-SEN-RESPONSEREPLAY-001-v0.2.0.zip)
+
+- **PodBaselineRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/2cdf0141cabf88f97f4f5412c7abbc902de7b093/releases/SEN-PODBASELINERECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2cdf0141cabf88f97f4f5412c7abbc902de7b093/releases/SEN-PODBASELINERECHECK-001/SENTINEL-SEN-PODBASELINERECHECK-001-v0.1.0.zip)
