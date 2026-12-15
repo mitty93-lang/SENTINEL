@@ -1,0 +1,1 @@
+Three extracted CLI tests: matched report, excessive unmatched share, duplicate JSON rejection. Independent exact expected paired mean check and byte-identical rebuild passed.

@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "sessions": [
+    {
+      "session": "records-awareness",
+      "score_max": 10,
+      "min_matched": 3,
+      "max_unpaired_basis_points": 2000,
+      "before": [
+        {
+          "pair": "a",
+          "score": 4
+        },
+        {
+          "pair": "b",
+          "score": 6
+        },
+        {
+          "pair": "c",
+          "score": 7
+        },
+        {
+          "pair": "d",
+          "score": 6
+        },
+        {
+          "pair": "e",
+          "score": 7
+        }
+      ],
+      "after": [
+        {
+          "pair": "a",
+          "score": 6
+        },
+        {
+          "pair": "b",
+          "score": 6
+        },
+        {
+          "pair": "c",
+          "score": 9
+        },
+        {
+          "pair": "d",
+          "score": 5
+        }
+      ]
+    }
+  ]
+}
