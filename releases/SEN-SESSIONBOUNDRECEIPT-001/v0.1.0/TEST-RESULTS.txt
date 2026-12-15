@@ -1,0 +1,1 @@
+Clean documented idle/absolute policy passed; missing absolute limit flagged; Boolean duration rejected. Reproducible archive verified.

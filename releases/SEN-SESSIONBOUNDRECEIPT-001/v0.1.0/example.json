@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "id": "document-portal",
+      "maximum_idle_minutes": 15,
+      "maximum_absolute_minutes": 480,
+      "evidence": {
+        "idle_minutes": 10,
+        "absolute_minutes": 480,
+        "reauthentication_on_absolute_expiry": true
+      }
+    }
+  ]
+}
