@@ -1,0 +1,23 @@
+{
+  "id": "SEN-PRIVACYREASONRECEIPT-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile and embedded application assessment",
+  "objective": "iOS assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/SENTINEL-SEN-PRIVACYREASONRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "25042f143c1c117769738450e33d0dfa85883b469423c536e397396a806c3c5f",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline actual Apple privacy XML manifest required-reason API declarations against explicit local permitted-reason policy, no device, network or compliance decisions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2be47a4424aeaaa45d44a1f9ecf6b08549940c90",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T00:10:00Z",
+  "expected_base_commit": "e43604f4007206e822d81184986d362666e95902",
+  "package_git_blob": "394fed3fb3ab3a9e3d0c3a019359042e7d5dcb67",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

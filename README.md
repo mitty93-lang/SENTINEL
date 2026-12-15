@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **CounterContinuity** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/SENTINEL-SEN-COUNTERCONTINUITY-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.196.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PrivacyReasonReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/SENTINEL-SEN-PRIVACYREASONRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.197.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -767,3 +767,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CounterContinuity (SEN-OF-19-03) v0.1.0**: Offline exact counter delta and evidence completeness for a bounded subset of saved Prometheus counter text. No scraping, rules or target access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/49ac346d2f1af9ed0510e8eb027bfcf1ad4a3de7/releases/SEN-COUNTERCONTINUITY-001/SENTINEL-SEN-COUNTERCONTINUITY-001-v0.1.0.zip) · SHA-256 `41117e22d1a4dfb0e8a8bdf275056f4b8574e62c07a3c90e60a43eb0910d2b40`.
 
 [Current catalogue v0.2.196](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.196.json)
+
+- **PrivacyReasonReceipt (SEN-OF-13-02) v0.1.0**: Offline actual Apple privacy XML manifest required-reason API declarations against explicit local permitted-reason policy, no device, network or compliance decisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/SENTINEL-SEN-PRIVACYREASONRECEIPT-001-v0.1.0.zip) · SHA-256 `25042f143c1c117769738450e33d0dfa85883b469423c536e397396a806c3c5f`.
+
+[Current catalogue v0.2.197](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.197.json)
