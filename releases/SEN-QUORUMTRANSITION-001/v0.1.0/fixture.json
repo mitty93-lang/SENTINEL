@@ -1,0 +1,41 @@
+[
+  "quorum_transition.py",
+  [
+    [
+      {
+        "id": "a",
+        "ready": true
+      }
+    ],
+    [],
+    [
+      {
+        "id": "a",
+        "ready": false
+      }
+    ]
+  ],
+  [
+    {
+      "round": 1,
+      "id": "a",
+      "before": true,
+      "after": null
+    },
+    {
+      "round": 2,
+      "id": "a",
+      "before": null,
+      "after": false
+    }
+  ],
+  [
+    [],
+    [
+      {
+        "id": "a",
+        "ready": "yes"
+      }
+    ]
+  ]
+]
