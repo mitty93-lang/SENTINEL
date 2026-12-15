@@ -1,0 +1,1 @@
+Clean 70-minute merged overlap supports 60 but not 71 minutes; inverted interval rejected. Deterministic exact release and isolated positive/negative passed.

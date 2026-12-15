@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "drills": [
+    {
+      "id": "quarterly-tabletop",
+      "required_minutes": 60,
+      "calendar_a": [
+        {
+          "from": "2026-12-15T10:00Z",
+          "until": "2026-12-15T11:00Z"
+        },
+        {
+          "from": "2026-12-15T11:00Z",
+          "until": "2026-12-15T12:00Z"
+        }
+      ],
+      "calendar_b": [
+        {
+          "from": "2026-12-15T10:50Z",
+          "until": "2026-12-15T12:20Z"
+        }
+      ]
+    }
+  ]
+}
