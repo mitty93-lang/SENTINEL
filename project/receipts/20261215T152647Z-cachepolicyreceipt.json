@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T15:26:47Z",
+  "artifact_commit": "cc0d446925b87a784745bfd0b55b5e864c1a230d",
+  "sha256": "ac6050bd9366a047059e8aaef4dc192a77c1ea2b68b64fdb774155c7da22fa79",
+  "bytes": 15430,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cc0d446925b87a784745bfd0b55b5e864c1a230d/releases/SEN-CACHEPOLICYRECEIPT-001/SENTINEL-SEN-CACHEPOLICYRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
