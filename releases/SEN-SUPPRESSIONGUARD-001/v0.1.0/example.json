@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "tables": [
+    {
+      "id": "annual-overview",
+      "published_total": 12,
+      "cells": [
+        {
+          "id": "known",
+          "published": 7
+        },
+        {
+          "id": "held-a",
+          "lower": 1,
+          "upper": 4
+        },
+        {
+          "id": "held-b",
+          "lower": 1,
+          "upper": 4
+        }
+      ]
+    }
+  ]
+}

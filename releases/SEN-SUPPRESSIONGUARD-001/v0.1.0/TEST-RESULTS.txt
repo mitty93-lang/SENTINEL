@@ -1,0 +1,1 @@
+Independent clean example with ambiguous bounded cells passed; tightened public bound made exactly two cells reconstructable; duplicate JSON rejected. Deterministic rebuild verified.
