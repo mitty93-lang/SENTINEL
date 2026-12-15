@@ -800,3 +800,7 @@
 - **LatencyBucketReceipt (SEN-OF-19-03) v0.1.0**: Offline bounded cumulative histogram evidence for service latency thresholds; no metric scraping, live target access or detection bypass. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip) · SHA-256 `15dbee89c070b6a30347e69ba6640d8b790c76bca26904269dece728dcd34f78`.
 
 [Current catalogue v0.2.212](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.212.json)
+
+- **FirmwareFloorReceipt (SEN-OF-12-02) v0.1.0**: Offline review of saved active and recovery firmware security-counter floor evidence; no firmware or device interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/SENTINEL-SEN-FIRMWAREFLOORRECEIPT-001-v0.1.0.zip) · SHA-256 `185dde53230bd1f16b3ceb003987cbfc6f1b6bae5769b77af83b503aeeca05db`.
+
+[Current catalogue v0.2.213](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.213.json)

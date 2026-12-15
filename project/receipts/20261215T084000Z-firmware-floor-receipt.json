@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T08:40:00Z",
+  "artifact_commit": "f3c91018f398a7560660e6258773a1f0b02e4a80",
+  "sha256": "185dde53230bd1f16b3ceb003987cbfc6f1b6bae5769b77af83b503aeeca05db",
+  "bytes": 13971,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/SENTINEL-SEN-FIRMWAREFLOORRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
