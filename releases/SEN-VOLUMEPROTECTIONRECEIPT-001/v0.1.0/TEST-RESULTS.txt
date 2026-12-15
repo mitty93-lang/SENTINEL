@@ -1,0 +1,1 @@
+Clean extracted positive: both required volumes reported full and protected. Negative: protection Off despite 100%. Invalid: numeric percentage above 100. Exact rebuild compared.

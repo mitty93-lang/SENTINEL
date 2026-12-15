@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "required": [
+    "primary",
+    "data"
+  ],
+  "volumes": [
+    {
+      "id": "primary",
+      "VolumeStatus": "FullyEncrypted",
+      "ProtectionStatus": "On",
+      "EncryptionPercentage": 100
+    },
+    {
+      "id": "data",
+      "VolumeStatus": "FullyEncrypted",
+      "ProtectionStatus": "On",
+      "EncryptionPercentage": 100
+    }
+  ]
+}
