@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "modules": [
+    {
+      "id": "orientation",
+      "requires": []
+    },
+    {
+      "id": "policy-workshop",
+      "requires": [
+        "orientation"
+      ]
+    },
+    {
+      "id": "evidence-workshop",
+      "requires": [
+        "policy-workshop"
+      ]
+    }
+  ],
+  "cohorts": [
+    {
+      "id": "seasonal-group",
+      "completed": [
+        {
+          "module": "orientation",
+          "date": "2026-12-01"
+        },
+        {
+          "module": "policy-workshop",
+          "date": "2026-12-04"
+        },
+        {
+          "module": "evidence-workshop",
+          "date": "2026-12-07"
+        }
+      ]
+    }
+  ]
+}

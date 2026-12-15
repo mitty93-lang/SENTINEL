@@ -1,0 +1,1 @@
+Clean sequential benign workshops passed; moved final workshop before prerequisite failed; cyclic catalogue rejected. Deterministic archive and exact isolated CLI verified.
