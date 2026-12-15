@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "id": "catalog-tool",
+      "distribution": "catalog_tool",
+      "version": "1.2.0",
+      "required_tags": [
+        "cp312-cp312-manylinux_2_28_x86_64",
+        "cp312-cp312-win_amd64"
+      ],
+      "files": [
+        "catalog_tool-1.2.0-cp312-cp312-manylinux_2_28_x86_64.whl",
+        "catalog_tool-1.2.0-cp312-cp312-win_amd64.whl"
+      ]
+    }
+  ]
+}
