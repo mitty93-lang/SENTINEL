@@ -2,8 +2,9 @@
 
 **Start here**
 
-- Latest release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.250.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
+- Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.253.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -994,3 +995,5 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **QuorumAbsence v0.1.0**. Distinguish missing observations from explicit negative evidence in offline readiness histories. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c068d7376a502578aad8bfcb2a90b2fef739ee69/releases/SEN-QUORUMABSENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c068d7376a502578aad8bfcb2a90b2fef739ee69/releases/SEN-QUORUMABSENCE-001/SENTINEL-SEN-QUORUMABSENCE-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMABSENCE-001/release-evidence-v0.1.0.json).
 
 - **EvidenceHandoff** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/77f6ea1a93ff5c660cae75db3d14865d940cf791/releases/SEN-EVIDENCEHANDOFF-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/77f6ea1a93ff5c660cae75db3d14865d940cf791/releases/SEN-EVIDENCEHANDOFF-001/SENTINEL-SEN-EVIDENCEHANDOFF-001-v0.2.0.zip)
+
+- **QuorumBounds v0.1.0**. Classify offline evidence snapshots by whether missing observations can change a quorum decision. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMBOUNDS-001/release-evidence-v0.1.0.json).

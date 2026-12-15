@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMBOUNDS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Classify offline evidence snapshots by whether missing observations can change a quorum decision.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip",
+  "package_sha256": "de7da0bfe4309c99e13c369bcc0afa1240a4d16c9b7b76270edd3af1861aa22d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Classify offline evidence snapshots by whether missing observations can change a quorum decision.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5291f08d684ea545f33ca2ee9c38d7c03eb5a891",
+  "archive_bytes": 10514
+}
