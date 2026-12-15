@@ -1,0 +1,1 @@
+Three packaged CLI regressions: exact-boundary pass, indeterminate interior threshold, decreasing cumulative count rejected. Clean extraction CLI exercised independent positive and review inputs.

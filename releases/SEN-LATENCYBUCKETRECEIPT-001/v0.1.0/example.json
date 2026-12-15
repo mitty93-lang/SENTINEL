@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "streams": [
+    {
+      "id": "queue-latency",
+      "ceiling_ms": 500,
+      "required_basis_points": 9500,
+      "min_observations": 20,
+      "buckets": [
+        {
+          "le_ms": 100,
+          "cumulative": 5
+        },
+        {
+          "le_ms": 500,
+          "cumulative": 19
+        },
+        {
+          "le_ms": 1000,
+          "cumulative": 20
+        },
+        {
+          "le_ms": null,
+          "cumulative": 20
+        }
+      ]
+    }
+  ]
+}
