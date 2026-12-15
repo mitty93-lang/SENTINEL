@@ -1,0 +1,1 @@
+Clean extracted matched group positive; drifted group yields one missing and unexpected; duplicate plist key rejected. Exact rebuild verified.
