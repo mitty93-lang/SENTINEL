@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **SQLiteRestoreQualification** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.246.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **PlatformDossierOffline** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.247.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -37,9 +37,9 @@ The [market roadmap](catalogue/market-v1.0.0.json) contains 168 objectives. In t
 - **Integrated defensive assessment:** the workflow combines the required authorized inputs, applies explicit policies, records gaps and uncertainty, and produces a reviewable result that can be independently reproduced.
 - **Descriptive market research:** market-only categories describe products or services. They are not an engineering or procurement queue.
 
-### Next integrated milestone: PlatformDossier (SEN-OF-12-03)
+### Integrated offline milestone: PlatformDossier (SEN-OF-12-03)
 
-Extend [PlatformDossier](releases/SEN-PLATFORMDOSSIER-001/v0.1.0/README.md) to accept saved Secure Boot, Windows Device Guard and Memory Integrity, BitLocker, and audit-policy evidence in one local assessment. Bind each receipt to its source, observation time, input digest, and opaque host label. Distinguish stale, conflicting, missing, unsupported and disabled evidence, then output an owner-routed review and a machine-readable evidence record. Qualify the workflow using authorized, redacted Windows exports and independent positive and negative checks. The existing component releases remain available; this integration is planned, not released.
+Extend [PlatformDossier](releases/SEN-PLATFORMDOSSIER-001/v0.1.0/README.md) to accept saved Secure Boot, Windows Device Guard and Memory Integrity, BitLocker, and audit-policy evidence in one local assessment. Bind each receipt to its source, observation time, input digest, and opaque host label. Distinguish stale, conflicting, missing, unsupported and disabled evidence, then output an owner-routed review and a machine-readable evidence record. Qualify the workflow using authorized, redacted Windows exports and independent positive and negative checks. [PlatformDossierOffline](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) now implements the bounded offline saved-export review. Windows-native collection and production snapshot qualification remain outside this release.
 
 ## Public release history
 
@@ -980,3 +980,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SQLiteRestoreQualification (SEN-OF-11-03) v0.1.0**: Bounded offline owner-pinned SQLite recovery: exact isolated non-overwriting copy, native integrity and independent record verification with public USGS data imported into SQLite. No live system or service qualification. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip) · SHA-256 `bf835f569a07d9ed2e267325271a7d705c4930457919eb5081889b6064e727f9`.
 
 [Current catalogue v0.2.246](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.246.json)
+
+- **PlatformDossierOffline (SEN-OF-12-03) v0.1.0**: Integrated, externally hash-pinned and owner-routed assessment of one saved Windows posture snapshot, with Secure Boot, Device Guard, per-volume BitLocker and System audit evidence. Schema-representative fixtures only; native acquisition excluded. [Source](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip) · SHA-256 `f4b4a93c24a728dc5222b4817f3a77bf375a6f7efaeb933a54d144d79b73ef64`.
+
+[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.247.json)

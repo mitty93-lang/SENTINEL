@@ -1,0 +1,9 @@
+{
+  "slot_utc": "2026-12-15T17:56:47Z",
+  "artifact_commit": "183c12bcc6568a27c5c381611b34babe8f47a85c",
+  "sha256": "f4b4a93c24a728dc5222b4817f3a77bf375a6f7efaeb933a54d144d79b73ef64",
+  "bytes": 14895,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip",
+  "qualified_scope": "single-snapshot saved-export assessment; synthetic official-schema representative fixtures",
+  "tests": 5
+}
