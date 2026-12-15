@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AppControlEvidence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/SENTINEL-SEN-APPCONTROLEVIDENCE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.198.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RedactedProjectionReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/SENTINEL-SEN-REDACTEDPROJECTIONREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.199.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -775,3 +775,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AppControlEvidence (SEN-OF-12-03) v0.1.0**: Offline Windows CodeIntegrity event XML for documented audit-versus-enforcement counts within an explicit window; no device access or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/SENTINEL-SEN-APPCONTROLEVIDENCE-001-v0.1.0.zip) · SHA-256 `70bcbf87a09eaf6eaaa76dc1e70be4507c04da6b6bf96f025aed00ef9dbdde98`.
 
 [Current catalogue v0.2.198](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.198.json)
+
+- **RedactedProjectionReview (SEN-OF-15-02) v0.1.0**: Offline explicit keyed input-to-export field projection verification with aggregate mismatch counts and no record data in output. No model or connectors. [Source](https://github.com/mitty93-lang/SENTINEL/tree/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/SENTINEL-SEN-REDACTEDPROJECTIONREVIEW-001-v0.1.0.zip) · SHA-256 `d4706661ff860cfc4296fe50e0e5b083afc5ea8db47c09c36c9fc7eabf3bb212`.
+
+[Current catalogue v0.2.199](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.199.json)
