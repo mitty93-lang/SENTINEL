@@ -1,0 +1,1 @@
+Stock OpenSSL 3.5.10 accepted Ed25519 TEST 2 and Ed448 one-octet RFC 8032 public vectors. Altered signatures were rejected; expected-invalid controls matched; missing and mutated profiles held; restoration accepted; wrong pin, duplicate and overwrite rejected. No signing or private key material used.
