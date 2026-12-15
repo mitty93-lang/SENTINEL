@@ -936,3 +936,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SessionBoundReceipt (SEN-CY-10-01) v0.1.0**: Offline saved administrative session duration and reauthentication declaration parity; no live application, accounts, session material or credentials. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/76a1397bfa9387c0dd7fa1d617b7b16179893c95/releases/SEN-SESSIONBOUNDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/76a1397bfa9387c0dd7fa1d617b7b16179893c95/releases/SEN-SESSIONBOUNDRECEIPT-001/SENTINEL-SEN-SESSIONBOUNDRECEIPT-001-v0.1.0.zip) · SHA-256 `ffebdaf4ca6c37d7d05aaaf3c6268588c6c526a1a3e90addd7ddfb68fe7bd87b`.
 
 [Current catalogue v0.2.237](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.237.json)
+
+- **LayerBudgetReceipt (SEN-OF-11-02) v0.1.0**: Offline OCI saved layer descriptor deduplicated byte-budget checks per image and union; no artifact access, decompression or targets. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d/releases/SEN-LAYERBUDGETRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d/releases/SEN-LAYERBUDGETRECEIPT-001/SENTINEL-SEN-LAYERBUDGETRECEIPT-001-v0.1.0.zip) · SHA-256 `ffdb04e565c59be73359e661ed646fb0b3c58a4cdbf2fedcaa40ec5ce7895c1a`.
+
+[Current catalogue v0.2.238](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.238.json)

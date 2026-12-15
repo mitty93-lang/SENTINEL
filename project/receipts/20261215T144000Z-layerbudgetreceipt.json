@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T14:40:00Z",
+  "artifact_commit": "6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d",
+  "sha256": "ffdb04e565c59be73359e661ed646fb0b3c58a4cdbf2fedcaa40ec5ce7895c1a",
+  "bytes": 15765,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d/releases/SEN-LAYERBUDGETRECEIPT-001/SENTINEL-SEN-LAYERBUDGETRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
