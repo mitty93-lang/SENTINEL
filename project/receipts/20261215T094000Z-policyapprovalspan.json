@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T09:40:00Z",
+  "artifact_commit": "fa592182ca56af9be9e947c8931efd16218ccdc0",
+  "sha256": "e46fb48a76a7c6383bfcb261fd84fbd69512778afb9aaffa478fc7026ba452ba",
+  "bytes": 15063,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fa592182ca56af9be9e947c8931efd16218ccdc0/releases/SEN-POLICYAPPROVALSPAN-001/SENTINEL-SEN-POLICYAPPROVALSPAN-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
