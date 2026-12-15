@@ -1,0 +1,1 @@
+Exact official Kubernetes documentary example satisfies provenance, with three selected local-policy omissions held. Inert derived corrections closed three. Missing/replaced container, incomplete additional init, wrong workload, and duplicate receipt scenarios hold or reject. No deployment, image pulls or actual admission.
