@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T10:56:47Z",
+  "artifact_commit": "39cdc7845d15326ebd2f8603e9ff0b49859c09da",
+  "sha256": "a0fe0d8d449d1789fb323cbbe17ce5bdce7ddb30520112fd2255d96bbed0333b",
+  "bytes": 15988,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/39cdc7845d15326ebd2f8603e9ff0b49859c09da/releases/SEN-APPGROUPDECLARATION-001/SENTINEL-SEN-APPGROUPDECLARATION-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
