@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T14:56:47Z",
+  "artifact_commit": "46b6855efc08126fdb0d98f1e3da5b0677337408",
+  "sha256": "f319727dc70094834df4a95863ae612813783a2ed42925a0a5f8829c58954f12",
+  "bytes": 15817,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/46b6855efc08126fdb0d98f1e3da5b0677337408/releases/SEN-COHORTPREREQUISITERECEIPT-001/SENTINEL-SEN-COHORTPREREQUISITERECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
