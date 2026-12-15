@@ -1,0 +1,1 @@
+Three CLI regression tests: separate-zone pass, colocated majority loss exit 1, duplicate JSON keys exit 2. The packaged CLI was exercised in a clean extraction.

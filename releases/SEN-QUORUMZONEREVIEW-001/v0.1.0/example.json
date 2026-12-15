@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "group": "order-state",
+      "members": [
+        {
+          "id": "order-1",
+          "zone": "east-a",
+          "healthy": true
+        },
+        {
+          "id": "order-2",
+          "zone": "east-b",
+          "healthy": true
+        },
+        {
+          "id": "order-3",
+          "zone": "east-c",
+          "healthy": true
+        }
+      ]
+    }
+  ]
+}
