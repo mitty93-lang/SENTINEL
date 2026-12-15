@@ -832,3 +832,7 @@
 - **ChunkDigestReceipt (SEN-OF-14-01) v0.1.0**: Offline SHA-2 byte-chunk vector and expected digest reconciliation for local test handoffs; no keys, signing, or system access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/SENTINEL-SEN-CHUNKDIGESTRECEIPT-001-v0.1.0.zip) · SHA-256 `8b162d190afec27815c27483c6e778b1bc87ac4c40a884685b6d6c5febcbd049`.
 
 [Current catalogue v0.2.220](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.220.json)
+
+- **VolumeProtectionReceipt (SEN-OF-12-03) v0.1.0**: Offline redacted BitLocker status evidence review distinguishing completed encryption from enabled protection and missing declarations. No account, device, key or protector handling. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9127844c80ec0c07266814ce2710ddc0659675dd/releases/SEN-VOLUMEPROTECTIONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9127844c80ec0c07266814ce2710ddc0659675dd/releases/SEN-VOLUMEPROTECTIONRECEIPT-001/SENTINEL-SEN-VOLUMEPROTECTIONRECEIPT-001-v0.1.0.zip) · SHA-256 `86655df4c5368007c08144d55669a7e0917a741067ffb9cf9c18e69dca1c3fa2`.
+
+[Current catalogue v0.2.221](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.221.json)
