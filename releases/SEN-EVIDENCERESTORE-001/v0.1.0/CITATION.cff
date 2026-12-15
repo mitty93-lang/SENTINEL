@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: EvidenceRestore
+version: 0.1.0
+message: Please cite this release.
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph

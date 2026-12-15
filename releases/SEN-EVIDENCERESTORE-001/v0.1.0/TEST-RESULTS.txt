@@ -1,0 +1,1 @@
+Clean CLI qualification across 6 original synthetic and 62 official hydrology-backed illustrative slots: restored 2 and 4; missing source or stale export holds, duplicate and reversed order reject. Exact source fixture separate from injected loss.
