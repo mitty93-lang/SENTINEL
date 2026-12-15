@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T13:40:00Z",
+  "artifact_commit": "77923291045da474ede48eb7e9e1257e4011713a",
+  "sha256": "813901781a5f7c5beb5ab1f1707cd630183a5e11ced6d0347604014ad8365f83",
+  "bytes": 16401,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/SENTINEL-SEN-FORMLABELRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

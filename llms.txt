@@ -880,3 +880,7 @@
 - **WheelTagReceipt (SEN-OF-07-02) v0.1.0**: Offline wheel filename compatibility matrix and exact distribution/version authoring evidence; no wheel inspection or installation, target or network activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/SENTINEL-SEN-WHEELTAGRECEIPT-001-v0.1.0.zip) · SHA-256 `01aa5de534fddd4c6f435c150421cda9a64ecd30a9deb12fa36e48ecabaa55b0`.
 
 [Current catalogue v0.2.232](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.232.json)
+
+- **FormLabelReceipt (SEN-OF-08-01) v0.1.0**: Offline static HTML explicit form-control label review, no rendering, input submission, security probing or network use. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/SENTINEL-SEN-FORMLABELRECEIPT-001-v0.1.0.zip) · SHA-256 `813901781a5f7c5beb5ab1f1707cd630183a5e11ced6d0347604014ad8365f83`.
+
+[Current catalogue v0.2.233](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.233.json)
