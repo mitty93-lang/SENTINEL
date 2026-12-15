@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.229.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.230.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -906,3 +906,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **SuppressionGuard (SEN-OF-18-02) v0.1.0**: Offline pre-publication aggregate table suppression inference risk review; reports counts only, with no operational or identifying records. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/SENTINEL-SEN-SUPPRESSIONGUARD-001-v0.1.0.zip) · SHA-256 `bd184d7b74261f6ee39c4c06c0d2e9dd8a9b2e9c160848fb1a0f9cbdfa53c4d1`.
 
 [Current catalogue v0.2.229](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.229.json)
+
+- **CertificateNameReceipt (SEN-OF-14-02) v0.1.0**: Offline exact literal DNS declaration inventory comparison from saved approved and observed certificate evidence; no endpoint access, trust evaluation or key handling. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/SENTINEL-SEN-CERTIFICATENAMERECEIPT-001-v0.1.0.zip) · SHA-256 `4b5f35525c0d046c4dcf370e3d085aedcb70d4a617e3c93a9193496590d450cd`.
+
+[Current catalogue v0.2.230](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.230.json)

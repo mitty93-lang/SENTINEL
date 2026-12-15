@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T12:56:47Z",
+  "artifact_commit": "72f38d4ccfb807843d6ccac5e77e22bb29ed2c67",
+  "sha256": "4b5f35525c0d046c4dcf370e3d085aedcb70d4a617e3c93a9193496590d450cd",
+  "bytes": 14988,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/SENTINEL-SEN-CERTIFICATENAMERECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
