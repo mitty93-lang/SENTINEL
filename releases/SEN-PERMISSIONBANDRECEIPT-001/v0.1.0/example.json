@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "camera-feature",
+      "from_api": 22,
+      "through_api": 26,
+      "manifest_xml": "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\" package=\"example.docs\"><uses-permission-sdk-23 android:name=\"android.permission.CAMERA\" android:maxSdkVersion=\"24\"/></manifest>",
+      "policy": [
+        {
+          "permission": "android.permission.CAMERA",
+          "from_api": 23,
+          "through_api": 24
+        }
+      ]
+    }
+  ]
+}

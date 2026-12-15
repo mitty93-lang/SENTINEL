@@ -1,0 +1,1 @@
+Extracted exact 23–24 pass, 25 expansion fails, duplicate JSON rejected. Two byte-identical builds and separate clean CLI verified.
