@@ -952,3 +952,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CachePolicyReceipt (SEN-OF-08-01) v0.1.0**: Offline saved Cache-Control field comparison with explicit private-response storage policy only, no requests, targets, credentials or security probes. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cc0d446925b87a784745bfd0b55b5e864c1a230d/releases/SEN-CACHEPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cc0d446925b87a784745bfd0b55b5e864c1a230d/releases/SEN-CACHEPOLICYRECEIPT-001/SENTINEL-SEN-CACHEPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `ac6050bd9366a047059e8aaef4dc192a77c1ea2b68b64fdb774155c7da22fa79`.
 
 [Current catalogue v0.2.241](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.241.json)
+
+- **MemoryIntegrityReceipt (SEN-OF-12-03) v0.1.0**: Offline redacted Windows Device Guard configuration versus running evidence review for Memory Integrity, no device, live system or policy change. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9/releases/SEN-MEMORYINTEGRITYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9/releases/SEN-MEMORYINTEGRITYRECEIPT-001/SENTINEL-SEN-MEMORYINTEGRITYRECEIPT-001-v0.1.0.zip) · SHA-256 `193b4b49c43ca4247c37e8408590b8c683a00e59d63ecc687b9488526606d298`.
+
+[Current catalogue v0.2.242](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.242.json)

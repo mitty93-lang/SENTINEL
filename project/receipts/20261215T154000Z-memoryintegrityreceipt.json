@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T15:40:00Z",
+  "artifact_commit": "8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9",
+  "sha256": "193b4b49c43ca4247c37e8408590b8c683a00e59d63ecc687b9488526606d298",
+  "bytes": 15189,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9/releases/SEN-MEMORYINTEGRITYRECEIPT-001/SENTINEL-SEN-MEMORYINTEGRITYRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
