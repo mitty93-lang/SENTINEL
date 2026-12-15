@@ -1,0 +1,1 @@
+Clean exported declaration normalization passed; wildcard substituting for a literal flagged exactly one missing and one surplus; duplicate canonical label rejected. Byte-identical package verified.

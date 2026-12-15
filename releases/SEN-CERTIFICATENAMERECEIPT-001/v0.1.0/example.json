@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "certificates": [
+    {
+      "id": "regional-portal",
+      "expected_dns": [
+        "portal.example.org",
+        "portal-alt.example.org"
+      ],
+      "observed_dns": [
+        "PORTAL.EXAMPLE.ORG.",
+        "portal-alt.example.org"
+      ]
+    }
+  ]
+}
