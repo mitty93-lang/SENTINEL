@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-15",
+  "max_age_days": 7,
+  "required": [
+    "review-a",
+    "review-b"
+  ],
+  "observations": [
+    {
+      "system": "review-a",
+      "date": "2026-12-14",
+      "output": "True",
+      "error": null
+    },
+    {
+      "system": "review-b",
+      "date": "2026-12-15",
+      "output": "True",
+      "error": null
+    }
+  ]
+}

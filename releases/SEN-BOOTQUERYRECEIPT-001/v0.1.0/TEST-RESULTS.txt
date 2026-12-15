@@ -1,0 +1,1 @@
+Clean current enabled positive, access denied classification negative, duplicate date input rejected. Deterministic ZIP and exact isolated CLI verified.
