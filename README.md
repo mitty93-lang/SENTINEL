@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.230.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.231.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -910,3 +910,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CertificateNameReceipt (SEN-OF-14-02) v0.1.0**: Offline exact literal DNS declaration inventory comparison from saved approved and observed certificate evidence; no endpoint access, trust evaluation or key handling. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/SENTINEL-SEN-CERTIFICATENAMERECEIPT-001-v0.1.0.zip) · SHA-256 `4b5f35525c0d046c4dcf370e3d085aedcb70d4a617e3c93a9193496590d450cd`.
 
 [Current catalogue v0.2.230](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.230.json)
+
+- **CaseAckWindow (SEN-OF-03-03) v0.1.0**: Offline acknowledgment timing and overdue review from opaque administrative records only; no technical findings, targets, recipients or communication. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/SENTINEL-SEN-CASEACKWINDOW-001-v0.1.0.zip) · SHA-256 `ae3f509fd502c60ff1e343beba14eeeae5ed8a8b4689ee8642ddcdab478c228d`.
+
+[Current catalogue v0.2.231](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.231.json)

@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T13:10:00Z",
+  "artifact_commit": "b44271757a2d86f522d351fef5f2be3c5a581552",
+  "sha256": "ae3f509fd502c60ff1e343beba14eeeae5ed8a8b4689ee8642ddcdab478c228d",
+  "bytes": 14652,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/SENTINEL-SEN-CASEACKWINDOW-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
