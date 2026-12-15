@@ -776,3 +776,7 @@
 - **AtsDeclarationReview (SEN-OF-13-02) v0.1.0**: Offline Info.plist ATS declaration review for opted-in relaxation flags and exception count, no endpoint or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/SENTINEL-SEN-ATSDECLARATIONREVIEW-001-v0.1.0.zip) · SHA-256 `d871efe0af35db8a7ac38f87ccc0089938b7f1b1d9dc039233b862ac025f0a13`.
 
 [Current catalogue v0.2.206](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.206.json)
+
+- **AuditPolicyCsvReceipt (SEN-OF-12-03) v0.1.0**: Offline policy evidence check of Windows System audit CSV declaration values, no policy changes or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/SENTINEL-SEN-AUDITPOLICYCSVRECEIPT-001-v0.1.0.zip) · SHA-256 `d617e3f1d147aae38cb8f33fe141f8fce304116c6540937876bcc610c1a1fcb1`.
+
+[Current catalogue v0.2.207](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.207.json)

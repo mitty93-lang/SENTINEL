@@ -1,0 +1,23 @@
+{
+  "id": "SEN-AUDITPOLICYCSVRECEIPT-001",
+  "workstream": "SEN-D12",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Platform assurance assessment",
+  "catalogue_ids": [
+    "SEN-OF-12-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/SENTINEL-SEN-AUDITPOLICYCSVRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "d617e3f1d147aae38cb8f33fe141f8fce304116c6540937876bcc610c1a1fcb1",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline policy evidence check of Windows System audit CSV declaration values, no policy changes or device interaction.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a7097efa523d5244b0b4c567cda35d27d830bcd9",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T07:10:00Z",
+  "expected_base_commit": "2e9e1a2c0be2e2c41bc67e91d0a244c552ad9b19",
+  "package_git_blob": "6ac437f1639b3452a04aa1749dcb391699892909",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
