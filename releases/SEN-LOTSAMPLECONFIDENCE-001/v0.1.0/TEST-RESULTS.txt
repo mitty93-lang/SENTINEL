@@ -1,0 +1,1 @@
+Clean sample of 10/20 with two hypothesized defects met 75%, missed 80%, and sample greater than lot rejected. Repeatable ZIP and separate CLI verified.

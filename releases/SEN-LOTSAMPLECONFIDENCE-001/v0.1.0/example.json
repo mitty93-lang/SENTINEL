@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "lots": [
+    {
+      "id": "display-lot",
+      "size": 20,
+      "assumed_defective": 2,
+      "sample_size": 10,
+      "required_detection_basis_points": 7500
+    }
+  ]
+}
