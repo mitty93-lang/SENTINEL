@@ -1,0 +1,1 @@
+Three packaged CLI regressions: contiguous support windows pass, one-day gap flagged, duplicate JSON rejected. Independent clean-extraction CLI positive and negative also exercised.
