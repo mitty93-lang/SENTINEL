@@ -1,0 +1,19 @@
+{
+  "chronology": {
+    "interrupted": "2026-12-15T09:00:00Z",
+    "recovery_point": "2026-12-15T08:55:00Z",
+    "verified": "2026-12-15T09:12:00Z"
+  },
+  "expected_records": {
+    "sample-a": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8",
+    "sample-b": "f44e64e75f3948e9f73f8dfa94721c4ce8cbb4f265c4790c702b2d41cfbf2753"
+  },
+  "owner": "recovery-team",
+  "policy": {
+    "rpo_seconds": 300,
+    "rto_seconds": 900
+  },
+  "schema": 1,
+  "snapshot_base64": null,
+  "snapshot_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

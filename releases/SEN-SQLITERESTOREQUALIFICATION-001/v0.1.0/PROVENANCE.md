@@ -1,0 +1,3 @@
+Original software: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. LicenseRef-NULLIFY-Attribution-1.0 covers original software only.
+usgs-potomac-dec2024.rdb is the exact USGS-produced public-domain daily mean discharge dataset for station 01646500, December 2024; origin and statutory rights notice are linked in README.md. The public data is not relicensed. The software imports and backs up these records locally rather than claiming an original production backup.
+Synthetic SQLite fixtures upgrade and exercise native file handling only. No privileged host/system actions, remote restore or live service measurements were performed.

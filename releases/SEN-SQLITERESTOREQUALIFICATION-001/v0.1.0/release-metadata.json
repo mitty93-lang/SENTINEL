@@ -1,0 +1,10 @@
+{
+  "id": "SEN-SQLITERESTOREQUALIFICATION-001",
+  "name": "SQLiteRestoreQualification",
+  "version": "0.1.0",
+  "catalogue_id": "SEN-OF-11-03",
+  "scope": "isolated local SQLite recovery only",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0"
+}

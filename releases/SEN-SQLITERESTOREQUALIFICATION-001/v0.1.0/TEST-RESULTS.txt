@@ -1,0 +1,6 @@
+{"local_copy_verify_ns": 1580078, "rows": 31, "sqlite_sha256": "71f334ff832619b42d9510d74cf3a225e9fbf0a3a3ec8f77fd48da05af18f61a", "sum_daily_discharge_values": "145880"}
+----------------------------------------------------------------------
+Ran 6 tests in 0.287s
+
+OK
+USGS imported lawful public records and negative restore acceptance verified.
