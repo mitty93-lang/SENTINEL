@@ -1,0 +1,1 @@
+Three CLI regressions: exact/ancestor exclusions pass, sibling prefix fails transfer policy, DTD input rejected. Packaged CLI tested separately in clean isolation.

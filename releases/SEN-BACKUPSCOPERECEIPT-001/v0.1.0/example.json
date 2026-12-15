@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "id": "billing-mobile",
+      "extraction_xml": "<data-extraction-rules><cloud-backup><exclude domain=\"file\" path=\"private/\"/></cloud-backup><device-transfer><exclude domain=\"file\" path=\"private/session.json\"/></device-transfer></data-extraction-rules>",
+      "checks": [
+        {
+          "domain": "file",
+          "path": "private/session.json"
+        }
+      ]
+    }
+  ]
+}
