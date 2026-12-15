@@ -1,0 +1,1 @@
+{"csv":"Machine Name,Policy Target,Subcategory,Subcategory GUID,Inclusion Setting,Exclusion Setting,Setting Value\r\nfixture,System,Test subcategory,{11111111-2222-4333-8444-555555555555},Success and Failure,,3\r\n","expected":[{"label":"fixture-policy","guid":"11111111-2222-4333-8444-555555555555","value":3}]}
