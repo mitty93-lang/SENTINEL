@@ -1,0 +1,1 @@
+{"preferences":{"AttackSurfaceReductionRules_Ids":["11111111-2222-4333-8444-555555555555"],"AttackSurfaceReductionRules_Actions":[1]},"expected":[{"label":"declared-rule","id":"11111111-2222-4333-8444-555555555555","mode":"block"}]}
