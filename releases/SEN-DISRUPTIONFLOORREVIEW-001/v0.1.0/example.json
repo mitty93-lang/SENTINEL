@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "workloads": [
+    {
+      "id": "reader",
+      "replicas": 3,
+      "min_healthy": 2,
+      "maxUnavailable": "33%"
+    }
+  ]
+}

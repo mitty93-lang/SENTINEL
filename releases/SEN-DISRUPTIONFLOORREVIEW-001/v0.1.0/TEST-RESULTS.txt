@@ -1,0 +1,1 @@
+Clean extraction 33% passed, 34% failed minimum, both budget fields rejected. Deterministic rebuild and separate CLI verified.
