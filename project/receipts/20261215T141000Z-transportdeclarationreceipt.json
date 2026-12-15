@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T14:10:00Z",
+  "artifact_commit": "37e97fe1969a2753eced620d7dcd68dadacdcdda",
+  "sha256": "63585dd2650622575957e2e43f0e0416fa80ac3ab470b8728f6a4823fbb79b3b",
+  "bytes": 15439,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/37e97fe1969a2753eced620d7dcd68dadacdcdda/releases/SEN-TRANSPORTDECLARATIONRECEIPT-001/SENTINEL-SEN-TRANSPORTDECLARATIONRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
