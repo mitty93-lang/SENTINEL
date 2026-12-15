@@ -1,0 +1,1 @@
+Positive stable ID, negative rename, duplicate JSON rejected. Clean extraction and deterministic rebuild verified.
