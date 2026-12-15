@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestatementReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.210.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **ArchiveReadinessWindow** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/SENTINEL-SEN-ARCHIVEREADINESSWINDOW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.211.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -830,3 +830,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RestatementReceipt (SEN-OF-18-02) v0.1.0**: Offline review of declared public reporting corrections against independent dated aggregate receipts; no technical records, target data, publication actions, or offensive functions. Existing public accountability coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip) · SHA-256 `462e4ad480a9b5311bad7af59b2bfa0fb7360b8f8511d4e33576f507a9afecd0`.
 
 [Current catalogue v0.2.210](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.210.json)
+
+- **ArchiveReadinessWindow (SEN-OF-14-03) v0.1.0**: Offline independent documentary readability support windows and exact day-gap reconciliation for encrypted archive retention cohorts. Handles no cryptographic material and takes no system action. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/SENTINEL-SEN-ARCHIVEREADINESSWINDOW-001-v0.1.0.zip) · SHA-256 `4a912b097668c599ada76be142cc1faf439a7fe1f550ae69c59c6a6d2feb17b2`.
+
+[Current catalogue v0.2.211](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.211.json)
