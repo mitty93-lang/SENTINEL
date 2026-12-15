@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T11:10:00Z",
+  "artifact_commit": "b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6",
+  "sha256": "349bf76a4e76eada57cad950cd5f782310d258eaa92892e51ad3ef02a68356ef",
+  "bytes": 15060,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/SENTINEL-SEN-ROUNDEDSHAREAUDIT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.222.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.223.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -878,3 +878,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AppGroupDeclaration (SEN-OF-13-02) v0.1.0**: Offline literal App Groups entitlement declaration comparison against explicit local policy per component, no package signing, provisioning, or device actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/39cdc7845d15326ebd2f8603e9ff0b49859c09da/releases/SEN-APPGROUPDECLARATION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/39cdc7845d15326ebd2f8603e9ff0b49859c09da/releases/SEN-APPGROUPDECLARATION-001/SENTINEL-SEN-APPGROUPDECLARATION-001-v0.1.0.zip) · SHA-256 `a0fe0d8d449d1789fb323cbbe17ce5bdce7ddb30520112fd2255d96bbed0333b`.
 
 [Current catalogue v0.2.222](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.222.json)
+
+- **RoundedShareAudit (SEN-OF-18-01) v0.1.0**: Offline exact integer feasibility audit for published rounded aggregate market percentages; no vendor or offensive records. Existing aggregate methodology coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/SENTINEL-SEN-ROUNDEDSHAREAUDIT-001-v0.1.0.zip) · SHA-256 `349bf76a4e76eada57cad950cd5f782310d258eaa92892e51ad3ef02a68356ef`.
+
+[Current catalogue v0.2.223](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.223.json)
