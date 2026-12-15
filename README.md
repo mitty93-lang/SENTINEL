@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AssetIntegrityReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/SENTINEL-SEN-ASSETINTEGRITYREVIEW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.203.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **BucketGuardReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/SENTINEL-SEN-BUCKETGUARDRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.204.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -785,22 +785,26 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **RedactedProjectionReview (SEN-OF-15-02) v0.1.0**: Offline explicit keyed input-to-export field projection verification with aggregate mismatch counts and no record data in output. No model or connectors. [Source](https://github.com/mitty93-lang/SENTINEL/tree/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/SENTINEL-SEN-REDACTEDPROJECTIONREVIEW-001-v0.1.0.zip) · SHA-256 `d4706661ff860cfc4296fe50e0e5b083afc5ea8db47c09c36c9fc7eabf3bb212`.
 
-[Historical catalogue v0.2.199](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)
+[Historical catalogue v0.2.199](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 </details>
 
 - **RecoveryPointTimeline (SEN-OF-11-03) v0.1.0**: Offline UTC review of verified recovery-point chronology, historical gaps and trailing freshness using saved receipts only. [Source](https://github.com/mitty93-lang/SENTINEL/tree/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/SENTINEL-SEN-RECOVERYPOINTTIMELINE-001-v0.1.0.zip) · SHA-256 `04ffa4fac4d635eccc24164e8c6f8051bd9fd8a25508cc7a2e0d519f1af80f24`.
 
-[Current catalogue v0.2.200](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)
+[Current catalogue v0.2.200](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **LockSourceReview (SEN-OF-07-02) v0.1.0**: Offline bounded npm lockfile v3 audit of declared HTTPS source host and SHA-512 integrity format; no installations, execution or registry access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip) · SHA-256 `534cbbde7df4a757543d7788fe1206d2be3a59896f47909f8a162ad490926a28`.
 
-[Current catalogue v0.2.201](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)
+[Current catalogue v0.2.201](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **AsrPolicyReceipt (SEN-OF-12-03) v0.1.0**: Offline declared Windows Defender ASR action receipt comparison with validation of parallel arrays; no live endpoint or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/SENTINEL-SEN-ASRPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `2d23ab58d453df095fba25d521f84ddd9d22ae30f3ece58095f6008308894b2c`.
 
-[Current catalogue v0.2.202](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)
+[Current catalogue v0.2.202](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **AssetIntegrityReview (SEN-OF-08-01) v0.1.0**: Offline comparison of local asset bytes to one canonical SRI token; no execution, network, CORS or runtime assessment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/SENTINEL-SEN-ASSETINTEGRITYREVIEW-001-v0.1.0.zip) · SHA-256 `76fffd051354e0ead037f67dd63a0677be747cd697933797eb92b013c615c42e`.
 
-[Current catalogue v0.2.203](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)
+[Current catalogue v0.2.203](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+
+- **BucketGuardReceipt (SEN-OF-11-01) v0.1.0**: Offline reconciliation of S3 public access block receipt flags at declared account and bucket layers, separating unknown from disabled without live cloud access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/SENTINEL-SEN-BUCKETGUARDRECEIPT-001-v0.1.0.zip) · SHA-256 `eb9a6d59ff909513cefa4e0efae45eb6552f4e8e654f5fc1f1d4ef88f3e4d446`.
+
+[Current catalogue v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)

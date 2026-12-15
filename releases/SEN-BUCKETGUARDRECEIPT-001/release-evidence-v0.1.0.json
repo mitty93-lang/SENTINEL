@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BUCKETGUARDRECEIPT-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud security assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/SENTINEL-SEN-BUCKETGUARDRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "eb9a6d59ff909513cefa4e0efae45eb6552f4e8e654f5fc1f1d4ef88f3e4d446",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline reconciliation of S3 public access block receipt flags at declared account and bucket layers, separating unknown from disabled without live cloud access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a3230bd185dd5be7ab2b65cda45a97c4d0b39918",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T06:40:00Z",
+  "expected_base_commit": "1c35c1daa208d3a39a0279cd161530a32401198e",
+  "package_git_blob": "bd8c9de754630378de3c879bd7133800365705ed",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
