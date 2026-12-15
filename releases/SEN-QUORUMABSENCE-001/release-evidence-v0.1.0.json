@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMABSENCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Distinguish missing observations from explicit negative evidence in offline readiness histories.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c068d7376a502578aad8bfcb2a90b2fef739ee69/releases/SEN-QUORUMABSENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c068d7376a502578aad8bfcb2a90b2fef739ee69/releases/SEN-QUORUMABSENCE-001/SENTINEL-SEN-QUORUMABSENCE-001-v0.1.0.zip",
+  "package_sha256": "ba2e0eda5572855e901732d4804958ecd7b929a590308f99b1f6d1e114ccbbe2",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Distinguish missing observations from explicit negative evidence in offline readiness histories.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c068d7376a502578aad8bfcb2a90b2fef739ee69",
+  "archive_bytes": 9672
+}
