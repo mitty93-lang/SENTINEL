@@ -1,0 +1,1 @@
+Packaged tests: current matched controls, independently stale status, malformed duplicate JSON. Exact rebuilt ZIP and separate clean CLI verification passed.
