@@ -1,0 +1,1 @@
+Clean shared digest union passed at 1200, failed at 1199, and conflicting sizes for the same digest were rejected. Exact builds and separate CLI verified.

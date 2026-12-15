@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "id": "release",
+      "max_unique_bytes": 1200,
+      "max_per_image_bytes": 1000,
+      "images": [
+        {
+          "id": "linux",
+          "layers": [
+            {
+              "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 600
+            },
+            {
+              "digest": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+              "size": 400
+            }
+          ]
+        },
+        {
+          "id": "test",
+          "layers": [
+            {
+              "digest": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "size": 600
+            },
+            {
+              "digest": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+              "size": 200
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
