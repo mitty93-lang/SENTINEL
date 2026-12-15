@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T13:56:47Z",
+  "artifact_commit": "c0e89787886165cc1a7e28212650171170fdc96a",
+  "sha256": "d4f4f97d03c20c12b64d0a0666d923e09bb292e95d0214686923d76d5dc435e2",
+  "bytes": 15414,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c0e89787886165cc1a7e28212650171170fdc96a/releases/SEN-VAULTRETENTIONRECEIPT-001/SENTINEL-SEN-VAULTRETENTIONRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
