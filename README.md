@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RecoveryPointTimeline** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/SENTINEL-SEN-RECOVERYPOINTTIMELINE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.200.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **LockSourceReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.201.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -785,10 +785,14 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **RedactedProjectionReview (SEN-OF-15-02) v0.1.0**: Offline explicit keyed input-to-export field projection verification with aggregate mismatch counts and no record data in output. No model or connectors. [Source](https://github.com/mitty93-lang/SENTINEL/tree/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/667cd96d94162c3884548890de4f6ad49b6cd550/releases/SEN-REDACTEDPROJECTIONREVIEW-001/SENTINEL-SEN-REDACTEDPROJECTIONREVIEW-001-v0.1.0.zip) · SHA-256 `d4706661ff860cfc4296fe50e0e5b083afc5ea8db47c09c36c9fc7eabf3bb212`.
 
-[Historical catalogue v0.2.199](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.200.json)
+[Historical catalogue v0.2.199](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.201.json)
 
 </details>
 
 - **RecoveryPointTimeline (SEN-OF-11-03) v0.1.0**: Offline UTC review of verified recovery-point chronology, historical gaps and trailing freshness using saved receipts only. [Source](https://github.com/mitty93-lang/SENTINEL/tree/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/SENTINEL-SEN-RECOVERYPOINTTIMELINE-001-v0.1.0.zip) · SHA-256 `04ffa4fac4d635eccc24164e8c6f8051bd9fd8a25508cc7a2e0d519f1af80f24`.
 
-[Current catalogue v0.2.200](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.200.json)
+[Current catalogue v0.2.200](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.201.json)
+
+- **LockSourceReview (SEN-OF-07-02) v0.1.0**: Offline bounded npm lockfile v3 audit of declared HTTPS source host and SHA-512 integrity format; no installations, execution or registry access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip) · SHA-256 `534cbbde7df4a757543d7788fe1206d2be3a59896f47909f8a162ad490926a28`.
+
+[Current catalogue v0.2.201](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.201.json)

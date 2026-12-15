@@ -1,0 +1,23 @@
+{
+  "id": "SEN-LOCKSOURCEREVIEW-001",
+  "workstream": "SEN-D07",
+  "category": "Reverse engineering and binary analysis",
+  "objective": "Software composition assessment",
+  "catalogue_ids": [
+    "SEN-OF-07-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip",
+  "package_sha256": "534cbbde7df4a757543d7788fe1206d2be3a59896f47909f8a162ad490926a28",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline bounded npm lockfile v3 audit of declared HTTPS source host and SHA-512 integrity format; no installations, execution or registry access.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "22d35b403fcc52badb5c80b2aa932596572f65bf",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T05:56:47Z",
+  "expected_base_commit": "8c579ccf39a74183e93a2b76cd73f4eceb210a84",
+  "package_git_blob": "9a8cd75f0ec004f6f139c3326df3f8aefbf4cada",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
