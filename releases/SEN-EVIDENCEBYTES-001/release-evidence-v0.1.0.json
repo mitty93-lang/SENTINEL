@@ -1,0 +1,20 @@
+{
+  "id": "SEN-EVIDENCEBYTES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Verify local evidence bytes against signed-off revisions",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/SENTINEL-SEN-EVIDENCEBYTES-001-v0.1.0.zip",
+  "package_sha256": "0242d977ed8b49dcfcbe69d7ad0af5c3c5380e89b3d05d2723518632add20c0c",
+  "tests": "14 tests passed from source and clean ZIP",
+  "coverage": "Offline review plus verification of explicitly mapped local artifact revisions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0d87c9a8e12456bd831fb56a699f13bf7788c1be",
+  "derived_from": "e71ea63b3f633d7b2a192a3efc3a155b596af418",
+  "archive_bytes": 27667
+}
