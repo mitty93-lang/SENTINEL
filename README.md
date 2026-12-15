@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.224.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.225.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -886,3 +886,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DeliveryBatchWindow (SEN-OF-19-03) v0.1.0**: Offline reconciliation of declared aggregate evidence delivery cadence against supplied timestamps; no events, collector access, bypass or detection rules. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/SENTINEL-SEN-DELIVERYBATCHWINDOW-001-v0.1.0.zip) · SHA-256 `6403d8723b26b28b9246267e907d43a70561a0f2b2d2c22c8488ecb7da3a78da`.
 
 [Current catalogue v0.2.224](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.224.json)
+
+- **DisruptionFloorReview (SEN-OF-11-02) v0.1.0**: Offline proposed Kubernetes disruption-budget rounding and minimum healthy floor review from supplied replica declarations only. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/SENTINEL-SEN-DISRUPTIONFLOORREVIEW-001-v0.1.0.zip) · SHA-256 `3d0ca39a729d66f985fc6ae98a287481a9ab7156b11e0735d4cac0580ee63df4`.
+
+[Current catalogue v0.2.225](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.225.json)
