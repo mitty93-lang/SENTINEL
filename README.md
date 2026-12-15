@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.231.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.232.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -914,3 +914,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **CaseAckWindow (SEN-OF-03-03) v0.1.0**: Offline acknowledgment timing and overdue review from opaque administrative records only; no technical findings, targets, recipients or communication. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/SENTINEL-SEN-CASEACKWINDOW-001-v0.1.0.zip) · SHA-256 `ae3f509fd502c60ff1e343beba14eeeae5ed8a8b4689ee8642ddcdab478c228d`.
 
 [Current catalogue v0.2.231](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.231.json)
+
+- **WheelTagReceipt (SEN-OF-07-02) v0.1.0**: Offline wheel filename compatibility matrix and exact distribution/version authoring evidence; no wheel inspection or installation, target or network activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/SENTINEL-SEN-WHEELTAGRECEIPT-001-v0.1.0.zip) · SHA-256 `01aa5de534fddd4c6f435c150421cda9a64ecd30a9deb12fa36e48ecabaa55b0`.
+
+[Current catalogue v0.2.232](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.232.json)

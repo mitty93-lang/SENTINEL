@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T13:26:47Z",
+  "artifact_commit": "c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac",
+  "sha256": "01aa5de534fddd4c6f435c150421cda9a64ecd30a9deb12fa36e48ecabaa55b0",
+  "bytes": 15820,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/SENTINEL-SEN-WHEELTAGRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
