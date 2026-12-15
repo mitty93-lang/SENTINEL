@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSTREAK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure consecutive quorum readiness in supplied offline evidence summaries.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/SENTINEL-SEN-QUORUMSTREAK-001-v0.1.0.zip",
+  "package_sha256": "172f0268a63e50f44378f824524a99f799b646991bb10ecfa6d6492bca9e73f4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure consecutive quorum readiness in supplied offline evidence summaries.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "89b857e4f26086f16d5b7e7cfb675b5e9d40483f",
+  "archive_bytes": 8799
+}
