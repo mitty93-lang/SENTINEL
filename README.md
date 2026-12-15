@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.219.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.220.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -866,3 +866,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **OpenApiOperationContinuity (SEN-OF-08-02) v0.1.0**: Offline OpenAPI 3.1 contract operation identifier lifecycle review from local specifications, no requests or external reference resolution. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/SENTINEL-SEN-OPENAPIOPERATIONCONTINUITY-001-v0.1.0.zip) · SHA-256 `8d591604c85cd8fe2e6106841474d574027ee3869f85323f9a75b46a0cb3e14b`.
 
 [Current catalogue v0.2.219](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.219.json)
+
+- **ChunkDigestReceipt (SEN-OF-14-01) v0.1.0**: Offline SHA-2 byte-chunk vector and expected digest reconciliation for local test handoffs; no keys, signing, or system access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/SENTINEL-SEN-CHUNKDIGESTRECEIPT-001-v0.1.0.zip) · SHA-256 `8b162d190afec27815c27483c6e778b1bc87ac4c40a884685b6d6c5febcbd049`.
+
+[Current catalogue v0.2.220](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.220.json)

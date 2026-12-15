@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T10:26:47Z",
+  "artifact_commit": "c6307e9dc77b38b594e9763b2cb2b4462e6e29b9",
+  "sha256": "8b162d190afec27815c27483c6e778b1bc87ac4c40a884685b6d6c5febcbd049",
+  "bytes": 14963,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/SENTINEL-SEN-CHUNKDIGESTRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
