@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.225.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.226.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -890,3 +890,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DisruptionFloorReview (SEN-OF-11-02) v0.1.0**: Offline proposed Kubernetes disruption-budget rounding and minimum healthy floor review from supplied replica declarations only. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/SENTINEL-SEN-DISRUPTIONFLOORREVIEW-001-v0.1.0.zip) · SHA-256 `3d0ca39a729d66f985fc6ae98a287481a9ab7156b11e0735d4cac0580ee63df4`.
 
 [Current catalogue v0.2.225](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.225.json)
+
+- **JoinerApprovalWindow (SEN-OF-10-01) v0.1.0**: Offline onboarding request, independent approval, eligibility and activation receipt chronology using opaque local labels; no account, entitlement or credential interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/SENTINEL-SEN-JOINERAPPROVALWINDOW-001-v0.1.0.zip) · SHA-256 `da4e034e80acbaf46e40fd20c5dae794cc92af647c5df98e438fd8096ceb442c`.
+
+[Current catalogue v0.2.226](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.226.json)

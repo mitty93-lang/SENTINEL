@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T11:56:47Z",
+  "artifact_commit": "a293a52285be08533e8f31afe7585df50e0f7b0a",
+  "sha256": "da4e034e80acbaf46e40fd20c5dae794cc92af647c5df98e438fd8096ceb442c",
+  "bytes": 15220,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/SENTINEL-SEN-JOINERAPPROVALWINDOW-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
