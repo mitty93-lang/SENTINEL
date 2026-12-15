@@ -1,0 +1,19 @@
+test_changed_revision_blocks_readiness (test_local_revision.LocalRevisionTests.test_changed_revision_blocks_readiness) ... ok
+test_matching_revision (test_local_revision.LocalRevisionTests.test_matching_revision) ... ok
+test_missing_and_relative_escape_rejected (test_local_revision.LocalRevisionTests.test_missing_and_relative_escape_rejected) ... ok
+test_cli_checks_real_example_revision (test_tool.TestReview.test_cli_checks_real_example_revision) ... ok
+test_cli_ready_and_invalid (test_tool.TestReview.test_cli_ready_and_invalid) ... ok
+test_current_rejection_dominates (test_tool.TestReview.test_current_rejection_dominates) ... ok
+test_duplicate_case_insensitive_receipt (test_tool.TestReview.test_duplicate_case_insensitive_receipt) ... ok
+test_early_review (test_tool.TestReview.test_early_review) ... ok
+test_example (test_tool.TestReview.test_example) ... ok
+test_invalid_dates (test_tool.TestReview.test_invalid_dates) ... ok
+test_invalid_schema (test_tool.TestReview.test_invalid_schema) ... ok
+test_replay_with_current_hash (test_tool.TestReview.test_replay_with_current_hash) ... ok
+test_same_instant_approval (test_tool.TestReview.test_same_instant_approval) ... ok
+test_unlisted_reviewer (test_tool.TestReview.test_unlisted_reviewer) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.386s
+
+OK
