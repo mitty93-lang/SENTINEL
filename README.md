@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **EvidenceRestore** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/SENTINEL-SEN-EVIDENCERESTORE-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.249.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **EvidenceHandoff** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/77f6ea1a93ff5c660cae75db3d14865d940cf791/releases/SEN-EVIDENCEHANDOFF-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/77f6ea1a93ff5c660cae75db3d14865d940cf791/releases/SEN-EVIDENCEHANDOFF-001/SENTINEL-SEN-EVIDENCEHANDOFF-001-v0.2.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.250.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -983,8 +983,10 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **PlatformDossierOffline (SEN-OF-12-03) v0.1.0**: Integrated, externally hash-pinned and owner-routed assessment of one saved Windows posture snapshot, with Secure Boot, Device Guard, per-volume BitLocker and System audit evidence. Schema-representative fixtures only; native acquisition excluded. [Source](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip) · SHA-256 `f4b4a93c24a728dc5222b4817f3a77bf375a6f7efaeb933a54d144d79b73ef64`.
 
-[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.249.json)
+[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.250.json)
 
 - **PlatformDossierOffline** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip)
 
 - **GrantClose** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/SENTINEL-SEN-GRANTCLOSE-001-v0.1.0.zip)
+
+- **EvidenceRestore** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/SENTINEL-SEN-EVIDENCERESTORE-001-v0.1.0.zip)
