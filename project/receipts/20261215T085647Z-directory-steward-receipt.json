@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T08:56:47Z",
+  "artifact_commit": "a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5",
+  "sha256": "46caadc2e23dbf9d64adeace4ad2ce0d6938fb02bfafbf6c2b4980701a050eec",
+  "bytes": 14756,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/SENTINEL-SEN-DIRECTORYSTEWARDRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.213.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.214.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -842,3 +842,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **FirmwareFloorReceipt (SEN-OF-12-02) v0.1.0**: Offline review of saved active and recovery firmware security-counter floor evidence; no firmware or device interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/SENTINEL-SEN-FIRMWAREFLOORRECEIPT-001-v0.1.0.zip) · SHA-256 `185dde53230bd1f16b3ceb003987cbfc6f1b6bae5769b77af83b503aeeca05db`.
 
 [Current catalogue v0.2.213](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.213.json)
+
+- **DirectoryStewardReceipt (SEN-OF-10-02) v0.1.0**: Offline review of directory group stewardship continuity and independent approval from saved pseudonymous records; no directory or account access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/SENTINEL-SEN-DIRECTORYSTEWARDRECEIPT-001-v0.1.0.zip) · SHA-256 `46caadc2e23dbf9d64adeace4ad2ce0d6938fb02bfafbf6c2b4980701a050eec`.
+
+[Current catalogue v0.2.214](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.214.json)
