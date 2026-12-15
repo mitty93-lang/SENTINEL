@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **PrivacyReasonReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/SENTINEL-SEN-PRIVACYREASONRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.197.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AppControlEvidence** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/SENTINEL-SEN-APPCONTROLEVIDENCE-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.198.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -771,3 +771,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **PrivacyReasonReceipt (SEN-OF-13-02) v0.1.0**: Offline actual Apple privacy XML manifest required-reason API declarations against explicit local permitted-reason policy, no device, network or compliance decisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/2be47a4424aeaaa45d44a1f9ecf6b08549940c90/releases/SEN-PRIVACYREASONRECEIPT-001/SENTINEL-SEN-PRIVACYREASONRECEIPT-001-v0.1.0.zip) · SHA-256 `25042f143c1c117769738450e33d0dfa85883b469423c536e397396a806c3c5f`.
 
 [Current catalogue v0.2.197](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.197.json)
+
+- **AppControlEvidence (SEN-OF-12-03) v0.1.0**: Offline Windows CodeIntegrity event XML for documented audit-versus-enforcement counts within an explicit window; no device access or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/SENTINEL-SEN-APPCONTROLEVIDENCE-001-v0.1.0.zip) · SHA-256 `70bcbf87a09eaf6eaaa76dc1e70be4507c04da6b6bf96f025aed00ef9dbdde98`.
+
+[Current catalogue v0.2.198](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.198.json)

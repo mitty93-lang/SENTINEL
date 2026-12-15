@@ -1,0 +1,23 @@
+{
+  "id": "SEN-APPCONTROLEVIDENCE-001",
+  "workstream": "SEN-D12",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Platform assurance assessment",
+  "catalogue_ids": [
+    "SEN-OF-12-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e6a81506777f44080e2a9abf24b349294359b1c1/releases/SEN-APPCONTROLEVIDENCE-001/SENTINEL-SEN-APPCONTROLEVIDENCE-001-v0.1.0.zip",
+  "package_sha256": "70bcbf87a09eaf6eaaa76dc1e70be4507c04da6b6bf96f025aed00ef9dbdde98",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline Windows CodeIntegrity event XML for documented audit-versus-enforcement counts within an explicit window; no device access or policy changes.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e6a81506777f44080e2a9abf24b349294359b1c1",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T00:26:47Z",
+  "expected_base_commit": "fdc4b6425a5caa7e04af9398daebf80cbe4ae39b",
+  "package_git_blob": "b7483772b9ebc8857755d0fe3c132b492d77a574",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
