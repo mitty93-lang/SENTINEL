@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "id": "personal-summary",
+      "policy": "no-storage",
+      "fields": [
+        "no-store, private"
+      ]
+    },
+    {
+      "id": "account-help",
+      "policy": "no-shared-storage",
+      "fields": [
+        "private",
+        "max-age=15"
+      ]
+    }
+  ]
+}
