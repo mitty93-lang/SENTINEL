@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T09:26:47Z",
+  "artifact_commit": "fd2b608140417011b313f13e58696a573f5516c6",
+  "sha256": "ee47cfed17b7cd8b209df26a0c4dcd0c5ab2cc56d5d3ebe2abafefee87770409",
+  "bytes": 15552,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fd2b608140417011b313f13e58696a573f5516c6/releases/SEN-AWARENESSPAIRREPORT-001/SENTINEL-SEN-AWARENESSPAIRREPORT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

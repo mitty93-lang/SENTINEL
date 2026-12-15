@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.215.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.216.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -850,3 +850,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DepDeclarationDelta (SEN-OF-07-02) v0.1.0**: Offline comparison of dependency license declarations and exact version-bound review receipts from saved inventories; no code or binary inspection, network or target activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/SENTINEL-SEN-DEPDECLARATIONDELTA-001-v0.1.0.zip) · SHA-256 `4f0cae18e817623844825b9b8d8f872b06c79d137e483afd8b3e9f74667ab2ba`.
 
 [Current catalogue v0.2.215](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.215.json)
+
+- **AwarenessPairReport (SEN-OF-16-02) v0.1.0**: Offline matched before-and-after aggregate quiz review and attrition reporting for a discussion-only awareness exercise. No exercise automation, messaging or technical target data. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fd2b608140417011b313f13e58696a573f5516c6/releases/SEN-AWARENESSPAIRREPORT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fd2b608140417011b313f13e58696a573f5516c6/releases/SEN-AWARENESSPAIRREPORT-001/SENTINEL-SEN-AWARENESSPAIRREPORT-001-v0.1.0.zip) · SHA-256 `ee47cfed17b7cd8b209df26a0c4dcd0c5ab2cc56d5d3ebe2abafefee87770409`.
+
+[Current catalogue v0.2.216](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.216.json)
