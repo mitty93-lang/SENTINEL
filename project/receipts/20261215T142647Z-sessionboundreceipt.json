@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T14:26:47Z",
+  "artifact_commit": "76a1397bfa9387c0dd7fa1d617b7b16179893c95",
+  "sha256": "ffebdaf4ca6c37d7d05aaaf3c6268588c6c526a1a3e90addd7ddfb68fe7bd87b",
+  "bytes": 15037,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/76a1397bfa9387c0dd7fa1d617b7b16179893c95/releases/SEN-SESSIONBOUNDRECEIPT-001/SENTINEL-SEN-SESSIONBOUNDRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
