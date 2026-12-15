@@ -1,0 +1,1 @@
+Exact public upstream tool, original synthetic Windows-schema fixtures. Positive four controls with Secure Boot closure; stale evidence held, same observation timestamp with corrected bytes held, strictly newer correction accepted, changed audit acceptance rejected. Paired saved-export workflow only, no physical or native host.
