@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-15",
+  "people": [
+    {
+      "id": "staff-a",
+      "team": "service-desk",
+      "active": true
+    },
+    {
+      "id": "staff-b",
+      "team": "platform",
+      "active": true
+    },
+    {
+      "id": "staff-c",
+      "team": "records",
+      "active": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "case-routing",
+      "primary": "staff-a",
+      "backup": "staff-b",
+      "reviewer": "staff-c",
+      "review_through": "2026-12-31"
+    }
+  ]
+}
