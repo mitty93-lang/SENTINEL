@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RESTATEMENTRECEIPT-001",
+  "workstream": "SEN-D18",
+  "category": "Commercial offensive cyber market research",
+  "objective": "Public accountability research",
+  "catalogue_ids": [
+    "SEN-OF-18-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "462e4ad480a9b5311bad7af59b2bfa0fb7360b8f8511d4e33576f507a9afecd0",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline review of declared public reporting corrections against independent dated aggregate receipts; no technical records, target data, publication actions, or offensive functions. Existing public accountability coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f8298a348f8580a9fc03721b19fa7db1c548cc55",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T07:56:47Z",
+  "expected_base_commit": "fb21c1045fab3062799f9d0ee746f39d9f94a7cc",
+  "package_git_blob": "34f18de24961b4547bfd2d0bab2174cae1b22304",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

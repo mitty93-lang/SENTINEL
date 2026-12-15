@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **BackupScopeReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/SENTINEL-SEN-BACKUPSCOPERECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.209.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RestatementReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.210.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -826,3 +826,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **BackupScopeReceipt (SEN-OF-13-01) v0.1.0**: Offline explicit path exclusion reconciliation for Android 12+ cloud backup and device-transfer rules supplied as XML; no app, device or network access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/SENTINEL-SEN-BACKUPSCOPERECEIPT-001-v0.1.0.zip) · SHA-256 `031b83a4f741cc07bd778ade1b03d7836f9e1e9fa2c2108af2508ba666b1b8d9`.
 
 [Current catalogue v0.2.209](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.209.json)
+
+- **RestatementReceipt (SEN-OF-18-02) v0.1.0**: Offline review of declared public reporting corrections against independent dated aggregate receipts; no technical records, target data, publication actions, or offensive functions. Existing public accountability coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip) · SHA-256 `462e4ad480a9b5311bad7af59b2bfa0fb7360b8f8511d4e33576f507a9afecd0`.
+
+[Current catalogue v0.2.210](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.210.json)
