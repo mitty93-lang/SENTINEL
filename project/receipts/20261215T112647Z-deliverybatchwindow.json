@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T11:26:47Z",
+  "artifact_commit": "c6655237b3d7dc10886ac3140dd59fcfcfdd33a9",
+  "sha256": "6403d8723b26b28b9246267e907d43a70561a0f2b2d2c22c8488ecb7da3a78da",
+  "bytes": 14774,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/SENTINEL-SEN-DELIVERYBATCHWINDOW-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

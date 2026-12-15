@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.223.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.224.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -882,3 +882,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **RoundedShareAudit (SEN-OF-18-01) v0.1.0**: Offline exact integer feasibility audit for published rounded aggregate market percentages; no vendor or offensive records. Existing aggregate methodology coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/SENTINEL-SEN-ROUNDEDSHAREAUDIT-001-v0.1.0.zip) · SHA-256 `349bf76a4e76eada57cad950cd5f782310d258eaa92892e51ad3ef02a68356ef`.
 
 [Current catalogue v0.2.223](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.223.json)
+
+- **DeliveryBatchWindow (SEN-OF-19-03) v0.1.0**: Offline reconciliation of declared aggregate evidence delivery cadence against supplied timestamps; no events, collector access, bypass or detection rules. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/SENTINEL-SEN-DELIVERYBATCHWINDOW-001-v0.1.0.zip) · SHA-256 `6403d8723b26b28b9246267e907d43a70561a0f2b2d2c22c8488ecb7da3a78da`.
+
+[Current catalogue v0.2.224](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.224.json)
