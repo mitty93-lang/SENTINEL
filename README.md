@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.214.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.215.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -846,3 +846,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **DirectoryStewardReceipt (SEN-OF-10-02) v0.1.0**: Offline review of directory group stewardship continuity and independent approval from saved pseudonymous records; no directory or account access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/SENTINEL-SEN-DIRECTORYSTEWARDRECEIPT-001-v0.1.0.zip) · SHA-256 `46caadc2e23dbf9d64adeace4ad2ce0d6938fb02bfafbf6c2b4980701a050eec`.
 
 [Current catalogue v0.2.214](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.214.json)
+
+- **DepDeclarationDelta (SEN-OF-07-02) v0.1.0**: Offline comparison of dependency license declarations and exact version-bound review receipts from saved inventories; no code or binary inspection, network or target activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/SENTINEL-SEN-DEPDECLARATIONDELTA-001-v0.1.0.zip) · SHA-256 `4f0cae18e817623844825b9b8d8f872b06c79d137e483afd8b3e9f74667ab2ba`.
+
+[Current catalogue v0.2.215](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.215.json)

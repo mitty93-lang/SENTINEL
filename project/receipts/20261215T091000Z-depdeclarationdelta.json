@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T09:10:00Z",
+  "artifact_commit": "5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff",
+  "sha256": "4f0cae18e817623844825b9b8d8f872b06c79d137e483afd8b3e9f74667ab2ba",
+  "bytes": 15656,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/SENTINEL-SEN-DEPDECLARATIONDELTA-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
