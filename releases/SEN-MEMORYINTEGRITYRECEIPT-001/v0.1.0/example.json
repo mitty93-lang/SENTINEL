@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "devices": [
+    {
+      "id": "workstation-class-a",
+      "VirtualizationBasedSecurityStatus": 2,
+      "SecurityServicesConfigured": [
+        1,
+        2
+      ],
+      "SecurityServicesRunning": [
+        1,
+        2
+      ]
+    }
+  ]
+}
