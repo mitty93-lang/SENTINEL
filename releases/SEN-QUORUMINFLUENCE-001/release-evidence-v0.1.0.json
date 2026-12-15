@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMINFLUENCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Identify which single report withdrawals change an offline evidence quorum verdict.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a4bb1e7e4d803a1970044efe47cbe32c867352a0/releases/SEN-QUORUMINFLUENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a4bb1e7e4d803a1970044efe47cbe32c867352a0/releases/SEN-QUORUMINFLUENCE-001/SENTINEL-SEN-QUORUMINFLUENCE-001-v0.1.0.zip",
+  "package_sha256": "d32d0144ce3c07f8a789ec56ab5e78c6d736e0cda49f5ab8c609609b35644810",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Identify which single report withdrawals change an offline evidence quorum verdict.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a4bb1e7e4d803a1970044efe47cbe32c867352a0",
+  "archive_bytes": 11334
+}
