@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.233.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **RestoreAppointmentReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.244.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -28,6 +28,18 @@ The initial software release has been published and verified. The independent R&
 ## Offensive security market catalogue
 
 SENTINEL uses the same catalogue-first development methodology as NULLIFY, with its own independent market taxonomy and release queue. The [initial researched market catalogue](catalogue/market-v1.0.0.json) defines 24 domains, 96 capability categories and 72 professional offerings, with permanent identifiers and 12 source references. Existing starter workstream IDs and published artifacts remain preserved. Market classifications are research records, not a commitment to publish intrusion tools. Each engineering release must perform a practical authorized assessment function using real supported inputs; synthetic fixtures are test evidence, not a substitute for functionality. The catalogue is an initial taxonomy, not a complete market census.
+
+## Coverage and implementation maturity
+
+The [market roadmap](catalogue/market-v1.0.0.json) contains 168 objectives. In the [v0.2.244 release manifest](catalogue/manifest-v0.2.244.json), 152 roadmap IDs are represented by at least one of 244 indexed releases; 16 have no matching release ID. This is a count of links between releases and catalogue IDs, not a measure of completed objectives or market coverage. Some releases extend the same ID.
+
+- **Tested support component:** a bounded tool validates particular evidence, assumptions, or administrative steps. A passing fixture verifies the documented workflow, not the full catalogue objective.
+- **Integrated defensive assessment:** the workflow combines the required authorized inputs, applies explicit policies, records gaps and uncertainty, and produces a reviewable result that can be independently reproduced.
+- **Descriptive market research:** market-only categories describe products or services. They are not an engineering or procurement queue.
+
+### Next integrated milestone: PlatformDossier (SEN-OF-12-03)
+
+Extend [PlatformDossier](releases/SEN-PLATFORMDOSSIER-001/v0.1.0/README.md) to accept saved Secure Boot, Windows Device Guard and Memory Integrity, BitLocker, and audit-policy evidence in one local assessment. Bind each receipt to its source, observation time, input digest, and opaque host label. Distinguish stale, conflicting, missing, unsupported and disabled evidence, then output an owner-routed review and a machine-readable evidence record. Qualify the workflow using authorized, redacted Windows exports and independent positive and negative checks. The existing component releases remain available; this integration is planned, not released.
 
 ## Public release history
 

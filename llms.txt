@@ -2,6 +2,10 @@
 
 > Free public source security assessment research for authorized local and synthetic environments. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
+- Latest release: **RestoreAppointmentReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip)
+- [Current release manifest](https://github.com/mitty93-lang/SENTINEL/blob/d5676480203af7bce476a9ae34f2fd20778addfb/catalogue/manifest-v0.2.244.json): 244 indexed releases representing 152 of 168 roadmap IDs; representation is not completion.
+- [Market roadmap](https://github.com/mitty93-lang/SENTINEL/blob/d5676480203af7bce476a9ae34f2fd20778addfb/catalogue/market-v1.0.0.json): descriptive market categories and assessment objectives.
+
 - [Synthetic Control Check](https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0): compare declared security control expectations with synthetic observations.
 - [ZIP package](https://github.com/mitty93-lang/SENTINEL/blob/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/SENTINEL-SEN-PRISM-001-v0.1.0.zip): complete reproducible release.
 - [Catalogue](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue.json): 20 starter workstreams.
