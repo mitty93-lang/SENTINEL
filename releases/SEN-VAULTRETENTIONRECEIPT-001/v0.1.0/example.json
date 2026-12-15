@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-15T13:55Z",
+  "vaults": [
+    {
+      "id": "critical-backups",
+      "minimum_days": 30,
+      "maximum_days": 365,
+      "receipt": {
+        "Locked": true,
+        "MinRetentionDays": 35,
+        "MaxRetentionDays": 365,
+        "LockDateUTC": "2026-12-14T00:00Z"
+      }
+    }
+  ]
+}

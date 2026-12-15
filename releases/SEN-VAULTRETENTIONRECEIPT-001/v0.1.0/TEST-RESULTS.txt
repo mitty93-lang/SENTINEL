@@ -1,0 +1,1 @@
+Clean past lock date and valid retention pass, future lock date flags review, inverted retention bounds rejected; deterministic rebuild verified.
