@@ -920,3 +920,7 @@
 [Current catalogue v0.2.242](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.242.json)
 
 - **QuorumTransition v0.1.0**. Report transitions across supplied offline readiness snapshots. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8b05c5d14620c7c4efd48d8890521bde2e372699/releases/SEN-QUORUMTRANSITION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8b05c5d14620c7c4efd48d8890521bde2e372699/releases/SEN-QUORUMTRANSITION-001/SENTINEL-SEN-QUORUMTRANSITION-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMTRANSITION-001/release-evidence-v0.1.0.json).
+
+- **RestoreAppointmentReview (SEN-OF-11-03) v0.1.0**: Offline documentary restore-tabletop planning from two saved availability calendars. No booking, restore execution, target access or third-party actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip) · SHA-256 `b48beee691fc9659c166f28de9185c161c3f37d6fe34839206c9f7d00b79f9d8`.
+
+[Current catalogue v0.2.244](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.244.json)

@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T15:56:47Z",
+  "artifact_commit": "bdff3cbe779493f355f761e3f6f2170413b81b01",
+  "sha256": "b48beee691fc9659c166f28de9185c161c3f37d6fe34839206c9f7d00b79f9d8",
+  "bytes": 15245,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
