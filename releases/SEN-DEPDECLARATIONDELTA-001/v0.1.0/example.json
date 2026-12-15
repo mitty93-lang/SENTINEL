@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "prior": [
+    {
+      "name": "parser",
+      "version": "1.0.0",
+      "declaration": "MIT"
+    },
+    {
+      "name": "codec",
+      "version": "2.0.0",
+      "declaration": "BSD-3-Clause"
+    }
+  ],
+  "current": [
+    {
+      "name": "parser",
+      "version": "1.1.0",
+      "declaration": "MIT"
+    },
+    {
+      "name": "codec",
+      "version": "2.1.0",
+      "declaration": "Apache-2.0"
+    }
+  ],
+  "receipts": [
+    {
+      "name": "codec",
+      "old_version": "2.0.0",
+      "new_version": "2.1.0",
+      "old_declaration": "BSD-3-Clause",
+      "new_declaration": "Apache-2.0"
+    }
+  ]
+}

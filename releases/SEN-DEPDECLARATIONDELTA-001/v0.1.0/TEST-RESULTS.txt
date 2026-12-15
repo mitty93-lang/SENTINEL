@@ -1,0 +1,1 @@
+Clean extracted positive, wrong receipt version negative and duplicate JSON rejected. Exact deterministic two-build comparison passed.
