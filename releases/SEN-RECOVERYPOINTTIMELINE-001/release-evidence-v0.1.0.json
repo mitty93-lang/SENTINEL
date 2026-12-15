@@ -1,0 +1,23 @@
+{
+  "id": "SEN-RECOVERYPOINTTIMELINE-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud architecture assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/SENTINEL-SEN-RECOVERYPOINTTIMELINE-001-v0.1.0.zip",
+  "package_sha256": "04ffa4fac4d635eccc24164e8c6f8051bd9fd8a25508cc7a2e0d519f1af80f24",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline UTC review of verified recovery-point chronology, historical gaps and trailing freshness using saved receipts only.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "69006f31985eaf0e1f7e3eb990b613ac33042352",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T05:40:00Z",
+  "expected_base_commit": "8c43dd33a32c635a06202a15692c2d33af2fead1",
+  "package_git_blob": "267a90c32cbea8357e1813d5f35c7685c36e24e7",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
