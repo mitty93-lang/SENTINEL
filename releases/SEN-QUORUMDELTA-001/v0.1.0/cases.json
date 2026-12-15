@@ -1,0 +1,64 @@
+[
+  [
+    [
+      [
+        {
+          "id": "a",
+          "ready": true
+        }
+      ],
+      [
+        {
+          "id": "a",
+          "ready": false
+        }
+      ]
+    ],
+    {
+      "regressed": [
+        "a"
+      ],
+      "improved": [],
+      "removed": [],
+      "added": []
+    }
+  ],
+  [
+    [
+      [],
+      [
+        {
+          "id": "a",
+          "ready": 1
+        }
+      ]
+    ],
+    null
+  ],
+  [
+    [
+      [
+        {
+          "id": "a",
+          "ready": false
+        }
+      ],
+      [
+        {
+          "id": "b",
+          "ready": true
+        }
+      ]
+    ],
+    {
+      "regressed": [],
+      "improved": [],
+      "removed": [
+        "a"
+      ],
+      "added": [
+        "b"
+      ]
+    }
+  ]
+]
