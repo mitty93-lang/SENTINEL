@@ -820,3 +820,7 @@
 - **PolicyApprovalSpan (SEN-CY-10-01) v0.1.0**: Offline administrative policy release approval continuity and internal calendar gaps; no access rules, credentials, devices or account actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fa592182ca56af9be9e947c8931efd16218ccdc0/releases/SEN-POLICYAPPROVALSPAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fa592182ca56af9be9e947c8931efd16218ccdc0/releases/SEN-POLICYAPPROVALSPAN-001/SENTINEL-SEN-POLICYAPPROVALSPAN-001-v0.1.0.zip) · SHA-256 `e46fb48a76a7c6383bfcb261fd84fbd69512778afb9aaffa478fc7026ba452ba`.
 
 [Current catalogue v0.2.217](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.217.json)
+
+- **TrailPosturePacket (SEN-OF-11-01) v0.1.0**: Offline redacted CloudTrail configuration and status evidence reconciliation with independent staleness and missing handling, no cloud or log-file access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/SENTINEL-SEN-TRAILPOSTUREPACKET-001-v0.1.0.zip) · SHA-256 `d4c510ab0ec763117cc984f2ce0a5d98d81c2d3763ffb5e05a47a9350f09f0cb`.
+
+[Current catalogue v0.2.218](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.218.json)

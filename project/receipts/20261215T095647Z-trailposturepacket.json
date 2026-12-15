@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T09:56:47Z",
+  "artifact_commit": "f7df792a1df930f2ba160ecd5e3752cdedf654f0",
+  "sha256": "d4c510ab0ec763117cc984f2ce0a5d98d81c2d3763ffb5e05a47a9350f09f0cb",
+  "bytes": 15256,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/SENTINEL-SEN-TRAILPOSTUREPACKET-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}
