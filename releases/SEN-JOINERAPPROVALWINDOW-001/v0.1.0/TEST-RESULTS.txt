@@ -1,0 +1,1 @@
+Independent approval before qualifying activation passed; activation one minute early flagged; future reported receipt rejected. Clean extraction and deterministic rebuild passed.

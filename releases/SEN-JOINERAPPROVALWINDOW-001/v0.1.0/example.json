@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "as_of": "2026-12-15T12:00Z",
+  "requests": [
+    {
+      "id": "cohort-intake-01",
+      "requester": "team-ops",
+      "requested": "2026-12-14T08:00Z",
+      "eligible_from": "2026-12-15T08:00Z",
+      "approval": {
+        "reviewer": "approval-desk",
+        "at": "2026-12-14T10:00Z"
+      },
+      "activation_receipt": "2026-12-15T09:00Z"
+    }
+  ]
+}
