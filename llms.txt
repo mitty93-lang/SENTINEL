@@ -884,3 +884,5 @@
 - **FormLabelReceipt (SEN-OF-08-01) v0.1.0**: Offline static HTML explicit form-control label review, no rendering, input submission, security probing or network use. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/SENTINEL-SEN-FORMLABELRECEIPT-001-v0.1.0.zip) · SHA-256 `813901781a5f7c5beb5ab1f1707cd630183a5e11ced6d0347604014ad8365f83`.
 
 [Current catalogue v0.2.233](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.233.json)
+
+- **QuorumDelta v0.1.0**. Compare readiness changes in supplied offline evidence summaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/SENTINEL-SEN-QUORUMDELTA-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMDELTA-001/release-evidence-v0.1.0.json).

@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMDELTA-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare readiness changes in supplied offline evidence summaries.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/SENTINEL-SEN-QUORUMDELTA-001-v0.1.0.zip",
+  "package_sha256": "7d4665cc36dcd5963fbb3a5e02458edec7b60e2bf79d046ce65df92e5199962a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare readiness changes in supplied offline evidence summaries.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "29512db48ce4628b0a2cbd9b508a1d319d78acc7",
+  "archive_bytes": 9365
+}
