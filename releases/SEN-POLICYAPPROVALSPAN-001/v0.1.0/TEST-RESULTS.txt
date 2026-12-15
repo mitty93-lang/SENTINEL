@@ -1,0 +1,1 @@
+Three extracted CLI tests: contiguous approval history, one-day gap flagged, duplicate JSON rejected. Exact two-build archive and independent CLI verification passed.
