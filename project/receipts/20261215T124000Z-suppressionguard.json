@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T12:40:00Z",
+  "artifact_commit": "da86274734a7bd153c40eb9089d37aac6cfadd14",
+  "sha256": "bd184d7b74261f6ee39c4c06c0d2e9dd8a9b2e9c160848fb1a0f9cbdfa53c4d1",
+  "bytes": 15112,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/SENTINEL-SEN-SUPPRESSIONGUARD-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

@@ -864,3 +864,7 @@
 - **PermissionBandReceipt (SEN-OF-13-01) v0.1.0**: Offline merged Android manifest permission declaration/API-band parity against local explicit policy, no runtime grants or device operations. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/SENTINEL-SEN-PERMISSIONBANDRECEIPT-001-v0.1.0.zip) · SHA-256 `3eba597748c6493bcd1427643fbfc10d8ce37602bf42904a1ecabc1efeb8d48c`.
 
 [Current catalogue v0.2.228](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.228.json)
+
+- **SuppressionGuard (SEN-OF-18-02) v0.1.0**: Offline pre-publication aggregate table suppression inference risk review; reports counts only, with no operational or identifying records. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/SENTINEL-SEN-SUPPRESSIONGUARD-001-v0.1.0.zip) · SHA-256 `bd184d7b74261f6ee39c4c06c0d2e9dd8a9b2e9c160848fb1a0f9cbdfa53c4d1`.
+
+[Current catalogue v0.2.229](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.229.json)
