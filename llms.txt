@@ -762,3 +762,7 @@
 - **AsrPolicyReceipt (SEN-OF-12-03) v0.1.0**: Offline declared Windows Defender ASR action receipt comparison with validation of parallel arrays; no live endpoint or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/SENTINEL-SEN-ASRPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `2d23ab58d453df095fba25d521f84ddd9d22ae30f3ece58095f6008308894b2c`.
 
 [Current catalogue v0.2.202](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.202.json)
+
+- **AssetIntegrityReview (SEN-OF-08-01) v0.1.0**: Offline comparison of local asset bytes to one canonical SRI token; no execution, network, CORS or runtime assessment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/SENTINEL-SEN-ASSETINTEGRITYREVIEW-001-v0.1.0.zip) · SHA-256 `76fffd051354e0ead037f67dd63a0677be747cd697933797eb92b013c615c42e`.
+
+[Current catalogue v0.2.203](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.203.json)

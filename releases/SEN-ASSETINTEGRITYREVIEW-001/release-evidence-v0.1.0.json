@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ASSETINTEGRITYREVIEW-001",
+  "workstream": "SEN-D08",
+  "category": "Web application and API security testing",
+  "objective": "Web application assessment",
+  "catalogue_ids": [
+    "SEN-OF-08-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/SENTINEL-SEN-ASSETINTEGRITYREVIEW-001-v0.1.0.zip",
+  "package_sha256": "76fffd051354e0ead037f67dd63a0677be747cd697933797eb92b013c615c42e",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline comparison of local asset bytes to one canonical SRI token; no execution, network, CORS or runtime assessment.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "50aeade22846215b1987b17f7656a3e64db1f8dc",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T06:26:47Z",
+  "expected_base_commit": "329b90e9ae6d099a6708db7df0561e8c55947750",
+  "package_git_blob": "5a455058dd7529c24327b0dea41e8e425e47c3c9",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
