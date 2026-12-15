@@ -1,0 +1,23 @@
+{
+  "id": "SEN-BACKUPSCOPERECEIPT-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile and embedded application assessment",
+  "objective": "Android assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/SENTINEL-SEN-BACKUPSCOPERECEIPT-001-v0.1.0.zip",
+  "package_sha256": "031b83a4f741cc07bd778ade1b03d7836f9e1e9fa2c2108af2508ba666b1b8d9",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline explicit path exclusion reconciliation for Android 12+ cloud backup and device-transfer rules supplied as XML; no app, device or network access. Existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fb15100eb2230e6431ad3cae29f97e171022f914",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T07:40:00Z",
+  "expected_base_commit": "29407f06b016c338d270083fd39a7b008981938b",
+  "package_git_blob": "ce214f7c69fad1ac8ced3f0cc1a254a19791f061",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

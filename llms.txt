@@ -784,3 +784,7 @@
 - **QuorumZoneReview (SEN-OF-11-03) v0.1.0**: Offline review of declared voting-group majority with healthy voting members by zone and exact per-zone loss counts; no cluster access, simulation of attack, or remote actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/SENTINEL-SEN-QUORUMZONEREVIEW-001-v0.1.0.zip) · SHA-256 `38c2c5d0bc9f473d26f179203f62312fb671d17d39dccffff765c66dfe8ab121`.
 
 [Current catalogue v0.2.208](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.208.json)
+
+- **BackupScopeReceipt (SEN-OF-13-01) v0.1.0**: Offline explicit path exclusion reconciliation for Android 12+ cloud backup and device-transfer rules supplied as XML; no app, device or network access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/SENTINEL-SEN-BACKUPSCOPERECEIPT-001-v0.1.0.zip) · SHA-256 `031b83a4f741cc07bd778ade1b03d7836f9e1e9fa2c2108af2508ba666b1b8d9`.
+
+[Current catalogue v0.2.209](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.209.json)
