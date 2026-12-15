@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T10:10:00Z",
+  "artifact_commit": "fc0d2c4ed19d84583270964914ed0a2349b746b2",
+  "sha256": "8d591604c85cd8fe2e6106841474d574027ee3869f85323f9a75b46a0cb3e14b",
+  "bytes": 15523,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/SENTINEL-SEN-OPENAPIOPERATIONCONTINUITY-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

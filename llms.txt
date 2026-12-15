@@ -824,3 +824,7 @@
 - **TrailPosturePacket (SEN-OF-11-01) v0.1.0**: Offline redacted CloudTrail configuration and status evidence reconciliation with independent staleness and missing handling, no cloud or log-file access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/SENTINEL-SEN-TRAILPOSTUREPACKET-001-v0.1.0.zip) · SHA-256 `d4c510ab0ec763117cc984f2ce0a5d98d81c2d3763ffb5e05a47a9350f09f0cb`.
 
 [Current catalogue v0.2.218](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.218.json)
+
+- **OpenApiOperationContinuity (SEN-OF-08-02) v0.1.0**: Offline OpenAPI 3.1 contract operation identifier lifecycle review from local specifications, no requests or external reference resolution. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/SENTINEL-SEN-OPENAPIOPERATIONCONTINUITY-001-v0.1.0.zip) · SHA-256 `8d591604c85cd8fe2e6106841474d574027ee3869f85323f9a75b46a0cb3e14b`.
+
+[Current catalogue v0.2.219](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.219.json)
