@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T15:10:00Z",
+  "artifact_commit": "8fe5c96e3d255a4457517cf7dc9705d09d147d31",
+  "sha256": "1dd8900973219950c3bf836ea0f1d2817d0e264f0fad87da4fa836bb42458331",
+  "bytes": 15391,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8fe5c96e3d255a4457517cf7dc9705d09d147d31/releases/SEN-BOOTQUERYRECEIPT-001/SENTINEL-SEN-BOOTQUERYRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

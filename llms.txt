@@ -906,3 +906,7 @@
 - **CohortPrerequisiteReceipt (SEN-OF-05-02) v0.1.0**: Offline aggregate training administration checks for prerequisite receipt chronology and catalogue cycles; no lab, exercise, targeting or course contents. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/46b6855efc08126fdb0d98f1e3da5b0677337408/releases/SEN-COHORTPREREQUISITERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/46b6855efc08126fdb0d98f1e3da5b0677337408/releases/SEN-COHORTPREREQUISITERECEIPT-001/SENTINEL-SEN-COHORTPREREQUISITERECEIPT-001-v0.1.0.zip) · SHA-256 `f319727dc70094834df4a95863ae612813783a2ed42925a0a5f8829c58954f12`.
 
 [Current catalogue v0.2.239](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.239.json)
+
+- **BootQueryReceipt (SEN-OF-12-03) v0.1.0**: Offline saved Secure Boot query receipt classification and freshness against an opaque required roster; no Windows, firmware or target access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8fe5c96e3d255a4457517cf7dc9705d09d147d31/releases/SEN-BOOTQUERYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8fe5c96e3d255a4457517cf7dc9705d09d147d31/releases/SEN-BOOTQUERYRECEIPT-001/SENTINEL-SEN-BOOTQUERYRECEIPT-001-v0.1.0.zip) · SHA-256 `1dd8900973219950c3bf836ea0f1d2817d0e264f0fad87da4fa836bb42458331`.
+
+[Current catalogue v0.2.240](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.240.json)
