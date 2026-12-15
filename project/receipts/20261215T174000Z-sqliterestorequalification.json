@@ -1,0 +1,10 @@
+{
+  "slot_utc": "2026-12-15T17:40:00Z",
+  "artifact_commit": "e27a23855bb2b07d6a95e8b99f122df8b5956620",
+  "sha256": "bf835f569a07d9ed2e267325271a7d705c4930457919eb5081889b6064e727f9",
+  "bytes": 20220,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip",
+  "qualified_scope": "isolated local SQLite backup materialization using public data",
+  "public_usgs_rows": 31,
+  "tests": 6
+}

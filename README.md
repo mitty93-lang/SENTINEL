@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **RestoreAppointmentReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.244.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **SQLiteRestoreQualification** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.246.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -976,3 +976,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 [Current catalogue v0.2.244](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.244.json)
 
 - **QuorumStreak v0.1.0**. Measure consecutive quorum readiness in supplied offline evidence summaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/SENTINEL-SEN-QUORUMSTREAK-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMSTREAK-001/release-evidence-v0.1.0.json).
+
+- **SQLiteRestoreQualification (SEN-OF-11-03) v0.1.0**: Bounded offline owner-pinned SQLite recovery: exact isolated non-overwriting copy, native integrity and independent record verification with public USGS data imported into SQLite. No live system or service qualification. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip) · SHA-256 `bf835f569a07d9ed2e267325271a7d705c4930457919eb5081889b6064e727f9`.
+
+[Current catalogue v0.2.246](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.246.json)
