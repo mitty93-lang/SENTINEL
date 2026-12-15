@@ -2,8 +2,8 @@
 
 > Free public source security assessment research for authorized local and synthetic environments. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
-- Latest release: **GrantClose** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/SENTINEL-SEN-GRANTCLOSE-001-v0.1.0.zip)
-- [Current release manifest](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.248.json): 248 indexed releases; representation is not completion.
+- Latest release: **EvidenceRestore** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f2556c7b2d42222f7601b17d10d2b1e236dcf8ff/releases/SEN-EVIDENCERESTORE-001/SENTINEL-SEN-EVIDENCERESTORE-001-v0.1.0.zip)
+- [Current release manifest](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.249.json): 249 indexed releases; representation is not completion.
 - [Market roadmap](https://github.com/mitty93-lang/SENTINEL/blob/d5676480203af7bce476a9ae34f2fd20778addfb/catalogue/market-v1.0.0.json): descriptive market categories and assessment objectives.
 
 - [Synthetic Control Check](https://github.com/mitty93-lang/SENTINEL/tree/6a5a94724f6d86606137464a83fac89a7401a2de/releases/SEN-PRISM-001/v0.1.0): compare declared security control expectations with synthetic observations.
@@ -937,6 +937,8 @@
 
 - **PlatformDossierOffline (SEN-OF-12-03) v0.1.0**: Integrated, externally hash-pinned and owner-routed assessment of one saved Windows posture snapshot, with Secure Boot, Device Guard, per-volume BitLocker and System audit evidence. Schema-representative fixtures only; native acquisition excluded. [Source](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip) · SHA-256 `f4b4a93c24a728dc5222b4817f3a77bf375a6f7efaeb933a54d144d79b73ef64`.
 
-[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.248.json)
+[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.249.json)
 
 - **PlatformDossierOffline** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip)
+
+- **GrantClose** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a203609f324067ee9efbf81b94c57a24752baecf/releases/SEN-GRANTCLOSE-001/SENTINEL-SEN-GRANTCLOSE-001-v0.1.0.zip)
