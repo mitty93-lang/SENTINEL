@@ -1,0 +1,1 @@
+Packaged abc and empty vector digests passed; changed byte and odd-length hex rejected. Exact build and separate CLI verified.
