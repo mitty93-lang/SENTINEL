@@ -1,0 +1,1 @@
+Matched explicit label controls pass in exact extracted fixture; broken linkage yields one missing and one dangling; duplicate attributes rejected. Deterministic source archive checked.

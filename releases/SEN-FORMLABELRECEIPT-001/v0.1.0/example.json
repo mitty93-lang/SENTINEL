@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "documents": [
+    {
+      "id": "intake-form",
+      "html": "<form><label for=\"name\">Name</label><input id=\"name\"><label for=\"topic\">Topic</label><select id=\"topic\"><option>General</option></select></form>"
+    }
+  ]
+}
