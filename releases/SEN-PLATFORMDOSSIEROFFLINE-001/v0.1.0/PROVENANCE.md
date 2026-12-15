@@ -1,0 +1,3 @@
+Original software and original synthetic examples: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC. LicenseRef-NULLIFY-Attribution-1.0. No Windows native output, private case records or test collector are redistributed.
+
+Independent schema references: https://learn.microsoft.com/en-us/powershell/module/secureboot/confirm-securebootuefi ; https://learn.microsoft.com/en-us/windows/security/hardware-security/enable-virtualization-based-protection-of-code-integrity ; https://learn.microsoft.com/en-us/powershell/module/bitlocker/get-bitlockervolume ; https://learn.microsoft.com/en-us/openspecs/windows_protocols/ms-gpac/6494a0f2-8a16-40e2-b87d-328be7d732e0

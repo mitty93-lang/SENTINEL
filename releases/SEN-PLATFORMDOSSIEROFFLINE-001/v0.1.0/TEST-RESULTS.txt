@@ -1,0 +1,11 @@
+test_audit_conflict (test_integration.Integrated.test_audit_conflict) ... ok
+test_corrupt_digest (test_integration.Integrated.test_corrupt_digest) ... ok
+test_failed_source_and_stale (test_integration.Integrated.test_failed_source_and_stale) ... ok
+test_official_schema_fixture (test_integration.Integrated.test_official_schema_fixture) ... ok
+test_wrong_pin (test_integration.Integrated.test_wrong_pin) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.552s
+
+OK
+Microsoft-documented schema shape confirmed; original synthetic representative fixtures only.
