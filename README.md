@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **BucketGuardReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/SENTINEL-SEN-BUCKETGUARDRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.204.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **AtsDeclarationReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/SENTINEL-SEN-ATSDECLARATIONREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.206.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -810,3 +810,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 [Current catalogue v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **EvidenceQuorum Local Revision Check (SEN-EVIDENCEBYTES-001) v0.1.0**. Offline review plus verification of explicitly mapped local artifact revisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/SENTINEL-SEN-EVIDENCEBYTES-001-v0.1.0.zip) · [Receipt](releases/SEN-EVIDENCEBYTES-001/release-evidence-v0.1.0.json) · [Catalogue](catalogue/manifest-v0.2.205.json).
+
+- **AtsDeclarationReview (SEN-OF-13-02) v0.1.0**: Offline Info.plist ATS declaration review for opted-in relaxation flags and exception count, no endpoint or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/SENTINEL-SEN-ATSDECLARATIONREVIEW-001-v0.1.0.zip) · SHA-256 `d871efe0af35db8a7ac38f87ccc0089938b7f1b1d9dc039233b862ac025f0a13`.
+
+[Current catalogue v0.2.206](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.206.json)

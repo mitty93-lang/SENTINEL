@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ATSDECLARATIONREVIEW-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile and embedded application assessment",
+  "objective": "iOS assessment",
+  "catalogue_ids": [
+    "SEN-OF-13-02"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/SENTINEL-SEN-ATSDECLARATIONREVIEW-001-v0.1.0.zip",
+  "package_sha256": "d871efe0af35db8a7ac38f87ccc0089938b7f1b1d9dc039233b862ac025f0a13",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline Info.plist ATS declaration review for opted-in relaxation flags and exception count, no endpoint or device interaction.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a039b5bc53b35ac5f2436131fd5d7d4721ea3a63",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T06:56:47Z",
+  "expected_base_commit": "ff66a259fa0dc73b1b64d471f43b6d411eb70052",
+  "package_git_blob": "a9781142c584dacd05bc1591ed87e90f420eefc6",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
