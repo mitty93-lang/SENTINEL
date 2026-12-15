@@ -1,0 +1,7 @@
+# EvidenceHandoff v0.2 qualification
+
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC. SEN-CY-22-01. Move a declared, SHA-pinned assessment inventory into a new controlled local recipient folder without reading or executing payload format. The sender stages exact files plus receipt and publishes the complete folder atomically using Linux renameat2 with RENAME_NOREPLACE. No overwrite. Process interruption before atomic commit exposes no recipient case; rerun the same policy to a new completion. Interrupted private .handoff-* staging may remain; remove it only after the sender process stops and the owner approves cleanup. This is process-interruption behavior, not a power-failure/filesystem durability guarantee. The independent receiver rehashes contents and checks the receipt against the independently obtained policy pin and exact file set. No signature/identity claim, private user inputs or network operation. Requires supported local Linux filesystem and controlled owner workspaces.
+
+Sender: python3 custody.py SOURCE DEST POLICY PIN
+Receiver: python3 receipt_verify.py DEST/CASE POLICY PIN
+Tests: python3 validate.py; HANDOFF_REAL can point at local exact files named by pins.json. Genuine canonical public artifacts are verified but not bundled.

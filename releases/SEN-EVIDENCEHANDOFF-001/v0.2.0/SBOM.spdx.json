@@ -1,0 +1,30 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "EvidenceHandoff",
+  "documentNamespace": "https://github.com/mitty93-lang/SENTINEL/spdx/EvidenceHandoff/0.2.0",
+  "creationInfo": {
+    "created": "2026-12-15T19:40:00Z",
+    "creators": [
+      "Organization: Synthicsoft Labs LLC"
+    ]
+  },
+  "packages": [
+    {
+      "name": "EvidenceHandoff",
+      "SPDXID": "SPDXRef-EvidenceHandoff",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseDeclared": "LicenseRef-NULLIFY-Attribution-1.0",
+      "licenseConcluded": "LicenseRef-NULLIFY-Attribution-1.0",
+      "copyrightText": "Copyright Synthicsoft Labs LLC"
+    }
+  ],
+  "hasExtractedLicensingInfos": [
+    {
+      "licenseId": "LicenseRef-NULLIFY-Attribution-1.0",
+      "extractedText": "Copyright (c) 2026 by\n\nAdam Joseph Rivers \u2014 CEO & Founder, Synthicsoft Labs LLC * https://github.com/mitty93-lang/NULLIFY\n\n\"NULLIFY \u2014 Trust begins before the operating system.\"\n\nAll Rights Reserved\n\nNULLIFY ATTRIBUTION LICENSE 1.0\nLicense identifier: LicenseRef-NULLIFY-Attribution-1.0\nDerived from Edwin A. Suominen's public-domain Attribution Assurance License template; signature requirements removed.\n\nRedistribution and use in source and binary forms, with or without modification, are permitted provided that the conditions below are met.\nThese conditions require a modest attribution to Adam Joseph Rivers (the \"Author\"), who hopes that its promotional value may help justify the thousands of dollars in otherwise billable time invested in writing this and other freely available, open-source software.\n\n1. Redistributions of source code, in whole or part and with or without modification (the \"Code\"), must prominently display this complete license text and the Author's attribution information in readable form.\n\n2. Redistributions of the Code in binary form must be accompanied by this complete license text in the accompanying documentation and, each time the resulting executable program or a program dependent thereon is launched, a prominent display (e.g., splash screen or banner text) of the Author's attribution information, which includes:\n\n   (a) Name (\"Adam Joseph Rivers\"),\n   (b) Professional identification (\"CEO & Founder, Synthicsoft Labs LLC\"), and\n   (c) URL (\"https://github.com/mitty93-lang/NULLIFY\").\n\n3. Neither the name nor any trademark of the Author may be used to endorse or promote products derived from this software without specific prior written permission.\n\n4. Users are entirely responsible, to the exclusion of the Author and any other persons, for compliance with\n\n   (1) regulations set by owners or administrators of employed equipment,\n   (2) licensing terms of any other software, and\n   (3) local regulations regarding use, including those regarding import, export, and use of encryption software.\n\nTHIS FREE SOFTWARE IS PROVIDED BY THE AUTHOR \"AS IS\" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED.\nIN NO EVENT SHALL THE AUTHOR OR ANY CONTRIBUTOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, EFFECTS OF UNAUTHORIZED OR MALICIOUS NETWORK ACCESS; PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.\n"
+    }
+  ]
+}

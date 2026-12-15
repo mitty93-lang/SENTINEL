@@ -1,0 +1,1 @@
+End-to-end Linux exact scenarios on pinned authorized public GrantClose and EvidenceRestore ZIPs: external SIGKILL after staging, no partial visible case, restart, independent recipient acceptance, overwrite rejection, modified recipient rejection. Clean extracted repeat passed.
