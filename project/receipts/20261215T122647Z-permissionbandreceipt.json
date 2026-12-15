@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T12:26:47Z",
+  "artifact_commit": "c89717cb72f8991fffa35be7369b91fc695e3630",
+  "sha256": "3eba597748c6493bcd1427643fbfc10d8ce37602bf42904a1ecabc1efeb8d48c",
+  "bytes": 15712,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/SENTINEL-SEN-PERMISSIONBANDRECEIPT-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

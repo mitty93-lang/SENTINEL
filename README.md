@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.227.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.228.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -898,3 +898,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **LotSampleConfidence (SEN-OF-12-01) v0.1.0**: Offline exact without-replacement receiving-lot sampling model, given assumed detectable defects. No device actions or actual defect certification. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/SENTINEL-SEN-LOTSAMPLECONFIDENCE-001-v0.1.0.zip) · SHA-256 `03291d5f9098c8ac2feba9ae5c015e36b2090759d8ca69274cd53b02774b0f43`.
 
 [Current catalogue v0.2.227](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.227.json)
+
+- **PermissionBandReceipt (SEN-OF-13-01) v0.1.0**: Offline merged Android manifest permission declaration/API-band parity against local explicit policy, no runtime grants or device operations. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/SENTINEL-SEN-PERMISSIONBANDRECEIPT-001-v0.1.0.zip) · SHA-256 `3eba597748c6493bcd1427643fbfc10d8ce37602bf42904a1ecabc1efeb8d48c`.
+
+[Current catalogue v0.2.228](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.228.json)
