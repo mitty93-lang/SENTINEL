@@ -1,0 +1,23 @@
+{
+  "id": "SEN-QUORUMZONEREVIEW-001",
+  "workstream": "SEN-D11",
+  "category": "Cloud and container security assessment",
+  "objective": "Cloud architecture assessment",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/SENTINEL-SEN-QUORUMZONEREVIEW-001-v0.1.0.zip",
+  "package_sha256": "38c2c5d0bc9f473d26f179203f62312fb671d17d39dccffff765c66dfe8ab121",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline review of declared voting-group majority with healthy voting members by zone and exact per-zone loss counts; no cluster access, simulation of attack, or remote actions. Existing coverage extension.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T07:26:47Z",
+  "expected_base_commit": "0e8cc3858c3ed9bcaba212e04fa6eea15e70c668",
+  "package_git_blob": "4e388f373476c9eb25371af05450ffc0e73c411e",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}

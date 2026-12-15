@@ -2,8 +2,8 @@
 
 **Start here**
 
-- Latest release: **AuditPolicyCsvReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/SENTINEL-SEN-AUDITPOLICYCSVRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.207.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- Latest release: **QuorumZoneReview** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/SENTINEL-SEN-QUORUMZONEREVIEW-001-v0.1.0.zip)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.208.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -818,3 +818,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **AuditPolicyCsvReceipt (SEN-OF-12-03) v0.1.0**: Offline policy evidence check of Windows System audit CSV declaration values, no policy changes or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/SENTINEL-SEN-AUDITPOLICYCSVRECEIPT-001-v0.1.0.zip) · SHA-256 `d617e3f1d147aae38cb8f33fe141f8fce304116c6540937876bcc610c1a1fcb1`.
 
 [Current catalogue v0.2.207](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.207.json)
+
+- **QuorumZoneReview (SEN-OF-11-03) v0.1.0**: Offline review of declared voting-group majority with healthy voting members by zone and exact per-zone loss counts; no cluster access, simulation of attack, or remote actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/SENTINEL-SEN-QUORUMZONEREVIEW-001-v0.1.0.zip) · SHA-256 `38c2c5d0bc9f473d26f179203f62312fb671d17d39dccffff765c66dfe8ab121`.
+
+[Current catalogue v0.2.208](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.208.json)
