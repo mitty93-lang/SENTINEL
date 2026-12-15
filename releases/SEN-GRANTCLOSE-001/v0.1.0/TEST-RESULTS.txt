@@ -1,0 +1,1 @@
+Eight isolated CLI scenario tests passed: three exact finding closures, lost scope, partial scope, new grant, tampered file, wrong campaign, stale baseline, duplicate grant. Original fictional inert metadata only.

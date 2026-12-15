@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Please cite this original release.
+title: GrantClose
+version: 0.1.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+affiliation: Synthicsoft Labs LLC
+url: https://github.com/mitty93-lang/SENTINEL
