@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSPLIT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Reconcile conflicting offline evidence reports and bound quorum support across independent sources.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/52919107c5c0d5cf75cad24b2e996fb8008dcc42/releases/SEN-QUORUMSPLIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/52919107c5c0d5cf75cad24b2e996fb8008dcc42/releases/SEN-QUORUMSPLIT-001/SENTINEL-SEN-QUORUMSPLIT-001-v0.1.0.zip",
+  "package_sha256": "0d334f2f219596587ceead57514ee4ab864404286eb367e61ebaa7a484bfe146",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Reconcile conflicting offline evidence reports and bound quorum support across independent sources.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "52919107c5c0d5cf75cad24b2e996fb8008dcc42",
+  "archive_bytes": 10803
+}
