@@ -758,3 +758,7 @@
 - **LockSourceReview (SEN-OF-07-02) v0.1.0**: Offline bounded npm lockfile v3 audit of declared HTTPS source host and SHA-512 integrity format; no installations, execution or registry access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip) · SHA-256 `534cbbde7df4a757543d7788fe1206d2be3a59896f47909f8a162ad490926a28`.
 
 [Current catalogue v0.2.201](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.201.json)
+
+- **AsrPolicyReceipt (SEN-OF-12-03) v0.1.0**: Offline declared Windows Defender ASR action receipt comparison with validation of parallel arrays; no live endpoint or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/SENTINEL-SEN-ASRPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `2d23ab58d453df095fba25d521f84ddd9d22ae30f3ece58095f6008308894b2c`.
+
+[Current catalogue v0.2.202](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.202.json)

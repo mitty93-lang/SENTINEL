@@ -1,0 +1,23 @@
+{
+  "id": "SEN-ASRPOLICYRECEIPT-001",
+  "workstream": "SEN-D12",
+  "category": "Hardware, firmware and platform security assessment",
+  "objective": "Platform assurance assessment",
+  "catalogue_ids": [
+    "SEN-OF-12-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/SENTINEL-SEN-ASRPOLICYRECEIPT-001-v0.1.0.zip",
+  "package_sha256": "2d23ab58d453df095fba25d521f84ddd9d22ae30f3ece58095f6008308894b2c",
+  "tests": "3 extracted CLI tests",
+  "coverage": "Offline declared Windows Defender ASR action receipt comparison with validation of parallel arrays; no live endpoint or policy changes.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a89314a069c790c5fe0bc922f55a5c843aa33e6d",
+  "test_count": 3,
+  "scheduled_for": "2026-12-15T06:10:00Z",
+  "expected_base_commit": "cb041a33be3baac38960d0409912e86ba5452cab",
+  "package_git_blob": "576177c93908a4b4ca5154c4dc980dc070282079",
+  "attribution": "Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC"
+}
