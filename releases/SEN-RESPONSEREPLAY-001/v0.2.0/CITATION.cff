@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: ResponseReplay
+version: 0.2.0
+message: Cite this release.
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
