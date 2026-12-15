@@ -1,0 +1,1 @@
+Clean extracted rounded shares summing to 100.1% passed; individually feasible percentages with jointly impossible partition failed; out-of-range percentage rejected. Byte-identical deterministic package.

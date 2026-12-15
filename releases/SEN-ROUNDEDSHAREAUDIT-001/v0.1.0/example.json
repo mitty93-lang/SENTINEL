@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "tables": [
+    {
+      "id": "assurance-2026",
+      "denominator": 13,
+      "decimal_places": 1,
+      "shares": [
+        {
+          "id": "annual",
+          "percent": "46.2"
+        },
+        {
+          "id": "quarterly",
+          "percent": "30.8"
+        },
+        {
+          "id": "continuous",
+          "percent": "23.1"
+        }
+      ]
+    }
+  ]
+}
