@@ -1,0 +1,8 @@
+{
+  "slot_utc": "2026-12-15T12:10:00Z",
+  "artifact_commit": "56c986e8704333b301900c7c03c92029b6fc5866",
+  "sha256": "03291d5f9098c8ac2feba9ae5c015e36b2090759d8ca69274cd53b02774b0f43",
+  "bytes": 14565,
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/SENTINEL-SEN-LOTSAMPLECONFIDENCE-001-v0.1.0.zip",
+  "tests": "3 extracted CLI tests"
+}

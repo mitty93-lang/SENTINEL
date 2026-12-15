@@ -3,7 +3,7 @@
 **Start here**
 
 - Latest release: **LatencyBucketReceipt** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.226.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.227.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -894,3 +894,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 - **JoinerApprovalWindow (SEN-OF-10-01) v0.1.0**: Offline onboarding request, independent approval, eligibility and activation receipt chronology using opaque local labels; no account, entitlement or credential interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/SENTINEL-SEN-JOINERAPPROVALWINDOW-001-v0.1.0.zip) · SHA-256 `da4e034e80acbaf46e40fd20c5dae794cc92af647c5df98e438fd8096ceb442c`.
 
 [Current catalogue v0.2.226](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.226.json)
+
+- **LotSampleConfidence (SEN-OF-12-01) v0.1.0**: Offline exact without-replacement receiving-lot sampling model, given assumed detectable defects. No device actions or actual defect certification. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/SENTINEL-SEN-LOTSAMPLECONFIDENCE-001-v0.1.0.zip) · SHA-256 `03291d5f9098c8ac2feba9ae5c015e36b2090759d8ca69274cd53b02774b0f43`.
+
+[Current catalogue v0.2.227](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.227.json)
