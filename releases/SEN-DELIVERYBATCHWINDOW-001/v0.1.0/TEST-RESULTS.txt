@@ -1,0 +1,1 @@
+Positive complete sequence, missing midpoint and duplicate JSON rejection passed. Deterministic rebuild and clean CLI verified.
