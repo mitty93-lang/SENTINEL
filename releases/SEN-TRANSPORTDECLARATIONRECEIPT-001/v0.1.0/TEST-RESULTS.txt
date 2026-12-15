@@ -1,0 +1,1 @@
+Clean saved strict-transport policy pass, zero duration below approved floor review, invalid zero policy floor rejected. Exact deterministic rebuild and separate CLI verified.

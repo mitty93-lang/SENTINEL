@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "profiles": [
+    {
+      "id": "application-review",
+      "minimum_seconds": 15552000,
+      "require_subdomains": true,
+      "hsts_fields": [
+        "max-age=31536000; includeSubDomains"
+      ]
+    }
+  ]
+}
