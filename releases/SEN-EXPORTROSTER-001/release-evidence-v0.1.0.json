@@ -1,0 +1,19 @@
+{
+  "id": "SEN-EXPORTROSTER-001",
+  "workstream": "RECON",
+  "category": "Asset inventory analysis",
+  "objective": "Reconcile saved approved artifact inventory against independent version and digest roster.",
+  "catalogue_ids": [
+    "SEN-RECON-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/282eb36b24b74e6d56091834c0d6c40832907a10/releases/SEN-EXPORTROSTER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/282eb36b24b74e6d56091834c0d6c40832907a10/releases/SEN-EXPORTROSTER-001/SENTINEL-SEN-EXPORTROSTER-001-v0.1.0.zip",
+  "package_sha256": "ea765512513f3c9a643e2d9f294655f38a473ec8a5fbf4b6d27d14ce016ec31a",
+  "tests": "7 roster fixture paths, six archive-backed paths on 3 exact public package ZIPs",
+  "coverage": "Saved artifacts and opaque fictional ownership labels, no host inventory or publisher authentication.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "282eb36b24b74e6d56091834c0d6c40832907a10",
+  "archive_bytes": 21854
+}

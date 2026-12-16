@@ -2,7 +2,8 @@
 
 **Start here**
 
-- Latest release: **QuorumRolling** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/SENTINEL-SEN-QUORUMROLLING-001-v0.1.0.zip)
+- Latest release: **Export Roster Reconcile** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/282eb36b24b74e6d56091834c0d6c40832907a10/releases/SEN-EXPORTROSTER-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/282eb36b24b74e6d56091834c0d6c40832907a10/releases/SEN-EXPORTROSTER-001/SENTINEL-SEN-EXPORTROSTER-001-v0.1.0.zip)
+- Previous release: **QuorumRolling** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/SENTINEL-SEN-QUORUMROLLING-001-v0.1.0.zip)
 - Previous release: **Mount Policy Review** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/513b2eb16c9d6b01cf07b1ae1a2b11c86a6901af/releases/SEN-MOUNTPOLICY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/513b2eb16c9d6b01cf07b1ae1a2b11c86a6901af/releases/SEN-MOUNTPOLICY-001/SENTINEL-SEN-MOUNTPOLICY-001-v0.1.0.zip)
 - Previous release: **Service Declaration Recheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/SENTINEL-SEN-SERVICEDECLARATION-001-v0.1.0.zip)
 - Previous release: **Manifest Surface Recheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/SENTINEL-SEN-MANIFESTSURFACE-001-v0.1.0.zip)
@@ -20,7 +21,7 @@
 - Previous release: **WheelClosure** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/SENTINEL-SEN-WHEELCLOSURE-001-v0.2.0.zip)
 - Previous release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
 - Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.273.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.274.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
