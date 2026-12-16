@@ -1,0 +1,1 @@
+Eight CLI paths: exact version, hold, pending, incomplete, drift, missing, duplicate and receipt overwrite. One native stock dpkg-query exact fixture check. Original inert fixture only. Builds and extracted replay verified.
