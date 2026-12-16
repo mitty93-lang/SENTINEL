@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite Notebook Output Handoff using the following metadata."
+title: "Notebook Output Handoff"
+version: 0.1.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+repository-code: https://github.com/mitty93-lang/SENTINEL

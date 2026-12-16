@@ -1,0 +1,1 @@
+Seven isolated output-clearing cases and four standalone draft extraction cases. Original fictional notebooks, no cell runtime/browser, publication permissions, or production assurance asserted. Clean extracted CLI and deterministic archive.

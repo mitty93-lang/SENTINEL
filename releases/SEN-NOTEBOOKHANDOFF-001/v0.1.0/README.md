@@ -1,0 +1,6 @@
+# Notebook Output Handoff v0.1.0
+Defensive documentation handoff for a saved, independently digest-pinned Jupyter notebook. Creates a private review packet that strips cached output, execution counts and tool metadata while preserving source text. Raw cells or attachments require manual review and suppress the entire draft. It never executes code, follows links, opens the notebook UI, reads external data, or saves over the source. Code and Markdown may still contain private data or active content: review the returned source before distribution; this is not full redaction or a safe-to-render claim. Run python3 notebook.py --help and python3 verify.py (original fictional notebook fixtures only).
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://www.synthicsoftlabs.com/
+
+## Create a standalone owner-review draft
+Once the receipt reports source_review_required, extraction of its draft is available as a separate command: python3 extract_draft.py receipt.json fresh-review.ipynb. The extractor independently verifies the exact receipt hash supplied through --receipt-sha, refuses manual-review receipts, refuses any reintroduced outputs or metadata and never renders source. Review editorial content, code and links separately; this is an output minimization workflow, not a complete disclosure or execution safety audit.
