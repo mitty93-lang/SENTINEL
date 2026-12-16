@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMLAG-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure exactly when reporting delays change a rolling offline evidence verdict.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/56390e086744602771be7477b01c87bd335d7a53/releases/SEN-QUORUMLAG-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/56390e086744602771be7477b01c87bd335d7a53/releases/SEN-QUORUMLAG-001/SENTINEL-SEN-QUORUMLAG-001-v0.1.0.zip",
+  "package_sha256": "6881b6b0ecaa07731da5a40339e4d776ffeec51957f5af32aa9c9e9d1e173205",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure exactly when reporting delays change a rolling offline evidence verdict.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "56390e086744602771be7477b01c87bd335d7a53",
+  "archive_bytes": 13001
+}
