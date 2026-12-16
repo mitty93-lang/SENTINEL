@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFRESHNESS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Evaluate offline corroboration using the most recent observation from each source family.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/dff006100cdc3a5eee598a22e8dd9c013ad9c5e8/releases/SEN-QUORUMFRESHNESS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/dff006100cdc3a5eee598a22e8dd9c013ad9c5e8/releases/SEN-QUORUMFRESHNESS-001/SENTINEL-SEN-QUORUMFRESHNESS-001-v0.1.0.zip",
+  "package_sha256": "179d777d52f8e2b270d62cb30fd81b7ae1d0834b04a44511f391228c15521fac",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Evaluate offline corroboration using the most recent observation from each source family.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "dff006100cdc3a5eee598a22e8dd9c013ad9c5e8",
+  "archive_bytes": 11503
+}
