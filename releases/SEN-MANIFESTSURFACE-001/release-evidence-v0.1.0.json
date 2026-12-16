@@ -1,0 +1,19 @@
+{
+  "id": "SEN-MANIFESTSURFACE-001",
+  "workstream": "SEN-D13",
+  "category": "Mobile application assessment",
+  "objective": "Review saved Android source manifest launcher declarations against an independently pinned plan.",
+  "catalogue_ids": [
+    "SEN-CY-13-01"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/SENTINEL-SEN-MANIFESTSURFACE-001-v0.1.0.zip",
+  "package_sha256": "7eb2964e9b3d6f375ad5ee988edd99c1698302774f995a0a78aa3bbb7b17a5d6",
+  "tests": "12 saved-source CLI paths including immutable Android sample and original inert derivatives",
+  "coverage": "Saved source declaration review only; no device, runtime, merged artifact or resolved resource confidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a2701876eba337ac965097043cd8db8709912617",
+  "archive_bytes": 17451
+}
