@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSEVERITY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Prioritize long uninterrupted disagreements by minimizing squared time beyond grace.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/338b5e317c78ea0830993d9bfab3d90d3541639c/releases/SEN-QUORUMSEVERITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/338b5e317c78ea0830993d9bfab3d90d3541639c/releases/SEN-QUORUMSEVERITY-001/SENTINEL-SEN-QUORUMSEVERITY-001-v0.1.0.zip",
+  "package_sha256": "2a671ccc5aef60cedb9dd7775291da09ded9d3366dd2c0ba04a5d28dad3a685b",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Prioritize long uninterrupted disagreements by minimizing squared time beyond grace.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "338b5e317c78ea0830993d9bfab3d90d3541639c",
+  "archive_bytes": 16080
+}
