@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMREPAIR-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Rank source families by the change in offline verdict disagreement if their reports arrived immediately.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a9cb873084fbbf971a3ef516bb4703fdfb300641/releases/SEN-QUORUMREPAIR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a9cb873084fbbf971a3ef516bb4703fdfb300641/releases/SEN-QUORUMREPAIR-001/SENTINEL-SEN-QUORUMREPAIR-001-v0.1.0.zip",
+  "package_sha256": "70971ab740e3327d7a1aea3afec46555cd3fbd2c673baff7d1a24730ae7cf16d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Rank source families by the change in offline verdict disagreement if their reports arrived immediately.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a9cb873084fbbf971a3ef516bb4703fdfb300641",
+  "archive_bytes": 13436
+}
