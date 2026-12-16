@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSETUP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare evidence receipt improvements with a fixed onboarding cost per changed family.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7a0cac76cfc60329855fd0dd5b2b278378e721d7/releases/SEN-QUORUMSETUP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7a0cac76cfc60329855fd0dd5b2b278378e721d7/releases/SEN-QUORUMSETUP-001/SENTINEL-SEN-QUORUMSETUP-001-v0.1.0.zip",
+  "package_sha256": "15220af09092b75419e233b50427befc5da2c7f92e05bc402fae2fe301575c92",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare evidence receipt improvements with a fixed onboarding cost per changed family.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7a0cac76cfc60329855fd0dd5b2b278378e721d7",
+  "archive_bytes": 16251
+}
