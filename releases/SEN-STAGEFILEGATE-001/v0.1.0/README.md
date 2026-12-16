@@ -1,0 +1,5 @@
+# Stage File Gate v0.1.0
+Review one isolated, owner-approved local staging directory against a separately pinned manifest of exact artifact SHA-256 and expected POSIX mode. Run python3 gate.py --help. Policy JSON maps flat artifact names to objects with sha256 and mode. Point the fresh receipt outside the stage. Unexpected files, nonregular entries, links, missing files and drift hold. Inputs are never opened for writing or executed. This is a one-time check, not a transactional guarantee of state after review, an attestation of ACLs, or a scanner of other machines. Run python3 verify.py on Linux to replay with originally authored inert staging files.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://www.synthicsoftlabs.com/
+
+Acceptance against an actual public release archive uses python3 verify_release.py LOCAL_NOTEBOOK_HANDOFF_ZIP. The test verifies the independently recorded immutable digest, stages the owned public bytes in a disposable directory, demonstrates a mode-only hold, then verifies the corrected stage. It never opens or runs archive members.

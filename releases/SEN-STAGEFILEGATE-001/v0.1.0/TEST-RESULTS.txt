@@ -1,0 +1,1 @@
+Nine isolated real-filesystem CLI checks and two authorized public archive staging acceptance paths. Deterministic ZIP and clean extracted replay.
