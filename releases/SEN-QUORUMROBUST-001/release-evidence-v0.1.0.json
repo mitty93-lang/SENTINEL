@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMROBUST-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare reporting improvements across several evidence age limits and minimize the worst disagreement.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/87f086e9ef5a7539e08fbb13f744636df00c637a/releases/SEN-QUORUMROBUST-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/87f086e9ef5a7539e08fbb13f744636df00c637a/releases/SEN-QUORUMROBUST-001/SENTINEL-SEN-QUORUMROBUST-001-v0.1.0.zip",
+  "package_sha256": "74336eaf5175a771914f2e3eccef46ec8f8585cc2f27980cf6724470f4a13fff",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare reporting improvements across several evidence age limits and minimize the worst disagreement.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "87f086e9ef5a7539e08fbb13f744636df00c637a",
+  "archive_bytes": 14216
+}
