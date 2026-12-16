@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMEXPIRY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Forecast when an offline evidence verdict will change as source observations expire.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/08717f2023a006d363b9832e0554a625e2400d1a/releases/SEN-QUORUMEXPIRY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/08717f2023a006d363b9832e0554a625e2400d1a/releases/SEN-QUORUMEXPIRY-001/SENTINEL-SEN-QUORUMEXPIRY-001-v0.1.0.zip",
+  "package_sha256": "2201303669c9527c55e6bee16f07249b614a6b61610d9383cf504480ab092b10",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Forecast when an offline evidence verdict will change as source observations expire.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "08717f2023a006d363b9832e0554a625e2400d1a",
+  "archive_bytes": 11751
+}
