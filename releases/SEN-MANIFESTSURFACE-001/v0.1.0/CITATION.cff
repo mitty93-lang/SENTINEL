@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: Cite this release using the following metadata.
+title: Manifest Surface Recheck
+version: 0.1.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
