@@ -1,0 +1,5 @@
+# Mount Policy Review v0.1.0
+Defensive configuration review of a previously saved authorized Linux mountinfo file. Use private policy JSON mapping opaque control names to point and require (ro, nodev, noexec, nosuid), and independently pin policy and evidence hashes. Report separates missing mount evidence, ambiguous stacked mounts, mismatched flags and matches. It compares declared evidence only and emits no mount paths, sources or raw exports. Readonly may be imposed by the mount or its superblock; other checked flags are mount-local. No collection, device probing, mount changes or effective execution assurance. Run python3 mountreview.py --help and python3 verify.py.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://www.synthicsoftlabs.com/
+
+Linux qualification: python3 verify_native.py saves the disposable process mountinfo locally, cross-checks the parsed record count and root readonly flag against the kernel's independent statvfs result; a deliberately absent private placeholder remains a missing-evidence hold. No host names or mount paths are emitted, and no mount is modified.

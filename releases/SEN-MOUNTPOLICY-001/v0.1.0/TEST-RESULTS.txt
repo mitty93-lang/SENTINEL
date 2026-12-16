@@ -1,0 +1,1 @@
+Six isolated CLI paths and one native disposable Linux mountinfo replay with two policy assertions. Deterministic ZIP and clean extracted replay.
