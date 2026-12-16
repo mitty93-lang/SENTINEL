@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCOST-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the best offline reporting improvement under a total receipt acceleration budget.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/03c0e834d9e65354f9d779d764e7a4877e182398/releases/SEN-QUORUMCOST-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/03c0e834d9e65354f9d779d764e7a4877e182398/releases/SEN-QUORUMCOST-001/SENTINEL-SEN-QUORUMCOST-001-v0.1.0.zip",
+  "package_sha256": "91cb1d58778684e50ab78cd8194314e9c8cc349afc09a554b46ad1947237293d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the best offline reporting improvement under a total receipt acceleration budget.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "03c0e834d9e65354f9d779d764e7a4877e182398",
+  "archive_bytes": 14844
+}
