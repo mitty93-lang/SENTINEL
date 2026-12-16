@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMROLLING-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Reconstruct offline evidence verdicts as reports arrive late and age out.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e035bda0513a296eb47fad2fced0d238723389cb/releases/SEN-QUORUMROLLING-001/SENTINEL-SEN-QUORUMROLLING-001-v0.1.0.zip",
+  "package_sha256": "91190adfc886adeb420900644c3a8dfec27e119de8d9310c8e5d6a5fb75246f0",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Reconstruct offline evidence verdicts as reports arrive late and age out.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e035bda0513a296eb47fad2fced0d238723389cb",
+  "archive_bytes": 12376
+}
