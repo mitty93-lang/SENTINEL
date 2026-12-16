@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMHISTORY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Reconstruct historical corroboration intervals from timestamped offline observations.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fdb032747c4b4a08981c2c154c7b55602a06a893/releases/SEN-QUORUMHISTORY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fdb032747c4b4a08981c2c154c7b55602a06a893/releases/SEN-QUORUMHISTORY-001/SENTINEL-SEN-QUORUMHISTORY-001-v0.1.0.zip",
+  "package_sha256": "cbcfcc9f3694dd9804672609b6ae9e9e7ae3c8807a9ee587dfdf1be0a7229800",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Reconstruct historical corroboration intervals from timestamped offline observations.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fdb032747c4b4a08981c2c154c7b55602a06a893",
+  "archive_bytes": 11792
+}
