@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFRONTIER-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Report every budget threshold where faster hypothetical evidence receipts improve agreement.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/88926164abf2f4d66b4d30db47128e9cd0c258b3/releases/SEN-QUORUMFRONTIER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/88926164abf2f4d66b4d30db47128e9cd0c258b3/releases/SEN-QUORUMFRONTIER-001/SENTINEL-SEN-QUORUMFRONTIER-001-v0.1.0.zip",
+  "package_sha256": "29fe5c698544cb45be29cf65cb24d171759653969c765c08ef5c64ed662ad778",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Report every budget threshold where faster hypothetical evidence receipts improve agreement.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "88926164abf2f4d66b4d30db47128e9cd0c258b3",
+  "archive_bytes": 15596
+}
