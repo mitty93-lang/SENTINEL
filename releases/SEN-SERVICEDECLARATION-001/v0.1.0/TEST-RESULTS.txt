@@ -1,0 +1,1 @@
+Six isolated fixture CLI checks plus two acceptance cases using an immutable public stock systemd source template; unrendered template is not installed policy. Deterministic ZIP and clean extracted replay.
