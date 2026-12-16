@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMARRIVAL-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Reconstruct every verdict change as delayed offline evidence arrives for a fixed observation window.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/SENTINEL-SEN-QUORUMARRIVAL-001-v0.1.0.zip",
+  "package_sha256": "93fbbde90684183103d5835f6150292a4bd019bfeed1171cbf90ffe91d99131d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Reconstruct every verdict change as delayed offline evidence arrives for a fixed observation window.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b3d2aa144f601053afb9014168f0969b4926d637",
+  "archive_bytes": 12008
+}
