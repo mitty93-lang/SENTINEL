@@ -2,7 +2,8 @@
 
 **Start here**
 
-- Latest release: **QuorumArrival** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/SENTINEL-SEN-QUORUMARRIVAL-001-v0.1.0.zip)
+- Latest release: **SQLite Checkpoint Evidence** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/SENTINEL-SEN-SQLITECHECKPOINT-001-v0.1.0.zip)
+- Previous release: **QuorumArrival** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/SENTINEL-SEN-QUORUMARRIVAL-001-v0.1.0.zip)
 - Previous release: **Stage File Gate** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/SENTINEL-SEN-STAGEFILEGATE-001-v0.1.0.zip)
 - Previous release: **QuorumDelay** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/f80b96211cee1e220d73acb1783fb95a53430861/releases/SEN-QUORUMDELAY-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f80b96211cee1e220d73acb1783fb95a53430861/releases/SEN-QUORUMDELAY-001/SENTINEL-SEN-QUORUMDELAY-001-v0.1.0.zip)
 - Previous release: **Notebook Output Handoff** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/0d63700f2b053adc601ffc65cf60a9d4d735d917/releases/SEN-NOTEBOOKHANDOFF-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0d63700f2b053adc601ffc65cf60a9d4d735d917/releases/SEN-NOTEBOOKHANDOFF-001/SENTINEL-SEN-NOTEBOOKHANDOFF-001-v0.1.0.zip)
@@ -15,7 +16,7 @@
 - Previous release: **WheelClosure** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/SENTINEL-SEN-WHEELCLOSURE-001-v0.2.0.zip)
 - Previous release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
 - Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.268.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.269.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 

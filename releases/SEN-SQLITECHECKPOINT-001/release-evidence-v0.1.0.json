@@ -1,0 +1,19 @@
+{
+  "id": "SEN-SQLITECHECKPOINT-001",
+  "workstream": "SEN-D11",
+  "category": "Recovery evidence",
+  "objective": "Qualify offline SQLite checkpoints before an authorized saved handoff.",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/SENTINEL-SEN-SQLITECHECKPOINT-001-v0.1.0.zip",
+  "package_sha256": "1a3ef9856b4409e5e6e814a7fb485de3a936492ff9d34f41a91bb4fa27a1697a",
+  "tests": "6 isolated CLI paths with an actual native SQLite WAL transaction and exact owned checkpoint",
+  "coverage": "Read-only documentary pre-handoff review; no integrity-check or restore guarantee.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0ec63e75d47517b4856c2499817f33337afe0107",
+  "archive_bytes": 13557
+}
