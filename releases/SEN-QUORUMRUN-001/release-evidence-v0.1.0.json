@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMRUN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find reporting changes that shorten the longest uninterrupted disagreement with immediate delivery.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4aab0e111f50662b98adc4e82fa1f0f0a76f058a/releases/SEN-QUORUMRUN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4aab0e111f50662b98adc4e82fa1f0f0a76f058a/releases/SEN-QUORUMRUN-001/SENTINEL-SEN-QUORUMRUN-001-v0.1.0.zip",
+  "package_sha256": "d1beb11ade2847b1f1379b77205a4417bfe565a8e6429ce6214d6f7aa0890964",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find reporting changes that shorten the longest uninterrupted disagreement with immediate delivery.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4aab0e111f50662b98adc4e82fa1f0f0a76f058a",
+  "archive_bytes": 16037
+}
