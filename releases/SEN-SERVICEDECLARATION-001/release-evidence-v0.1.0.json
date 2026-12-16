@@ -1,0 +1,19 @@
+{
+  "id": "SEN-SERVICEDECLARATION-001",
+  "workstream": "AUDIT",
+  "category": "Assessment reporting",
+  "objective": "Review standalone saved Linux systemd service declarations.",
+  "catalogue_ids": [
+    "SEN-AUDIT-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/SENTINEL-SEN-SERVICEDECLARATION-001-v0.1.0.zip",
+  "package_sha256": "9d034cb516fa435fc9b81a547ac91e4a5188a45c5ff4ad7125c5e1205e479274",
+  "tests": "6 saved-source CLI plus 2 pinned stock systemd-template acceptance cases",
+  "coverage": "Source declarations only; no loaded service or effective posture confidence, no action on hosts.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac",
+  "archive_bytes": 14864
+}

@@ -2,7 +2,8 @@
 
 **Start here**
 
-- Latest release: **Manifest Surface Recheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/SENTINEL-SEN-MANIFESTSURFACE-001-v0.1.0.zip)
+- Latest release: **Service Declaration Recheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/d3ef9f1b2bd4c77b1ba78bf9a1df2be25ba30eac/releases/SEN-SERVICEDECLARATION-001/SENTINEL-SEN-SERVICEDECLARATION-001-v0.1.0.zip)
+- Previous release: **Manifest Surface Recheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a2701876eba337ac965097043cd8db8709912617/releases/SEN-MANIFESTSURFACE-001/SENTINEL-SEN-MANIFESTSURFACE-001-v0.1.0.zip)
 - Previous release: **SQLite Checkpoint Evidence** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0ec63e75d47517b4856c2499817f33337afe0107/releases/SEN-SQLITECHECKPOINT-001/SENTINEL-SEN-SQLITECHECKPOINT-001-v0.1.0.zip)
 - Previous release: **QuorumArrival** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b3d2aa144f601053afb9014168f0969b4926d637/releases/SEN-QUORUMARRIVAL-001/SENTINEL-SEN-QUORUMARRIVAL-001-v0.1.0.zip)
 - Previous release: **Stage File Gate** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/SENTINEL-SEN-STAGEFILEGATE-001-v0.1.0.zip)
@@ -17,7 +18,7 @@
 - Previous release: **WheelClosure** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/SENTINEL-SEN-WHEELCLOSURE-001-v0.2.0.zip)
 - Previous release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
 - Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.270.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue and coverage](catalogue/manifest-v0.2.271.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
