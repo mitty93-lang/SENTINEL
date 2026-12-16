@@ -1,0 +1,19 @@
+{
+  "id": "SEN-PACKAGESTATERECONCILE-001",
+  "workstream": "RECON",
+  "category": "Asset inventory analysis",
+  "objective": "Normalize and reconcile authorized saved Debian package inventory.",
+  "catalogue_ids": [
+    "SEN-RECON-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/38446f79d39b799452bbff30fa1d6f50121e1bc0/releases/SEN-PACKAGESTATERECONCILE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/38446f79d39b799452bbff30fa1d6f50121e1bc0/releases/SEN-PACKAGESTATERECONCILE-001/SENTINEL-SEN-PACKAGESTATERECONCILE-001-v0.1.0.zip",
+  "package_sha256": "3a17fb275d0060a3b94d41827b94bd820677bdeb99512bfe120740551449ccb7",
+  "tests": "8 CLI cases and 1 native dpkg-query fixture, clean ZIP",
+  "coverage": "Saved exact package/version/architecture and installation-state reconciliation only; original native exporter fixture, not a host audit or patch-currency claim.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "38446f79d39b799452bbff30fa1d6f50121e1bc0",
+  "archive_bytes": 13362
+}
