@@ -8,12 +8,12 @@
   ],
   "state": "published_verified",
   "version": "0.1.0",
-  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/66b4dcffe50cf0eb0ae6ffb66c19dcc7296cce9e/releases/SEN-QUORUMDELAY-001/v0.1.0",
-  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/66b4dcffe50cf0eb0ae6ffb66c19dcc7296cce9e/releases/SEN-QUORUMDELAY-001/SENTINEL-SEN-QUORUMDELAY-001-v0.1.0.zip",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f80b96211cee1e220d73acb1783fb95a53430861/releases/SEN-QUORUMDELAY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f80b96211cee1e220d73acb1783fb95a53430861/releases/SEN-QUORUMDELAY-001/SENTINEL-SEN-QUORUMDELAY-001-v0.1.0.zip",
   "package_sha256": "c7ebdcaa3704305193e27644e80be54530ce0bcda734b76961478a4408ff2c3c",
   "tests": "3 CLI fixtures from clean archive",
   "coverage": "Compare the evidence available at a cutoff with a retrospective verdict including delayed reports.",
   "license": "LicenseRef-NULLIFY-Attribution-1.0",
-  "artifact_commit": "66b4dcffe50cf0eb0ae6ffb66c19dcc7296cce9e",
+  "artifact_commit": "f80b96211cee1e220d73acb1783fb95a53430861",
   "archive_bytes": 11939
 }
