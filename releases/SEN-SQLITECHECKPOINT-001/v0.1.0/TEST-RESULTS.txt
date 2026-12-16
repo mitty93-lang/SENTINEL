@@ -1,0 +1,1 @@
+Six CLI checks with native SQLite WAL and independently verified checkpoint. Deterministic ZIP and clean extracted replay.

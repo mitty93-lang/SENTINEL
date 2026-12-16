@@ -1,0 +1,5 @@
+# SQLite Checkpoint Evidence — private
+A read-only review of a saved, isolated SQLite handoff and an independently provided checkpoint receipt. The tool checks file identity, header and page size; flags copied WAL/SHM/journal sidecars; and withholds a main-file-only handoff when the checkpoint receipt is absent or stale. It never executes SQLite on supplied files. This is not SQLite integrity check, proof of backup consistency or authentication of the asserted checkpoint. Use legitimate operator-approved saved evidence only. Run python3 journal.py --help. Use python3 verify.py to reproduce tests on original owned fixtures with an actual stock sqlite3 WAL transaction and checkpoint.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC | https://www.synthicsoftlabs.com/
+
+Review the handoff before attempting restore. The qualification runs a native SQLite WAL transaction on owned data, verifies the expected row and performs the checkpoint, then reviews the exact copied file set. Run python3 verify.py.
