@@ -1,0 +1,19 @@
+{
+  "id": "SEN-STAGEFILEGATE-001",
+  "workstream": "AUDIT",
+  "category": "Assessment reporting",
+  "objective": "Verify pinned files and filesystem state of authorized offline release staging.",
+  "catalogue_ids": [
+    "SEN-AUDIT-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48/releases/SEN-STAGEFILEGATE-001/SENTINEL-SEN-STAGEFILEGATE-001-v0.1.0.zip",
+  "package_sha256": "eb7c6f2c27135aa8430a69fe2110949e454a96c7396866bad3c4b0c09e8f2241",
+  "tests": "9 isolated real-filesystem CLI paths plus 2 archived release acceptance paths",
+  "coverage": "Pinned authorized flat POSIX staging; exact file modes and bytes, no deployment, ACL, execution or transaction claim.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5cff5e7b2744e5e500ec3b0a1465e6dd4fd64a48",
+  "archive_bytes": 13799
+}
