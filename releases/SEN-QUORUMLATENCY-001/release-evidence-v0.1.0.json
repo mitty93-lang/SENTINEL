@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMLATENCY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose up to two reporting families for a specified latency cap to minimize worst-case disagreement across age limits.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c34cf864eea69d1454a08307622e50dbc0ec91c4/releases/SEN-QUORUMLATENCY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c34cf864eea69d1454a08307622e50dbc0ec91c4/releases/SEN-QUORUMLATENCY-001/SENTINEL-SEN-QUORUMLATENCY-001-v0.1.0.zip",
+  "package_sha256": "9bbbe79965fa2f5389ec31485b13404bb1d6fba10e972a6508d2cf6d45fdeaf9",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose up to two reporting families for a specified latency cap to minimize worst-case disagreement across age limits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c34cf864eea69d1454a08307622e50dbc0ec91c4",
+  "archive_bytes": 14343
+}
