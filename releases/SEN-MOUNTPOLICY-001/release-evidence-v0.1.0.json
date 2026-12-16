@@ -1,0 +1,19 @@
+{
+  "id": "SEN-MOUNTPOLICY-001",
+  "workstream": "AUDIT",
+  "category": "Assessment reporting",
+  "objective": "Review saved Linux mount policy evidence with distinct missing, ambiguous, and observed mismatch outcomes.",
+  "catalogue_ids": [
+    "SEN-AUDIT-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/513b2eb16c9d6b01cf07b1ae1a2b11c86a6901af/releases/SEN-MOUNTPOLICY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/513b2eb16c9d6b01cf07b1ae1a2b11c86a6901af/releases/SEN-MOUNTPOLICY-001/SENTINEL-SEN-MOUNTPOLICY-001-v0.1.0.zip",
+  "package_sha256": "ce5c15177ef72eb16063815ab908aeef6cc614deaaf698057fcdff3398ef700f",
+  "tests": "6 offline CLI cases and native Linux replay independently checked against statvfs",
+  "coverage": "Read-only saved per-mount evidence and original fixtures; no changes, user device, or execution enforcement confidence.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "513b2eb16c9d6b01cf07b1ae1a2b11c86a6901af",
+  "archive_bytes": 13896
+}
