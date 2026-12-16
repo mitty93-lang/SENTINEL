@@ -1,0 +1,19 @@
+{
+  "id": "SEN-NOTEBOOKHANDOFF-001",
+  "workstream": "AUDIT",
+  "category": "Assessment reporting",
+  "objective": "Review and minimize notebook assessment evidence before handoff without running cells.",
+  "catalogue_ids": [
+    "SEN-AUDIT-001"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0d63700f2b053adc601ffc65cf60a9d4d735d917/releases/SEN-NOTEBOOKHANDOFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0d63700f2b053adc601ffc65cf60a9d4d735d917/releases/SEN-NOTEBOOKHANDOFF-001/SENTINEL-SEN-NOTEBOOKHANDOFF-001-v0.1.0.zip",
+  "package_sha256": "55771b21a9250df0b674990d83e6a137843815fddb76ff2a9247891c1dd8d0ba",
+  "tests": "11 CLI paths from clean archive",
+  "coverage": "Saved notebook cached output removal and locally pinned draft extraction, original inert fixtures; no rendering, semantic redaction, source safety or authorization claim.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0d63700f2b053adc601ffc65cf60a9d4d735d917",
+  "archive_bytes": 16563
+}
