@@ -1,0 +1,1 @@
+Seven roster CLI paths and six archive-backed CLI paths on actual pinned public release bytes. Deterministic ZIP and clean extracted replay.
