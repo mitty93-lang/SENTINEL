@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMINVERSE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the minimum spend for each requested evidence tolerance and return its offline witness.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/020a686e424b406d89eb3a4f06be75e4968e1fae/releases/SEN-QUORUMINVERSE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/020a686e424b406d89eb3a4f06be75e4968e1fae/releases/SEN-QUORUMINVERSE-001/SENTINEL-SEN-QUORUMINVERSE-001-v0.1.0.zip",
+  "package_sha256": "2d64bfe33745d730a8fbed8a4396b0ce6a67eddef517a2a41bcef3c374b9ceec",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the minimum spend for each requested evidence tolerance and return its offline witness.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "020a686e424b406d89eb3a4f06be75e4968e1fae",
+  "archive_bytes": 25860
+}
