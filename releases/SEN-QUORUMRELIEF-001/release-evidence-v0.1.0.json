@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMRELIEF-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Report the minimum uniform disagreement allowance increase that would fit a fixed offline review budget.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fb152c1addfbea671d29b962c269b83a95f082d1/releases/SEN-QUORUMRELIEF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fb152c1addfbea671d29b962c269b83a95f082d1/releases/SEN-QUORUMRELIEF-001/SENTINEL-SEN-QUORUMRELIEF-001-v0.1.0.zip",
+  "package_sha256": "e6e4046d8a46228e066baf7377cc9811200f8196c94c3e5db76a5ac63cbf77b7",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Report the minimum uniform disagreement allowance increase that would fit a fixed offline review budget.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fb152c1addfbea671d29b962c269b83a95f082d1",
+  "archive_bytes": 36061
+}
