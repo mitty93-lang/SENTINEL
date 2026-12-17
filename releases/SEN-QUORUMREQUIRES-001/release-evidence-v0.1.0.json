@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMREQUIRES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare offline evidence receipt plans with directed prerequisites between source families.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/811e4639a7a6a84cfd90551d50862ed65e8467ca/releases/SEN-QUORUMREQUIRES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/811e4639a7a6a84cfd90551d50862ed65e8467ca/releases/SEN-QUORUMREQUIRES-001/SENTINEL-SEN-QUORUMREQUIRES-001-v0.1.0.zip",
+  "package_sha256": "7506fafb6e8c9cc1bc3333af62f7d32eb7ff057cba982aedc0f90806a5a51520",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare offline evidence receipt plans with directed prerequisites between source families.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "811e4639a7a6a84cfd90551d50862ed65e8467ca",
+  "archive_bytes": 20142
+}
