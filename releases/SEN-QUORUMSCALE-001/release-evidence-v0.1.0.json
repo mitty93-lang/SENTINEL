@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSCALE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure receipt disagreement against age-specific allowances that grow at different rates.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fe75fd882bf11c75f7141af56f60ffb6a7c4f2f4/releases/SEN-QUORUMSCALE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fe75fd882bf11c75f7141af56f60ffb6a7c4f2f4/releases/SEN-QUORUMSCALE-001/SENTINEL-SEN-QUORUMSCALE-001-v0.1.0.zip",
+  "package_sha256": "2f702af1d50e99800c749b779a49c64376d664e3ff6e5b305abe0aae0722ae71",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure receipt disagreement against age-specific allowances that grow at different rates.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fe75fd882bf11c75f7141af56f60ffb6a7c4f2f4",
+  "archive_bytes": 22459
+}
