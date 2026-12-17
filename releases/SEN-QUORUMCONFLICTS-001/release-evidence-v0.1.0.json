@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCONFLICTS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare offline receipt improvements when two evidence families cannot be changed together.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2eda4bb87b6779fa013f3783502a14cd39503ee9/releases/SEN-QUORUMCONFLICTS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2eda4bb87b6779fa013f3783502a14cd39503ee9/releases/SEN-QUORUMCONFLICTS-001/SENTINEL-SEN-QUORUMCONFLICTS-001-v0.1.0.zip",
+  "package_sha256": "68ac15b49b7f3438869e76840813d1f1c6171e1a1f0e93be89668a500bb71343",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare offline receipt improvements when two evidence families cannot be changed together.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2eda4bb87b6779fa013f3783502a14cd39503ee9",
+  "archive_bytes": 18110
+}
