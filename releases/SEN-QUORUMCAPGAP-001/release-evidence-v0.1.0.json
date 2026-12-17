@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCAPGAP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the smallest uniform local budget increase needed to meet fixed offline evidence targets.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b42c52970b15fe327a57f5fa9a2d7344682f24af/releases/SEN-QUORUMCAPGAP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b42c52970b15fe327a57f5fa9a2d7344682f24af/releases/SEN-QUORUMCAPGAP-001/SENTINEL-SEN-QUORUMCAPGAP-001-v0.1.0.zip",
+  "package_sha256": "7d5469c951fcd0797c4989915af0f09ba8a76aa46690b3b55a5aa4db31aa9a3f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the smallest uniform local budget increase needed to meet fixed offline evidence targets.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b42c52970b15fe327a57f5fa9a2d7344682f24af",
+  "archive_bytes": 40346
+}
