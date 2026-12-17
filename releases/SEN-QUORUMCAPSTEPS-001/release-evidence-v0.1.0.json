@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCAPSTEPS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Calculate the fewest review funding rounds when each report receives a different increment.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/55c4e56d3f4d8e00f10786dd6ec1ce7270450c51/releases/SEN-QUORUMCAPSTEPS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/55c4e56d3f4d8e00f10786dd6ec1ce7270450c51/releases/SEN-QUORUMCAPSTEPS-001/SENTINEL-SEN-QUORUMCAPSTEPS-001-v0.1.0.zip",
+  "package_sha256": "898f7cdb7266adf70600533e4157c06992f436479e716f6b57a285c6755f2d77",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Calculate the fewest review funding rounds when each report receives a different increment.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "55c4e56d3f4d8e00f10786dd6ec1ce7270450c51",
+  "archive_bytes": 41439
+}
