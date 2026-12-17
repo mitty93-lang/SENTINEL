@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMTARGETS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare offline receipt improvements when evidence families have different achievable delay targets.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2e8e608300d8d2078fd26149faa7da9646566d2f/releases/SEN-QUORUMTARGETS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2e8e608300d8d2078fd26149faa7da9646566d2f/releases/SEN-QUORUMTARGETS-001/SENTINEL-SEN-QUORUMTARGETS-001-v0.1.0.zip",
+  "package_sha256": "f45ab753b04cf0c5f8ca8622fb3b9d51a3eb228acee072952942fb0650145178",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare offline receipt improvements when evidence families have different achievable delay targets.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2e8e608300d8d2078fd26149faa7da9646566d2f",
+  "archive_bytes": 17052
+}
