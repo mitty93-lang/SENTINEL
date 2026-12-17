@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMPOOL-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Allocate one offline review budget across independent evidence reports to minimize the worst disagreement step count.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/75eaa340e21dbaafb2659a5602be79564eb59ff3/releases/SEN-QUORUMPOOL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/75eaa340e21dbaafb2659a5602be79564eb59ff3/releases/SEN-QUORUMPOOL-001/SENTINEL-SEN-QUORUMPOOL-001-v0.1.0.zip",
+  "package_sha256": "94401733d4f2235607e7b99734cde7725f56c47294df3f367f9aeea116ac0b6f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Allocate one offline review budget across independent evidence reports to minimize the worst disagreement step count.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "75eaa340e21dbaafb2659a5602be79564eb59ff3",
+  "archive_bytes": 29131
+}
