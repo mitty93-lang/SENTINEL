@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMALLOWANCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Enforce individual disagreement limits when assigning weighted offline evidence review budgets.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cffea4c683d4a28b8cc82b6afffa80e445672f6b/releases/SEN-QUORUMALLOWANCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cffea4c683d4a28b8cc82b6afffa80e445672f6b/releases/SEN-QUORUMALLOWANCE-001/SENTINEL-SEN-QUORUMALLOWANCE-001-v0.1.0.zip",
+  "package_sha256": "e05cbad761ca428c4ddb50203f66b481c8a93dcb2f12fadb5ad587027d10540a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Enforce individual disagreement limits when assigning weighted offline evidence review budgets.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cffea4c683d4a28b8cc82b6afffa80e445672f6b",
+  "archive_bytes": 33070
+}
