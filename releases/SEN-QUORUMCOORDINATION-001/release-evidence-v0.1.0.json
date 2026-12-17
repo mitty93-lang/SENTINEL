@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCOORDINATION-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Budget pair-specific coordination costs when comparing offline evidence receipt changes.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5041e6f9eb4ed4ec5d2b7b55d6d0f345684a3039/releases/SEN-QUORUMCOORDINATION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5041e6f9eb4ed4ec5d2b7b55d6d0f345684a3039/releases/SEN-QUORUMCOORDINATION-001/SENTINEL-SEN-QUORUMCOORDINATION-001-v0.1.0.zip",
+  "package_sha256": "cf7803de054e320d158f9490b7bd4fe4e9ce0e4b735b4a7a5578e0c85556da4a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Budget pair-specific coordination costs when comparing offline evidence receipt changes.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5041e6f9eb4ed4ec5d2b7b55d6d0f345684a3039",
+  "archive_bytes": 18756
+}
