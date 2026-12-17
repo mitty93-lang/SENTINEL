@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSPENDFLOOR-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the least offline review budget meeting both individual allowances and an aggregate weighted disagreement target.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/31d6f178555b91e3468c5a0219c31c371ab2e14b/releases/SEN-QUORUMSPENDFLOOR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/31d6f178555b91e3468c5a0219c31c371ab2e14b/releases/SEN-QUORUMSPENDFLOOR-001/SENTINEL-SEN-QUORUMSPENDFLOOR-001-v0.1.0.zip",
+  "package_sha256": "3c1414cde881f587931d2a0ead00b6e7a7c6315be326256e73c0e6a1ca83ec41",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the least offline review budget meeting both individual allowances and an aggregate weighted disagreement target.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "31d6f178555b91e3468c5a0219c31c371ab2e14b",
+  "archive_bytes": 37713
+}
