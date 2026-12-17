@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMTARIFFS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Prioritize offline receipt improvements under family-specific setup and delay costs.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/dd76f07cf524ba22302738534a77afbf2f47fc62/releases/SEN-QUORUMTARIFFS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/dd76f07cf524ba22302738534a77afbf2f47fc62/releases/SEN-QUORUMTARIFFS-001/SENTINEL-SEN-QUORUMTARIFFS-001-v0.1.0.zip",
+  "package_sha256": "750cb483fcddfe4a353cda5925ec92099cc55225265ca5d687367fe8dd97a560",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Prioritize offline receipt improvements under family-specific setup and delay costs.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "dd76f07cf524ba22302738534a77afbf2f47fc62",
+  "archive_bytes": 16803
+}
