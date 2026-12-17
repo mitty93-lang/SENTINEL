@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFIXED-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Evaluate receipt-delay improvements while keeping designated evidence families unchanged in every scenario.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/80b34796df002fb91b3f9343509d897cc7d9fe38/releases/SEN-QUORUMFIXED-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/80b34796df002fb91b3f9343509d897cc7d9fe38/releases/SEN-QUORUMFIXED-001/SENTINEL-SEN-QUORUMFIXED-001-v0.1.0.zip",
+  "package_sha256": "4b574725df61f98a9922e40cc1da3ba4d2d9fe87c567f1927f2eaeb138590302",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Evaluate receipt-delay improvements while keeping designated evidence families unchanged in every scenario.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "80b34796df002fb91b3f9343509d897cc7d9fe38",
+  "archive_bytes": 16985
+}
