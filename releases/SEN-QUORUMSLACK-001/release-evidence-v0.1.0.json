@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMSLACK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the smallest uniform increase needed to make offline evidence score ceilings feasible.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/af9dc691a67ea823b3e0d854db21486843ca7b1d/releases/SEN-QUORUMSLACK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/af9dc691a67ea823b3e0d854db21486843ca7b1d/releases/SEN-QUORUMSLACK-001/SENTINEL-SEN-QUORUMSLACK-001-v0.1.0.zip",
+  "package_sha256": "fa1c7f6443e8fdbeabc605fd704ab7c7a817aa801910ba3ca6086e83f6a41411",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the smallest uniform increase needed to make offline evidence score ceilings feasible.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "af9dc691a67ea823b3e0d854db21486843ca7b1d",
+  "archive_bytes": 21592
+}
