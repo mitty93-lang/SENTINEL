@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMLOCALCAPS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find a minimum review budget under nontransferable per-report spending limits.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3aaf7489eab5bb2745e8cf4fda8bfbb909c8194f/releases/SEN-QUORUMLOCALCAPS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3aaf7489eab5bb2745e8cf4fda8bfbb909c8194f/releases/SEN-QUORUMLOCALCAPS-001/SENTINEL-SEN-QUORUMLOCALCAPS-001-v0.1.0.zip",
+  "package_sha256": "a0c3ad376e6f9de9abd016bcd8f9b6c318105b73890ec8bc91e122593cb02cbb",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find a minimum review budget under nontransferable per-report spending limits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3aaf7489eab5bb2745e8cf4fda8bfbb909c8194f",
+  "archive_bytes": 39051
+}
