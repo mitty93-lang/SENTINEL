@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMPRIORITY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Allocate a fixed offline evidence review budget to minimize priority-weighted disagreement.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/244bb63b538c7f0b83f41864b5d72a98d53e10bf/releases/SEN-QUORUMPRIORITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/244bb63b538c7f0b83f41864b5d72a98d53e10bf/releases/SEN-QUORUMPRIORITY-001/SENTINEL-SEN-QUORUMPRIORITY-001-v0.1.0.zip",
+  "package_sha256": "a35c5ea2bf5a29e17985ecb46c7519ac3201c46565732058ff18c07e07dfd427",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Allocate a fixed offline evidence review budget to minimize priority-weighted disagreement.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "244bb63b538c7f0b83f41864b5d72a98d53e10bf",
+  "archive_bytes": 31839
+}
