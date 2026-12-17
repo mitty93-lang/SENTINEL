@@ -1,0 +1,148 @@
+# SPDX-License-Identifier: LicenseRef-NULLIFY-Attribution-1.0
+import json
+import sys
+
+
+def unique_fields(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError()
+    return result
+
+
+def timeline(data):
+    if type(data) is not list or len(data) != 5:
+        raise ValueError()
+    cutoff, stop, age, minimum, records = data
+    if any(type(v) is not int or v < 0 for v in (cutoff, stop, age, minimum)):
+        raise ValueError()
+    if stop <= cutoff or minimum < 1 or type(records) is not list:
+        raise ValueError()
+    from itertools import groupby
+    arrivals = []
+    for record in records:
+        if type(record) is not list or len(record) != 4:
+            raise ValueError()
+        family, observed, received, value = record
+        if type(family) is not str or not family.strip() or type(value) is not bool:
+            raise ValueError()
+        if type(observed) is not int or type(received) is not int or not 0 <= observed <= received:
+            raise ValueError()
+        end = observed + age + 1
+        start = max(cutoff, received)
+        if start < min(stop, end):
+            arrivals.append((start, family, observed, value))
+            if end < stop:
+                arrivals.append((end, family, observed, None))
+    latest = {}
+    counts = [0, 0]
+
+    def status():
+        return ["insufficient", "contradicted", "corroborated", "split"][
+            (counts[0] >= minimum) + 2 * (counts[1] >= minimum)]
+
+    history = [[cutoff, status()]]
+    for tick, group in groupby(sorted(arrivals, key=lambda row: row[0]), key=lambda row: row[0]):
+        for _, family, observed, value in group:
+            last, votes = latest.get(family, (-1, set()))
+            if observed < last:
+                continue
+            if len(votes) == 1:
+                counts[next(iter(votes))] -= 1
+            if value is None:
+                latest.pop(family, None)
+                continue
+            votes = votes | {value} if observed == last else {value}
+            latest[family] = observed, votes
+            if len(votes) == 1:
+                counts[next(iter(votes))] += 1
+        current = status()
+        if tick == cutoff:
+            history[0][1] = current
+        elif current != history[-1][1]:
+            history.append([tick, current])
+    return history
+
+
+def divergence(data, grace):
+    actual = timeline(data)
+    start, stop, age, minimum, records = data
+    ideal = timeline([start, stop, age, minimum,
+                      [[f, t, t, v] for f, t, r, v in records]])
+    events = sorted([(t, i, v) for i, history in enumerate((actual, ideal))
+                     for t, v in history])
+    from itertools import groupby
+    current = [None, None]
+    last = start
+    gaps = []
+    for tick, group in groupby(events, key=lambda e: e[0]):
+        if tick > last and current[0] != current[1]:
+            gaps.append([last, tick, *current])
+        for _, i, value in group:
+            current[i] = value
+        last = tick
+    if current[0] != current[1]:
+        gaps.append([last, stop, *current])
+    excess = run = 0
+    previous = None
+    for a, b, _, _ in gaps:
+        if a != previous:
+            run = 0
+        excess += max(0,run+b-a-grace)**2-max(0,run-grace)**2
+        run += b-a
+        previous = b
+    return [excess, gaps]
+
+
+def solve(data):
+    from itertools import combinations
+    if type(data) is not list or len(data) != 8:
+        raise ValueError()
+    start, stop, ages, minimum, budget, grace, tariffs, records = data
+    if type(tariffs) is not dict or any(type(p) is not list or len(p)!=3 or
+            any(type(v) is not int for v in p) or p[0]<0 or p[1]<1 or p[2]<0 for p in tariffs.values() if p is not None):
+        raise ValueError()
+    if type(grace) is not int or grace < 0:
+        raise ValueError()
+    if type(budget) is not int or budget < 0:
+        raise ValueError()
+    if type(ages) is not list or not ages or any(type(a) is not int or a < 0 for a in ages):
+        raise ValueError()
+    ages = sorted(set(ages))
+    def scores(rows):
+        return [divergence([start, stop, a, minimum, rows], grace)[0] for a in ages]
+    baseline = scores(records)
+    families = sorted({f for f,t,r,v in records if tariffs.get(f) is not None and r > t+tariffs[f][2]})
+    if set(tariffs)!={r[0] for r in records}:
+        raise ValueError()
+    effort = {f:tariffs[f][0] for f in families}
+    for f,t,r,v in records:
+        if f in effort:
+            effort[f] += tariffs[f][1]*max(0,r-t-tariffs[f][2])
+    options = {0: (max(baseline), sum(baseline), 0, (), baseline)}
+    for size in (1, 2):
+
+        for subset in combinations(families, size):
+            spent = sum(effort[f] for f in subset)
+            if spent > budget:
+                continue
+            revised = [[f,t,min(t+tariffs[f][2],r) if f in subset else r,v] for f,t,r,v in records]
+            costs = scores(revised)
+            candidate = (max(costs),sum(costs),size,subset,costs)
+            options[spent] = min(options.get(spent,candidate),candidate)
+
+    frontier = []
+    prior_score = None
+    for spent, option in sorted(options.items()):
+        if prior_score is None or option[:2] < prior_score:
+            prior_score = option[:2]
+            frontier.append([spent, list(option[3]), [list(row) for row in zip(ages,baseline,option[4])]])
+    return frontier
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/SENTINEL | https://github.com/mitty93-lang/NULLIFY", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin, object_pairs_hook=unique_fields))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
