@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCEILINGS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find offline receipt plans meeting separate disagreement ceilings for each evidence age.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c0c433cefe559b60d208ceb0a94bec496bedf25e/releases/SEN-QUORUMCEILINGS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c0c433cefe559b60d208ceb0a94bec496bedf25e/releases/SEN-QUORUMCEILINGS-001/SENTINEL-SEN-QUORUMCEILINGS-001-v0.1.0.zip",
+  "package_sha256": "fada748beb223760cd1df60273d1a59371ba9445e9c48c80f304c8adcb129b8b",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find offline receipt plans meeting separate disagreement ceilings for each evidence age.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c0c433cefe559b60d208ceb0a94bec496bedf25e",
+  "archive_bytes": 20798
+}
