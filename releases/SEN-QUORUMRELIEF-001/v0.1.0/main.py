@@ -1,0 +1,366 @@
+# SPDX-License-Identifier: LicenseRef-NULLIFY-Attribution-1.0
+import json
+import sys
+
+
+def solve(data):
+    if type(data) is not dict or 'relief' not in data:
+        return diagnose(data)
+    if set(data)!={'pool','funds','priorities','allowances','relief'} or data['relief'] is not True:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='relief'}
+    original=allocate(base)
+    if original is not None:
+        return [0,base['allowances'],original]
+    limits=base['allowances']
+    levels=sorted({row[1]-cap for report,cap in zip(base['pool'],limits) if cap is not None
+                   for row in evaluate({'tradeoff':report}) if row[1]>cap})
+    lo,hi=0,len(levels)
+    best=None
+    while lo<hi:
+        mid=(lo+hi)//2
+        allowed=[None if cap is None else cap+levels[mid] for cap in limits]
+        plan=allocate(dict(base,allowances=allowed))
+        if plan is None:
+            lo=mid+1
+        else:
+            best=[levels[mid],allowed,plan]
+            hi=mid
+    return best
+
+
+def diagnose(data):
+    if type(data) is not dict or 'shortfall' not in data:
+        return allocate(data)
+    if set(data)!={'shortfall','pool','priorities','funds','allowances'} or data['shortfall'] is not True:
+        raise ValueError()
+    plan=allocate({k:v for k,v in data.items() if k!='shortfall'})
+    minima=[]
+    missing=[]
+    for i,(report,cap) in enumerate(zip(data['pool'],data['allowances'])):
+        curve=evaluate({'tradeoff':report})
+        first=next((r for r in curve if cap is None or r[1]<=cap),None)
+        if first is None:
+            missing.append(i)
+        minima.append(first)
+    total=None if missing else sum(r[0] for r in minima)
+    gap=None if missing else max(0,total-data['funds'])
+    return [total,gap,missing,minima,plan]
+
+
+def allocate(data):
+    if type(data) is not dict or 'priorities' not in data:
+        return minimax(data)
+    allowances=None
+    if 'allowances' in data:
+        allowances=data['allowances']
+        if type(allowances) is not list or any(x is not None and (type(x) is not int or x<0) for x in allowances):
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='allowances'}
+    if set(data)!={'pool','funds','priorities'}:
+        raise ValueError()
+    reports,funds,weights=data['pool'],data['funds'],data['priorities']
+    if type(reports) is not list or not reports or type(funds) is not int or funds<0:
+        raise ValueError()
+    if type(weights) is not list or len(weights)!=len(reports) or any(type(w) is not int or w<1 for w in weights):
+        raise ValueError()
+    if allowances is None:
+        allowances=[None]*len(reports)
+    if len(allowances)!=len(reports):
+        raise ValueError()
+    states={0:(0,[])}
+    for report,weight,limit in zip(reports,weights,allowances):
+        rows=evaluate({'tradeoff':report})
+        if limit is not None:
+            rows=[row for row in rows if row[1]<=limit]
+        after={}
+        for spend,(loss,path) in states.items():
+            for row in rows:
+                total=spend+row[0]
+                if total>funds:
+                    break
+                option=(loss+weight*row[1],path+[row])
+                if total not in after or option<after[total]:
+                    after[total]=option
+        states={}
+        best=None
+        for spend,(loss,path) in sorted(after.items()):
+            if best is None or loss<best:
+                states[spend]=(loss,path)
+                best=loss
+    if not states:
+        return None
+    return list(min((loss,cost,path) for cost,(loss,path) in states.items()))
+
+
+def minimax(data):
+    if type(data) is not dict or 'pool' not in data:
+        return inverse(data)
+    if set(data)!={'pool','funds'} or type(data['funds']) is not int or data['funds']<0:
+        raise ValueError()
+    pool=data['pool']
+    if type(pool) is not list or not pool:
+        raise ValueError()
+    curves=[evaluate({'tradeoff':item}) for item in pool]
+    from bisect import bisect_left
+    axes=[[-row[1] for row in curve] for curve in curves]
+    levels=sorted({row[1] for curve in curves for row in curve})
+    lo,hi=0,len(levels)
+    best=None
+    while lo<hi:
+        mid=(lo+hi)//2
+        positions=[bisect_left(axis,-levels[mid]) for axis in axes]
+        picks=[curve[i] for curve,i in zip(curves,positions) if i<len(curve)]
+        spend=sum(row[0] for row in picks)
+        if len(picks)==len(pool) and spend<=data['funds']:
+            best=[levels[mid],spend,picks]
+            hi=mid
+        else:
+            lo=mid+1
+    return best
+
+
+def unique_fields(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError()
+    return result
+
+
+def timeline(data):
+    if type(data) is not list or len(data) != 5:
+        raise ValueError()
+    cutoff, stop, age, minimum, records = data
+    if any(type(v) is not int or v < 0 for v in (cutoff, stop, age, minimum)):
+        raise ValueError()
+    if stop <= cutoff or minimum < 1 or type(records) is not list:
+        raise ValueError()
+    from itertools import groupby
+    arrivals = []
+    for record in records:
+        if type(record) is not list or len(record) != 4:
+            raise ValueError()
+        family, observed, received, value = record
+        if type(family) is not str or not family.strip() or type(value) is not bool:
+            raise ValueError()
+        if type(observed) is not int or type(received) is not int or not 0 <= observed <= received:
+            raise ValueError()
+        end = observed + age + 1
+        start = max(cutoff, received)
+        if start < min(stop, end):
+            arrivals.append((start, family, observed, value))
+            if end < stop:
+                arrivals.append((end, family, observed, None))
+    latest = {}
+    counts = [0, 0]
+
+    def status():
+        return ["insufficient", "contradicted", "corroborated", "split"][
+            (counts[0] >= minimum) + 2 * (counts[1] >= minimum)]
+
+    history = [[cutoff, status()]]
+    for tick, group in groupby(sorted(arrivals, key=lambda row: row[0]), key=lambda row: row[0]):
+        for _, family, observed, value in group:
+            last, votes = latest.get(family, (-1, set()))
+            if observed < last:
+                continue
+            if len(votes) == 1:
+                counts[next(iter(votes))] -= 1
+            if value is None:
+                latest.pop(family, None)
+                continue
+            votes = votes | {value} if observed == last else {value}
+            latest[family] = observed, votes
+            if len(votes) == 1:
+                counts[next(iter(votes))] += 1
+        current = status()
+        if tick == cutoff:
+            history[0][1] = current
+        elif current != history[-1][1]:
+            history.append([tick, current])
+    return history
+
+
+def divergence(data, grace):
+    actual = timeline(data)
+    start, stop, age, minimum, records = data
+    ideal = timeline([start, stop, age, minimum,
+                      [[f, t, t, v] for f, t, r, v in records]])
+    events = sorted([(t, i, v) for i, history in enumerate((actual, ideal))
+                     for t, v in history])
+    from itertools import groupby
+    current = [None, None]
+    last = start
+    gaps = []
+    for tick, group in groupby(events, key=lambda e: e[0]):
+        if tick > last and current[0] != current[1]:
+            gaps.append([last, tick, *current])
+        for _, i, value in group:
+            current[i] = value
+        last = tick
+    if current[0] != current[1]:
+        gaps.append([last, stop, *current])
+    excess = run = 0
+    previous = None
+    for a, b, _, _ in gaps:
+        if a != previous:
+            run = 0
+        excess += max(0,run+b-a-grace)**2-max(0,run-grace)**2
+        run += b-a
+        previous = b
+    return [excess, gaps]
+
+
+def inverse(data):
+    if type(data) is not dict or 'targets' not in data:
+        return evaluate(data)
+    if set(data)!={'tradeoff','targets'}:
+        raise ValueError()
+    targets=data['targets']
+    if type(targets) is not list or not targets or any(type(x) is not int or x<0 for x in targets):
+        raise ValueError()
+    rows=evaluate({'tradeoff':data['tradeoff']})
+    from bisect import bisect_left
+    keys=[-r[1] for r in rows]
+    result=[]
+    for target in targets:
+        pos=bisect_left(keys,-target)
+        result.append([target,rows[pos] if pos<len(rows) else None])
+    return result
+
+
+def evaluate(data):
+    from itertools import combinations
+    curve = type(data) is dict
+    if curve:
+        if set(data)!={'tradeoff'}:
+            raise ValueError()
+        data=data['tradeoff']
+        if type(data) is not list or len(data)!=14 or data[12] is not True:
+            raise ValueError()
+    scales = None
+    if type(data) is list and len(data)==14:
+        data, scales = data[:13], data[13]
+        if data[-1] is not True or type(scales) is not list or any(type(v) is not int or v<1 for v in scales):
+            raise ValueError()
+    relax = False
+    if type(data) is list and len(data)==13:
+        data, relax = data[:12], data[12]
+        if type(relax) is not bool:
+            raise ValueError()
+    ceilings = None
+    if type(data) is list and len(data)==12:
+        data, ceilings = data[:11], data[11]
+        if type(ceilings) is not list or any(type(c) is not int or c<0 for c in ceilings):
+            raise ValueError()
+    requires = []
+    if type(data) is list and len(data)==11:
+        data, requires = data[:10], data[10]
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    start, stop, ages, minimum, budget, grace, tariffs, conflicts, fees, records = data
+    if type(tariffs) is not dict or any(type(p) is not list or len(p)!=3 or
+            any(type(v) is not int for v in p) or p[0]<0 or p[1]<1 or p[2]<0 for p in tariffs.values() if p is not None):
+        raise ValueError()
+    if type(grace) is not int or grace < 0:
+        raise ValueError()
+    if type(budget) is not int or budget < 0:
+        raise ValueError()
+    if type(ages) is not list or not ages or any(type(a) is not int or a < 0 for a in ages):
+        raise ValueError()
+    ages = sorted(set(ages))
+    if ceilings is not None and len(ceilings)!=len(ages):
+        raise ValueError()
+    def allowed(costs):
+        return ceilings is None or all(x<=c for x,c in zip(costs,ceilings))
+    def scores(rows):
+        return [divergence([start, stop, a, minimum, rows], grace)[0] for a in ages]
+    baseline = scores(records)
+    families = sorted({f for f,t,r,v in records if tariffs.get(f) is not None and r > t+tariffs[f][2]})
+    if set(tariffs)!={r[0] for r in records}:
+        raise ValueError()
+    if type(conflicts) is not list:
+        raise ValueError()
+    blocked = set()
+    for pair in conflicts:
+        if type(pair) is not list or len(pair)!=2 or any(type(f) is not str or f not in tariffs for f in pair) or pair[0]==pair[1]:
+            raise ValueError()
+        blocked.add(tuple(sorted(pair)))
+    if type(fees) is not list:
+        raise ValueError()
+    surcharge = {}
+    for row in fees:
+        if type(row) is not list or len(row)!=3 or type(row[2]) is not int or row[2]<0:
+            raise ValueError()
+        if any(type(f) is not str or f not in tariffs for f in row[:2]) or row[0]==row[1]:
+            raise ValueError()
+        key=tuple(sorted(row[:2]))
+        if key in surcharge or key in blocked:
+            raise ValueError()
+        surcharge[key]=row[2]
+    if type(requires) is not list:
+        raise ValueError()
+    for pair in requires:
+        if type(pair) is not list or len(pair)!=2 or any(type(x) is not str or x not in tariffs for x in pair) or pair[0]==pair[1]:
+            raise ValueError()
+    effort = {f:tariffs[f][0] for f in families}
+    for f,t,r,v in records:
+        if f in effort:
+            effort[f] += tariffs[f][1]*max(0,r-t-tariffs[f][2])
+    if scales is None:
+        scales=[1]*len(ages)
+    if len(scales)!=len(ages):
+        raise ValueError()
+    def excess(costs):
+        return max([0]+[(x-c+w-1)//w for x,c,w in zip(costs,ceilings,scales)])
+    best = excess(baseline) if relax else 0
+    levels = {0:(best,max(baseline),sum(baseline),0,(),baseline)}
+    options = {0: (max(baseline), sum(baseline), 0, (), baseline)} if relax or allowed(baseline) else {}
+    for size in (1, 2):
+
+        for subset in combinations(families, size):
+            if subset in blocked or any(a in subset and b not in subset for a,b in requires):
+                continue
+            spent = surcharge.get(subset,0)+sum(effort[f] for f in subset)
+            if spent > budget:
+                continue
+            revised = [[f,t,min(t+tariffs[f][2],r) if f in subset else r,v] for f,t,r,v in records]
+            costs = scores(revised)
+            if curve:
+                row=(excess(costs),max(costs),sum(costs),size,subset,costs)
+                levels[spent]=min(levels.get(spent,row),row)
+                continue
+            if relax:
+                slack = excess(costs)
+                if slack>best:
+                    continue
+                if slack<best:
+                    options.clear()
+                    best=slack
+            elif not allowed(costs):
+                continue
+            candidate = (max(costs),sum(costs),size,subset,costs)
+            options[spent] = min(options.get(spent,candidate),candidate)
+
+    frontier = []
+    if curve:
+        previous=None
+        for spent,row in sorted(levels.items()):
+            if previous is None or row[:3]<previous:
+                frontier.append([spent,row[0],list(row[4]),[list(x) for x in zip(ages,baseline,row[5])]])
+                previous=row[:3]
+        return frontier
+    prior_score = None
+    for spent, option in sorted(options.items()):
+        if prior_score is None or option[:2] < prior_score:
+            prior_score = option[:2]
+            frontier.append([spent, list(option[3]), [list(row) for row in zip(ages,baseline,option[4])]])
+    return [best,frontier] if relax else frontier
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/SENTINEL | https://github.com/mitty93-lang/NULLIFY", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin, object_pairs_hook=unique_fields))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
