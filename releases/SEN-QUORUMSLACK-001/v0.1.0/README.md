@@ -1,0 +1,23 @@
+# QuorumSlack v0.1.0
+
+Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/SENTINEL | https://github.com/mitty93-lang/NULLIFY
+
+Measure the smallest uniform increase needed to make offline evidence score ceilings feasible.
+
+Input [start, exclusive stop, nonempty age limits, minimum families, budget, grace, tariffs, conflicts, fees, records]. Use nonnegative integer ticks and ages with start before stop and a positive integer threshold. Each record is [nonblank family, observation tick, receipt tick, boolean]. Receipt cannot precede observation. Each family votes using the latest eligible observation from receipt through observation plus age inclusive. Equal-time contradictions abstain. Positive and negative counts reaching minimum mean corroborated and contradicted respectively, both split and neither insufficient.
+
+Budget is a nonnegative integer. Tariffs is a JSON object mapping every recorded family and no others to [nonnegative integer setup cost, positive integer rate, nonnegative integer target delay]. Use null in place of a tariff for each fixed family. Its votes and delays remain in both the baseline and the evaluation of every option. Only priced families can be selected. Charge each changed family its setup once plus its rate per tick removed from each receipt across all supplied records, including repeats and rows outside the evaluation interval. Only affordable choices qualify. Grace is a nonnegative integer. For each age sum the squares of max(0, length minus grace) over runs of differing verdicts inside the observation window. Adjacent disagreements belong to the same run even when labels change. Compare verdicts against the hypothetical all-immediate timeline. Conflicts is a list of unordered pairs of distinct recorded family names. Duplicate pairs are harmless. Each listed pair is forbidden as a joint change. Either eligible member can still be selected alone. Fees is a list of [first family, second family, nonnegative integer cost]. Add the fee once if both are chosen. Unlisted pairs are free of coordination costs. Reject repeated, unknown, self or forbidden fee pairs. Choose up to two families whose receipts arrive no later than observation plus their own target delay, keeping earlier receipts unchanged, minimizing the worst score across ages, then the sum, then units spent, then change count and finally sorted names. Evaluate each choice once and keep the best choice per exact spend. Scan spends in increasing order, retaining only strict improvements in the pair (worst score, sum of scores). The last retained row affordable at a smaller budget solves that budget too. Output a list beginning at zero, each row [units spent, chosen families, rows of [age, original score, revised score]] with distinct ages sorted ascending. This offline sensitivity analysis assumes supplied timestamps and cannot establish the truth of reports. Complexity O(ages (1+families squared) n log(n+1)). Reference https://docs.python.org/3/library/itertools.html#itertools.groupby
+
+Append an optional eleventh field of [dependent, prerequisite] pairs. Each pair names distinct existing families. Selecting the first requires selecting the second in the same plan. Cycles require joint selection. A dependency on a fixed or ineligible family prevents selection. Omission means no dependencies.
+
+Optionally append a twelfth field after prerequisites. Supply one nonnegative integer maximum score per sorted distinct age. A plan must meet every maximum, including at zero cost. Apply the constraints before ranking plans. The first feasible entry can have positive cost. Return [] when no eligible plan meets all ceilings. Omitting the field leaves all scores unrestricted.
+
+Append true after ceilings to return [minimum uniform increase, frontier at that increase]. For each eligible plan including the baseline, take the maximum positive excess across ages, or zero if none. Minimize this amount within the full budget before ranking plans. A positive result quantifies an unmet requirement. It does not authorize changing the original policy. Omission or false keeps strict evaluation.
+
+## Quick start
+
+Run `python main.py` with Python 3 and paste this JSON on standard input, then send EOF.
+
+`[1, 5, [2], 2, 0, 1, {"x": [0, 1, 0], "y": [0, 1, 0]}, [], [], [["x", 1, 4, true], ["y", 1, 4, true]], [], [0], true]`
+
+Expected JSON output is `[4, [[0, [], [[2, 4, 4]]]]]`. Invalid input exits with code 2. The tool runs offline using the Python standard library. The examples are synthetic. Run `python test.py` to check the ordinary, invalid and regression fixtures and attribution. Rebuild with `python package.py OUTPUT.zip`.
