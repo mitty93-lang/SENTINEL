@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMGRANTLIMIT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the earliest offline evidence review within a finite number of funding installments per report.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ec77dfdddbf702d1a4b065c4b96e9cf6a89c167b/releases/SEN-QUORUMGRANTLIMIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ec77dfdddbf702d1a4b065c4b96e9cf6a89c167b/releases/SEN-QUORUMGRANTLIMIT-001/SENTINEL-SEN-QUORUMGRANTLIMIT-001-v0.1.0.zip",
+  "package_sha256": "ccb90a04fbad65ab4942ed93cbe51d50f958ab254f086627dcadc7f88066326e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the earliest offline evidence review within a finite number of funding installments per report.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ec77dfdddbf702d1a4b065c4b96e9cf6a89c167b",
+  "archive_bytes": 44103
+}
