@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGQUANTILES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute exact earliest evidence review round quantiles both across all weighted outcomes and among feasible plans.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0fd2a8dc4fafb6e74efafad26e9a3a4098878c8d/releases/SEN-QUORUMFUNDINGQUANTILES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0fd2a8dc4fafb6e74efafad26e9a3a4098878c8d/releases/SEN-QUORUMFUNDINGQUANTILES-001/SENTINEL-SEN-QUORUMFUNDINGQUANTILES-001-v0.1.0.zip",
+  "package_sha256": "7616e16bb004e9e11f797a1a36605f09cdca9f593a1410f2d6b49c19beb9c937",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute exact earliest evidence review round quantiles both across all weighted outcomes and among feasible plans.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0fd2a8dc4fafb6e74efafad26e9a3a4098878c8d",
+  "archive_bytes": 50365
+}
