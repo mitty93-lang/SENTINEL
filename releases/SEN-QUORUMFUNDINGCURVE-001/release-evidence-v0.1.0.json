@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGCURVE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Map total offline review funding to the earliest feasible evidence review and allocation.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/18b9d6526b06e688be1106c05c8399a88df066aa/releases/SEN-QUORUMFUNDINGCURVE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/18b9d6526b06e688be1106c05c8399a88df066aa/releases/SEN-QUORUMFUNDINGCURVE-001/SENTINEL-SEN-QUORUMFUNDINGCURVE-001-v0.1.0.zip",
+  "package_sha256": "1ba5bb7d62a13e00228152ec20360453eaaddae1769a7ef64b1f383e31a25bee",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Map total offline review funding to the earliest feasible evidence review and allocation.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "18b9d6526b06e688be1106c05c8399a88df066aa",
+  "archive_bytes": 46392
+}
