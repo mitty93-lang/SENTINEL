@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGOVERRUN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure threshold failures and weighted excess for earliest evidence review round, separating infeasible scenarios.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1a0da9438d3112009897aa87ee7d433317bc31b2/releases/SEN-QUORUMFUNDINGOVERRUN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1a0da9438d3112009897aa87ee7d433317bc31b2/releases/SEN-QUORUMFUNDINGOVERRUN-001/SENTINEL-SEN-QUORUMFUNDINGOVERRUN-001-v0.1.0.zip",
+  "package_sha256": "37caf2a3e9b2e2b820a4594bc83bfaa5f75076be8248720302f78a937fb5e68d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure threshold failures and weighted excess for earliest evidence review round, separating infeasible scenarios.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1a0da9438d3112009897aa87ee7d433317bc31b2",
+  "archive_bytes": 55149
+}
