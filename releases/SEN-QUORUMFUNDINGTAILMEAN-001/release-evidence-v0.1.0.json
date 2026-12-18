@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGTAILMEAN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute exact upper-tail means of earliest evidence review round over weighted scenarios, including partial boundary weights.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ce0d0bfbeefc187a382d0926dfc2aca55494719c/releases/SEN-QUORUMFUNDINGTAILMEAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ce0d0bfbeefc187a382d0926dfc2aca55494719c/releases/SEN-QUORUMFUNDINGTAILMEAN-001/SENTINEL-SEN-QUORUMFUNDINGTAILMEAN-001-v0.1.0.zip",
+  "package_sha256": "d55301386e09329cd30e215420826dc1c3f74129d39fe26710513f99f59e147e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute exact upper-tail means of earliest evidence review round over weighted scenarios, including partial boundary weights.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ce0d0bfbeefc187a382d0926dfc2aca55494719c",
+  "archive_bytes": 53121
+}
