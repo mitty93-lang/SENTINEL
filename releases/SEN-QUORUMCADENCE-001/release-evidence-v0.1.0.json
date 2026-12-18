@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMCADENCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute the first feasible review round for report budgets replenished on independent schedules.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/42dd9f385f803249a32bdcbd2f1d87163dc6ea72/releases/SEN-QUORUMCADENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/42dd9f385f803249a32bdcbd2f1d87163dc6ea72/releases/SEN-QUORUMCADENCE-001/SENTINEL-SEN-QUORUMCADENCE-001-v0.1.0.zip",
+  "package_sha256": "700bb8ee42b4722515a44570763926f3a11766c627a7ee70e760ff94ca3f9fcf",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute the first feasible review round for report budgets replenished on independent schedules.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "42dd9f385f803249a32bdcbd2f1d87163dc6ea72",
+  "archive_bytes": 43357
+}
