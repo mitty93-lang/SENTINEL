@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLIMITFIT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the lowest limit on earliest evidence review round meeting both a failure-weight budget and a finite excess budget.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2d5f150c47b17ded32e9a28eabb3c9d5295cc343/releases/SEN-QUORUMFUNDINGLIMITFIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2d5f150c47b17ded32e9a28eabb3c9d5295cc343/releases/SEN-QUORUMFUNDINGLIMITFIT-001/SENTINEL-SEN-QUORUMFUNDINGLIMITFIT-001-v0.1.0.zip",
+  "package_sha256": "4106816542453bd82530e7ec2586d47c1ca00bf7722384f82623bb89ba7a4789",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the lowest limit on earliest evidence review round meeting both a failure-weight budget and a finite excess budget.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2d5f150c47b17ded32e9a28eabb3c9d5295cc343",
+  "archive_bytes": 57517
+}
