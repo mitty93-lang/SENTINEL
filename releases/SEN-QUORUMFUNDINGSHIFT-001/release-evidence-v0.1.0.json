@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGSHIFT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Stress-test earliest evidence review round limits by redistributing bounded weight among observed feasible outcomes.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8f0533906462a855220c5ac924d159cbc0afcaec/releases/SEN-QUORUMFUNDINGSHIFT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8f0533906462a855220c5ac924d159cbc0afcaec/releases/SEN-QUORUMFUNDINGSHIFT-001/SENTINEL-SEN-QUORUMFUNDINGSHIFT-001-v0.1.0.zip",
+  "package_sha256": "e5ce06621e398833b5b68202a02278594d811898877ff432d2cb7263ff42fcc4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Stress-test earliest evidence review round limits by redistributing bounded weight among observed feasible outcomes.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8f0533906462a855220c5ac924d159cbc0afcaec",
+  "archive_bytes": 60891
+}
