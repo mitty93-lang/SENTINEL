@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGEXCESSMARGIN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for earliest evidence review round.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bd7a29df28c1561d3cae8ef6159cfc1db1d1dab2/releases/SEN-QUORUMFUNDINGEXCESSMARGIN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bd7a29df28c1561d3cae8ef6159cfc1db1d1dab2/releases/SEN-QUORUMFUNDINGEXCESSMARGIN-001/SENTINEL-SEN-QUORUMFUNDINGEXCESSMARGIN-001-v0.1.0.zip",
+  "package_sha256": "44794607fc74ea887a24a5a89483b3eea6f636d0c22e18fa4c58d8635cff87de",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Calculate the minimum scenario weight transfer that pushes weighted excess above budget for earliest evidence review round.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bd7a29df28c1561d3cae8ef6159cfc1db1d1dab2",
+  "archive_bytes": 63789
+}
