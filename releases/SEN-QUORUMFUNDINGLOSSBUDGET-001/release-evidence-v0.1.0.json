@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSBUDGET-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/83f2d432eb26e1da053a4042ad6eff74cd867065/releases/SEN-QUORUMFUNDINGLOSSBUDGET-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/83f2d432eb26e1da053a4042ad6eff74cd867065/releases/SEN-QUORUMFUNDINGLOSSBUDGET-001/SENTINEL-SEN-QUORUMFUNDINGLOSSBUDGET-001-v0.1.0.zip",
+  "package_sha256": "bdcf6eba066b43eb089ac8c8e5f13f05e85c36fed1a137dc7f58eeb7951a6342",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the largest guaranteed missed-increment budget by a fixed deadline and exhibit the first failing split for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "83f2d432eb26e1da053a4042ad6eff74cd867065",
+  "archive_bytes": 96923
+}
