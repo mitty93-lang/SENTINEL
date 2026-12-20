@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSDEADLINE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4d2ab56bdc01c7a07b470c8562d39a86dbe87dae/releases/SEN-QUORUMFUNDINGLOSSDEADLINE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4d2ab56bdc01c7a07b470c8562d39a86dbe87dae/releases/SEN-QUORUMFUNDINGLOSSDEADLINE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSDEADLINE-001-v0.1.0.zip",
+  "package_sha256": "6b593684cb24b297f9eed7f9ae52c6c30b253affdadc38f2027974e697fe8ff6",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the earliest round meeting an exact reliability target after a fixed number of missed capacity increments for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4d2ab56bdc01c7a07b470c8562d39a86dbe87dae",
+  "archive_bytes": 110700
+}
