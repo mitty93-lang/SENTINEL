@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGGAPSHARES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Separate transfer and receiving constraints in failure and excess shortfalls for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f97c4af240efc301012379d910785b4e37467d8c/releases/SEN-QUORUMFUNDINGGAPSHARES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f97c4af240efc301012379d910785b4e37467d8c/releases/SEN-QUORUMFUNDINGGAPSHARES-001/SENTINEL-SEN-QUORUMFUNDINGGAPSHARES-001-v0.1.0.zip",
+  "package_sha256": "ec0ed18d5f5bcf045399d12b79d3ce1a92b0197b1586dcfece341ac953faafe6",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Separate transfer and receiving constraints in failure and excess shortfalls for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f97c4af240efc301012379d910785b4e37467d8c",
+  "archive_bytes": 85196
+}
