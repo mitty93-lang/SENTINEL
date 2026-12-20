@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGRELIEFPLAN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the smallest redistribution meeting both failure and excess budgets for earliest evidence review round.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7a3db8bf9585831e59c038a9c4310c911632e2b3/releases/SEN-QUORUMFUNDINGRELIEFPLAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7a3db8bf9585831e59c038a9c4310c911632e2b3/releases/SEN-QUORUMFUNDINGRELIEFPLAN-001/SENTINEL-SEN-QUORUMFUNDINGRELIEFPLAN-001-v0.1.0.zip",
+  "package_sha256": "fc428e5f86e3ab5b58d49970d5718b5cc0f370dcc91eeae4f0913aa46a8a20ba",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the smallest redistribution meeting both failure and excess budgets for earliest evidence review round.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7a3db8bf9585831e59c038a9c4310c911632e2b3",
+  "archive_bytes": 66993
+}
