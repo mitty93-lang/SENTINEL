@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGROOMPLAN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize receiving capacity then weight moved for offline evidence review rounds under failure and excess limits.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6e3c84c9e279399aeffdb59f0cf3e3294c4b837f/releases/SEN-QUORUMFUNDINGROOMPLAN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6e3c84c9e279399aeffdb59f0cf3e3294c4b837f/releases/SEN-QUORUMFUNDINGROOMPLAN-001/SENTINEL-SEN-QUORUMFUNDINGROOMPLAN-001-v0.1.0.zip",
+  "package_sha256": "5aad1b3ff1e01024db7876831d917a8351039aef14ac67595b8f7584fb2aebb4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize receiving capacity then weight moved for offline evidence review rounds under failure and excess limits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6e3c84c9e279399aeffdb59f0cf3e3294c4b837f",
+  "archive_bytes": 78888
+}
