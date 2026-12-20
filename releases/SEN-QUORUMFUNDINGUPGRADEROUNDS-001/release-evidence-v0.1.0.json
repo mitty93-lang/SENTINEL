@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGUPGRADEROUNDS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the earliest joint capacity upgrade meeting both failure and excess targets for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/c83651c4e8cbfb0aa3b2bb4dd09c7a01a3174b02/releases/SEN-QUORUMFUNDINGUPGRADEROUNDS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/c83651c4e8cbfb0aa3b2bb4dd09c7a01a3174b02/releases/SEN-QUORUMFUNDINGUPGRADEROUNDS-001/SENTINEL-SEN-QUORUMFUNDINGUPGRADEROUNDS-001-v0.1.0.zip",
+  "package_sha256": "f536c789310d2ca8f5f66fe254097f7c2b7aa40d1a80b51e61f631ddd2658021",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the earliest joint capacity upgrade meeting both failure and excess targets for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "c83651c4e8cbfb0aa3b2bb4dd09c7a01a3174b02",
+  "archive_bytes": 90246
+}
