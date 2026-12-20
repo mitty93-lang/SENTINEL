@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGBUDGETGAP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the smallest simultaneous failure and excess budget increases for offline evidence review rounds under fixed transfer and receiving limits.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1ccb6e99afdf316573488b037e398f3dc7e02bc2/releases/SEN-QUORUMFUNDINGBUDGETGAP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1ccb6e99afdf316573488b037e398f3dc7e02bc2/releases/SEN-QUORUMFUNDINGBUDGETGAP-001/SENTINEL-SEN-QUORUMFUNDINGBUDGETGAP-001-v0.1.0.zip",
+  "package_sha256": "afa2f8f4394916ce53c541c770910beb0d9f296ddae53954ed89986e712a0d50",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the smallest simultaneous failure and excess budget increases for offline evidence review rounds under fixed transfer and receiving limits.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1ccb6e99afdf316573488b037e398f3dc7e02bc2",
+  "archive_bytes": 81842
+}
