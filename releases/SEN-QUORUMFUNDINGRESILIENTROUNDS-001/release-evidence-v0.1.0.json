@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGRESILIENTROUNDS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute minimum upgrade rounds that tolerate a shared budget of missed increments for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/325dd4b8ce9c1b68c15550cbb27ac9b0e565700c/releases/SEN-QUORUMFUNDINGRESILIENTROUNDS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/325dd4b8ce9c1b68c15550cbb27ac9b0e565700c/releases/SEN-QUORUMFUNDINGRESILIENTROUNDS-001/SENTINEL-SEN-QUORUMFUNDINGRESILIENTROUNDS-001-v0.1.0.zip",
+  "package_sha256": "5dc74c2be87fa537f639f50853bb9f04e6597edd66b25704822c7f7acada5471",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute minimum upgrade rounds that tolerate a shared budget of missed increments for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "325dd4b8ce9c1b68c15550cbb27ac9b0e565700c",
+  "archive_bytes": 94259
+}
