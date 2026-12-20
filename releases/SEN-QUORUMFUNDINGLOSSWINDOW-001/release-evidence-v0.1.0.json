@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSWINDOW-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find every feasible split of a known number of missed capacity increments by a fixed deadline for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/347bea60f57975e00f59e3b908be682f6a209e3d/releases/SEN-QUORUMFUNDINGLOSSWINDOW-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/347bea60f57975e00f59e3b908be682f6a209e3d/releases/SEN-QUORUMFUNDINGLOSSWINDOW-001/SENTINEL-SEN-QUORUMFUNDINGLOSSWINDOW-001-v0.1.0.zip",
+  "package_sha256": "45e59c2d36c94371e194618300e10f9473a5157bc943b30c10d9c9ced17a5117",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find every feasible split of a known number of missed capacity increments by a fixed deadline for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "347bea60f57975e00f59e3b908be682f6a209e3d",
+  "archive_bytes": 99990
+}
