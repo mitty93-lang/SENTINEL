@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSTOLERANCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the maximum number of missed increments compatible with an exact success probability target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a7286ef521733270d14e8ae1b410b93c2ae4bcaf/releases/SEN-QUORUMFUNDINGLOSSTOLERANCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a7286ef521733270d14e8ae1b410b93c2ae4bcaf/releases/SEN-QUORUMFUNDINGLOSSTOLERANCE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSTOLERANCE-001-v0.1.0.zip",
+  "package_sha256": "db802249e907d052e8fb6d58b68563a62e77820d7c4a2872eae0d2aab643dc22",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the maximum number of missed increments compatible with an exact success probability target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a7286ef521733270d14e8ae1b410b93c2ae4bcaf",
+  "archive_bytes": 106399
+}
