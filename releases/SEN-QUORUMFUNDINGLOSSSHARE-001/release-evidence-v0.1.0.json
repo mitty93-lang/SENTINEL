@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSHARE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Count exact successful subsets under uniformly misplaced capacity increments for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1853f8737a5a36cc17847ee73b55fa4ab4b7d03f/releases/SEN-QUORUMFUNDINGLOSSSHARE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1853f8737a5a36cc17847ee73b55fa4ab4b7d03f/releases/SEN-QUORUMFUNDINGLOSSSHARE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSHARE-001-v0.1.0.zip",
+  "package_sha256": "d7c5e108b4c58efe6cb0f69528abf659e7cbd46084554599961e6d2fda86cbc7",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Count exact successful subsets under uniformly misplaced capacity increments for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1853f8737a5a36cc17847ee73b55fa4ab4b7d03f",
+  "archive_bytes": 102191
+}
