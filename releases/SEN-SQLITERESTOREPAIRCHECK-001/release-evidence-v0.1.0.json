@@ -1,0 +1,19 @@
+{
+  "id": "SEN-SQLITERESTOREPAIRCHECK-001",
+  "workstream": "SEN-D11",
+  "category": "Recovery evidence",
+  "objective": "Verify required observation-to-station relationships on a saved SQLite restore copy.",
+  "catalogue_ids": [
+    "SEN-OF-11-03"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1fc95aa6e1424e85ed866d0d28f5d893daa74ed0/releases/SEN-SQLITERESTOREPAIRCHECK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1fc95aa6e1424e85ed866d0d28f5d893daa74ed0/releases/SEN-SQLITERESTOREPAIRCHECK-001/SENTINEL-SEN-SQLITERESTOREPAIRCHECK-001-v0.1.0.zip",
+  "package_sha256": "2ee15c7ae967f468c83a4462c52638cd9872370b4cc3a13eef695ae085816552",
+  "tests": "10 native CLI tests, including 31 public USGS dates",
+  "coverage": "Separates missing, wrong, and orphan links using independently pinned input files. Does not test live recovery or payload values.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1fc95aa6e1424e85ed866d0d28f5d893daa74ed0",
+  "archive_bytes": 9204
+}
