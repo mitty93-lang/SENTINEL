@@ -1,0 +1,15 @@
+test_empty_checklist_rejected (test_qualify.Qualify.test_empty_checklist_rejected) ... ok
+test_missing_and_orphan_are_separate (test_qualify.Qualify.test_missing_and_orphan_are_separate) ... ok
+test_noncanonical_schema_rejected (test_qualify.Qualify.test_noncanonical_schema_rejected) ... ok
+test_nullable_station_column_rejected_even_when_values_present (test_qualify.Qualify.test_nullable_station_column_rejected_even_when_values_present) ... ok
+test_pin_mismatches_reject_both_inputs (test_qualify.Qualify.test_pin_mismatches_reject_both_inputs) ... ok
+test_public_usgs_restore (test_qualify.Qualify.test_public_usgs_restore) ... ok
+test_required_subset_accepts_extra_valid_record (test_qualify.Qualify.test_required_subset_accepts_extra_valid_record) ... ok
+test_standalone_only_rejects_wal_header (test_qualify.Qualify.test_standalone_only_rejects_wal_header) ... ok
+test_swapped_valid_parents_and_extra_valid_record (test_qualify.Qualify.test_swapped_valid_parents_and_extra_valid_record) ... ok
+test_unrelated_table_not_used_for_relationship_check (test_qualify.Qualify.test_unrelated_table_not_used_for_relationship_check) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.437s
+
+OK

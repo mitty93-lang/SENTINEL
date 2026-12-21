@@ -1,0 +1,60 @@
+# ---------------------------------- WARNING ----------------------------------------
+# Some of the data that you have obtained from this U.S. Geological Survey database may not 
+# have received Director's approval.  Any such data values are qualified as provisional and 
+# are subject to revision.  Provisional data are released on the condition that neither the 
+# USGS nor the United States Government may be held liable for any damages resulting from its use.
+#  Go to http://help.waterdata.usgs.gov/policies/provisional-data-statement for more information.
+#
+# File-format description:  http://help.waterdata.usgs.gov/faq/about-tab-delimited-output
+# Automated-retrieval info: http://help.waterdata.usgs.gov/faq/automated-retrievals
+#
+# Contact:   gs-w_support_nwisweb@usgs.gov
+# retrieved: 2026-12-15 12:41:01 -05:00	(natwebcaas01)
+#
+# Data for the following 1 site(s) are contained in this file
+#    USGS 01646500 POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA
+# -----------------------------------------------------------------------------------
+#
+# TS_ID - An internal number representing a time series.
+# IV_TS_ID - An internal number representing the Instantaneous Value time series from which the daily statistic is calculated.
+#
+# Data provided for site 01646500
+#    TS_ID       Parameter    Statistic  IV_TS_ID       Description
+#    68478       00060        00003      69928          Discharge, cubic feet per second (Mean)
+#
+# Data-value qualification codes included in this output:
+#     A  Approved for publication -- Processing and review completed.
+#
+agency_cd	site_no	datetime	68478_00060_00003	68478_00060_00003_cd
+5s	15s	20d	14n	10s
+USGS	01646500	2024-12-01	3140	A
+USGS	01646500	2024-12-02	3270	A
+USGS	01646500	2024-12-03	3030	A
+USGS	01646500	2024-12-04	2800	A
+USGS	01646500	2024-12-05	2640	A
+USGS	01646500	2024-12-06	2420	A
+USGS	01646500	2024-12-07	2330	A
+USGS	01646500	2024-12-08	2220	A
+USGS	01646500	2024-12-09	2070	A
+USGS	01646500	2024-12-10	2080	A
+USGS	01646500	2024-12-11	2970	A
+USGS	01646500	2024-12-12	4320	A
+USGS	01646500	2024-12-13	6180	A
+USGS	01646500	2024-12-14	7650	A
+USGS	01646500	2024-12-15	7600	A
+USGS	01646500	2024-12-16	7650	A
+USGS	01646500	2024-12-17	6870	A
+USGS	01646500	2024-12-18	6480	A
+USGS	01646500	2024-12-19	6190	A
+USGS	01646500	2024-12-20	6400	A
+USGS	01646500	2024-12-21	7080	A
+USGS	01646500	2024-12-22	6720	A
+USGS	01646500	2024-12-23	6190	A
+USGS	01646500	2024-12-24	5550	A
+USGS	01646500	2024-12-25	5040	A
+USGS	01646500	2024-12-26	4720	A
+USGS	01646500	2024-12-27	4440	A
+USGS	01646500	2024-12-28	4400	A
+USGS	01646500	2024-12-29	4550	A
+USGS	01646500	2024-12-30	4510	A
+USGS	01646500	2024-12-31	4370	A

@@ -1,0 +1,7 @@
+First-party software: Synthicsoft Labs LLC, LicenseRef-NULLIFY-Attribution-1.0.
+The bundled December 2024 Potomac observation table is public-domain U.S.
+Geological Survey data, not company-licensed. Attribution: U.S. Geological
+Survey, site 01646500, 31 daily observations. Public source:
+https://waterdata.usgs.gov/monitoring-location/01646500/
+Exact fixture lineage: previous SENTINEL SQLiteRestoreQualification v0.1.0,
+commit e27a23855bb2b07d6a95e8b99f122df8b5956620, original unaltered RDB bytes.
