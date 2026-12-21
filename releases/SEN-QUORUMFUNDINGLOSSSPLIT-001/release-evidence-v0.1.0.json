@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSPLIT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize total transfer and receiving increments under a fixed unit budget and exact success target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f0815c7d7c3bfe97cfa6b780e8aa7e87edb5fdd5/releases/SEN-QUORUMFUNDINGLOSSSPLIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f0815c7d7c3bfe97cfa6b780e8aa7e87edb5fdd5/releases/SEN-QUORUMFUNDINGLOSSSPLIT-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSPLIT-001-v0.1.0.zip",
+  "package_sha256": "33721f0924e7d6da35100bf341061f0b756f125e456ddbd7197abaaa74fe92f9",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize total transfer and receiving increments under a fixed unit budget and exact success target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f0815c7d7c3bfe97cfa6b780e8aa7e87edb5fdd5",
+  "archive_bytes": 121993
+}
