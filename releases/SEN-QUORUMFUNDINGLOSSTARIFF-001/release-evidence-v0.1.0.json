@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSTARIFF-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize weighted transfer and receiving costs under a spending cap and exact success target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1118303f1f0436056465770454a767bccd915d48/releases/SEN-QUORUMFUNDINGLOSSTARIFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1118303f1f0436056465770454a767bccd915d48/releases/SEN-QUORUMFUNDINGLOSSTARIFF-001/SENTINEL-SEN-QUORUMFUNDINGLOSSTARIFF-001-v0.1.0.zip",
+  "package_sha256": "373f3ff09bd4fdfa2a0090c9af27902c02c03855d874e3009f95bbcaa3b4307f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize weighted transfer and receiving costs under a spending cap and exact success target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1118303f1f0436056465770454a767bccd915d48",
+  "archive_bytes": 125508
+}
