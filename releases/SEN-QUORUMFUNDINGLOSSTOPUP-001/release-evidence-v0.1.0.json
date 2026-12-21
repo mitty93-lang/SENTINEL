@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSTOPUP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/300a158a998a8b43c82dd58fb71f74ee6be793c0/releases/SEN-QUORUMFUNDINGLOSSTOPUP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/300a158a998a8b43c82dd58fb71f74ee6be793c0/releases/SEN-QUORUMFUNDINGLOSSTOPUP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSTOPUP-001-v0.1.0.zip",
+  "package_sha256": "3a19a5d612c80b0a2c83ae9951509e045badb367945c2c26734022481e9ec498",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Size the smallest transfer-only or receiving-only capacity increase needed to meet an exact probability target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "300a158a998a8b43c82dd58fb71f74ee6be793c0",
+  "archive_bytes": 118572
+}
