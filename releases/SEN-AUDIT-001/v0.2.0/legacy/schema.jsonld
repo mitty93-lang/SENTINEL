@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareSourceCode",
+  "name": "SENTINEL Local Assessment Findings",
+  "version": "0.1.0",
+  "description": "Generate typed control findings from authorized local evidence",
+  "codeRepository": "https://github.com/mitty93-lang/SENTINEL",
+  "author": {
+    "@type": "Person",
+    "name": "Adam Joseph Rivers"
+  }
+}

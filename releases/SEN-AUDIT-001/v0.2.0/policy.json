@@ -1,0 +1,1 @@
+[{"id":"DOC-01","evidence":"editorial-approved","op":"eq","expected":true},{"id":"DOC-02","evidence":"reviewed-chapters","op":"min","expected":3},{"id":"DOC-03","evidence":"open-corrections","op":"max","expected":0},{"id":"DOC-04","evidence":"accessibility-review","op":"eq","expected":true}]

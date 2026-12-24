@@ -1,0 +1,5 @@
+[
+  {"id":"CTRL-01","evidence":"backup-days","op":"min","expected":14},
+  {"id":"CTRL-02","evidence":"audit-enabled","op":"eq","expected":true},
+  {"id":"CTRL-03","evidence":"restore-test-age","op":"max","expected":90}
+]

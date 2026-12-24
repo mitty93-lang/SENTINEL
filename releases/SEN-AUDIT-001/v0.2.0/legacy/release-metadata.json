@@ -1,0 +1,12 @@
+{
+  "id": "SEN-AUDIT-001",
+  "version": "0.1.0",
+  "name": "Local Assessment Findings",
+  "summary": "Generate typed control findings from authorized local evidence",
+  "runtime": "Python 3.10+ standard library",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "creator": "Adam Joseph Rivers",
+  "publisher": "Synthicsoft Labs LLC",
+  "assistance": "Clueweld (ChatGPT)",
+  "repository": "https://github.com/mitty93-lang/SENTINEL"
+}

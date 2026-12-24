@@ -1,0 +1,2 @@
+SEN-AUDIT-001 | Assessment reporting. Exact canonical original artifact 654749f5086ca11c3af120e0a02379982895a590, blob 64f6f2ff7aa415e6d6c7f11b735e6e3221b734d1, ZIP SHA256 c503d8cb377ab6baea97854c14c2553cc1d93069ddb953933bf59083673145a7.
+Preserved nested original and extracted legacy sources are untouched. New local documentary case workflow and fictional editorial fixtures are first-party Synthicsoft Labs materials. No external data, real target, device data, credentials, surveillance, or active network work.
