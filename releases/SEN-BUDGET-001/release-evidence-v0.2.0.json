@@ -1,0 +1,49 @@
+{
+  "id": "SEN-BUDGET-001",
+  "workstream": "BUDGET",
+  "category": "Assessment economics and accessibility",
+  "objective": "Standalone fictional classroom proofreading-token subset enumeration (conceptual lineage only)",
+  "catalogue_ids": [
+    "SEN-CY-20-04"
+  ],
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/SENTINEL-Editorial-Capacity-Studio-v0.2.0.zip",
+  "package_sha256": "0542169e5af56032f2f1ca0630c6a68d935f83e26d4f1e8135a161c5cae85713",
+  "tests": "12 independent native integrated tests and 16,848 additional exhaustive exact subset-list comparisons; two native CLI demonstration exports and byte-identical source rebuild.",
+  "coverage": "Educational toy token enumeration of all eligible subsets of six fixed fictional proofreading cell labels; no rankings, score, optimization, staffing, real tasks, planning or execution. Revision and local example-choice history, exact report/replay; no legacy runnable source included.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e354259aba1bad3a109c21a911a8288c8dbf62e7",
+  "prior_version": {
+    "version": "0.1.0",
+    "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e5caa8a3fdd7ac4092e2a397b236e6037fa4ae10/releases/SEN-BUDGET-001/SENTINEL-SEN-BUDGET-001-v0.1.0.zip",
+    "sha256": "aac942ac7ad45fe6c4e75364702345576436d62596a28d110debea14a1bd3500"
+  },
+  "archive_bytes": 15683,
+  "manifest_entries": 10,
+  "independent_review": "PASS",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/SENTINEL-Editorial-Capacity-Studio-v0.2.0.zip",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_exhaustive_cases": 16848,
+  "package_rebuild_sha256": "0542169e5af56032f2f1ca0630c6a68d935f83e26d4f1e8135a161c5cae85713",
+  "isolated_acceptance": {
+    "fictional_worksheet_v1_counts": [
+      0,
+      2,
+      5,
+      8
+    ],
+    "fictional_worksheet_v2_counts": [
+      1,
+      4,
+      9,
+      15
+    ],
+    "demo_archive_sha256": [
+      "6d040a57b96de287f82bbc0aa1877ad5f5b9e5c71e6fff6c43e88e3f7fafa6c9",
+      "f8d6fc5498980b2a35fb20fb7c97465d9d57d4a08bc13de5d6a81e360f96a332"
+    ],
+    "scope": "Standalone abstract enumerator only, legacy historical citation without distribution; no real task recommendations."
+  }
+}
