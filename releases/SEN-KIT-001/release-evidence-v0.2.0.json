@@ -1,0 +1,33 @@
+{
+  "id": "SEN-KIT-001",
+  "workstream": "KIT",
+  "category": "Classroom materials",
+  "objective": "Build and restore sealed fictional language-exercise editions with separate learner and teacher roles.",
+  "catalogue_ids": [
+    "SEN-CY-05-04"
+  ],
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/v0.2.0",
+  "package_url": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/SENTINEL-Classroom-Editions-Studio-v0.2.0.zip",
+  "package_sha256": "eea1712bd95aac881f608f44a4bbd2de0f9218ac9f23280df0e7df785a35cfd1",
+  "tests": "11 native tests; 8 independent optimized-Python integrity rejection controls",
+  "coverage": "Fictional classroom language exercises, role-specific answer separation, exact pinned source and sealed restore.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4c1fb213327c6232bb2b256828b3f48a6e42993a",
+  "archive_bytes": 14741,
+  "schema": "sentinel-release-evidence-v1",
+  "documentation_url": "https://github.com/mitty93-lang/SENTINEL/blob/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/v0.2.0/README.md",
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "verified_utc": "2026-12-24T08:48:20.287780+00:00",
+  "archive_crc_entries": 11,
+  "manifest_payload_pins": 10,
+  "predecessor_commit": "456e3159e7a9b1718b8dae7eeb749c834efe8570",
+  "predecessor_package_sha256": "bbf514179980c30c152d6d44d51d0f9a6a79ffe9d46abdaf9054a1c40db7e6a2",
+  "verification": [
+    "Native suite 11/11",
+    "Independent optimized-Python stale/malformed/duplicate/missing/extra manifest and symlink holds",
+    "Deterministic normal and optimized package builds",
+    "Learner excludes eight answers, teacher includes eight answers, sealed exact restore"
+  ]
+}
