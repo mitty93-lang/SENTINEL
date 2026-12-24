@@ -1,0 +1,31 @@
+{
+  "id": "SEN-RETESTDESK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Retest management",
+  "catalogue_ids": [
+    "SEN-CY-22-03"
+  ],
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/SENTINEL-Editorial-Followup-Studio-v0.2.0.zip",
+  "package_sha256": "4cdda5b8fac20ed0b672e9c94dcbce531639bfdf22d7e0f8688b35730b4662fa",
+  "tests": "13 integrated and 12 original native tests; exact three chronological CLI export and verification reports; six separate corruption controls held across six applicable CLI surfaces; byte-identical deterministic source rebuild.",
+  "coverage": "Passive local fictional editorial and administrative follow-up register for declared revision and dated review outcomes. Ordered journal, current and historical review, late and conflicting records, exact static report exports. No live security testing, surveillance, personal records, credentials, network or reviewer authentication.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0a33b26b702a75fbccee65ab603602cfa5816eaa",
+  "archive_bytes": 34912,
+  "manifest_entries": 25,
+  "independent_review": "PASS",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/SENTINEL-Editorial-Followup-Studio-v0.2.0.zip",
+  "prior_version": {
+    "version": "0.1.0",
+    "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a435352d091ab59437c787f45a58c8731252f380/releases/SEN-RETESTDESK-001/SENTINEL-SEN-RETESTDESK-001-v0.1.0.zip",
+    "sha256": "5035f1577c40157e5e581eeb330f0e2dcf6a8c8831291839e8ad03b42035645b"
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_corruption_cases": 6,
+  "applicable_entry_point_checks_per_case": 6,
+  "package_rebuild_sha256": "4cdda5b8fac20ed0b672e9c94dcbce531639bfdf22d7e0f8688b35730b4662fa"
+}
