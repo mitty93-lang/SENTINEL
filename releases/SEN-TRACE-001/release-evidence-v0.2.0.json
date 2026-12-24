@@ -1,0 +1,31 @@
+{
+  "id": "SEN-TRACE-001",
+  "workstream": "TRACE",
+  "category": "Independent technical assurance",
+  "objective": "Convert declared requirements and test evidence references to a bidirectional trace matrix",
+  "catalogue_ids": [
+    "SEN-CY-22-02"
+  ],
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/SENTINEL-Editorial-Trace-Studio-v0.2.0.zip",
+  "package_sha256": "e5004d02185ecba29c0c3c290b43829859c9c05ffd694fcfd4fc7d1d9f300495",
+  "tests": "13 integrated and 9 original native tests; exact fictional CLI demo/export/replay; five separate corruption controls held across all eight applicable entry points; deterministic source rebuild.",
+  "coverage": "Passive local fictional editorial requirements-to-review-reference matrices with immutable revision history, both directions, explicit additions/removals and declared state changes, durable ordered head/inventory validation, exact deterministic JSON/CSV/static HTML export and verification. No live system testing, surveillance, personal records, credentials, network or identity authentication.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "013e903762c10dd31c4b0f13dfb316445a87031d",
+  "archive_bytes": 34103,
+  "manifest_entries": 26,
+  "independent_review": "PASS",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/SENTINEL-Editorial-Trace-Studio-v0.2.0.zip",
+  "prior_version": {
+    "version": "0.1.0",
+    "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2a4d8e553d6d6f9060cf333a1ea173edd1bc327f/releases/SEN-TRACE-001/SENTINEL-SEN-TRACE-001-v0.1.0.zip",
+    "sha256": "9f3bd0ad3da6b5c598f57e14164a06210217270e5c77b7c3c06867724f29e0fb"
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_corruption_cases": 5,
+  "applicable_entry_point_checks_per_case": 8,
+  "package_rebuild_sha256": "e5004d02185ecba29c0c3c290b43829859c9c05ffd694fcfd4fc7d1d9f300495"
+}
