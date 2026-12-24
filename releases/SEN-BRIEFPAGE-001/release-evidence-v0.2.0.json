@@ -1,0 +1,56 @@
+{
+  "id": "SEN-BRIEFPAGE-001",
+  "workstream": "PLATFORM",
+  "category": "Assessment software platforms and integration",
+  "objective": "Report generation",
+  "catalogue_ids": [
+    "SEN-CY-23-03"
+  ],
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/SENTINEL-Editorial-Briefing-Studio-v0.2.0.zip",
+  "package_sha256": "e2dbe050b42277fd244d11e0b45e8ed8abd738cdd639c1f65c1476862fafc377",
+  "tests": "14 integrated and 12 unchanged native tests; four historical summary/detail export and exact replay demonstrations, independent orphan/whole-project deletion controls across six operations each, byte-identical deterministic source rebuild.",
+  "coverage": "Passive local fictional editorial and administrative briefing workspace: versioned declared document review outcomes, separate Met/follow-up/not-applicable/unassessed counts, optional aggregate deltas, explicit summary/detail receipts and reproducible static reports. Workspace project seal and per-project inventory. No actual checks, device interaction, targets, surveillance, personal records, credentials, network or external sharing.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d5b6ea777be1efae3c348324d3706177b1467d2f",
+  "archive_bytes": 37584,
+  "manifest_entries": 26,
+  "independent_review": "PASS",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/SENTINEL-Editorial-Briefing-Studio-v0.2.0.zip",
+  "prior_version": {
+    "version": "0.1.0",
+    "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d0353a1e3c25d90f860d056982213ccef30a3e07/releases/SEN-BRIEFPAGE-001/SENTINEL-SEN-BRIEFPAGE-001-v0.1.0.zip",
+    "sha256": "5615bdec5e4c76468c6a9e5c30e9b9600e364d9a86e02704cda067254ea3972a"
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC",
+  "independent_corruption_cases": 2,
+  "applicable_entry_point_checks_per_case": 6,
+  "package_rebuild_sha256": "e2dbe050b42277fd244d11e0b45e8ed8abd738cdd639c1f65c1476862fafc377",
+  "isolated_acceptance": {
+    "fixture": "Fictional book editorial review, two declared editions with no actual checks.",
+    "summary_counts": {
+      "v1": {
+        "pass": 1,
+        "follow_up": 1,
+        "not_applicable": 1,
+        "unassessed": 1
+      },
+      "v2": {
+        "pass": 2,
+        "follow_up": 1,
+        "not_applicable": 1,
+        "unassessed": 0
+      }
+    },
+    "scope": "Summary omits individual labels/check/evidence IDs; detail explicit view, historical export exact. Not an anonymizer.",
+    "demo_archive_sha256": {
+      "v1_summary": "c6f9fe568cd5d4a6b3a928a2a72c1a0bde69b1447d5f6dfbb861bf18ba5ba6de",
+      "v1_detail": "9a9ce247c895f3c4647f19bc70d4f24088d53e97be5851a8fc452b4c2384eb61",
+      "v2_summary": "08a8e070dfaa6172c405c4d1aeb815a7f45b9a39dcf79cc0ceca53695d4c70f5",
+      "v2_detail": "7d45f79b6c1b1da746d9c66639f92612222afb1fab60b7398164462600a4b466"
+    },
+    "corruption": "Orphan snapshot and whole project deletion each refused across list/create existing/create new/summary/show/export without mutation or output."
+  }
+}
