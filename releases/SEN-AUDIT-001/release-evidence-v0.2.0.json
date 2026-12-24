@@ -1,0 +1,25 @@
+{
+  "id": "SEN-AUDIT-001",
+  "workstream": "AUDIT",
+  "category": "Assessment reporting",
+  "objective": "Generate findings from authorized local assessment evidence",
+  "state": "published_verified",
+  "version": "0.2.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1e7adc3e70ef70bb0c8cbada4863e709c0b20eb4/releases/SEN-AUDIT-001/v0.2.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1e7adc3e70ef70bb0c8cbada4863e709c0b20eb4/releases/SEN-AUDIT-001/SENTINEL-Documentary-Assessment-Desk-v0.2.0.zip",
+  "package_sha256": "d55d0a10313cb361faf35ac68227f31c46deb0754c5e3868ccc4da1d8052c139",
+  "tests": "9 integrated and 7 original native tests; two complete fictional CLI review revisions; deterministic source rebuild.",
+  "coverage": "Passive local documentary assessment case review: pinned declared observation versions, original typed findings, explicit revision-bound disposition, redacted JSON/CSV/HTML bundles and exact byte verification. Fictional owner-controlled editorial example, no device probing, credentials or network operations.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1e7adc3e70ef70bb0c8cbada4863e709c0b20eb4",
+  "archive_bytes": 31422,
+  "manifest_entries": 27,
+  "independent_review": "PASS",
+  "download": "https://raw.githubusercontent.com/mitty93-lang/SENTINEL/1e7adc3e70ef70bb0c8cbada4863e709c0b20eb4/releases/SEN-AUDIT-001/SENTINEL-Documentary-Assessment-Desk-v0.2.0.zip",
+  "prior_version": {
+    "version": "0.1.0",
+    "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/654749f5086ca11c3af120e0a02379982895a590/releases/SEN-AUDIT-001/SENTINEL-SEN-AUDIT-001-v0.1.0.zip",
+    "sha256": "c503d8cb377ab6baea97854c14c2553cc1d93069ddb953933bf59083673145a7"
+  },
+  "credit": "Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC"
+}
