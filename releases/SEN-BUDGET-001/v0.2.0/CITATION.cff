@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: SENTINEL Editorial Capacity Studio - Classroom Token Worksheet
+version: 0.2.0
+message: Cite the original developer when using this software.
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license: LicenseRef-NULLIFY-Attribution-1.0
