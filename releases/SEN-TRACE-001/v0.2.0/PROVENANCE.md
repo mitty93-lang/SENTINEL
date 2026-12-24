@@ -1,0 +1,2 @@
+SEN-TRACE-001 / SEN-CY-22-02. Original pinned canonical artifact 2a4d8e553d6d6f9060cf333a1ea173edd1bc327f; Git blob c2c8e0e57354e6061e143bbaff5bd3d5b54f54a1; ZIP SHA256 9f3bd0ad3da6b5c598f57e14164a06210217270e5c77b7c3c06867724f29e0fb.
+Original exact nested and extracted source/rights preserved. New local editorial history, version comparison, export and fictional book scenarios are first-party materials. No actual target, personal record, security operation, device, network or credential functionality.

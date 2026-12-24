@@ -1,0 +1,4 @@
+SEN-TRACE-001 v0.1.0
+Nine tests passed from source and the extracted ZIP. The sample yielded three trace links, one requirement with no test, and one test with no requirement. An existing recorded failure was preserved. Tests also cover stable ordering, undeclared and repeated links, spreadsheet formula input, required evidence, both CLI formats, and malformed-input failure without partial output.
+Build with python package.py; check SHA256SUMS and run python -m unittest -q after extraction.
+Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC.
