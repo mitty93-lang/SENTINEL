@@ -1,0 +1,10 @@
+[
+{"kind":"plan","record":{"id":"caption-review","revision":"draft-1","changed_at":"2026-12-01T09:00:00Z","due_at":"2026-12-03T17:00:00Z"}},
+{"kind":"result","record":{"id":"old-pass","plan":"caption-review","revision":"draft-1","observed_at":"2026-12-02T12:00:00Z","outcome":"pass","evidence":"fictional-note-1"}},
+{"kind":"plan","record":{"id":"caption-review","revision":"draft-2","changed_at":"2026-12-04T09:00:00Z","due_at":"2026-12-05T17:00:00Z"}},
+{"kind":"plan","record":{"id":"index-review","revision":"draft-1","changed_at":"2026-12-04T09:00:00Z","due_at":"2026-12-06T17:00:00Z"}},
+{"kind":"result","record":{"id":"caption-late","plan":"caption-review","revision":"draft-2","observed_at":"2026-12-06T12:00:00Z","outcome":"pass","evidence":"fictional-note-2"}},
+{"kind":"result","record":{"id":"index-pass","plan":"index-review","revision":"draft-1","observed_at":"2026-12-06T13:00:00Z","outcome":"pass","evidence":"fictional-note-3"}},
+{"kind":"result","record":{"id":"index-fail","plan":"index-review","revision":"draft-1","observed_at":"2026-12-06T13:00:00Z","outcome":"fail","evidence":"fictional-note-4"}},
+{"kind":"result","record":{"id":"index-corrected","plan":"index-review","revision":"draft-1","observed_at":"2026-12-07T09:00:00Z","outcome":"pass","evidence":"fictional-note-5"}}
+]
