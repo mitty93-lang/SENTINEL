@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: SENTINEL Classroom Editions Studio
+message: Cite the original creators when using this work.
+version: 0.2.0
+authors:
+  - family-names: Rivers
+    given-names: Adam Joseph
+    affiliation: Synthicsoft Labs LLC
+license: LicenseRef-NULLIFY-Attribution-1.0
+repository-code: https://github.com/mitty93-lang/SENTINEL

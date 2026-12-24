@@ -1,0 +1,3 @@
+SENTINEL SEN-KIT-001/SEN-CY-05-04 catalog manifest v0.2.339 commit 9659d0b21e62ea4482e8ed129b020c1e898e5fba; historical artifact 456e3159e7a9b1718b8dae7eeb749c834efe8570, SHA256 bbf514179980c30c152d6d44d51d0f9a6a79ffe9d46abdaf9054a1c40db7e6a2, passive classroom-material reproducibility only. New standalone source independently authored for fixed fictional language worksheet editions, no previous runnable module or source bundled. Canonical attribution license SHA256 fb6091f117c5125fa93ed3e0587e6004db5436f581e15bcb5dfa4f28b4f0aa43.
+
+Revision 2 explicitly rejects invalid packaging names, symlinks, digests, duplicate/incomplete manifests and tampering even when Python asserts are disabled; optimized-mode regressions added.
