@@ -66,3 +66,15 @@ class Tests(unittest.TestCase):
         self.assertEqual(r,verify(ROOT))
         self.assertEqual(r["verified_zips"],len([e for e in CAT["entries"] if e.get("state")=="published_verified"]))
         self.assertIn("Adam Joseph Rivers",c.stderr)
+
+class StudioRegression(unittest.TestCase):
+    def test_distinct_editions_and_raw_pin(self):
+        editions=[e for e in CAT["entries"] if e["id"]=="SEN-KIT-001"]
+        self.assertTrue({"0.1.0","0.2.0"} <= {e["version"] for e in editions})
+        for entry in editions:
+            self.assertTrue(verify_zip(ROOT,entry)[1])
+        current=next(e for e in editions if e["version"]=="0.2.0")
+        for wrong in ("main","a"*40):
+            url=current["package_url"].replace(current["artifact_commit"],wrong)
+            with self.assertRaises(ValueError):
+                verify_zip(ROOT,{**current,"package_url":url})

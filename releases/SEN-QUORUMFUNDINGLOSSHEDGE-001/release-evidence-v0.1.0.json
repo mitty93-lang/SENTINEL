@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSHEDGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSHEDGE-001-v0.1.0.zip",
+  "package_sha256": "1060601273cd4d5e3bbfacf5f39a0d04936f9b3e1f0ea2a18d93a836877e7141",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5f809d47d7e5c85dde0adb188e5a4070a3edb410",
+  "archive_bytes": 129231
+}

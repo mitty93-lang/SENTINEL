@@ -2,7 +2,8 @@
 
 **Start here**
 
-- Latest release: **Editorial Capacity Studio v0.2.0** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/SENTINEL-Editorial-Capacity-Studio-v0.2.0.zip) · [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/v0.2.0/README.md) · [Release receipt](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-BUDGET-001/release-evidence-v0.2.0.json) — standalone fictional classroom token subset enumeration, no optimization or real task assignment.
+- Latest release: **QuorumFundingLossHedge** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSHEDGE-001-v0.1.0.zip)
+- Previous release: **Editorial Capacity Studio v0.2.0** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/SENTINEL-Editorial-Capacity-Studio-v0.2.0.zip) · [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/e354259aba1bad3a109c21a911a8288c8dbf62e7/releases/SEN-BUDGET-001/v0.2.0/README.md) · [Release receipt](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-BUDGET-001/release-evidence-v0.2.0.json) — standalone fictional classroom token subset enumeration, no optimization or real task assignment.
 - Previous release: **Editorial Briefing Studio v0.2.0** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/SENTINEL-Editorial-Briefing-Studio-v0.2.0.zip) · [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/v0.2.0/README.md) · [Release receipt](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-BRIEFPAGE-001/release-evidence-v0.2.0.json) — fictional local document-review briefing, not actual checks.
 - Previous release: **Editorial Follow-up Studio v0.2.0** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/SENTINEL-Editorial-Followup-Studio-v0.2.0.zip) · [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/0a33b26b702a75fbccee65ab603602cfa5816eaa/releases/SEN-RETESTDESK-001/v0.2.0/README.md) · [Release receipt](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-RETESTDESK-001/release-evidence-v0.2.0.json)
 - Previous release: **Editorial Trace Studio v0.2.0** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/v0.2.0) · [Download ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/SENTINEL-Editorial-Trace-Studio-v0.2.0.zip) · [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/013e903762c10dd31c4b0f13dfb316445a87031d/releases/SEN-TRACE-001/v0.2.0/README.md) · [Release receipt](https://github.com/mitty93-lang/SENTINEL/blob/main/releases/SEN-TRACE-001/release-evidence-v0.2.0.json)
@@ -85,7 +86,7 @@
 - Previous release: **WheelClosure** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/v0.2.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29a81ac534d251e29fe19ae972feddc120baeb7f/releases/SEN-WHEELCLOSURE-001/SENTINEL-SEN-WHEELCLOSURE-001-v0.2.0.zip)
 - Previous release: **QuorumBounds** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5291f08d684ea545f33ca2ee9c38d7c03eb5a891/releases/SEN-QUORUMBOUNDS-001/SENTINEL-SEN-QUORUMBOUNDS-001-v0.1.0.zip)
 - Previous release: **PlatformRecheck** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/acaad539935d8f802bd979d75d0c3dd7cf460d91/releases/SEN-PLATFORMRECHECK-001/SENTINEL-SEN-PLATFORMRECHECK-001-v0.1.0.zip)
-- [Current catalogue and coverage](catalogue/manifest-v0.2.339.json) · [Research roadmap](catalogue/market-v1.0.0.json)
+- [Current catalogue v0.2.341](catalogue/manifest-v0.2.341.json) · [Research roadmap](catalogue/market-v1.0.0.json)
 - [Release history](#initial-software-release) · [Release verification](RELEASE-PROCESS.md)
 - [Public failure and correction ledger](FAILURE-LEDGER.md)
 
@@ -885,188 +886,188 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **RecoveryPointTimeline (SEN-OF-11-03) v0.1.0**: Offline UTC review of verified recovery-point chronology, historical gaps and trailing freshness using saved receipts only. [Source](https://github.com/mitty93-lang/SENTINEL/tree/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/69006f31985eaf0e1f7e3eb990b613ac33042352/releases/SEN-RECOVERYPOINTTIMELINE-001/SENTINEL-SEN-RECOVERYPOINTTIMELINE-001-v0.1.0.zip) · SHA-256 `04ffa4fac4d635eccc24164e8c6f8051bd9fd8a25508cc7a2e0d519f1af80f24`.
 
-[Current catalogue v0.2.200](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+[Catalogue snapshot v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **LockSourceReview (SEN-OF-07-02) v0.1.0**: Offline bounded npm lockfile v3 audit of declared HTTPS source host and SHA-512 integrity format; no installations, execution or registry access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/22d35b403fcc52badb5c80b2aa932596572f65bf/releases/SEN-LOCKSOURCEREVIEW-001/SENTINEL-SEN-LOCKSOURCEREVIEW-001-v0.1.0.zip) · SHA-256 `534cbbde7df4a757543d7788fe1206d2be3a59896f47909f8a162ad490926a28`.
 
-[Current catalogue v0.2.201](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+[Catalogue snapshot v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **AsrPolicyReceipt (SEN-OF-12-03) v0.1.0**: Offline declared Windows Defender ASR action receipt comparison with validation of parallel arrays; no live endpoint or policy changes. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a89314a069c790c5fe0bc922f55a5c843aa33e6d/releases/SEN-ASRPOLICYRECEIPT-001/SENTINEL-SEN-ASRPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `2d23ab58d453df095fba25d521f84ddd9d22ae30f3ece58095f6008308894b2c`.
 
-[Current catalogue v0.2.202](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+[Catalogue snapshot v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **AssetIntegrityReview (SEN-OF-08-01) v0.1.0**: Offline comparison of local asset bytes to one canonical SRI token; no execution, network, CORS or runtime assessment. [Source](https://github.com/mitty93-lang/SENTINEL/tree/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/50aeade22846215b1987b17f7656a3e64db1f8dc/releases/SEN-ASSETINTEGRITYREVIEW-001/SENTINEL-SEN-ASSETINTEGRITYREVIEW-001-v0.1.0.zip) · SHA-256 `76fffd051354e0ead037f67dd63a0677be747cd697933797eb92b013c615c42e`.
 
-[Current catalogue v0.2.203](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+[Catalogue snapshot v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **BucketGuardReceipt (SEN-OF-11-01) v0.1.0**: Offline reconciliation of S3 public access block receipt flags at declared account and bucket layers, separating unknown from disabled without live cloud access. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a3230bd185dd5be7ab2b65cda45a97c4d0b39918/releases/SEN-BUCKETGUARDRECEIPT-001/SENTINEL-SEN-BUCKETGUARDRECEIPT-001-v0.1.0.zip) · SHA-256 `eb9a6d59ff909513cefa4e0efae45eb6552f4e8e654f5fc1f1d4ef88f3e4d446`.
 
-[Current catalogue v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
+[Catalogue snapshot v0.2.204](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.204.json)
 
 - **EvidenceQuorum Local Revision Check (SEN-EVIDENCEBYTES-001) v0.1.0**. Offline review plus verification of explicitly mapped local artifact revisions. [Source](https://github.com/mitty93-lang/SENTINEL/tree/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/0d87c9a8e12456bd831fb56a699f13bf7788c1be/releases/SEN-EVIDENCEBYTES-001/SENTINEL-SEN-EVIDENCEBYTES-001-v0.1.0.zip) · [Receipt](releases/SEN-EVIDENCEBYTES-001/release-evidence-v0.1.0.json) · [Catalogue](catalogue/manifest-v0.2.205.json).
 
 - **AtsDeclarationReview (SEN-OF-13-02) v0.1.0**: Offline Info.plist ATS declaration review for opted-in relaxation flags and exception count, no endpoint or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a039b5bc53b35ac5f2436131fd5d7d4721ea3a63/releases/SEN-ATSDECLARATIONREVIEW-001/SENTINEL-SEN-ATSDECLARATIONREVIEW-001-v0.1.0.zip) · SHA-256 `d871efe0af35db8a7ac38f87ccc0089938b7f1b1d9dc039233b862ac025f0a13`.
 
-[Current catalogue v0.2.206](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.206.json)
+[Catalogue snapshot v0.2.206](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.206.json)
 
 - **AuditPolicyCsvReceipt (SEN-OF-12-03) v0.1.0**: Offline policy evidence check of Windows System audit CSV declaration values, no policy changes or device interaction. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a7097efa523d5244b0b4c567cda35d27d830bcd9/releases/SEN-AUDITPOLICYCSVRECEIPT-001/SENTINEL-SEN-AUDITPOLICYCSVRECEIPT-001-v0.1.0.zip) · SHA-256 `d617e3f1d147aae38cb8f33fe141f8fce304116c6540937876bcc610c1a1fcb1`.
 
-[Current catalogue v0.2.207](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.207.json)
+[Catalogue snapshot v0.2.207](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.207.json)
 
 - **QuorumZoneReview (SEN-OF-11-03) v0.1.0**: Offline review of declared voting-group majority with healthy voting members by zone and exact per-zone loss counts; no cluster access, simulation of attack, or remote actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cd50cc12b0269b77e6f3b25ec6f950f3c4f16e7f/releases/SEN-QUORUMZONEREVIEW-001/SENTINEL-SEN-QUORUMZONEREVIEW-001-v0.1.0.zip) · SHA-256 `38c2c5d0bc9f473d26f179203f62312fb671d17d39dccffff765c66dfe8ab121`.
 
-[Current catalogue v0.2.208](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.208.json)
+[Catalogue snapshot v0.2.208](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.208.json)
 
 - **BackupScopeReceipt (SEN-OF-13-01) v0.1.0**: Offline explicit path exclusion reconciliation for Android 12+ cloud backup and device-transfer rules supplied as XML; no app, device or network access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fb15100eb2230e6431ad3cae29f97e171022f914/releases/SEN-BACKUPSCOPERECEIPT-001/SENTINEL-SEN-BACKUPSCOPERECEIPT-001-v0.1.0.zip) · SHA-256 `031b83a4f741cc07bd778ade1b03d7836f9e1e9fa2c2108af2508ba666b1b8d9`.
 
-[Current catalogue v0.2.209](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.209.json)
+[Catalogue snapshot v0.2.209](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.209.json)
 
 - **RestatementReceipt (SEN-OF-18-02) v0.1.0**: Offline review of declared public reporting corrections against independent dated aggregate receipts; no technical records, target data, publication actions, or offensive functions. Existing public accountability coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f8298a348f8580a9fc03721b19fa7db1c548cc55/releases/SEN-RESTATEMENTRECEIPT-001/SENTINEL-SEN-RESTATEMENTRECEIPT-001-v0.1.0.zip) · SHA-256 `462e4ad480a9b5311bad7af59b2bfa0fb7360b8f8511d4e33576f507a9afecd0`.
 
-[Current catalogue v0.2.210](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.210.json)
+[Catalogue snapshot v0.2.210](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.210.json)
 
 - **ArchiveReadinessWindow (SEN-OF-14-03) v0.1.0**: Offline independent documentary readability support windows and exact day-gap reconciliation for encrypted archive retention cohorts. Handles no cryptographic material and takes no system action. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/3152e0f769d8a6f3fc3172feb9c41ec67aaff545/releases/SEN-ARCHIVEREADINESSWINDOW-001/SENTINEL-SEN-ARCHIVEREADINESSWINDOW-001-v0.1.0.zip) · SHA-256 `4a912b097668c599ada76be142cc1faf439a7fe1f550ae69c59c6a6d2feb17b2`.
 
-[Current catalogue v0.2.211](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.211.json)
+[Catalogue snapshot v0.2.211](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.211.json)
 
 - **LatencyBucketReceipt (SEN-OF-19-03) v0.1.0**: Offline bounded cumulative histogram evidence for service latency thresholds; no metric scraping, live target access or detection bypass. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/febfa74a412c47818ca13221c761643f8bf1390d/releases/SEN-LATENCYBUCKETRECEIPT-001/SENTINEL-SEN-LATENCYBUCKETRECEIPT-001-v0.1.0.zip) · SHA-256 `15dbee89c070b6a30347e69ba6640d8b790c76bca26904269dece728dcd34f78`.
 
-[Current catalogue v0.2.212](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.212.json)
+[Catalogue snapshot v0.2.212](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.212.json)
 
 - **FirmwareFloorReceipt (SEN-OF-12-02) v0.1.0**: Offline review of saved active and recovery firmware security-counter floor evidence; no firmware or device interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f3c91018f398a7560660e6258773a1f0b02e4a80/releases/SEN-FIRMWAREFLOORRECEIPT-001/SENTINEL-SEN-FIRMWAREFLOORRECEIPT-001-v0.1.0.zip) · SHA-256 `185dde53230bd1f16b3ceb003987cbfc6f1b6bae5769b77af83b503aeeca05db`.
 
-[Current catalogue v0.2.213](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.213.json)
+[Catalogue snapshot v0.2.213](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.213.json)
 
 - **DirectoryStewardReceipt (SEN-OF-10-02) v0.1.0**: Offline review of directory group stewardship continuity and independent approval from saved pseudonymous records; no directory or account access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a8bb85b8a32c06dc2ab13508f33a32f4dc97a1b5/releases/SEN-DIRECTORYSTEWARDRECEIPT-001/SENTINEL-SEN-DIRECTORYSTEWARDRECEIPT-001-v0.1.0.zip) · SHA-256 `46caadc2e23dbf9d64adeace4ad2ce0d6938fb02bfafbf6c2b4980701a050eec`.
 
-[Current catalogue v0.2.214](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.214.json)
+[Catalogue snapshot v0.2.214](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.214.json)
 
 - **DepDeclarationDelta (SEN-OF-07-02) v0.1.0**: Offline comparison of dependency license declarations and exact version-bound review receipts from saved inventories; no code or binary inspection, network or target activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5436d20dbeeda37c3dde7406a5b62cfbcdd3e5ff/releases/SEN-DEPDECLARATIONDELTA-001/SENTINEL-SEN-DEPDECLARATIONDELTA-001-v0.1.0.zip) · SHA-256 `4f0cae18e817623844825b9b8d8f872b06c79d137e483afd8b3e9f74667ab2ba`.
 
-[Current catalogue v0.2.215](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.215.json)
+[Catalogue snapshot v0.2.215](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.215.json)
 
 - **AwarenessPairReport (SEN-OF-16-02) v0.1.0**: Offline matched before-and-after aggregate quiz review and attrition reporting for a discussion-only awareness exercise. No exercise automation, messaging or technical target data. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fd2b608140417011b313f13e58696a573f5516c6/releases/SEN-AWARENESSPAIRREPORT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fd2b608140417011b313f13e58696a573f5516c6/releases/SEN-AWARENESSPAIRREPORT-001/SENTINEL-SEN-AWARENESSPAIRREPORT-001-v0.1.0.zip) · SHA-256 `ee47cfed17b7cd8b209df26a0c4dcd0c5ab2cc56d5d3ebe2abafefee87770409`.
 
-[Current catalogue v0.2.216](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.216.json)
+[Catalogue snapshot v0.2.216](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.216.json)
 
 - **PolicyApprovalSpan (SEN-CY-10-01) v0.1.0**: Offline administrative policy release approval continuity and internal calendar gaps; no access rules, credentials, devices or account actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fa592182ca56af9be9e947c8931efd16218ccdc0/releases/SEN-POLICYAPPROVALSPAN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fa592182ca56af9be9e947c8931efd16218ccdc0/releases/SEN-POLICYAPPROVALSPAN-001/SENTINEL-SEN-POLICYAPPROVALSPAN-001-v0.1.0.zip) · SHA-256 `e46fb48a76a7c6383bfcb261fd84fbd69512778afb9aaffa478fc7026ba452ba`.
 
-[Current catalogue v0.2.217](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.217.json)
+[Catalogue snapshot v0.2.217](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.217.json)
 
 - **TrailPosturePacket (SEN-OF-11-01) v0.1.0**: Offline redacted CloudTrail configuration and status evidence reconciliation with independent staleness and missing handling, no cloud or log-file access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/f7df792a1df930f2ba160ecd5e3752cdedf654f0/releases/SEN-TRAILPOSTUREPACKET-001/SENTINEL-SEN-TRAILPOSTUREPACKET-001-v0.1.0.zip) · SHA-256 `d4c510ab0ec763117cc984f2ce0a5d98d81c2d3763ffb5e05a47a9350f09f0cb`.
 
-[Current catalogue v0.2.218](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.218.json)
+[Catalogue snapshot v0.2.218](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.218.json)
 
 - **OpenApiOperationContinuity (SEN-OF-08-02) v0.1.0**: Offline OpenAPI 3.1 contract operation identifier lifecycle review from local specifications, no requests or external reference resolution. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/fc0d2c4ed19d84583270964914ed0a2349b746b2/releases/SEN-OPENAPIOPERATIONCONTINUITY-001/SENTINEL-SEN-OPENAPIOPERATIONCONTINUITY-001-v0.1.0.zip) · SHA-256 `8d591604c85cd8fe2e6106841474d574027ee3869f85323f9a75b46a0cb3e14b`.
 
-[Current catalogue v0.2.219](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.219.json)
+[Catalogue snapshot v0.2.219](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.219.json)
 
 - **ChunkDigestReceipt (SEN-OF-14-01) v0.1.0**: Offline SHA-2 byte-chunk vector and expected digest reconciliation for local test handoffs; no keys, signing, or system access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6307e9dc77b38b594e9763b2cb2b4462e6e29b9/releases/SEN-CHUNKDIGESTRECEIPT-001/SENTINEL-SEN-CHUNKDIGESTRECEIPT-001-v0.1.0.zip) · SHA-256 `8b162d190afec27815c27483c6e778b1bc87ac4c40a884685b6d6c5febcbd049`.
 
-[Current catalogue v0.2.220](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.220.json)
+[Catalogue snapshot v0.2.220](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.220.json)
 
 - **VolumeProtectionReceipt (SEN-OF-12-03) v0.1.0**: Offline redacted BitLocker status evidence review distinguishing completed encryption from enabled protection and missing declarations. No account, device, key or protector handling. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/9127844c80ec0c07266814ce2710ddc0659675dd/releases/SEN-VOLUMEPROTECTIONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/9127844c80ec0c07266814ce2710ddc0659675dd/releases/SEN-VOLUMEPROTECTIONRECEIPT-001/SENTINEL-SEN-VOLUMEPROTECTIONRECEIPT-001-v0.1.0.zip) · SHA-256 `86655df4c5368007c08144d55669a7e0917a741067ffb9cf9c18e69dca1c3fa2`.
 
-[Current catalogue v0.2.221](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.221.json)
+[Catalogue snapshot v0.2.221](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.221.json)
 
 - **AppGroupDeclaration (SEN-OF-13-02) v0.1.0**: Offline literal App Groups entitlement declaration comparison against explicit local policy per component, no package signing, provisioning, or device actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/39cdc7845d15326ebd2f8603e9ff0b49859c09da/releases/SEN-APPGROUPDECLARATION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/39cdc7845d15326ebd2f8603e9ff0b49859c09da/releases/SEN-APPGROUPDECLARATION-001/SENTINEL-SEN-APPGROUPDECLARATION-001-v0.1.0.zip) · SHA-256 `a0fe0d8d449d1789fb323cbbe17ce5bdce7ddb30520112fd2255d96bbed0333b`.
 
-[Current catalogue v0.2.222](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.222.json)
+[Catalogue snapshot v0.2.222](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.222.json)
 
 - **RoundedShareAudit (SEN-OF-18-01) v0.1.0**: Offline exact integer feasibility audit for published rounded aggregate market percentages; no vendor or offensive records. Existing aggregate methodology coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b1de6f45eb7a06f0cf0f0fccb1c1f71a9c6c56c6/releases/SEN-ROUNDEDSHAREAUDIT-001/SENTINEL-SEN-ROUNDEDSHAREAUDIT-001-v0.1.0.zip) · SHA-256 `349bf76a4e76eada57cad950cd5f782310d258eaa92892e51ad3ef02a68356ef`.
 
-[Current catalogue v0.2.223](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.223.json)
+[Catalogue snapshot v0.2.223](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.223.json)
 
 - **DeliveryBatchWindow (SEN-OF-19-03) v0.1.0**: Offline reconciliation of declared aggregate evidence delivery cadence against supplied timestamps; no events, collector access, bypass or detection rules. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c6655237b3d7dc10886ac3140dd59fcfcfdd33a9/releases/SEN-DELIVERYBATCHWINDOW-001/SENTINEL-SEN-DELIVERYBATCHWINDOW-001-v0.1.0.zip) · SHA-256 `6403d8723b26b28b9246267e907d43a70561a0f2b2d2c22c8488ecb7da3a78da`.
 
-[Current catalogue v0.2.224](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.224.json)
+[Catalogue snapshot v0.2.224](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.224.json)
 
 - **DisruptionFloorReview (SEN-OF-11-02) v0.1.0**: Offline proposed Kubernetes disruption-budget rounding and minimum healthy floor review from supplied replica declarations only. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6bbd80ffb8c5289928a1c2857b36fec63fde2d0f/releases/SEN-DISRUPTIONFLOORREVIEW-001/SENTINEL-SEN-DISRUPTIONFLOORREVIEW-001-v0.1.0.zip) · SHA-256 `3d0ca39a729d66f985fc6ae98a287481a9ab7156b11e0735d4cac0580ee63df4`.
 
-[Current catalogue v0.2.225](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.225.json)
+[Catalogue snapshot v0.2.225](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.225.json)
 
 - **JoinerApprovalWindow (SEN-OF-10-01) v0.1.0**: Offline onboarding request, independent approval, eligibility and activation receipt chronology using opaque local labels; no account, entitlement or credential interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/a293a52285be08533e8f31afe7585df50e0f7b0a/releases/SEN-JOINERAPPROVALWINDOW-001/SENTINEL-SEN-JOINERAPPROVALWINDOW-001-v0.1.0.zip) · SHA-256 `da4e034e80acbaf46e40fd20c5dae794cc92af647c5df98e438fd8096ceb442c`.
 
-[Current catalogue v0.2.226](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.226.json)
+[Catalogue snapshot v0.2.226](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.226.json)
 
 - **LotSampleConfidence (SEN-OF-12-01) v0.1.0**: Offline exact without-replacement receiving-lot sampling model, given assumed detectable defects. No device actions or actual defect certification. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/56c986e8704333b301900c7c03c92029b6fc5866/releases/SEN-LOTSAMPLECONFIDENCE-001/SENTINEL-SEN-LOTSAMPLECONFIDENCE-001-v0.1.0.zip) · SHA-256 `03291d5f9098c8ac2feba9ae5c015e36b2090759d8ca69274cd53b02774b0f43`.
 
-[Current catalogue v0.2.227](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.227.json)
+[Catalogue snapshot v0.2.227](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.227.json)
 
 - **PermissionBandReceipt (SEN-OF-13-01) v0.1.0**: Offline merged Android manifest permission declaration/API-band parity against local explicit policy, no runtime grants or device operations. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c89717cb72f8991fffa35be7369b91fc695e3630/releases/SEN-PERMISSIONBANDRECEIPT-001/SENTINEL-SEN-PERMISSIONBANDRECEIPT-001-v0.1.0.zip) · SHA-256 `3eba597748c6493bcd1427643fbfc10d8ce37602bf42904a1ecabc1efeb8d48c`.
 
-[Current catalogue v0.2.228](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.228.json)
+[Catalogue snapshot v0.2.228](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.228.json)
 
 - **SuppressionGuard (SEN-OF-18-02) v0.1.0**: Offline pre-publication aggregate table suppression inference risk review; reports counts only, with no operational or identifying records. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/da86274734a7bd153c40eb9089d37aac6cfadd14/releases/SEN-SUPPRESSIONGUARD-001/SENTINEL-SEN-SUPPRESSIONGUARD-001-v0.1.0.zip) · SHA-256 `bd184d7b74261f6ee39c4c06c0d2e9dd8a9b2e9c160848fb1a0f9cbdfa53c4d1`.
 
-[Current catalogue v0.2.229](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.229.json)
+[Catalogue snapshot v0.2.229](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.229.json)
 
 - **CertificateNameReceipt (SEN-OF-14-02) v0.1.0**: Offline exact literal DNS declaration inventory comparison from saved approved and observed certificate evidence; no endpoint access, trust evaluation or key handling. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/72f38d4ccfb807843d6ccac5e77e22bb29ed2c67/releases/SEN-CERTIFICATENAMERECEIPT-001/SENTINEL-SEN-CERTIFICATENAMERECEIPT-001-v0.1.0.zip) · SHA-256 `4b5f35525c0d046c4dcf370e3d085aedcb70d4a617e3c93a9193496590d450cd`.
 
-[Current catalogue v0.2.230](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.230.json)
+[Catalogue snapshot v0.2.230](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.230.json)
 
 - **CaseAckWindow (SEN-OF-03-03) v0.1.0**: Offline acknowledgment timing and overdue review from opaque administrative records only; no technical findings, targets, recipients or communication. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/b44271757a2d86f522d351fef5f2be3c5a581552/releases/SEN-CASEACKWINDOW-001/SENTINEL-SEN-CASEACKWINDOW-001-v0.1.0.zip) · SHA-256 `ae3f509fd502c60ff1e343beba14eeeae5ed8a8b4689ee8642ddcdab478c228d`.
 
-[Current catalogue v0.2.231](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.231.json)
+[Catalogue snapshot v0.2.231](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.231.json)
 
 - **WheelTagReceipt (SEN-OF-07-02) v0.1.0**: Offline wheel filename compatibility matrix and exact distribution/version authoring evidence; no wheel inspection or installation, target or network activity. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c702d67b2a95ffa0ddba7c66c872f5b2414ab4ac/releases/SEN-WHEELTAGRECEIPT-001/SENTINEL-SEN-WHEELTAGRECEIPT-001-v0.1.0.zip) · SHA-256 `01aa5de534fddd4c6f435c150421cda9a64ecd30a9deb12fa36e48ecabaa55b0`.
 
-[Current catalogue v0.2.232](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.232.json)
+[Catalogue snapshot v0.2.232](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.232.json)
 
 - **FormLabelReceipt (SEN-OF-08-01) v0.1.0**: Offline static HTML explicit form-control label review, no rendering, input submission, security probing or network use. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/77923291045da474ede48eb7e9e1257e4011713a/releases/SEN-FORMLABELRECEIPT-001/SENTINEL-SEN-FORMLABELRECEIPT-001-v0.1.0.zip) · SHA-256 `813901781a5f7c5beb5ab1f1707cd630183a5e11ced6d0347604014ad8365f83`.
 
-[Current catalogue v0.2.233](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.233.json)
+[Catalogue snapshot v0.2.233](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.233.json)
 
 - **QuorumDelta v0.1.0**. Compare readiness changes in supplied offline evidence summaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/29512db48ce4628b0a2cbd9b508a1d319d78acc7/releases/SEN-QUORUMDELTA-001/SENTINEL-SEN-QUORUMDELTA-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMDELTA-001/release-evidence-v0.1.0.json).
 
 - **VaultRetentionReceipt (SEN-OF-11-01) v0.1.0**: Offline AWS Backup vault-lock and retention declaration review against explicit policy, no vault reads beyond supplied redacted records or cloud actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/c0e89787886165cc1a7e28212650171170fdc96a/releases/SEN-VAULTRETENTIONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/c0e89787886165cc1a7e28212650171170fdc96a/releases/SEN-VAULTRETENTIONRECEIPT-001/SENTINEL-SEN-VAULTRETENTIONRECEIPT-001-v0.1.0.zip) · SHA-256 `d4f4f97d03c20c12b64d0a0666d923e09bb292e95d0214686923d76d5dc435e2`.
 
-[Current catalogue v0.2.235](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.235.json)
+[Catalogue snapshot v0.2.235](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.235.json)
 
 - **TransportDeclarationReceipt (SEN-OF-08-01) v0.1.0**: Offline saved transport header declarative parity against supplied local policy; no endpoint, URL, network, target or browser interaction. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/37e97fe1969a2753eced620d7dcd68dadacdcdda/releases/SEN-TRANSPORTDECLARATIONRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/37e97fe1969a2753eced620d7dcd68dadacdcdda/releases/SEN-TRANSPORTDECLARATIONRECEIPT-001/SENTINEL-SEN-TRANSPORTDECLARATIONRECEIPT-001-v0.1.0.zip) · SHA-256 `63585dd2650622575957e2e43f0e0416fa80ac3ab470b8728f6a4823fbb79b3b`.
 
-[Current catalogue v0.2.236](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.236.json)
+[Catalogue snapshot v0.2.236](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.236.json)
 
 - **SessionBoundReceipt (SEN-CY-10-01) v0.1.0**: Offline saved administrative session duration and reauthentication declaration parity; no live application, accounts, session material or credentials. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/76a1397bfa9387c0dd7fa1d617b7b16179893c95/releases/SEN-SESSIONBOUNDRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/76a1397bfa9387c0dd7fa1d617b7b16179893c95/releases/SEN-SESSIONBOUNDRECEIPT-001/SENTINEL-SEN-SESSIONBOUNDRECEIPT-001-v0.1.0.zip) · SHA-256 `ffebdaf4ca6c37d7d05aaaf3c6268588c6c526a1a3e90addd7ddfb68fe7bd87b`.
 
-[Current catalogue v0.2.237](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.237.json)
+[Catalogue snapshot v0.2.237](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.237.json)
 
 - **LayerBudgetReceipt (SEN-OF-11-02) v0.1.0**: Offline OCI saved layer descriptor deduplicated byte-budget checks per image and union; no artifact access, decompression or targets. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d/releases/SEN-LAYERBUDGETRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/6c68cf0c3819ceb7c8c16abe0313c3dbeafa6c5d/releases/SEN-LAYERBUDGETRECEIPT-001/SENTINEL-SEN-LAYERBUDGETRECEIPT-001-v0.1.0.zip) · SHA-256 `ffdb04e565c59be73359e661ed646fb0b3c58a4cdbf2fedcaa40ec5ce7895c1a`.
 
-[Current catalogue v0.2.238](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.238.json)
+[Catalogue snapshot v0.2.238](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.238.json)
 
 - **CohortPrerequisiteReceipt (SEN-OF-05-02) v0.1.0**: Offline aggregate training administration checks for prerequisite receipt chronology and catalogue cycles; no lab, exercise, targeting or course contents. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/46b6855efc08126fdb0d98f1e3da5b0677337408/releases/SEN-COHORTPREREQUISITERECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/46b6855efc08126fdb0d98f1e3da5b0677337408/releases/SEN-COHORTPREREQUISITERECEIPT-001/SENTINEL-SEN-COHORTPREREQUISITERECEIPT-001-v0.1.0.zip) · SHA-256 `f319727dc70094834df4a95863ae612813783a2ed42925a0a5f8829c58954f12`.
 
-[Current catalogue v0.2.239](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.239.json)
+[Catalogue snapshot v0.2.239](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.239.json)
 
 - **BootQueryReceipt (SEN-OF-12-03) v0.1.0**: Offline saved Secure Boot query receipt classification and freshness against an opaque required roster; no Windows, firmware or target access. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8fe5c96e3d255a4457517cf7dc9705d09d147d31/releases/SEN-BOOTQUERYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8fe5c96e3d255a4457517cf7dc9705d09d147d31/releases/SEN-BOOTQUERYRECEIPT-001/SENTINEL-SEN-BOOTQUERYRECEIPT-001-v0.1.0.zip) · SHA-256 `1dd8900973219950c3bf836ea0f1d2817d0e264f0fad87da4fa836bb42458331`.
 
-[Current catalogue v0.2.240](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.240.json)
+[Catalogue snapshot v0.2.240](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.240.json)
 
 - **CachePolicyReceipt (SEN-OF-08-01) v0.1.0**: Offline saved Cache-Control field comparison with explicit private-response storage policy only, no requests, targets, credentials or security probes. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/cc0d446925b87a784745bfd0b55b5e864c1a230d/releases/SEN-CACHEPOLICYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cc0d446925b87a784745bfd0b55b5e864c1a230d/releases/SEN-CACHEPOLICYRECEIPT-001/SENTINEL-SEN-CACHEPOLICYRECEIPT-001-v0.1.0.zip) · SHA-256 `ac6050bd9366a047059e8aaef4dc192a77c1ea2b68b64fdb774155c7da22fa79`.
 
-[Current catalogue v0.2.241](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.241.json)
+[Catalogue snapshot v0.2.241](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.241.json)
 
 - **MemoryIntegrityReceipt (SEN-OF-12-03) v0.1.0**: Offline redacted Windows Device Guard configuration versus running evidence review for Memory Integrity, no device, live system or policy change. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9/releases/SEN-MEMORYINTEGRITYRECEIPT-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8e4f287761d8cb5a6f9d4dbe1f9be63ee400e6a9/releases/SEN-MEMORYINTEGRITYRECEIPT-001/SENTINEL-SEN-MEMORYINTEGRITYRECEIPT-001-v0.1.0.zip) · SHA-256 `193b4b49c43ca4247c37e8408590b8c683a00e59d63ecc687b9488526606d298`.
 
-[Current catalogue v0.2.242](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.242.json)
+[Catalogue snapshot v0.2.242](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.242.json)
 
 - **QuorumTransition v0.1.0**. Report transitions across supplied offline readiness snapshots. [Source](https://github.com/mitty93-lang/SENTINEL/tree/8b05c5d14620c7c4efd48d8890521bde2e372699/releases/SEN-QUORUMTRANSITION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/8b05c5d14620c7c4efd48d8890521bde2e372699/releases/SEN-QUORUMTRANSITION-001/SENTINEL-SEN-QUORUMTRANSITION-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMTRANSITION-001/release-evidence-v0.1.0.json).
 
 - **RestoreAppointmentReview (SEN-OF-11-03) v0.1.0**: Offline documentary restore-tabletop planning from two saved availability calendars. No booking, restore execution, target access or third-party actions. Existing coverage extension. [Source](https://github.com/mitty93-lang/SENTINEL/tree/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/bdff3cbe779493f355f761e3f6f2170413b81b01/releases/SEN-RESTOREAPPOINTMENTREVIEW-001/SENTINEL-SEN-RESTOREAPPOINTMENTREVIEW-001-v0.1.0.zip) · SHA-256 `b48beee691fc9659c166f28de9185c161c3f37d6fe34839206c9f7d00b79f9d8`.
 
-[Current catalogue v0.2.244](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.244.json)
+[Catalogue snapshot v0.2.244](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.244.json)
 
 - **QuorumStreak v0.1.0**. Measure consecutive quorum readiness in supplied offline evidence summaries. [Source](https://github.com/mitty93-lang/SENTINEL/tree/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/89b857e4f26086f16d5b7e7cfb675b5e9d40483f/releases/SEN-QUORUMSTREAK-001/SENTINEL-SEN-QUORUMSTREAK-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMSTREAK-001/release-evidence-v0.1.0.json).
 
 - **SQLiteRestoreQualification (SEN-OF-11-03) v0.1.0**: Bounded offline owner-pinned SQLite recovery: exact isolated non-overwriting copy, native integrity and independent record verification with public USGS data imported into SQLite. No live system or service qualification. [Source](https://github.com/mitty93-lang/SENTINEL/tree/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/e27a23855bb2b07d6a95e8b99f122df8b5956620/releases/SEN-SQLITERESTOREQUALIFICATION-001/SENTINEL-SEN-SQLITERESTOREQUALIFICATION-001-v0.1.0.zip) · SHA-256 `bf835f569a07d9ed2e267325271a7d705c4930457919eb5081889b6064e727f9`.
 - **SQLiteRestorePairCheck (SEN-OF-11-03) v0.1.0**: Check whether an independently pinned saved SQLite copy contains the expected observation-to-station links. Separates missing records, wrong links and orphan observations. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1fc95aa6e1424e85ed866d0d28f5d893daa74ed0/releases/SEN-SQLITERESTOREPAIRCHECK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1fc95aa6e1424e85ed866d0d28f5d893daa74ed0/releases/SEN-SQLITERESTOREPAIRCHECK-001/SENTINEL-SEN-SQLITERESTOREPAIRCHECK-001-v0.1.0.zip)
 
-[Current catalogue v0.2.246](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.246.json)
+[Catalogue snapshot v0.2.246](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.246.json)
 
 - **PlatformDossierOffline (SEN-OF-12-03) v0.1.0**: Integrated, externally hash-pinned and owner-routed assessment of one saved Windows posture snapshot, with Secure Boot, Device Guard, per-volume BitLocker and System audit evidence. Schema-representative fixtures only; native acquisition excluded. [Source](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip) · SHA-256 `f4b4a93c24a728dc5222b4817f3a77bf375a6f7efaeb933a54d144d79b73ef64`.
 
-[Current catalogue v0.2.247](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.250.json)
+[Catalogue snapshot v0.2.250](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.250.json)
 
 - **PlatformDossierOffline** · [Source and quick start](https://github.com/mitty93-lang/SENTINEL/tree/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/183c12bcc6568a27c5c381611b34babe8f47a85c/releases/SEN-PLATFORMDOSSIEROFFLINE-001/SENTINEL-SEN-PLATFORMDOSSIEROFFLINE-001-v0.1.0.zip)
 
@@ -1228,4 +1229,6 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **Classroom Editions Studio v0.2.0** (SEN-KIT-001 / SEN-CY-05-04): sealed fictional language exercise editions, separate learner and teacher packets, and exact local restore. [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/SENTINEL-Classroom-Editions-Studio-v0.2.0.zip) · [Receipt](releases/SEN-KIT-001/release-evidence-v0.2.0.json).
 
-[Current catalogue v0.2.340](catalogue/manifest-v0.2.340.json)
+[Catalogue snapshot v0.2.341](catalogue/manifest-v0.2.341.json)
+
+- **QuorumFundingLossHedge v0.1.0**. Choose a single capacity plan minimizing worst-case cost across two price quotes while meeting an exact success target for offline evidence review rounds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/5f809d47d7e5c85dde0adb188e5a4070a3edb410/releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSHEDGE-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMFUNDINGLOSSHEDGE-001/release-evidence-v0.1.0.json).
