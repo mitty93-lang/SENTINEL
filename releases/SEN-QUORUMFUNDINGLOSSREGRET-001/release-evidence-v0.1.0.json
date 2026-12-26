@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSREGRET-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize the largest extra cost relative to each quote’s own optimal capacity plan for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/02c1021576a97458506faa0b0cd34c0b31ee60c7/releases/SEN-QUORUMFUNDINGLOSSREGRET-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/02c1021576a97458506faa0b0cd34c0b31ee60c7/releases/SEN-QUORUMFUNDINGLOSSREGRET-001/SENTINEL-SEN-QUORUMFUNDINGLOSSREGRET-001-v0.1.0.zip",
+  "package_sha256": "c1518bc0fd6d0f1ac28e0e4f50fa1f9dfeff3ce2cae0df5ae20b398518fec045",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize the largest extra cost relative to each quote’s own optimal capacity plan for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "02c1021576a97458506faa0b0cd34c0b31ee60c7",
+  "archive_bytes": 132559
+}
