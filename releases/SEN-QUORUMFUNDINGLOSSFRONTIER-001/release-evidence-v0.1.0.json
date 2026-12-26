@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFRONTIER-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "List every nondominated pair of quote costs with a concrete upgrade plan for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1629ce08b7a6862b4a667752dd685d918fe99c97/releases/SEN-QUORUMFUNDINGLOSSFRONTIER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1629ce08b7a6862b4a667752dd685d918fe99c97/releases/SEN-QUORUMFUNDINGLOSSFRONTIER-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFRONTIER-001-v0.1.0.zip",
+  "package_sha256": "bf668ff8838fbd80eb31b8d28e576492b4a7a639fd4de40664730df80c15b567",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "List every nondominated pair of quote costs with a concrete upgrade plan for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1629ce08b7a6862b4a667752dd685d918fe99c97",
+  "archive_bytes": 139388
+}
