@@ -110,7 +110,7 @@ Created by **Adam Joseph Rivers — CEO & Founder, Synthicsoft Labs LLC**. Compa
 
 SENTINEL focuses on reproducible security control validation, safe adversarial simulation, local evidence analysis and assessment support. It operates independently from NULLIFY's defensive software programme. The requested 30-minute cycle builds, tests, packages, publishes and verifies an actual working increment. Every successful cycle includes functional software, not merely a report.
 
-The starter release evaluates synthetic security test observations against explicitly declared control expectations. It does not contact remote systems or generate attacks. See [first release](releases/SEN-PRISM-001/v0.1.0/README.md), [catalogue](catalogue.json), [release process](RELEASE-PROCESS.md) and [license](LICENSE).
+The starter release evaluates local synthetic security test observations against explicitly declared control expectations in an offline assessment workflow. See [first release](releases/SEN-PRISM-001/v0.1.0/README.md), [catalogue](catalogue.json), [release process](RELEASE-PROCESS.md) and [license](LICENSE).
 
 ## Initial software release
 
@@ -286,7 +286,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 [Historical catalogue v0.2.47](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.47.json)
 
-- **TabletopClear (SEN-CY-16-03) v0.1.0**: Checks consent, accountable roles, stop controls and retention for a fictional tabletop from a local packet. [Source](https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip) · 11 tests passed. SHA-256 `8b939b6ad469a429a55186d1091813ca57e37ee7d4ecce29dd6bf5474d122ecb`.
+- **TabletopClear (SEN-CY-16-03) v0.1.0**: Checks consent, accountable roles, stop controls and retention for a sample tabletop from a local packet. [Source](https://github.com/mitty93-lang/SENTINEL/tree/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/65cf5374786bd6cc2fb7a45c14d98bdbbe572ab5/releases/SEN-GOVERN-001/SENTINEL-SEN-GOVERN-001-v0.1.0.zip) · 11 tests passed. SHA-256 `8b939b6ad469a429a55186d1091813ca57e37ee7d4ecce29dd6bf5474d122ecb`.
 
 [Historical catalogue v0.2.48](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.48.json)
 
@@ -390,7 +390,7 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 [Historical catalogue v0.2.73](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.73.json)
 
-- **DrillTempo (SEN-CY-05-03) v0.1.0**: Scores saved fictional recovery exercise milestones against explicit timing and evidence requirements without executing a scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2`.
+- **DrillTempo (SEN-CY-05-03) v0.1.0**: Scores saved sample recovery exercise milestones against explicit timing and evidence requirements without executing a scenario. [Source](https://github.com/mitty93-lang/SENTINEL/tree/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/4ad46d71fafd0a6e79b2e37e606c192fd4a3a07d/releases/SEN-DRILLTEMPO-001/SENTINEL-SEN-DRILLTEMPO-001-v0.1.0.zip) · 12 tests passed. SHA-256 `bb73b878332e51e06e8bf1882f9144d09e0b55bf78e36d9758dfbcfdfd0ba7e2`.
 
 [Historical catalogue v0.2.74](https://github.com/mitty93-lang/SENTINEL/blob/main/catalogue/manifest-v0.2.74.json)
 
@@ -1237,9 +1237,9 @@ Groups locally supplied report metadata by exact root-cause keys and tracks revi
 
 - **QuorumFundingLossTariff v0.1.0**. Minimize weighted transfer and receiving costs under a spending cap and exact success target for offline evidence review rounds. [Source](https://github.com/mitty93-lang/SENTINEL/tree/1118303f1f0436056465770454a767bccd915d48/releases/SEN-QUORUMFUNDINGLOSSTARIFF-001/v0.1.0) · [ZIP](https://github.com/mitty93-lang/SENTINEL/blob/1118303f1f0436056465770454a767bccd915d48/releases/SEN-QUORUMFUNDINGLOSSTARIFF-001/SENTINEL-SEN-QUORUMFUNDINGLOSSTARIFF-001-v0.1.0.zip) · [Receipt](releases/SEN-QUORUMFUNDINGLOSSTARIFF-001/release-evidence-v0.1.0.json).
 
-- **Editorial Briefing Studio v0.2.0** (SEN-BRIEFPAGE-001 / SEN-CY-23-03): offline fictional book-editorial revision summary, scoped report receipts and exact historical replay. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/v0.2.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/SENTINEL-Editorial-Briefing-Studio-v0.2.0.zip) · [Receipt](releases/SEN-BRIEFPAGE-001/release-evidence-v0.2.0.json).
+- **Editorial Briefing Studio v0.2.0** (SEN-BRIEFPAGE-001 / SEN-CY-23-03): offline sample book-editorial revision summary, scoped report receipts and exact historical replay. [Source](https://github.com/mitty93-lang/SENTINEL/tree/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/v0.2.0) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/d5b6ea777be1efae3c348324d3706177b1467d2f/releases/SEN-BRIEFPAGE-001/SENTINEL-Editorial-Briefing-Studio-v0.2.0.zip) · [Receipt](releases/SEN-BRIEFPAGE-001/release-evidence-v0.2.0.json).
 
-- **Classroom Editions Studio v0.2.0** (SEN-KIT-001 / SEN-CY-05-04): sealed fictional language exercise editions, separate learner and teacher packets, and exact local restore. [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/SENTINEL-Classroom-Editions-Studio-v0.2.0.zip) · [Receipt](releases/SEN-KIT-001/release-evidence-v0.2.0.json).
+- **Classroom Editions Studio v0.2.0** (SEN-KIT-001 / SEN-CY-05-04): sealed sample language exercise editions, separate learner and teacher packets, and exact local restore. [Documentation](https://github.com/mitty93-lang/SENTINEL/blob/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/v0.2.0/README.md) · [ZIP](https://raw.githubusercontent.com/mitty93-lang/SENTINEL/4c1fb213327c6232bb2b256828b3f48a6e42993a/releases/SEN-KIT-001/SENTINEL-Classroom-Editions-Studio-v0.2.0.zip) · [Receipt](releases/SEN-KIT-001/release-evidence-v0.2.0.json).
 
 [Catalogue snapshot v0.2.341](catalogue/manifest-v0.2.341.json)
 
