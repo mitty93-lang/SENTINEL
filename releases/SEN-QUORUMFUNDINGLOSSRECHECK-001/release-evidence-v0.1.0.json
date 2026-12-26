@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSRECHECK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Decide when a second noisy report is worth its fee for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0416325c15e4292dbbf1a135990cad110bbcaa23/releases/SEN-QUORUMFUNDINGLOSSRECHECK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0416325c15e4292dbbf1a135990cad110bbcaa23/releases/SEN-QUORUMFUNDINGLOSSRECHECK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSRECHECK-001-v0.1.0.zip",
+  "package_sha256": "5dc4431aa23deeed594f3dc253b6e65f3f0819c3e4d87b959df341a9a7005f31",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Decide when a second noisy report is worth its fee for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0416325c15e4292dbbf1a135990cad110bbcaa23",
+  "archive_bytes": 252923
+}
