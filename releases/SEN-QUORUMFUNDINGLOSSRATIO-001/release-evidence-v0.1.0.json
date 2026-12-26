@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSRATIO-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize the worst proportional premium over each quote’s individual optimum for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/fb2343ed1f0fa33d90a2c2672e6b328d00c62298/releases/SEN-QUORUMFUNDINGLOSSRATIO-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/fb2343ed1f0fa33d90a2c2672e6b328d00c62298/releases/SEN-QUORUMFUNDINGLOSSRATIO-001/SENTINEL-SEN-QUORUMFUNDINGLOSSRATIO-001-v0.1.0.zip",
+  "package_sha256": "0ac30048ac109d5e968187da242f5994ffb6ad8d95b7b99885f65e0e1c930508",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize the worst proportional premium over each quote’s individual optimum for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "fb2343ed1f0fa33d90a2c2672e6b328d00c62298",
+  "archive_bytes": 135384
+}
