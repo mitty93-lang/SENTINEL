@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSBID-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Decide whether a noisy report is worth its fee before choosing offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5e4854bd99f9ee166f957f99979c8f93d6824f41/releases/SEN-QUORUMFUNDINGLOSSBID-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5e4854bd99f9ee166f957f99979c8f93d6824f41/releases/SEN-QUORUMFUNDINGLOSSBID-001/SENTINEL-SEN-QUORUMFUNDINGLOSSBID-001-v0.1.0.zip",
+  "package_sha256": "f47bda46e03f18a7b9d5c63ed9b78cbf66aa3e9fb8f90f4f91e98783869ec57a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Decide whether a noisy report is worth its fee before choosing offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5e4854bd99f9ee166f957f99979c8f93d6824f41",
+  "archive_bytes": 227664
+}
