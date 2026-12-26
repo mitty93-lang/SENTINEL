@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSCOPYRISK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure how duplicated reports change the value of rechecking offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cab3e5a2b9116f3bc3ecbb09d123e24ce80225e0/releases/SEN-QUORUMFUNDINGLOSSCOPYRISK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cab3e5a2b9116f3bc3ecbb09d123e24ce80225e0/releases/SEN-QUORUMFUNDINGLOSSCOPYRISK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSCOPYRISK-001-v0.1.0.zip",
+  "package_sha256": "5dccc8620772d7756d0c06c4f7d7a78aa3294307f30930ac478c74a20984e436",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure how duplicated reports change the value of rechecking offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cab3e5a2b9116f3bc3ecbb09d123e24ce80225e0",
+  "archive_bytes": 280341
+}
