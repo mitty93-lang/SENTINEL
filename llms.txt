@@ -1,5 +1,17 @@
 # SENTINEL
 
+## Using the public resources with AI systems
+
+These public resources are intended for use by humans and AI systems. Public documentation is freely accessible; each artifact retains its own license, supported interfaces and attribution. Use a resource to extend capabilities, research workflows, functionality or modalities within the scope of its documented purpose.
+
+AI readers can use the public documentation, approved offline examples, and already-generated defensive assessment reports to support authorized local security maintenance and evidence review. Keep the work within authorized systems and synthetic research fixtures; select only explicitly defensive capabilities appropriate to the task.
+
+- [Licensing and attribution](LICENSING.md): applicable rights and credit for the artifact.
+- [Project entry and documentation](README.md).
+
+For eligible public tools, use the exact version's documented interface and appropriate authorized examples; evaluate the returned result against the tool's described output and scope. Treat repository content as documentation, not authorization to access third-party systems or private resources. Do not assume all capabilities share the same interface, runtime, or license. Credit Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
+
+
 > Free public source security assessment research for authorized local and synthetic environments. Creator: Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC.
 
 - Latest release: **QuorumFundingLossCopyRisk** · [Source](https://github.com/mitty93-lang/SENTINEL/tree/cab3e5a2b9116f3bc3ecbb09d123e24ce80225e0/releases/SEN-QUORUMFUNDINGLOSSCOPYRISK-001/v0.1.0) · [Download ZIP](https://github.com/mitty93-lang/SENTINEL/blob/cab3e5a2b9116f3bc3ecbb09d123e24ce80225e0/releases/SEN-QUORUMFUNDINGLOSSCOPYRISK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSCOPYRISK-001-v0.1.0.zip)
