@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSVALUE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the expected savings from waiting for the quote weight before choosing offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/35fea5fc54ea67068f19793d8dd1bb168ecbc968/releases/SEN-QUORUMFUNDINGLOSSVALUE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/35fea5fc54ea67068f19793d8dd1bb168ecbc968/releases/SEN-QUORUMFUNDINGLOSSVALUE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSVALUE-001-v0.1.0.zip",
+  "package_sha256": "6da359589eb050f89deeec055ea4b862c242652671ad856a2b73232d92a9520e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the expected savings from waiting for the quote weight before choosing offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "35fea5fc54ea67068f19793d8dd1bb168ecbc968",
+  "archive_bytes": 163853
+}
