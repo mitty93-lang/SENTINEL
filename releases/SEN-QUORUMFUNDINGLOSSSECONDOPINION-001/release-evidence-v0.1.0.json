@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSECONDOPINION-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Price a second opinion with different accuracy, cost and possible copying for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/35a888a080c39888b4b5326fa6c008667d085112/releases/SEN-QUORUMFUNDINGLOSSSECONDOPINION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/35a888a080c39888b4b5326fa6c008667d085112/releases/SEN-QUORUMFUNDINGLOSSSECONDOPINION-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSECONDOPINION-001-v0.1.0.zip",
+  "package_sha256": "d9557c8940295133a13f8a02b0065dd39c9a45a2ac00305df0e03fc9cd1e3d4a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Price a second opinion with different accuracy, cost and possible copying for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "35a888a080c39888b4b5326fa6c008667d085112",
+  "archive_bytes": 310396
+}
