@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSWEIGHTS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the exact quote weights that select each feasible cost tradeoff for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/810b4b1ba6fed8efb483db09858e99042fdc0c16/releases/SEN-QUORUMFUNDINGLOSSWEIGHTS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/810b4b1ba6fed8efb483db09858e99042fdc0c16/releases/SEN-QUORUMFUNDINGLOSSWEIGHTS-001/SENTINEL-SEN-QUORUMFUNDINGLOSSWEIGHTS-001-v0.1.0.zip",
+  "package_sha256": "517714b6579d01d859f50eea697e512460d8db1ff753f4263501779a50cf0607",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the exact quote weights that select each feasible cost tradeoff for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "810b4b1ba6fed8efb483db09858e99042fdc0c16",
+  "archive_bytes": 146203
+}
