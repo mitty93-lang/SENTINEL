@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSIGNAL-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose offline evidence review rounds when only the higher-weight quote is known and measure the value of that information.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/afdf4ca5aace187dc761aca168d926493802bfa2/releases/SEN-QUORUMFUNDINGLOSSSIGNAL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/afdf4ca5aace187dc761aca168d926493802bfa2/releases/SEN-QUORUMFUNDINGLOSSSIGNAL-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSIGNAL-001-v0.1.0.zip",
+  "package_sha256": "42c2e1e32cc2c04664bb4a731130962ea943e946e60a3fb860bb28a592f172c5",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose offline evidence review rounds when only the higher-weight quote is known and measure the value of that information.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "afdf4ca5aace187dc761aca168d926493802bfa2",
+  "archive_bytes": 176206
+}
