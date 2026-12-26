@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSMIX-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare how often each plan minimizes blended costs under two preference models for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e62e2ba0619aaf17343211c5e515ea0546a2a770/releases/SEN-QUORUMFUNDINGLOSSMIX-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e62e2ba0619aaf17343211c5e515ea0546a2a770/releases/SEN-QUORUMFUNDINGLOSSMIX-001/SENTINEL-SEN-QUORUMFUNDINGLOSSMIX-001-v0.1.0.zip",
+  "package_sha256": "7eddd17c31084ba92366bdb69ae3e60f20770db21a53eca3a30f3df9de17aa69",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare how often each plan minimizes blended costs under two preference models for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e62e2ba0619aaf17343211c5e515ea0546a2a770",
+  "archive_bytes": 154193
+}
