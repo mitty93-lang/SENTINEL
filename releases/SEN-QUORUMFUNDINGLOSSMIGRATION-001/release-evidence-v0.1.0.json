@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSMIGRATION-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Optimize net saving with restricted source moves and destination-specific costs for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/d1f4913b05c801cc68a6c5c5ad7068db6961783b/releases/SEN-QUORUMFUNDINGLOSSMIGRATION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/d1f4913b05c801cc68a6c5c5ad7068db6961783b/releases/SEN-QUORUMFUNDINGLOSSMIGRATION-001/SENTINEL-SEN-QUORUMFUNDINGLOSSMIGRATION-001-v0.1.0.zip",
+  "package_sha256": "60e4c23831f436a340a5333bb651ae33660475501d8880b6a0ea08f00a1fb546",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Optimize net saving with restricted source moves and destination-specific costs for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "d1f4913b05c801cc68a6c5c5ad7068db6961783b",
+  "archive_bytes": 366049
+}
