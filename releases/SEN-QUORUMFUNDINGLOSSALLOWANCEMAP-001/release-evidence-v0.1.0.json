@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSALLOWANCEMAP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find every exact per-outage allowance where the preferred order changes for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/41c514d3fc3eb9efd950f8d24aaf9924744b7aaa/releases/SEN-QUORUMFUNDINGLOSSALLOWANCEMAP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/41c514d3fc3eb9efd950f8d24aaf9924744b7aaa/releases/SEN-QUORUMFUNDINGLOSSALLOWANCEMAP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSALLOWANCEMAP-001-v0.1.0.zip",
+  "package_sha256": "d0db8c35e5fa081f55553cbb48d540a9e9a65c5cbe3d4957ab2846fae57f7cce",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find every exact per-outage allowance where the preferred order changes for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "41c514d3fc3eb9efd950f8d24aaf9924744b7aaa",
+  "archive_bytes": 600340
+}
