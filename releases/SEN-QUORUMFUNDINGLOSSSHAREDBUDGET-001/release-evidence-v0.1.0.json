@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSHAREDBUDGET-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find minimal shared budgets across both models for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2d1e0be66766efe9899baf7c909864a302826c43/releases/SEN-QUORUMFUNDINGLOSSSHAREDBUDGET-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2d1e0be66766efe9899baf7c909864a302826c43/releases/SEN-QUORUMFUNDINGLOSSSHAREDBUDGET-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSHAREDBUDGET-001-v0.1.0.zip",
+  "package_sha256": "8515acf03c9873348835b029b826f15960cf29502a61b9a8bc1ca951f1050e02",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find minimal shared budgets across both models for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2d1e0be66766efe9899baf7c909864a302826c43",
+  "archive_bytes": 810886
+}
