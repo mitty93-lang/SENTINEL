@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSMOVETRADEOFF-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare minimum moves and outage allowances for a net score target in offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e99d0c90c742d6a847ac7cbdac555e472cdcf14f/releases/SEN-QUORUMFUNDINGLOSSMOVETRADEOFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e99d0c90c742d6a847ac7cbdac555e472cdcf14f/releases/SEN-QUORUMFUNDINGLOSSMOVETRADEOFF-001/SENTINEL-SEN-QUORUMFUNDINGLOSSMOVETRADEOFF-001-v0.1.0.zip",
+  "package_sha256": "a50b06894d307468b09e74e5aafe6bfa78c9e640b1c2fb0dc07ff45f183cc095",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare minimum moves and outage allowances for a net score target in offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e99d0c90c742d6a847ac7cbdac555e472cdcf14f",
+  "archive_bytes": 431096
+}
