@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSPLACEMENT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose a source assignment under one dependency failure and a relocation limit for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7a572e803d8078356f3eff02531d4d6ceb47d29f/releases/SEN-QUORUMFUNDINGLOSSPLACEMENT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7a572e803d8078356f3eff02531d4d6ceb47d29f/releases/SEN-QUORUMFUNDINGLOSSPLACEMENT-001/SENTINEL-SEN-QUORUMFUNDINGLOSSPLACEMENT-001-v0.1.0.zip",
+  "package_sha256": "e8984daa6e7bd66b0388527e11168cc17edef4455a7d71d0f2b73b7ef14f0880",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose a source assignment under one dependency failure and a relocation limit for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7a572e803d8078356f3eff02531d4d6ceb47d29f",
+  "archive_bytes": 332857
+}
