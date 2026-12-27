@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSDEPENDENCIES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Calculate the effect of shared dependency failures on offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8a4a2d2a20761374f771d665472c87c234d11982/releases/SEN-QUORUMFUNDINGLOSSDEPENDENCIES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8a4a2d2a20761374f771d665472c87c234d11982/releases/SEN-QUORUMFUNDINGLOSSDEPENDENCIES-001/SENTINEL-SEN-QUORUMFUNDINGLOSSDEPENDENCIES-001-v0.1.0.zip",
+  "package_sha256": "2e28ca2fefae0de9c385ab23feca4abc6811d225c4fdf145b854c3793cbb1725",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Calculate the effect of shared dependency failures on offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8a4a2d2a20761374f771d665472c87c234d11982",
+  "archive_bytes": 316347
+}
