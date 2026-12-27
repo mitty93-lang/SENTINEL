@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSOUTAGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the guaranteed expected saving after follow-up source outages for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/17873f88fd3f63b62a4f79815f853c5f7cb41960/releases/SEN-QUORUMFUNDINGLOSSOUTAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/17873f88fd3f63b62a4f79815f853c5f7cb41960/releases/SEN-QUORUMFUNDINGLOSSOUTAGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSOUTAGE-001-v0.1.0.zip",
+  "package_sha256": "672a277b3b033e6dbcda107e9d6f69854653e9f47f7b39e494e118910b703fc4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the guaranteed expected saving after follow-up source outages for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "17873f88fd3f63b62a4f79815f853c5f7cb41960",
+  "archive_bytes": 283177
+}
