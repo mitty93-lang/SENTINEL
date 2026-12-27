@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSOFTCAP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the smallest penalty per excess move that preserves each feasible move cap for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/48109d556750987e1997909ced8498f76df956dd/releases/SEN-QUORUMFUNDINGLOSSSOFTCAP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/48109d556750987e1997909ced8498f76df956dd/releases/SEN-QUORUMFUNDINGLOSSSOFTCAP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSOFTCAP-001-v0.1.0.zip",
+  "package_sha256": "6d15d48056d34f1b7e470d874495da16e69645b70b5ec3aeb8087d7ad3eb1a24",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the smallest penalty per excess move that preserves each feasible move cap for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "48109d556750987e1997909ced8498f76df956dd",
+  "archive_bytes": 454224
+}
