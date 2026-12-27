@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSOURCEMENU-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose an affordable follow-up after seeing the first result for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9b6e5085e689eb5e8e1778c25e7ca8ca32fe1572/releases/SEN-QUORUMFUNDINGLOSSSOURCEMENU-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9b6e5085e689eb5e8e1778c25e7ca8ca32fe1572/releases/SEN-QUORUMFUNDINGLOSSSOURCEMENU-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSOURCEMENU-001-v0.1.0.zip",
+  "package_sha256": "125376c553f1954ce32c18de14e931ec7b620ee663c0b3dc5dfbc72dfd9fbf66",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose an affordable follow-up after seeing the first result for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9b6e5085e689eb5e8e1778c25e7ca8ca32fe1572",
+  "archive_bytes": 288848
+}
