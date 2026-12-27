@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSJOINTFAILURE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cddd66f55b1b811d1069b1c242e715e6ec8b0e5e/releases/SEN-QUORUMFUNDINGLOSSJOINTFAILURE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cddd66f55b1b811d1069b1c242e715e6ec8b0e5e/releases/SEN-QUORUMFUNDINGLOSSJOINTFAILURE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSJOINTFAILURE-001-v0.1.0.zip",
+  "package_sha256": "ed78c26b886d7a3b624822461d507828648a0d60f05a6b7691f99af6e5c1ad9c",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose a minimum-risk assignment under user-defined simultaneous dependency outages and movement costs for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cddd66f55b1b811d1069b1c242e715e6ec8b0e5e",
+  "archive_bytes": 392619
+}
