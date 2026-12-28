@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSWITCH-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Plan repeated rounds with a bounded number of changes to the unavailable first source for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f69bbefb0ca567bad24aef34955bff908f0ab246/releases/SEN-QUORUMFUNDINGLOSSFORKSWITCH-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f69bbefb0ca567bad24aef34955bff908f0ab246/releases/SEN-QUORUMFUNDINGLOSSFORKSWITCH-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSWITCH-001-v0.1.0.zip",
+  "package_sha256": "2271f6e81818bac23ab6ea2922b36338f12c8b8abc947763f638462da7321b87",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Plan repeated rounds with a bounded number of changes to the unavailable first source for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f69bbefb0ca567bad24aef34955bff908f0ab246",
+  "archive_bytes": 739993
+}
