@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKRANGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Plan shared steps when only a range of choice counts is known for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ebd41f4a4c1e65feb7376e51f0e59999a7e93c64/releases/SEN-QUORUMFUNDINGLOSSFORKRANGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ebd41f4a4c1e65feb7376e51f0e59999a7e93c64/releases/SEN-QUORUMFUNDINGLOSSFORKRANGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKRANGE-001-v0.1.0.zip",
+  "package_sha256": "3996ceae9c9f66f1bf2f2e5e756ae47b521bf4bce01df09968a502663afb8cce",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Plan shared steps when only a range of choice counts is known for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ebd41f4a4c1e65feb7376e51f0e59999a7e93c64",
+  "archive_bytes": 467661
+}
