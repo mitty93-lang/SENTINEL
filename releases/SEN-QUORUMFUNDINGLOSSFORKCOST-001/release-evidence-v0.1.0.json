@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCOST-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Measure the cost of committing to each first source for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0db1a27cadc2c07fc5efb93e767ea781637d00e1/releases/SEN-QUORUMFUNDINGLOSSFORKCOST-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0db1a27cadc2c07fc5efb93e767ea781637d00e1/releases/SEN-QUORUMFUNDINGLOSSFORKCOST-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCOST-001-v0.1.0.zip",
+  "package_sha256": "0c9785fff83e5d7a5dd47b97feb0dc5235413831b7a2af60e0cd8f7ba61344b0",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Measure the cost of committing to each first source for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0db1a27cadc2c07fc5efb93e767ea781637d00e1",
+  "archive_bytes": 626360
+}
