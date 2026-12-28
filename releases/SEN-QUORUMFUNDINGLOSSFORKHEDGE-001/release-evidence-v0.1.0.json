@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKHEDGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Prepare one opening shortlist before the change limit is known for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cecbade90951bb953f3887a230b230e77e488972/releases/SEN-QUORUMFUNDINGLOSSFORKHEDGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cecbade90951bb953f3887a230b230e77e488972/releases/SEN-QUORUMFUNDINGLOSSFORKHEDGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKHEDGE-001-v0.1.0.zip",
+  "package_sha256": "868142dbb423b9353a720561418d441b1e4beffd2f5b7b8e728a1f672a30e3ed",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Prepare one opening shortlist before the change limit is known for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cecbade90951bb953f3887a230b230e77e488972",
+  "archive_bytes": 765914
+}
