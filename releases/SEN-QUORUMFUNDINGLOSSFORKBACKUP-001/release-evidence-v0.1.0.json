@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKBACKUP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Select up to two candidate openings before the required choice count is known for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4fa07e366fce93cb2d14f32c84e32a46e7a98b30/releases/SEN-QUORUMFUNDINGLOSSFORKBACKUP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4fa07e366fce93cb2d14f32c84e32a46e7a98b30/releases/SEN-QUORUMFUNDINGLOSSFORKBACKUP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKBACKUP-001-v0.1.0.zip",
+  "package_sha256": "5c66a139f17e0bc48382109879343ad192deb65152b4cc2c4a40d5833d555b10",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Select up to two candidate openings before the required choice count is known for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4fa07e366fce93cb2d14f32c84e32a46e7a98b30",
+  "archive_bytes": 678212
+}
