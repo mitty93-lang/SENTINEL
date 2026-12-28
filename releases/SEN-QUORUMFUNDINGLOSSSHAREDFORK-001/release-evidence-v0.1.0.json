@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSSHAREDFORK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find two next actions usable before model selection for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3764634086ec5929989184992de1532995e60035/releases/SEN-QUORUMFUNDINGLOSSSHAREDFORK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3764634086ec5929989184992de1532995e60035/releases/SEN-QUORUMFUNDINGLOSSSHAREDFORK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSSHAREDFORK-001-v0.1.0.zip",
+  "package_sha256": "75e6032e35037db0bc363dfc9d0b415aefc773cfb35026519a980525f566bafd",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find two next actions usable before model selection for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3764634086ec5929989184992de1532995e60035",
+  "archive_bytes": 257580
+}
