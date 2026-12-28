@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSTART-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Start before learning the required choice count while preserving optimal guarantees for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ef81a5fa91467ec78e054cb20e326e48e60c6580/releases/SEN-QUORUMFUNDINGLOSSFORKSTART-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ef81a5fa91467ec78e054cb20e326e48e60c6580/releases/SEN-QUORUMFUNDINGLOSSFORKSTART-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSTART-001-v0.1.0.zip",
+  "package_sha256": "7aad4fbcc84d71d364464f751909f6d726647ef8686c193e14a4b5019ff17d47",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Start before learning the required choice count while preserving optimal guarantees for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ef81a5fa91467ec78e054cb20e326e48e60c6580",
+  "archive_bytes": 329492
+}
