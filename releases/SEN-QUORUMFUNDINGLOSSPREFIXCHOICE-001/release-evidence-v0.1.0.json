@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSPREFIXCHOICE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the longest initial order common to two feasible plans for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/36dbd7dbfcf4c9a7e08bc3450410f234202f11c9/releases/SEN-QUORUMFUNDINGLOSSPREFIXCHOICE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/36dbd7dbfcf4c9a7e08bc3450410f234202f11c9/releases/SEN-QUORUMFUNDINGLOSSPREFIXCHOICE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSPREFIXCHOICE-001-v0.1.0.zip",
+  "package_sha256": "c489ad8e3b93ab5fbada9cb3ad256f6653c8daaad49e8e460124c0d74240c0bf",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the longest initial order common to two feasible plans for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "36dbd7dbfcf4c9a7e08bc3450410f234202f11c9",
+  "archive_bytes": 308504
+}
