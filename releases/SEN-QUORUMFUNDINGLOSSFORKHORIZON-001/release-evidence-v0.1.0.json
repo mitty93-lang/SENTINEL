@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKHORIZON-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute the latest model decision for each shared next action for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/67e9f4b60272e093df99fe134bf1d7cdcfd70ef7/releases/SEN-QUORUMFUNDINGLOSSFORKHORIZON-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/67e9f4b60272e093df99fe134bf1d7cdcfd70ef7/releases/SEN-QUORUMFUNDINGLOSSFORKHORIZON-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKHORIZON-001-v0.1.0.zip",
+  "package_sha256": "f3916df04c3e01778adc65433453c0a0402db815c2a5ee1ae97b955a57171076",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute the latest model decision for each shared next action for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "67e9f4b60272e093df99fe134bf1d7cdcfd70ef7",
+  "archive_bytes": 265216
+}
