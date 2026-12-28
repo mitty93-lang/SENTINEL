@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSERIES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize cumulative loss when the same source cannot start across repeated choice counts for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/24c5c6446d3b5238e655e89ddb60aed6bf6e54c1/releases/SEN-QUORUMFUNDINGLOSSFORKSERIES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/24c5c6446d3b5238e655e89ddb60aed6bf6e54c1/releases/SEN-QUORUMFUNDINGLOSSFORKSERIES-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSERIES-001-v0.1.0.zip",
+  "package_sha256": "bcbee03a2b155741690bb9e97a6b52d5494d76966289388e05e0b7ad3c9ea4ed",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize cumulative loss when the same source cannot start across repeated choice counts for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "24c5c6446d3b5238e655e89ddb60aed6bf6e54c1",
+  "archive_bytes": 714922
+}
