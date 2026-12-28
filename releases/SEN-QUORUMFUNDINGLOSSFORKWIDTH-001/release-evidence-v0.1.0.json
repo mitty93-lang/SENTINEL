@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKWIDTH-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare decision deadlines across required numbers of shared next actions for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/342112f9eba968eafdee1e81de7095918c42c405/releases/SEN-QUORUMFUNDINGLOSSFORKWIDTH-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/342112f9eba968eafdee1e81de7095918c42c405/releases/SEN-QUORUMFUNDINGLOSSFORKWIDTH-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKWIDTH-001-v0.1.0.zip",
+  "package_sha256": "150338eed897db349fae348bf6d0511f24f05ed04377e3b1d7b51a178b61e436",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare decision deadlines across required numbers of shared next actions for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "342112f9eba968eafdee1e81de7095918c42c405",
+  "archive_bytes": 294559
+}
