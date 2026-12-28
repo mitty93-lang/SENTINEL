@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSPREFIXFORK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the longest shared opening retaining two distinct next choices per model for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0512e52034fb371f8e5fa69a1634c3c944502b9a/releases/SEN-QUORUMFUNDINGLOSSPREFIXFORK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0512e52034fb371f8e5fa69a1634c3c944502b9a/releases/SEN-QUORUMFUNDINGLOSSPREFIXFORK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSPREFIXFORK-001-v0.1.0.zip",
+  "package_sha256": "4cd62a6e2384b6daf0069966b44c9a6023b63f48742da4b151a934b576065682",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the longest shared opening retaining two distinct next choices per model for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0512e52034fb371f8e5fa69a1634c3c944502b9a",
+  "archive_bytes": 252007
+}
