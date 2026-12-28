@@ -1,0 +1,3787 @@
+# SPDX-License-Identifier: LicenseRef-NULLIFY-Attribution-1.0
+import json
+import sys
+
+
+def solve(data):
+    key='funding_loss_fork_width'
+    if type(data) is not dict or key not in data:
+        return previous_robust_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[breadth_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def breadth_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,fork_width(sides,allowance,cap,limit)]
+
+
+def fork_width(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    groups={}
+    for i,pool in enumerate(pools):
+        for order in pool:
+            for k in range(1,len(order)+1):
+                groups.setdefault(order[:k],[[],[]])[i].append(order)
+    best={}
+    for seq,(a,b) in groups.items():
+        if a and b:
+            for k,source in enumerate(seq):
+                options=best.setdefault(seq[:k],{})
+                rank=(-len(seq),seq)
+                if source not in options or rank<options[source]:
+                    options[source]=rank
+    def select(width):
+        candidates=[]
+        for p,options in best.items():
+            if len(options)<width:
+                continue
+            threshold=sorted(v[0] for v in options.values())[width-1]
+            keys=sorted(j for j,v in options.items() if v[0]<=threshold)
+            candidates.append((threshold,-len(p),-len(keys),p,keys))
+        if not candidates:
+            return None
+        neg,_,_,p,keys=min(candidates)
+        branches=[[],[]]
+        horizons=[]
+        for j in keys:
+            common=best[p][j][1]
+            for i,orders in enumerate(groups[p+(j,)]):
+                branches[i].append([j,len(orders),list(orders[0])])
+            horizons.append(dict(source=j,common=list(common),additional=len(common)-len(p)-1,
+                                 plans=[list(side[0]) for side in groups[common]]))
+        return dict(prefix=list(p),guaranteed=-neg,branches=branches,horizons=horizons)
+    rows=[]
+    for width in range(2,len(pools[0][0])+1):
+        plan=select(width)
+        if plan is None:
+            break
+        rows.append(dict(required=width,**plan))
+    if not rows:
+        return None
+    return dict(widths=rows,**{k:v for k,v in rows[0].items() if k!="required"})
+
+
+def previous_robust_request(data):
+    key='funding_loss_fork_guarantee'
+    if type(data) is not dict or key not in data:
+        return previous_horizon_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[robust_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def robust_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,fork_guarantee(sides,allowance,cap,limit)]
+
+
+def fork_guarantee(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    groups={}
+    for i,pool in enumerate(pools):
+        for order in pool:
+            for k in range(1,len(order)+1):
+                groups.setdefault(order[:k],[[],[]])[i].append(order)
+    best={}
+    for seq,(a,b) in groups.items():
+        if a and b:
+            for k,source in enumerate(seq):
+                options=best.setdefault(seq[:k],{})
+                rank=(-len(seq),seq)
+                if source not in options or rank<options[source]:
+                    options[source]=rank
+    candidates=[]
+    for p,options in best.items():
+        if len(options)<2:
+            continue
+        second=sorted(v[0] for v in options.values())[1]
+        keys=sorted(j for j,v in options.items() if v[0]<=second)
+        candidates.append((second,-len(p),-len(keys),p,keys))
+    if not candidates:
+        return None
+    neg,_,_,p,keys=min(candidates)
+    branches=[[],[]]
+    horizons=[]
+    for j in keys:
+        common=best[p][j][1]
+        for i,orders in enumerate(groups[p+(j,)]):
+            branches[i].append([j,len(orders),list(orders[0])])
+        horizons.append(dict(source=j,common=list(common),additional=len(common)-len(p)-1,
+                             plans=[list(side[0]) for side in groups[common]]))
+    return dict(prefix=list(p),guaranteed=-neg,branches=branches,horizons=horizons)
+
+
+def previous_horizon_request(data):
+    key='funding_loss_fork_horizon'
+    if type(data) is not dict or key not in data:
+        return previous_mutual_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[horizon_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def horizon_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,fork_horizon(sides,allowance,cap,limit)]
+
+
+def fork_horizon(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    result=shared_fork(sides,goal,cap,allowance)
+    if result is None:
+        return None
+    start=tuple(result["prefix"])
+    k=len(start)+1
+    allowed={row[0] for row in result["branches"][0]}
+    witnesses={}
+    for i,pool in enumerate(pools):
+        for order in pool:
+            if order[:k-1]!=start or order[k-1] not in allowed:
+                continue
+            for j in range(k,len(order)+1):
+                witnesses.setdefault(order[:j],{}).setdefault(i,order)
+    result["horizons"]=[]
+    for source in sorted(allowed):
+        common=min((p for p,w in witnesses.items() if p[k-1]==source and len(w)==2),
+                   key=lambda p:(-len(p),p))
+        result["horizons"].append(dict(source=source,common=list(common),
+            additional=len(common)-k,plans=[list(witnesses[common][i]) for i in range(2)]))
+    return result
+
+
+def previous_mutual_request(data):
+    key='funding_loss_shared_fork'
+    if type(data) is not dict or key not in data:
+        return previous_fork_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[mutual_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def mutual_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,shared_fork(sides,allowance,cap,limit)]
+
+
+def shared_fork(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    groups={}
+    for model,pool in enumerate(pools):
+        for order in pool:
+            for k,nxt in enumerate(order):
+                bucket=groups.setdefault(order[:k],[{},{}])[model]
+                branch=bucket.setdefault(nxt,[nxt,0,list(order)])
+                branch[1]+=1
+    eligible=[]
+    for p,pair in groups.items():
+        keys=pair[0].keys() & pair[1].keys()
+        if len(keys)>=2:
+            floor=min(side[j][1] for side in pair for j in keys)
+            eligible.append((-len(p),-len(keys),-floor,p))
+    if not eligible:
+        return None
+    p=min(eligible)[-1]
+    left,right=groups[p]
+    keys=sorted(left.keys() & right.keys())
+    return dict(prefix=list(p),branches=[[side[j] for j in keys] for side in (left,right)])
+
+
+def previous_fork_request(data):
+    key='funding_loss_prefix_fork'
+    if type(data) is not dict or key not in data:
+        return previous_path_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[fork_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def fork_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,prefix_fork(sides,allowance,cap,limit)]
+
+
+def prefix_fork(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    groups={}
+    for model,pool in enumerate(pools):
+        for order in pool:
+            for k,nxt in enumerate(order):
+                bucket=groups.setdefault(order[:k],[{},{}])[model]
+                branch=bucket.setdefault(nxt,[nxt,0,list(order)])
+                branch[1]+=1
+    eligible=[]
+    for p,pair in groups.items():
+        choices=min(map(len,pair))
+        if choices>=2:
+            count=min(sum(row[1] for row in side.values()) for side in pair)
+            eligible.append((-len(p),-choices,-count,p))
+    if not eligible:
+        return None
+    p=min(eligible)[-1]
+    return dict(prefix=list(p),branches=[list(side.values()) for side in groups[p]])
+
+
+def previous_path_request(data):
+    key='funding_loss_prefix_path'
+    if type(data) is not dict or key not in data:
+        return previous_reserve_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[path_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def path_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,prefix_path(sides,allowance,cap,limit)]
+
+
+def prefix_path(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    groups={}
+    for model,pool in enumerate(pools):
+        for order in pool:
+            for k in range(len(order)+1):
+                groups.setdefault(order[:k],[[],[]])[model].append(order)
+    valid=[p for p,(a,b) in groups.items() if a and b]
+    depth=max(map(len,valid))
+    def rank(p):
+        floor_sum=pair_sum=0
+        for k in range(1,depth+1):
+            a,b=map(len,groups[p[:k]])
+            floor_sum+=min(a,b)
+            pair_sum+=a*b
+        return -floor_sum,-pair_sum,p
+    chosen=min((p for p in valid if len(p)==depth),key=rank)
+    path=[]
+    for k in range(depth+1):
+        p=chosen[:k]
+        sizes=list(map(len,groups[p]))
+        path.append(dict(prefix=list(p),counts=sizes,guaranteed=min(sizes),
+                         alternatives=[[list(o) for o in side[:2]] for side in groups[p]]))
+    return path
+
+
+def previous_reserve_request(data):
+    key='funding_loss_prefix_reserve'
+    if type(data) is not dict or key not in data:
+        return previous_prefix_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[reserve_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def reserve_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,prefix_reserve(sides,allowance,cap,limit)]
+
+
+def prefix_reserve(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if len(pools)!=2 or not all(pools):
+        return None
+    profile=[]
+    for length in range(len(pools[0][0])+1):
+        groups={}
+        for model,pool in enumerate(pools):
+            for order in pool:
+                groups.setdefault(order[:length],[[],[]])[model].append(order)
+        feasible=[p for p,(u,v) in groups.items() if u and v]
+        if not feasible:
+            break
+        def rank(p):
+            a,b=map(len,groups[p])
+            return -min(a,b),-a*b,p
+        chosen=min(feasible,key=rank)
+        lists=groups[chosen]
+        sizes=list(map(len,lists))
+        profile.append(dict(prefix=list(chosen),counts=sizes,guaranteed=min(sizes),
+                            alternatives=[[list(o) for o in side[:2]] for side in lists]))
+    return profile
+
+
+def previous_prefix_request(data):
+    key='funding_loss_prefix_choice'
+    if type(data) is not dict or key not in data:
+        return fixed_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=10:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance,cap,limit=entry
+        if (type(cap) is not int or type(masks) is not list or not 0<=cap<=len(masks)
+                or type(limit) is not list or len(limit)!=2 or any(type(v) is not int or v<0 for v in limit) or not limit[1]):
+            raise ValueError()
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[prefix_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance,cap,limit) for q,masks,scale,costs,events,weights,risk,allowance,cap,limit in queries]] for bad,rows in groups]]
+
+
+def prefix_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance,cap,limit):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,None]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,prefix_choice(sides,allowance,cap,limit)]
+
+
+def prefix_choice(sides,goal,cap,allowance):
+    from fractions import Fraction as F
+    if len(sides)!=2:
+        return None
+    target=F(*goal)
+    limit=F(*allowance)
+    pools=[sorted(order for order,(score,loss) in table.items()
+                  if score>=target and loss<=limit and sum(i!=j for i,j in enumerate(order,1))<=cap)
+           for table in sides]
+    if not all(pools):
+        return None
+    counts=[]
+    for length in range(len(pools[0][0])+1):
+        index={}
+        for order in pools[1]:
+            row=index.setdefault(order[:length],[order,0])
+            row[1]+=1
+        total=0
+        for order in pools[0]:
+            hit=index.get(order[:length])
+            if hit:
+                if not total:
+                    witness=(order,hit[0])
+                    prefix=order[:length]
+                total+=hit[1]
+        counts.append(total)
+    def pair(v):
+        return [v.numerator,v.denominator]
+    return dict(prefix=list(prefix),pairs_at_least=counts,plans=[
+        dict(order=list(order),score=pair(t[order][0]),allowance=pair(t[order][1]))
+        for t,order in zip(sides,witness)])
+
+
+def fixed_request(data):
+    key='funding_loss_fixed_order'
+    if type(data) is not dict or key not in data:
+        return shared_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=8:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[fixed_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance) for q,masks,scale,costs,events,weights,risk,allowance in queries]] for bad,rows in groups]]
+
+
+def fixed_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    sides=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        sides.append({})
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,sides[-1]) if policy['net'] is not None else []
+
+    return [baseline,fixed_frontier(sides,allowance)]
+
+
+def fixed_frontier(sides,target):
+    from fractions import Fraction as F
+    def ratio(q):
+        return [q.numerator,q.denominator]
+    if len(sides)!=2 or not sides[0] or not sides[1]:
+        return []
+    goal=F(*target)
+    ranks=[]
+    for order in sorted(sides[0].keys() & sides[1].keys()):
+        pair=[side[order] for side in sides]
+        score=min(v for v,a in pair)
+        moves=sum(j!=i for i,j in enumerate(order,1))
+        ranks.append((moves,max(F(0),goal-score),max(a for v,a in pair),-score,order,pair))
+    if not ranks:
+        return []
+    rows=[]
+    for cap in range(len(ranks[0][4])+1):
+        best={}
+        opts=[]
+        for m,s,a,negative,order,pair in sorted(ranks,key=lambda t:(max(0,t[0]-cap),*t[1:5],t[0])):
+            if any(y<=s and z<=a for y,z in best.items()):
+                continue
+            best[s]=a
+            opts.append(dict(order=list(order),extra_moves=max(0,m-cap),score_cut=ratio(s),
+                             allowance=ratio(a),scores=[ratio(v) for v,h in pair],
+                             allowances=[ratio(h) for v,h in pair]))
+        rows.append(dict(cap=cap,options=opts))
+    return rows
+
+
+def shared_request(data):
+    key='funding_loss_shared_budget'
+    if type(data) is not dict or key not in data:
+        return previous_cap_request(data)
+    if 'funding_loss_cap_repair' in data:
+        raise ValueError()
+    base=dict(data)
+    base['funding_loss_cap_repair']=base.pop(key)
+    result=previous_cap_request(base)
+    for _,group in result[1]:
+        for _,models in group:
+            if not models: continue
+            rows=shared_budget(*(model['repairs'] for model in models))
+            for index,model in enumerate(models):
+                model['shared_budget']=[dict(cap=cap,options=[
+                    dict(extra_moves=m,score_cut=[s.numerator,s.denominator],
+                         allowance=[a.numerator,a.denominator],option_index=pair[index])
+                    for m,s,a,pair in options]) for cap,options in enumerate(rows)]
+    return result
+
+
+def shared_budget(left,right):
+    from fractions import Fraction as F
+    def cost(opt):
+        return opt['extra_moves'],F(*opt['score_cut']),F(*opt['allowance'])
+    if len(left)!=len(right):
+        return []
+    result=[]
+    for x,y in zip(left,right):
+        choices={}
+        for i,u in enumerate(map(cost,x['options'])):
+            for j,v in enumerate(map(cost,y['options'])):
+                choices.setdefault(tuple(map(max,u,v)),(i,j))
+        frontier=[]
+        best={}
+        for m,s,a in sorted(choices):
+            if any(b<=s and c<=a for b,c in best.items()):
+                continue
+            best[s]=a
+            frontier.append((m,s,a,choices[m,s,a]))
+        result.append(frontier)
+    return result
+
+
+def previous_cap_request(data):
+    key='funding_loss_cap_repair'
+    old='funding_loss_allowance_map'
+    if type(data) is not dict or key not in data:
+        return soft_cap_request(data)
+    if any('funding_loss_'+s in data for s in ('allowance_map','score_target','move_tradeoff','soft_cap')):
+        raise ValueError()
+    base=dict(data)
+    entries=base[old]=base.pop(key)
+    result=allowance_map_request(base)
+    for bad,group in result[1]:
+        for entry,(_,models) in zip(entries,group):
+            for model in models:
+                maps=model.pop('migrations')
+                targets=score_targets(maps,entry[7])
+                points=move_tradeoffs(targets)
+                model.update(targets=targets,tradeoffs=points,soft_caps=soft_caps(targets,points),
+                             repairs=cap_repairs(maps,entry[7]))
+    return result
+
+
+def cap_repairs(maps,target):
+    from fractions import Fraction as F
+    def pair(v):
+        return [v.numerator,v.denominator]
+    goal=F(*target)
+    candidates=[]
+    for row in maps:
+        for step in row['steps']:
+            plan=step['plan']
+            if row['limit']!=plan['moves']:
+                continue
+            score=F(*plan['saving'])
+            candidates.append((F(*step['start']),plan['moves'],max(F(0),goal-score),-score,plan))
+    results=[]
+    for cap in range(len(maps)):
+        # Smaller allowance first. Within a shared allowance, smaller relaxations first.
+        ranked=sorted(candidates,key=lambda x:(x[0],max(0,x[1]-cap),x[2],x[3],x[1]))
+        best=[None]*len(maps)
+        options=[]
+        for allowance,moves,loss,negative,plan in ranked:
+            extra=max(0,moves-cap)
+            if best[extra] is not None and best[extra]<=loss:
+                continue
+            options.append(dict(extra_moves=extra,score_cut=pair(loss),allowance=pair(allowance),
+                                revised_target=pair(goal-loss),plan=plan))
+            for k in range(extra,len(best)):
+                if best[k] is None or best[k]>loss:
+                    best[k]=loss
+        results.append(dict(cap=cap,options=options))
+    return results
+
+
+def soft_cap_request(data):
+    key='funding_loss_soft_cap'
+    old='funding_loss_move_tradeoff'
+    if type(data) is not dict or key not in data:
+        return move_tradeoff_request(data)
+    if old in data:
+        raise ValueError()
+    base=dict(data)
+    base[old]=base.pop(key)
+    result=move_tradeoff_request(base)
+    for bad,group in result[1]:
+        for _,models in group:
+            for model in models:
+                model['soft_caps']=soft_caps(model['targets'],model['tradeoffs'])
+    return result
+
+
+def soft_caps(targets,points):
+    from fractions import Fraction as F
+    values=[(p['moves'],F(*p['allowance'])) for p in points]
+    rows=[]
+    for row in targets:
+        cap=row['limit']
+        if row['allowance'] is None:
+            rows.append(dict(cap=cap,choice=None,penalty=None,ties=[]))
+            continue
+        allowance=F(*row['allowance'])
+        # Later caps may tie the allowance with a different higher-score plan.
+        # Use the fewest moves achieving the minimum within the cap.
+        moves=min(k for k,b in values if k<=cap and b==allowance)
+        rates=[((allowance-b)/(k-cap),k) for k,b in values if k>cap]
+        threshold=max([F(0)]+[p for p,k in rates])
+        rows.append(dict(cap=cap,choice=moves,penalty=[threshold.numerator,threshold.denominator],
+                         ties=[k for p,k in rates if p==threshold]))
+    return rows
+
+
+def move_tradeoff_request(data):
+    key='funding_loss_move_tradeoff'
+    old='funding_loss_score_target'
+    if type(data) is not dict or key not in data:
+        return score_target_request(data)
+    if old in data:
+        raise ValueError()
+    base=dict(data)
+    base[old]=base.pop(key)
+    result=score_target_request(base)
+    for bad,group in result[1]:
+        for _,models in group:
+            for model in models:
+                model['tradeoffs']=move_tradeoffs(model['targets'])
+    return result
+
+
+def move_tradeoffs(rows):
+    from fractions import Fraction as F
+    frontier=[]
+    for row in rows:
+        if row['allowance'] is None:
+            continue
+        a=F(*row['allowance'])
+        if not frontier or a<frontier[-1][1]:
+            frontier.append((row['limit'],a,row['plan']))
+    def pair(v):
+        return [v.numerator,v.denominator]
+    result=[]
+    for m,a,plan in frontier:
+        low=max([(a-b)/(k-m) for k,b,_ in frontier if k>m]+[F(0)])
+        high=min(((b-a)/(m-k) for k,b,_ in frontier if k<m),default=None)
+        interval=None
+        if high is None or low<=high:
+            interval=dict(lower=pair(low),upper=None if high is None else pair(high))
+        result.append(dict(moves=m,allowance=pair(a),plan=plan,price_interval=interval))
+    return result
+
+
+def score_target_request(data):
+    key='funding_loss_score_target'
+    old='funding_loss_allowance_map'
+    if type(data) is not dict or key not in data:
+        return allowance_map_request(data)
+    if old in data:
+        raise ValueError()
+    base=dict(data)
+    entries=base[old]=base.pop(key)
+    result=allowance_map_request(base)
+    for bad,group in result[1]:
+        for entry,(_,models) in zip(entries,group):
+            for model in models:
+                rows=model.pop('migrations')
+                model['targets']=score_targets(rows,entry[7])
+    return result
+
+
+def score_targets(rows,target):
+    from fractions import Fraction as F
+    goal=F(*target)
+    def ratio(x):
+        return [x.numerator,x.denominator]
+    result=[]
+    for row in rows:
+        steps=row['steps']
+        ceiling=F(*steps[-1]['plan']['saving'])
+        previous=None
+        match=None
+        for step in steps:
+            if F(*step['plan']['saving'])>=goal:
+                match=step
+                break
+            previous=step['plan']['saving']
+        result.append(dict(limit=row['limit'],target=ratio(goal),ceiling=ratio(ceiling),
+                           shortfall=ratio(max(F(0),goal-ceiling)),previous=previous,
+                           allowance=match['start'] if match else None,
+                           plan=match['plan'] if match else None))
+    return result
+
+
+def allowance_map_request(data):
+    key='funding_loss_allowance_map'
+    if type(data) is not dict or key not in data:
+        return event_guard_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=8:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[allowance_map_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance) for q,masks,scale,costs,events,weights,risk,allowance in queries]] for bad,rows in groups]]
+
+
+def allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance,collect=None):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    # Distinct outage masks can disable the same set of positions.
+    patterns={}
+    for event,w in sorted(zip(events,weights)):
+        disabled=tuple(j for j,m in enumerate(masks) if m & event)
+        patterns.setdefault(disabled,[event,0])[1]+=w
+    mass=sum(weights)
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    original={e:scores[sum(1<<j for j in subset)] for subset,(e,w) in patterns.items()}
+    tolerance=F(*allowance)
+    choices=[]
+    for order in permutations(positions):
+        charges=[costs[i-1][j] for j,i in enumerate(order)]
+        if None in charges:
+            continue
+        fee=F(sum(charges),scale)
+        moves=sum(i!=j for i,j in zip(positions,order))
+        outcomes=[(scores[sum(1<<(order[j]-1) for j in subset)],e,w)
+                  for subset,(e,w) in patterns.items()]
+        delta,witness=min((v-fee-original[e],e) for v,e,_ in outcomes)
+        worst,failed,_=min(outcomes)
+        mean=sum(v*w for v,_,w in outcomes)/mass
+        value=(risk*worst+(100-risk)*mean)/100
+        candidate=(fee-value,moves,fee,order,failed,worst-fee,mean-fee,delta,witness)
+        choices.append((max(F(0),-delta),candidate))
+    if collect is not None:
+        collect.update({c[3]:(-c[0],t) for t,c in choices})
+        return []
+    # Equal thresholds are visited in preference order.
+    choices.sort()
+    curve=[]
+    for limit in range(len(masks)+1):
+        steps=[]
+        best=None
+        for threshold,candidate in choices:
+            if candidate[1]>limit or (best is not None and candidate>=best):
+                continue
+            best=candidate
+            negative,moves,fee,order,failed,worst,mean,delta,witness=best
+            def ratio(x):
+                return [x.numerator,x.denominator]
+            step=dict(limit=limit,saving=ratio(-negative),moves=moves,order=list(order),
+                      outage=failed,min_change=ratio(delta),change_event=witness,
+                      worst_net=ratio(worst),mean_net=ratio(mean),cost=ratio(fee),
+                      gross=ratio(fee-negative))
+            steps.append(dict(start=ratio(threshold),plan=step))
+            if threshold<=tolerance:
+                selected=step
+        curve.append(dict(selected,steps=steps))
+    return curve
+
+
+def allowance_map_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=allowance_map_curve(single,gains,masks,scale,costs,events,weights,risk,allowance) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,migrations=curve))
+    return [baseline,out]
+
+
+def event_guard_request(data):
+    key='funding_loss_event_guard'
+    if type(data) is not dict or key not in data:
+        return risk_mix_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=8:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk,allowance=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        if (type(allowance) is not list or len(allowance)!=2 or
+                any(type(x) is not int or x<0 for x in allowance) or not allowance[1]):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[event_guard_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk,allowance) for q,masks,scale,costs,events,weights,risk,allowance in queries]] for bad,rows in groups]]
+
+
+def event_guard_curve(single,gains,masks,scale,costs,events,weights,risk,allowance):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    # Distinct outage masks can disable the same set of positions.
+    patterns={}
+    for event,w in sorted(zip(events,weights)):
+        disabled=tuple(j for j,m in enumerate(masks) if m & event)
+        patterns.setdefault(disabled,[event,0])[1]+=w
+    mass=sum(weights)
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    original={e:scores[sum(1<<j for j in subset)] for subset,(e,w) in patterns.items()}
+    tolerance=F(*allowance)
+    winners=[None]*(len(masks)+1)
+    for order in permutations(positions):
+        charges=[costs[i-1][j] for j,i in enumerate(order)]
+        if None in charges:
+            continue
+        fee=F(sum(charges),scale)
+        moves=sum(i!=j for i,j in zip(positions,order))
+        outcomes=[(scores[sum(1<<(order[j]-1) for j in subset)],e,w)
+                  for subset,(e,w) in patterns.items()]
+        delta,witness=min((v-fee-original[e],e) for v,e,_ in outcomes)
+        if delta < -tolerance:
+            continue
+        worst,failed,_=min(outcomes)
+        mean=sum(v*w for v,_,w in outcomes)/mass
+        value=(risk*worst+(100-risk)*mean)/100
+        candidate=(fee-value,moves,fee,order,failed,worst-fee,mean-fee,delta,witness)
+        if winners[moves] is None or candidate<winners[moves]:
+            winners[moves]=candidate
+    curve=[]
+    best=winners[0]
+    for limit,candidate in enumerate(winners):
+        if candidate is not None:
+            best=min(best,candidate)
+        negative,moves,fee,order,failed,worst,mean,delta,witness=best
+        curve.append(dict(limit=limit,saving=[-negative.numerator,negative.denominator],
+                          moves=moves,order=list(order),outage=failed,
+                          min_change=[delta.numerator,delta.denominator],change_event=witness,
+                          worst_net=[worst.numerator,worst.denominator],
+                          mean_net=[mean.numerator,mean.denominator],
+                          cost=[fee.numerator,fee.denominator],gross=[(fee-negative).numerator,(fee-negative).denominator]))
+    return curve
+
+
+def event_guard_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk,allowance):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=event_guard_curve(single,gains,masks,scale,costs,events,weights,risk,allowance) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,migrations=curve))
+    return [baseline,out]
+
+
+def risk_mix_request(data):
+    key='funding_loss_risk_mix'
+    if type(data) is not dict or key not in data:
+        return joint_failure_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=7:
+            raise ValueError()
+        q,masks,scale,costs,events,weights,risk=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        if (type(weights) is not list or len(weights)!=len(events)
+                or any(type(w) is not int or w<1 for w in weights)
+                or type(risk) is not int or not 0<=risk<=100):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[risk_mix_budget(rows,total-bad,bad,q,masks,scale,costs,events,weights,risk) for q,masks,scale,costs,events,weights,risk in queries]] for bad,rows in groups]]
+
+
+def risk_mix_curve(single,gains,masks,scale,costs,events,weights,risk):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    # Distinct outage masks can disable the same set of positions.
+    patterns={}
+    for event,w in sorted(zip(events,weights)):
+        disabled=tuple(j for j,m in enumerate(masks) if m & event)
+        patterns.setdefault(disabled,[event,0])[1]+=w
+    mass=sum(weights)
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    winners=[None]*(len(masks)+1)
+    for order in permutations(positions):
+        charges=[costs[i-1][j] for j,i in enumerate(order)]
+        if None in charges:
+            continue
+        fee=F(sum(charges),scale)
+        moves=sum(i!=j for i,j in zip(positions,order))
+        outcomes=[(scores[sum(1<<(order[j]-1) for j in subset)],e,w)
+                  for subset,(e,w) in patterns.items()]
+        worst,failed,_=min(outcomes)
+        mean=sum(v*w for v,_,w in outcomes)/mass
+        value=(risk*worst+(100-risk)*mean)/100
+        candidate=(fee-value,moves,fee,order,failed,worst-fee,mean-fee)
+        if winners[moves] is None or candidate<winners[moves]:
+            winners[moves]=candidate
+    curve=[]
+    best=winners[0]
+    for limit,candidate in enumerate(winners):
+        if candidate is not None:
+            best=min(best,candidate)
+        negative,moves,fee,order,failed,worst,mean=best
+        curve.append(dict(limit=limit,saving=[-negative.numerator,negative.denominator],
+                          moves=moves,order=list(order),outage=failed,
+                          worst_net=[worst.numerator,worst.denominator],
+                          mean_net=[mean.numerator,mean.denominator],
+                          cost=[fee.numerator,fee.denominator],gross=[(fee-negative).numerator,(fee-negative).denominator]))
+    return curve
+
+
+def risk_mix_budget(rows,weight,missing,q,masks,scale,costs,events,weights,risk):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=risk_mix_curve(single,gains,masks,scale,costs,events,weights,risk) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,migrations=curve))
+    return [baseline,out]
+
+
+def joint_failure_request(data):
+    key='funding_loss_joint_failure'
+    if type(data) is not dict or key not in data:
+        return migration_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=5:
+            raise ValueError()
+        q,masks,scale,costs,events=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        if (type(events) is not list or not 1<=len(events)<=32 or
+                any(type(e) is not int or not 0<=e<=255 for e in events) or len(set(events))!=len(events)):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[joint_failure_budget(rows,total-bad,bad,q,masks,scale,costs,events) for q,masks,scale,costs,events in queries]] for bad,rows in groups]]
+
+
+def joint_failure_curve(single,gains,masks,scale,costs,events):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    # Distinct outage masks can disable the same set of positions.
+    patterns={}
+    for event in sorted(events):
+        disabled=tuple(j for j,m in enumerate(masks) if m & event)
+        patterns.setdefault(disabled,event)
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    winners=[None]*(len(masks)+1)
+    for order in permutations(positions):
+        charges=[costs[i-1][j] for j,i in enumerate(order)]
+        if None in charges:
+            continue
+        fee=F(sum(charges),scale)
+        moves=sum(i!=j for i,j in zip(positions,order))
+        value,failed=min((scores[sum(1<<(order[j]-1) for j in subset)],e) for subset,e in patterns.items())
+        candidate=(fee-value,moves,fee,order,failed)
+        if winners[moves] is None or candidate<winners[moves]:
+            winners[moves]=candidate
+    curve=[]
+    best=winners[0]
+    for limit,candidate in enumerate(winners):
+        if candidate is not None:
+            best=min(best,candidate)
+        negative,moves,fee,order,failed=best
+        curve.append(dict(limit=limit,saving=[-negative.numerator,negative.denominator],
+                          moves=moves,order=list(order),outage=failed,
+                          cost=[fee.numerator,fee.denominator],gross=[(fee-negative).numerator,(fee-negative).denominator]))
+    return curve
+
+
+def joint_failure_budget(rows,weight,missing,q,masks,scale,costs,events):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=joint_failure_curve(single,gains,masks,scale,costs,events) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,migrations=curve))
+    return [baseline,out]
+
+
+def migration_request(data):
+    key='funding_loss_migration'
+    if type(data) is not dict or key not in data:
+        return placement_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=4:
+            raise ValueError()
+        q,masks,scale,costs=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+        n=len(masks)
+        if (type(scale) is not int or scale<1 or type(costs) is not list or len(costs)!=n
+                or any(type(row) is not list or len(row)!=n or row[i]!=0
+                       or any(x is not None and (type(x) is not int or x<0) for x in row)
+                       for i,row in enumerate(costs))):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[migration_budget(rows,total-bad,bad,q,masks,scale,costs) for q,masks,scale,costs in queries]] for bad,rows in groups]]
+
+
+def migrate(single,gains,masks,scale,costs):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    domains=[b for b in range(8) if any(mask & (1<<b) for mask in masks)]
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    winners=[None]*(len(masks)+1)
+    for order in permutations(positions):
+        charges=[costs[i-1][j] for j,i in enumerate(order)]
+        if None in charges:
+            continue
+        fee=F(sum(charges),scale)
+        moves=sum(i!=j for i,j in zip(positions,order))
+        value,failed=min((scores[sum(1<<(i-1) for i,m in zip(order,masks) if m & (1<<b))],b+1) for b in domains)
+        candidate=(fee-value,moves,fee,order,failed)
+        if winners[moves] is None or candidate<winners[moves]:
+            winners[moves]=candidate
+    curve=[]
+    best=winners[0]
+    for limit,candidate in enumerate(winners):
+        if candidate is not None:
+            best=min(best,candidate)
+        negative,moves,fee,order,failed=best
+        curve.append(dict(limit=limit,saving=[-negative.numerator,negative.denominator],
+                          moves=moves,order=list(order),failure=failed,
+                          cost=[fee.numerator,fee.denominator],gross=[(fee-negative).numerator,(fee-negative).denominator]))
+    return curve
+
+
+def migration_budget(rows,weight,missing,q,masks,scale,costs):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=migrate(single,gains,masks,scale,costs) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,placements=curve))
+    return [baseline,out]
+
+
+def placement_request(data):
+    key='funding_loss_placement'
+    if type(data) is not dict or key not in data:
+        return dependency_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=16:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=2:
+            raise ValueError()
+        q,masks=entry
+        if (type(q) is not list or not 28<=len(q)<=58 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[placement_budget(rows,total-bad,bad,q,masks) for q,masks in queries]] for bad,rows in groups]]
+
+
+def place(single,gains,masks):
+    from itertools import permutations
+    from fractions import Fraction as F
+    positions=tuple(range(1,len(masks)+1))
+    domains=[b for b in range(8) if any(mask & (1<<b) for mask in masks)]
+    scores={}
+    for bits in range(1<<len(masks)):
+        keep=[v for i,v in gains.items() if not bits & (1<<(i-1))]
+        scores[bits]=max(F(0),single+sum(max([F(0)]+[v[x] for v in keep]) for x in (0,1))/2)
+    winners=[None]*(len(masks)+1)
+    for order in permutations(positions):
+        moves=sum(i!=j for i,j in zip(positions,order))
+        value,failed=min((scores[sum(1<<(i-1) for i,m in zip(order,masks) if m & (1<<b))],b+1) for b in domains)
+        candidate=(-value,moves,order,failed)
+        if winners[moves] is None or candidate<winners[moves]:
+            winners[moves]=candidate
+    curve=[]
+    best=winners[0]
+    for limit,candidate in enumerate(winners):
+        if candidate is not None:
+            best=min(best,candidate)
+        negative,moves,order,failed=best
+        curve.append(dict(limit=limit,saving=[-negative.numerator,negative.denominator],
+                          moves=moves,order=list(order),failure=failed))
+    return curve
+
+
+def placement_budget(rows,weight,missing,q,masks):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=place(single,gains,masks) if policy['net'] is not None else []
+
+        out.append(dict(available_policy=policy,placements=curve))
+    return [baseline,out]
+
+
+def dependency_request(data):
+    key='funding_loss_dependencies'
+    if type(data) is not dict or key not in data:
+        return outage_request(data)
+    base=dict(data)
+    queries=base.pop(key)
+    if 'funding_mass' not in base or type(queries) is not list or not 1<=len(queries)<=256:
+        raise ValueError()
+    for entry in queries:
+        if type(entry) is not list or len(entry)!=2:
+            raise ValueError()
+        q,masks=entry
+        if (type(q) is not list or not 28<=len(q)<=118 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]
+                or type(masks) is not list or len(masks)!=(len(q)-22)//6 or any(type(v) is not int or not 1<=v<=255 for v in masks)):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[dependency_budget(rows,total-bad,bad,q,masks) for q,masks in queries]] for bad,rows in groups]]
+
+
+def dependency_curve(single,gains,masks):
+    from fractions import Fraction as F
+    from itertools import combinations
+    domains=[j for j in range(1,9) if any(masks[i-1] & (1<<(j-1)) for i in gains)]
+    best=None
+    result=[]
+    for k in range(len(domains)+1):
+        for failed in combinations(domains,k):
+            bits=sum(1<<(j-1) for j in failed)
+            lost=sorted(i for i in gains if masks[i-1]&bits)
+            survivors=[v for i,v in gains.items() if i not in lost]
+            gain=sum(max([F(0)]+[v[x] for v in survivors]) for x in (0,1))
+            candidate=(max(F(0),single+gain/2),k,failed,lost)
+            if best is None or candidate<best:
+                best=candidate
+        value,_,failures,slots=best
+        result.append(dict(limit=k,saving=[value.numerator,value.denominator],
+                           failed=list(failures),unavailable=slots))
+    return result
+
+
+def dependency_budget(rows,weight,missing,q,masks):
+    from fractions import Fraction as F
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    if not plans:
+        return [baseline,[]]
+    args=q[16:]
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,policy in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[F(*r[0][-1][j][x]) for x in (1,2)] for i,r in options.items()}
+        curve=dependency_curve(single,gains,masks) if policy['net'] is not None else []
+        zero=next((r['limit'] for r in curve if not r['saving'][0]),None)
+        out.append(dict(available_policy=policy,guarantees=curve,first_zero=zero))
+    return [baseline,out]
+
+
+def outage_request(data):
+    field='funding_loss_outage'
+    if type(data) is not dict or field not in data:
+        return menu_request(data)
+    base=dict(data)
+    if 'funding_loss_source_menu' in base:
+        raise ValueError()
+    qs=base.pop(field)
+    if type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base:
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or not 28<=len(q)<=118 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[outage_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def outage_budget(rows,weight,missing,q):
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    return [baseline,outage_rows(plans,q[16:])]
+
+
+def outage_curve(single, gains):
+    from fractions import Fraction as F
+    # Threshold pairs cover every possible pair of surviving maxima.
+    levels=[sorted({F(0)}|{v[j] for v in gains.values()}) for j in (0,1)]
+    best=[None]*(len(gains)+1)
+    for low in levels[0]:
+        for high in levels[1]:
+            cut=sorted(i for i,(l,h) in gains.items() if l>low or h>high)
+            n=len(cut)
+            candidate=(max(F(0),single+(low+high)/2),n,cut)
+            if best[n] is None or candidate<best[n]:
+                best[n]=candidate
+    curve=[]
+    worst=best[0]
+    for k,candidate in enumerate(best):
+        if candidate is not None:
+            worst=min(worst,candidate)
+        value,_,lost=worst
+        curve.append(dict(limit=k,saving=[value.numerator,value.denominator],unavailable=lost))
+    return curve
+
+
+def outage_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    menu=menu_rows(plans,args)
+    options={i:opinion_rows(plans,args[:4]+args[6*i:6*i+6]) for i in menu[0]['eligible']}
+    out=[]
+    for j,decision in enumerate(menu):
+        single=F(*plans[0][10][j][1])
+        gains={i:[max(F(0),F(*r[0][-1][j][x])) for x in (1,2)] for i,r in options.items()}
+        curve=outage_curve(single,gains) if decision['net'] is not None else []
+        zero=next((r['limit'] for r in curve if r['saving'][0]==0),None)
+        out.append(dict(available_policy=decision,guarantees=curve,first_zero=zero))
+    return out
+
+
+def menu_request(data):
+    if type(data) is not dict or 'funding_loss_source_menu' not in data:
+        return opinion_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_source_menu')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal','loss_accuracy','loss_bid','loss_recheck','loss_copy_risk','loss_second_opinion')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or not 28<=len(q)<=118 or (len(q)-22)%6 or any(type(v) is not int or v<0 for v in q)
+                or not q[21] or any(q[i]>q[i+1] or not q[i+1] or not q[i+3] or not q[i+5] or not q[i+2]<=q[i+3]<=2*q[i+2] for i in range(22,len(q),6)) or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[menu_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def menu_budget(rows,weight,missing,q):
+    baseline,plans=bid_budget(rows,weight,missing,q[:20])
+    return [baseline,menu_rows(plans,q[16:])]
+
+
+def menu_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    def pair(v):
+        return [v.numerator,v.denominator]
+    fee=F(*args[2:4])
+    cap=F(*args[4:6])
+    options={}
+    for i in range(6,len(args),6):
+        if fee+F(*args[i+4:i+6])<=cap:
+            options[i//6]=opinion_rows(plans,args[:4]+args[i:i+6])
+    result=[]
+    for j in range(2):
+        single=F(*plans[0][10][j][1])
+        fixed=[row[:4] for row in plans if row[0]+row[1]==min(r[0]+r[1] for r in plans)]
+        if fee>cap:
+            result.append(dict(start=False,net=None,preselected=[0,1],eligible=[],branches=[],immediate=fixed))
+            continue
+        branches=[]
+        net=single
+        for x in (0,1):
+            gains={i:F(*rows[0][-1][j][1+x]) for i,rows in options.items()}
+            gain=max([F(0)]+list(gains.values()))
+            ids=[i for i,v in gains.items() if gain>0 and v==gain]
+            net+=gain/2
+            follow=[]
+            for i in ids:
+                choices=[[row[:4] for row in options[i] if row[-1][j][3+2*x+y]] for y in (0,1)]
+                follow.append([i,choices])
+            stop=[row[:4] for row in plans if row[10][j][3+x]]
+            branches.append(dict(gain=pair(gain),follow=follow,stop=stop))
+        prior=max([F(0),single]+[F(*rows[0][-1][j][0]) for rows in options.values()])
+        result.append(dict(start=net>0,net=pair(net),preselected=pair(prior),eligible=list(options),branches=branches,immediate=fixed))
+    return result
+
+
+def opinion_request(data):
+    if type(data) is not dict or 'funding_loss_second_opinion' not in data:
+        return copy_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_second_opinion')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal','loss_accuracy','loss_bid','loss_recheck','loss_copy_risk')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=26 or any(type(v) is not int or v<0 for v in q)
+                or q[20]>q[21] or not q[21] or not q[23] or not q[25] or not q[22]<=q[23]<=2*q[22] or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[opinion_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def opinion_budget(rows,weight,missing,q):
+    baseline,plans=copy_budget(rows,weight,missing,q[:22])
+    return [baseline,opinion_rows(plans,q[16:])]
+
+
+def opinion_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    p,first,c,r,second=[F(*args[i:i+2]) for i in range(0,10,2)]
+    fixed=F(*plans[0][7][0])
+    extra=[[] for _ in plans]
+    def pair(x):
+        return [x.numerator,x.denominator]
+    for scale in (2,3):
+        savings=[]
+        flags=[]
+        for sign in (-1,1):
+            def prices(prob):
+                w=F(1,2)+sign*(prob-F(1,2))/scale
+                return [a*w+b*(1-w) for a,b,*_ in plans]
+            stop=min(prices(p))
+            cost=second
+            for matches in (sign==-1,sign==1):
+                # Conditional mass of the observed pair given the first report.
+                correct=p*(c+(1-c)*r) if matches else p*(1-c)*(1-r)
+                wrong=(1-p)*(c+(1-c)*(1-r)) if matches else (1-p)*(1-c)*r
+                mass=correct+wrong
+                if not mass:
+                    flags.append([False]*len(plans))
+                    continue
+                values=prices(correct/mass)
+                best=min(values)
+                cost+=mass*best
+                flags.append([x==best for x in values])
+            savings.append(stop-cost)
+        net=F(*plans[0][10][scale-2][0])-first+sum(max(F(0),g) for g in savings)/2
+        for i,row in enumerate(plans):
+            extra[i].append([pair(net),pair(savings[0]),pair(savings[1])]+[v[i] for v in flags])
+    return [row+[data] for row,data in zip(plans,extra)]
+
+
+def copy_request(data):
+    if type(data) is not dict or 'funding_loss_copy_risk' not in data:
+        return recheck_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_copy_risk')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal','loss_accuracy','loss_bid','loss_recheck')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=22 or q[20]>q[21] or not q[21] or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[copy_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def copy_budget(rows,weight,missing,q):
+    baseline,plans=recheck_budget(rows,weight,missing,q[:20])
+    return [baseline,copy_rows(plans,q[16:])]
+
+
+def copy_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    p=F(*args[:2])
+    fee=F(*args[2:4])
+    copy=F(*args[4:])
+    same=copy+(1-copy)*(p*p+(1-p)**2)
+    fixed=F(*plans[0][7][0])
+    def pair(n):
+        return [n.numerator,n.denominator]
+    extras=[[] for _ in plans]
+    for scale in (2,3):
+        gains=[]
+        flags=[]
+        for direction in (-1,1):
+            def costs(prob):
+                w=F(1,2)+direction*(prob-F(1,2))/scale
+                return [a*w+b*(1-w) for a,b,*_ in plans]
+            now=min(costs(p))
+            confirm=costs((copy*p+(1-copy)*p*p)/same)
+            best=min(confirm)
+            gains.append(now-same*best-(1-same)*fixed-fee)
+            flags.append([v==best for v in confirm])
+        net=F(*plans[0][10][scale-2][1])+sum(max(F(0),g) for g in gains)/2
+        for i,row in enumerate(plans):
+            extras[i].append([pair(net),pair(gains[0]),pair(gains[1]),flags[0][i],flags[1][i],F(row[0]+row[1],2)==fixed])
+    return [r+[e] for r,e in zip(plans,extras)]
+
+
+def recheck_request(data):
+    if type(data) is not dict or 'funding_loss_recheck' not in data:
+        return bid_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_recheck')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal','loss_accuracy','loss_bid')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=20 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[recheck_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def recheck_budget(rows,weight,missing,q):
+    baseline,plans=bid_budget(rows,weight,missing,q)
+    return [baseline,recheck_rows(plans,q[16:])]
+
+
+def recheck_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    p=F(*args[:2])
+    fee=F(*args[2:])
+    same=p*p+(1-p)**2
+    fixed=F(*plans[0][7][0])
+    def pair(n):
+        return [n.numerator,n.denominator]
+    extras=[[] for _ in plans]
+    for scale in (2,3):
+        gains=[]
+        flags=[]
+        for direction in (-1,1):
+            def costs(prob):
+                w=F(1,2)+direction*(prob-F(1,2))/scale
+                return [a*w+b*(1-w) for a,b,*_ in plans]
+            now=min(costs(p))
+            confirm=costs(p*p/same)
+            best=min(confirm)
+            gains.append(now-same*best-(1-same)*fixed-fee)
+            flags.append([v==best for v in confirm])
+        net=F(*plans[0][10][scale-2][1])+sum(max(F(0),g) for g in gains)/2
+        for i,row in enumerate(plans):
+            extras[i].append([pair(net),pair(gains[0]),pair(gains[1]),flags[0][i],flags[1][i],F(row[0]+row[1],2)==fixed])
+    return [r+[e] for r,e in zip(plans,extras)]
+
+
+def bid_request(data):
+    if type(data) is not dict or 'funding_loss_bid' not in data:
+        return accuracy_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_bid')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal','loss_accuracy')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=20 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:16]) or not q[17] or not q[19] or not q[16]<=q[17]<=2*q[16] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[bid_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def bid_budget(rows,weight,missing,q):
+    baseline,plans=accuracy_budget(rows,weight,missing,q[:16])
+    return [baseline,bid_rows(plans,q[16:])]
+
+
+def bid_rows(plans,args):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    p=F(*args[:2])
+    fee=F(*args[2:])
+    fixed=F(*plans[0][7][0])
+    out=[[] for _ in plans]
+    for scale in (2,3):
+        w=F(1,2)+(p-F(1,2))/scale
+        low=[a*(1-w)+b*w for a,b,*_ in plans]
+        high=[a*w+b*(1-w) for a,b,*_ in plans]
+        l,h=min(low),min(high)
+        savings=fixed-(l+h)/2
+        net=savings-fee
+        decision="buy" if net>0 else "skip" if net<0 else "tie"
+        for dest,x,y in zip(out,low,high):
+            dest.append([[savings.numerator,savings.denominator],[net.numerator,net.denominator],decision,x==l,y==h])
+    return [row+[info] for row,info in zip(plans,out)]
+
+
+def accuracy_request(data):
+    if type(data) is not dict or 'funding_loss_accuracy' not in data:
+        return signal_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_accuracy')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value','loss_signal')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[accuracy_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def accuracy_budget(rows,weight,missing,q):
+    baseline,plans=signal_budget(rows,weight,missing,q)
+    return [baseline,accuracy_rows(plans)]
+
+
+def accuracy_rows(plans):
+    from fractions import Fraction as F
+    half=F(1,2)
+    def interval(bounds,scale,sign):
+        if bounds is None:
+            return None
+        x,y=sorted(half+sign*scale*(F(*v)-half) for v in bounds)
+        l,h=max(half,x),min(F(1),y)
+        return [[v.numerator,v.denominator] for v in (l,h)] if l<=h else None
+    return [row+[[[interval(row[5],scale,d) for d in (-1,1)] for scale in (2,3)]] for row in plans]
+
+
+def signal_request(data):
+    if type(data) is not dict or 'funding_loss_signal' not in data:
+        return value_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_signal')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix','loss_value')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[signal_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def signal_budget(rows,weight,missing,q):
+    baseline,plans=value_budget(rows,weight,missing,q)
+    return [baseline,signal_rows(plans)]
+
+
+def signal_rows(plans):
+    from fractions import Fraction
+    if not plans:
+        return []
+    fixed=Fraction(*plans[0][7][0])
+    extra=[[] for _ in plans]
+    for d in (4,3):
+        low=[a+(d-1)*b for a,b,*_ in plans]
+        high=[(d-1)*a+b for a,b,*_ in plans]
+        l,h=min(low),min(high)
+        gain=fixed-Fraction(l+h,2*d)
+        for dest,x,y in zip(extra,low,high):
+            dest.append([[gain.numerator,gain.denominator],x==l,y==h])
+    return [row+[info] for row,info in zip(plans,extra)]
+
+
+def value_request(data):
+    if type(data) is not dict or 'funding_loss_value' not in data:
+        return mix_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_value')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights','loss_mix')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[value_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def value_budget(rows,weight,missing,q):
+    baseline,plans=mix_budget(rows,weight,missing,q)
+    return [baseline,value_rows(plans)]
+
+
+def value_rows(plans):
+    from fractions import Fraction as F
+    if not plans:
+        return []
+    fixed=F(min(a+b for a,b,*_ in plans),2)
+    def moment(x):
+        return 4*x**3/3 if 2*x<=1 else 2*x*x-4*x**3/3-F(1,6)
+    def pair(x):
+        return [x.numerator,x.denominator]
+    costs=[F(0),F(0)]
+    for a,b,_,_,_,interval,shares in plans:
+        if not interval:
+            continue
+        l,h=(F(*p) for p in interval)
+        for i,m in enumerate(((h*h-l*l)/2,moment(h)-moment(l))):
+            costs[i]+=b*F(*shares[i])+(a-b)*m
+    summary=[pair(fixed)]+[pair(fixed-c) for c in costs]
+    return [row+[summary] for row in plans]
+
+
+def mix_request(data):
+    if type(data) is not dict or 'funding_loss_mix' not in data:
+        return weights_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_mix')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier','loss_weights')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[mix_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def mix_budget(rows,weight,missing,q):
+    baseline,plans=weights_budget(rows,weight,missing,q)
+    return [baseline,mix_shares(plans)]
+
+
+def mix_shares(plans):
+    from fractions import Fraction
+    def cumulative(x):
+        return 2*x*x if 2*x<=1 else 1-2*(1-x)**2
+    def pair(x):
+        return [x.numerator,x.denominator]
+    result=[]
+    for row in plans:
+        lo,hi=(Fraction(*v) for v in row[5]) if row[5] else (0,0)
+        result.append(row+[[pair(hi-lo),pair(cumulative(hi)-cumulative(lo))]])
+    return result
+
+
+def weights_request(data):
+    if type(data) is not dict or 'funding_loss_weights' not in data:
+        return frontier_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_weights')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio','loss_frontier')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[weights_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def weights_budget(rows,weight,missing,q):
+    baseline,plans=frontier_budget(rows,weight,missing,q)
+    return [baseline,weight_ranges(plans)]
+
+
+def weight_ranges(plans):
+    from math import gcd
+    def crossing(i,j):
+        a,b=plans[i][:2]
+        c,d=plans[j][:2]
+        n=b-d
+        m=n+c-a
+        g=gcd(n,m)
+        return [n//g,m//g]
+    hull=[]
+    for j in range(len(plans)):
+        while len(hull)>=2:
+            n,m=crossing(hull[-2],hull[-1])
+            p,q=crossing(hull[-1],j)
+            if n*q>=p*m:
+                break
+            hull.pop()
+        hull.append(j)
+    bounds=[None]*len(plans)
+    upper=[1,1]
+    for pos,i in enumerate(hull):
+        lower=crossing(i,hull[pos+1]) if pos+1<len(hull) else [0,1]
+        bounds[i]=[lower,upper]
+        upper=lower
+    return [row+[bound] for row,bound in zip(plans,bounds)]
+
+
+def frontier_request(data):
+    if type(data) is not dict or 'funding_loss_frontier' not in data:
+        return ratio_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_frontier')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret','loss_ratio')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[frontier_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def frontier_budget(rows,weight,missing,q):
+    n,b,p,d,limit,u,v,x,y=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[[0,0,0,0,base]]]
+    candidates=[]
+    r=limit//max(v,y)
+    for a in range(limit//max(u,x)+1):
+        r=min(r,(limit-u*a)//v,(limit-x*a)//y)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            candidates.append([u*a+v*r,x*a+y*r,a,r,pair])
+            r-=1
+        if r<0:
+            break
+    plans=[]
+    for row in sorted(candidates):
+        if not plans or row[1]<plans[-1][1]:
+            plans.append(row)
+    return [base,plans]
+
+
+def ratio_request(data):
+    if type(data) is not dict or 'funding_loss_ratio' not in data:
+        return regret_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_ratio')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge','loss_regret')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[ratio_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def ratio_budget(rows,weight,missing,q):
+    n,b,p,d,limit,u,v,x,y=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[0,0,base]]
+    best=None
+    left=tariff_budget(rows,weight,missing,q[:14])[1]
+    right=tariff_budget(rows,weight,missing,q[:12]+[x,y])[1]
+    if left is None or right is None:
+        return [base,None]
+    low=u*left[0]+v*left[1]
+    high=x*right[0]+y*right[1]
+    def cost(a,r):
+        first,second=u*a+v*r,x*a+y*r
+        return (max(first*high,second*low),max(first,second),a)
+    r=limit//max(v,y)
+    for a in range(limit//max(u,x)+1):
+        r=min(r,(limit-u*a)//v,(limit-x*a)//y)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            if best is None or cost(a,r)<cost(*best[:2]):
+                best=[a,r,pair]
+            r-=1
+        if r<0:
+            break
+    return [base,best]
+
+
+def regret_request(data):
+    if type(data) is not dict or 'funding_loss_regret' not in data:
+        return hedge_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_regret')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff','loss_hedge')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[regret_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def regret_budget(rows,weight,missing,q):
+    n,b,p,d,limit,u,v,x,y=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[0,0,base]]
+    best=None
+    left=tariff_budget(rows,weight,missing,q[:14])[1]
+    right=tariff_budget(rows,weight,missing,q[:12]+[x,y])[1]
+    if left is None or right is None:
+        return [base,None]
+    low=u*left[0]+v*left[1]
+    high=x*right[0]+y*right[1]
+    def cost(a,r):
+        first,second=u*a+v*r,x*a+y*r
+        return (max(first-low,second-high),max(first,second),a)
+    r=limit//max(v,y)
+    for a in range(limit//max(u,x)+1):
+        r=min(r,(limit-u*a)//v,(limit-x*a)//y)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            if best is None or cost(a,r)<cost(*best[:2]):
+                best=[a,r,pair]
+            r-=1
+        if r<0:
+            break
+    return [base,best]
+
+
+def hedge_request(data):
+    if type(data) is not dict or 'funding_loss_hedge' not in data:
+        return tariff_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_hedge')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_tariff')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=16 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not all(q[12:]) or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[hedge_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def hedge_budget(rows,weight,missing,q):
+    n,b,p,d,limit,u,v,x,y=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[0,0,base]]
+    best=None
+    cost=lambda a,r:max(u*a+v*r,x*a+y*r)
+    r=limit//max(v,y)
+    for a in range(limit//max(u,x)+1):
+        r=min(r,(limit-u*a)//v,(limit-x*a)//y)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            if best is None or cost(a,r)<cost(*best[:2]):
+                best=[a,r,pair]
+            r-=1
+        if r<0:
+            break
+    return [base,best]
+
+
+def tariff_request(data):
+    if type(data) is not dict or 'funding_loss_tariff' not in data:
+        return split_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_tariff')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_split')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=14 or any(type(v) is not int or v<0 for v in q)
+                or q[11]>256 or not q[12] or not q[13] or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[tariff_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def tariff_budget(rows,weight,missing,q):
+    n,b,p,d,limit,u,v=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[0,0,base]]
+    best=None
+    r=limit//v
+    for a in range(limit//u+1):
+        r=min(r,(limit-u*a)//v)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            if best is None or u*a+v*r<u*best[0]+v*best[1]:
+                best=[a,r,pair]
+            r-=1
+        if r<0:
+            break
+    return [base,best]
+
+
+def split_request(data):
+    if type(data) is not dict or 'funding_loss_split' not in data:
+        return kit_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_split')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_joint')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=12 or q[11]>256 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[split_budget(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def split_budget(rows,weight,missing,q):
+    n,b,p,d,limit=q[7:]
+    def counts(a,r):
+        spec=q[:9]
+        spec[3]+=a
+        spec[4]+=r
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0,0)
+    if meets(base):
+        return [base,[0,0,base]]
+    best=None
+    r=limit
+    for a in range(limit+1):
+        r=min(r,limit-a)
+        while r>=0:
+            pair=counts(a,r)
+            if not meets(pair):
+                break
+            if best is None or a+r<best[0]+best[1]:
+                best=[a,r,pair]
+            r-=1
+        if r<0:
+            break
+    return [base,best]
+
+
+def kit_request(data):
+    if type(data) is not dict or 'funding_loss_joint' not in data:
+        return single_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_joint')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_topup')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=11 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[joint(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def joint(rows,weight,missing,q):
+    n,b,p,d=q[7:]
+    def counts(extra):
+        spec=q[:9]
+        spec[3]+=extra
+        spec[4]+=extra
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(0)
+    if meets(base):
+        return [base,0,None,base]
+    def minimum():
+        low,high=0,max(0,weight-min(q[3:5]))
+        failed=base
+        passed=counts(high)
+        if not meets(passed):
+            return [None,passed,None]
+        while high-low>1:
+            mid=(low+high)//2
+            pair=counts(mid)
+            if meets(pair):
+                high,passed=mid,pair
+            else:
+                low,failed=mid,pair
+        return [high,failed,passed]
+    return [base]+minimum()
+
+
+def single_request(data):
+    if type(data) is not dict or 'funding_loss_topup' not in data:
+        return deadline_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_topup')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance','loss_deadline')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=11 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[topup(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def topup(rows,weight,missing,q):
+    n,b,p,d=q[7:]
+    def counts(axis,extra):
+        spec=q[:9]
+        spec[axis]+=extra
+        return loss_share(n,b,loss_window(rows,weight,missing,spec))
+    def meets(pair):
+        return pair[0]*d>=pair[1]*p
+    base=counts(3,0)
+    if meets(base):
+        return [base,[0,None,base],[0,None,base]]
+    def minimum(axis):
+        low,high=0,max(0,weight-q[axis])
+        failed=base
+        passed=counts(axis,high)
+        if not meets(passed):
+            return [None,passed,None]
+        while high-low>1:
+            mid=(low+high)//2
+            pair=counts(axis,mid)
+            if meets(pair):
+                high,passed=mid,pair
+            else:
+                low,failed=mid,pair
+        return [high,failed,passed]
+    return [base,minimum(3),minimum(4)]
+
+
+def deadline_request(data):
+    if type(data) is not dict or 'funding_loss_deadline' not in data:
+        return tolerance_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_deadline')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share','loss_tolerance')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=11 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or q[8]>2*q[7] or not 0<q[9]<=q[10]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[deadline(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def deadline(rows,weight,missing,q):
+    cap,b,p,d=q[-4:]
+    low,high=(b+1)//2-1,cap+1
+    failed=passed=None
+    while high-low>1:
+        n=(low+high)//2
+        pair=loss_share(n,b,loss_window(rows,weight,missing,q[:7]+[n,b]))
+        if pair[0]*d>=pair[1]*p:
+            high,passed=n,pair
+        else:
+            low,failed=n,pair
+    return [high if passed is not None else None,failed,passed]
+
+
+def tolerance_request(data):
+    if type(data) is not dict or 'funding_loss_tolerance' not in data:
+        return share_request(data)
+    base=dict(data)
+    qs=base.pop('funding_loss_tolerance')
+    blocked=('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget','loss_window','loss_share')
+    if (type(qs) is not list or not 1<=len(qs)<=256 or 'funding_mass' not in base
+            or any('funding_'+s in base for s in blocked)):
+        raise ValueError()
+    for q in qs:
+        if (type(q) is not list or len(q)!=10 or any(type(v) is not int or v<0 for v in q)
+                or q[7]>2048 or not 0<q[8]<=q[9]):
+            raise ValueError()
+    total,groups=distribution(base)
+    return [total,[[bad,[tolerance(rows,total-bad,bad,q) for q in qs]] for bad,rows in groups]]
+
+
+def tolerance(rows,weight,missing,q):
+    n,p,d=q[-3:]
+    lo,hi=-1,2*n+1
+    passed=failed=None
+    while hi-lo>1:
+        b=(lo+hi)//2
+        interval=loss_window(rows,weight,missing,q[:8]+[b])
+        pair=loss_share(n,b,interval)
+        if pair[0]*d>=pair[1]*p:
+            lo,passed=b,pair
+        else:
+            hi,failed=b,pair
+    return [lo,passed,failed]
+
+
+def share_request(data):
+    if type(data) is not dict or 'funding_loss_share' not in data:
+        return window_request(data)
+    request=dict(data)
+    qs=request.pop('funding_loss_share')
+    if 'funding_loss_window' in request or type(qs) is not list or len(qs)>256:
+        raise ValueError()
+    for q in qs:
+        if type(q) is not list or len(q)!=9 or type(q[7]) is not int or q[7]>2048:
+            raise ValueError()
+    request['funding_loss_window']=qs
+    total,groups=window_request(request)
+    return [total,[[bad,[loss_share(*q[-2:],w) for q,w in zip(qs,windows)]] for bad,windows in groups]]
+
+
+def loss_share(n,b,window):
+    from math import comb
+    denominator=comb(2*n,b)
+    if window is None:
+        return [0,denominator]
+    lo,hi=window
+    term=comb(n,lo)*comb(n,b-lo)
+    count=term
+    for x in range(lo,hi):
+        term=term*(n-x)*(b-x)//((x+1)*(n-b+x+1))
+        count+=term
+    return [count,denominator]
+
+
+def window_request(data):
+    if type(data) is not dict or 'funding_loss_window' not in data:
+        return loss_request(data)
+    base=dict(data)
+    queries=base.pop('funding_loss_window')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient','loss_budget'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=9 or any(type(x) is not int or x<0 for x in q) or q[8]>2*q[7]:
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[loss_window(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def loss_window(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,n,b=q
+    left,right=max(0,b-n),min(n,b)
+    def cost(x):
+        u,v=budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-b+x)*dr])[2:]
+        return u+v
+    lo,hi=left,right
+    while lo<hi:
+        mid=(lo+hi)//2
+        if cost(mid)<=cost(mid+1):
+            hi=mid
+        else:
+            lo=mid+1
+    if cost(lo):
+        return None
+    first=lo
+    hi=right
+    while lo<hi:
+        mid=(lo+hi+1)//2
+        if cost(mid):
+            hi=mid-1
+        else:
+            lo=mid
+    return [first,lo]
+
+
+def loss_request(data):
+    if type(data) is not dict or 'funding_loss_budget' not in data:
+        return resilient_request(data)
+    base=dict(data)
+    queries=base.pop('funding_loss_budget')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds','resilient'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=8 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[loss_budget(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def loss_budget(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,n=q
+    def failure(b):
+        a=min(n,b)
+        for x,y in ((a,b-a),(b-a,a)):
+            u,v=budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-y)*dr])[2:]
+            if u or v:
+                return [x,y,u,v]
+        return None
+    if failure(0):
+        return None
+    if not failure(2*n):
+        return [2*n,None]
+    lo,hi=0,2*n
+    while hi-lo>1:
+        mid=(hi+lo)//2
+        if failure(mid):
+            hi=mid
+        else:
+            lo=mid
+    return [lo,failure(hi)]
+
+
+def resilient_request(data):
+    if type(data) is not dict or 'funding_resilient' not in data:
+        return rounds_request(data)
+    base=dict(data)
+    queries=base.pop('funding_resilient')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares','rounds'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=8 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[resilient(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def resilient(rows,weight,missing,q):
+    t,f,e,k,r,dk,dr,b=q
+    def worst(n):
+        a=min(b,n)
+        c=min(n,b-a)
+        def gaps(x,y):
+            return budget_gap(rows,weight,missing,[t,f,e,k+(n-x)*dk,r+(n-y)*dr])[2:]
+        return list(map(max,gaps(a,c),gaps(c,a)))
+    if not any(worst(0)):
+        return [0,None]
+    lo,hi=1,weight+b
+    if any(worst(hi)):
+        return None
+    while lo<hi:
+        mid=(lo+hi)//2
+        if any(worst(mid)):
+            lo=mid+1
+        else:
+            hi=mid
+    return [lo,worst(lo-1)]
+
+
+def rounds_request(data):
+    if type(data) is not dict or 'funding_rounds' not in data:
+        return shares_request(data)
+    base=dict(data)
+    queries=base.pop('funding_rounds')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap','shares'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=7 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[upgrade_rounds(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def upgrade_rounds(rows,weight,missing,q):
+    limit,f,e,k,r,dk,dr=q
+    def gaps(n):
+        return budget_gap(rows,weight,missing,[limit,f,e,k+n*dk,r+n*dr])[2:]
+    lo,hi=0,weight
+    if any(gaps(hi)):
+        return None
+    while lo<hi:
+        mid=(lo+hi)//2
+        if any(gaps(mid)):
+            lo=mid+1
+        else:
+            hi=mid
+    return [lo,k+lo*dk,r+lo*dr,gaps(lo-1) if lo else None]
+
+
+def shares_request(data):
+    if type(data) is not dict or 'funding_shares' not in data:
+        return gap_request(data)
+    base=dict(data)
+    queries=base.pop('funding_shares')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan','gap'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=5 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[gap_shares(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def gap_shares(rows,weight,missing,q):
+    limit,f,e,k,r=q
+    def gaps(moves,space):
+        return budget_gap(rows,weight,missing,[limit,f,e,moves,space])[2:]
+    base=gaps(k,r)
+    move=gaps(weight,r)
+    receive=gaps(k,weight)
+    free=gaps(weight,weight)
+    return [[a,b,c,d,a-b+c-d,a-c+b-d] for a,b,c,d in zip(base,move,receive,free)]
+
+
+def gap_request(data):
+    if type(data) is not dict or 'funding_gap' not in data:
+        return plan_request(data)
+    base=dict(data)
+    queries=base.pop('funding_gap')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room','plan'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=5 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[budget_gap(rows,total-missing,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def budget_gap(rows,remaining,missing,q):
+    limit,allowed,cap,movable,room=q
+    slots=excess=0
+    last=limit
+    failed=missing
+    for value,w in rows:
+        if value>limit:
+            tail=max(0,remaining-min(slots,movable))
+            if last==limit:
+                failed+=tail
+            excess+=(value-last)*tail
+            last=value
+        remaining-=w
+        slots+=room
+    return [failed,excess,max(0,failed-allowed),max(0,excess-cap)]
+
+
+def plan_request(data):
+    if type(data) is not dict or 'funding_plan' not in data:
+        return room_request(data)
+    base=dict(data)
+    queries=base.pop('funding_plan')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped','room'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=4 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    return [total,[[missing,[room_plan(rows,missing,q) for q in queries]] for missing,rows in reports]]
+
+
+def room_plan(rows,missing,query):
+    floor=room_minimum(rows,missing,query)
+    if floor is None:
+        return None
+    room=floor[0]
+    limit,allowed,cap,budget=query
+    failed=missing+sum(w for x,w in rows if x>limit)
+    excess=sum(w*max(0,x-limit) for x,w in rows)
+    i,j=0,len(rows)-1
+    supply=rows[j][1] if rows else 0
+    space=room
+    moved=0
+    moves=[]
+    while failed>allowed or excess>cap:
+        if i>=j or not space or moved>=budget:
+            raise ArithmeticError('capacity certificate disagreement')
+        low,high=rows[i][0],rows[j][0]
+        gain=high-max(low,limit)
+        if gain<=0 or (failed>allowed and low>limit):
+            raise ArithmeticError('unreachable budget')
+        take=min(supply,space,budget-moved,max(failed-allowed,(excess-cap+gain-1)//gain))
+        moves.append([high,low,take])
+        if low<=limit:failed-=take
+        excess-=gain*take
+        moved+=take
+        supply-=take
+        space-=take
+        if supply==0:
+            j-=1
+            supply=rows[j][1]
+        if space==0:
+            i+=1
+            space=room
+    return [room,moved,failed,excess,moves]
+
+
+
+
+def room_minimum(rows,missing,query):
+    def valid(x):
+        return type(x) is int and x>=0
+    if not (type(rows) is list and valid(missing) and type(query) is list and len(query)==4 and all(map(valid,query))):
+        raise ValueError
+    prev=-1
+    total=0
+    for row in rows:
+        if not (type(row) is list and len(row)==2 and all(map(valid,row)) and row[0]>prev and row[1]>0):
+            raise ValueError
+        prev=row[0]
+        total+=row[1]
+    if total+missing==0:
+        raise ValueError
+    limit,allowed,cap,k=query
+    d=0
+    tail=total
+    for x,w in rows:
+        if x>limit:break
+        d+=1
+        tail-=w
+    need=max(0,missing+tail-allowed)
+    if need>min(k,tail) or (need and not d):
+        return None
+    room=(need+d-1)//d if d else 0
+    def segments():
+        last=limit
+        remaining=tail
+        for j in range(d,len(rows)):
+            x,w=rows[j]
+            yield x-last,remaining,j
+            remaining-=w
+            last=x
+    base=sum(width*max(0,t-k) for width,t,j in segments())
+    if base>cap:return None
+    numerator=base-cap
+    denominator=0
+    for width,t,j in segments():
+        numerator+=width*min(t,k)
+        denominator+=width*j
+        if numerator>0:
+            if not denominator:return None
+            room=max(room,(numerator+denominator-1)//denominator)
+    return [room,missing+max(0,tail-min(k,d*room)),
+            sum(width*max(0,t-min(k,j*room)) for width,t,j in segments())]
+
+
+def room_request(data):
+    if type(data) is not dict or 'funding_room' not in data:
+        return capped_request(data)
+    base=dict(data)
+    queries=base.pop('funding_room')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair','capped'))):
+        raise ValueError()
+    for q in queries:
+        if type(q) is not list or len(q)!=4 or any(type(x) is not int or x<0 for x in q):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def floor(limit,allowed,cap,movable):
+            weight=total-missing
+            def evaluate(room):
+                remaining=weight
+                slots=loss=0
+                prev=limit
+                failure=None
+                for value,w in rows:
+                    if value>limit:
+                        tail=max(0,remaining-min(movable,slots))
+                        if failure is None:
+                            failure=missing+tail
+                        loss+=(value-prev)*tail
+                        prev=value
+                    remaining-=w
+                    slots+=room
+                if failure is None:
+                    failure=missing
+                if failure<=allowed and loss<=cap:
+                    return [room,failure,loss]
+                return None
+            lo,hi=0,min(weight,movable)
+            if evaluate(hi) is None:
+                return None
+            while lo<hi:
+                mid=(lo+hi)//2
+                if evaluate(mid) is None:
+                    lo=mid+1
+                else:
+                    hi=mid
+            return evaluate(lo)
+        results.append([missing,[floor(*q) for q in queries]])
+    return [total,results]
+
+
+def capped_request(data):
+    if type(data) is not dict or 'funding_capped' not in data:
+        return repair_request(data)
+    base=dict(data)
+    queries=base.pop('funding_capped')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin','repair'))):
+        raise ValueError()
+    for args in queries:
+        if type(args) is not list or len(args)!=4 or any(type(t) is not int or t<0 for t in args):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def plan(limit,allowed,cap,room):
+            failed=missing+sum(w for v,w in rows if v>limit)
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            moves=[]
+            moved=left=0
+            right=len(rows)-1
+            available=rows[right][1] if rows else 0
+            space=room
+            while failed>allowed or loss>cap:
+                if not room or left>=right:
+                    return None
+                low=rows[left][0]
+                high=rows[right][0]
+                saving=high-max(low,limit)
+                if saving<=0 or (failed>allowed and low>limit):
+                    return None
+                need=max(failed-allowed,(loss-cap+saving-1)//saving)
+                take=min(available,space,need)
+                moves.append([high,low,take])
+                moved+=take
+                if low<=limit:
+                    failed-=take
+                loss-=take*saving
+                available-=take
+                space-=take
+                if not available:
+                    right-=1
+                    available=rows[right][1]
+                if not space:
+                    left+=1
+                    space=room
+            return [moved,failed,loss,moves]
+        results.append([missing,[plan(*args) for args in queries]])
+    return [total,results]
+
+
+def repair_request(data):
+    if type(data) is not dict or 'funding_repair' not in data:
+        return margin_request(data)
+    base=dict(data)
+    queries=base.pop('funding_repair')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift','margin'))):
+        raise ValueError()
+    for args in queries:
+        if type(args) is not list or len(args)!=3 or any(type(t) is not int or t<0 for t in args):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def plan(limit,allowed,cap):
+            failed=missing+sum(w for v,w in rows if v>limit)
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            low=rows[0][0] if rows else 0
+            if missing>allowed or (low>limit and total>allowed):
+                return None
+            moves=[]
+            moved=0
+            for value,weight in reversed(rows):
+                if failed<=allowed and loss<=cap:
+                    break
+                saving=value-max(low,limit)
+                if saving<=0:
+                    break
+                take=min(weight,max(failed-allowed,(loss-cap+saving-1)//saving))
+                if low<=limit:
+                    failed-=take
+                loss-=take*saving
+                moved+=take
+                moves.append([value,low,take])
+            if failed>allowed or loss>cap:
+                return None
+            return [moved,failed,loss,moves]
+        results.append([missing,[plan(*args) for args in queries]])
+    return [total,results]
+
+
+def margin_request(data):
+    if type(data) is not dict or 'funding_margin' not in data:
+        return shift_request(data)
+    base=dict(data)
+    queries=base.pop('funding_margin')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit','shift'))):
+        raise ValueError()
+    for pair in queries:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        def margin(limit,cap):
+            loss=sum(max(0,v-limit)*w for v,w in rows)
+            if loss>cap:
+                return [0,None,loss]
+            peak=max(0,rows[-1][0]-limit) if rows else 0
+            moved=0
+            for v,w in rows:
+                gain=peak-max(0,v-limit)
+                if gain<=0:
+                    break
+                if loss+w*gain>cap:
+                    steps=(cap-loss)//gain+1
+                    after=loss+steps*gain
+                    return [moved+steps,after-gain,after]
+                moved+=w
+                loss+=w*gain
+            return [None,loss,None]
+        results.append([missing,[margin(*pair) for pair in queries]])
+    return [total,results]
+
+
+def shift_request(data):
+    if type(data) is not dict or 'funding_shift' not in data:
+        return fit_request(data)
+    base=dict(data)
+    queries=base.pop('funding_shift')
+    if (type(queries) is not list or not queries or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail','fit'))):
+        raise ValueError()
+    for pair in queries:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        answers=[]
+        for limit,budget in queries:
+            highest=rows[-1][0] if rows else 0
+            failed=missing
+            excess=0
+            remaining=budget
+            for value,weight in rows:
+                move=min(weight,remaining) if value<highest else 0
+                remaining-=move
+                if value>limit:
+                    failed+=weight-move
+                    excess+=(weight-move)*(value-limit)
+                if highest>limit:
+                    failed+=move
+                    excess+=move*(highest-limit)
+            answers.append([failed,excess,budget-remaining])
+        results.append([missing,answers])
+    return [total,results]
+
+
+def fit_request(data):
+    if type(data) is not dict or 'funding_fit' not in data:
+        return overrun(data)
+    base=dict(data)
+    budgets=base.pop('funding_fit')
+    if (type(budgets) is not list or not budgets or 'funding_mass' not in base
+            or any('funding_'+k in base for k in ('overrun','quantiles','tail'))):
+        raise ValueError()
+    for pair in budgets:
+        if type(pair) is not list or len(pair)!=2 or any(type(t) is not int or t<0 for t in pair):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        knots=[0]+[v for v,w in rows if v>0]
+        mass=[0]*len(knots)
+        excess=[0]*len(knots)
+        for j in range(len(knots)-2,-1,-1):
+            mass[j]=mass[j+1]+rows[j-len(knots)+1][1]
+            excess[j]=excess[j+1]+(knots[j+1]-knots[j])*mass[j]
+        def fit(count,loss):
+            if count<missing:
+                return None
+            lo,hi=-1,len(knots)-1
+            while hi-lo>1:
+                mid=(lo+hi)//2
+                if missing+mass[mid]<=count and excess[mid]<=loss:
+                    hi=mid
+                else:
+                    lo=mid
+            if lo<0 or missing+mass[lo]>count:
+                return knots[hi]
+            return knots[lo]+(excess[lo]-loss+mass[lo]-1)//mass[lo]
+        results.append([missing,[fit(*pair) for pair in budgets]])
+    return [total,results]
+
+
+def overrun(data):
+    if type(data) is not dict or 'funding_overrun' not in data:
+        return tail_mean(data)
+    from bisect import bisect_right
+    base=dict(data)
+    limits=base.pop('funding_overrun')
+    if (type(limits) is not list or not limits or any(type(t) is not int or t<0 for t in limits)
+            or 'funding_mass' not in base or 'funding_quantiles' in base or 'funding_tail' in base):
+        raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        values=[v for v,w in rows]
+        mass=[0]*(len(rows)+1)
+        cost=[0]*(len(rows)+1)
+        for j in range(len(rows)-1,-1,-1):
+            v,w=rows[j]
+            mass[j]=mass[j+1]+w
+            cost[j]=cost[j+1]+v*w
+        answers=[]
+        for t in limits:
+            j=bisect_right(values,t)
+            answers.append([missing+mass[j],mass[j],cost[j]-t*mass[j]])
+        results.append([missing,answers])
+    return [total,results]
+
+
+def tail_mean(data):
+    if type(data) is not dict or 'funding_tail' not in data:
+        return quantiles(data)
+    from math import gcd
+    base=dict(data)
+    levels=base.pop('funding_tail')
+    if type(levels) is not list or not levels or 'funding_mass' not in base or 'funding_quantiles' in base:
+        raise ValueError()
+    for pair in levels:
+        if (type(pair) is not list or len(pair)!=2 or any(type(v) is not int for v in pair)
+                or not 0<pair[0]<=pair[1]):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        observed=total-missing
+        def mean(p,q):
+            if not observed:
+                return None
+            needed=remaining=observed*p
+            cost=0
+            for value,w in reversed(rows):
+                take=min(remaining,w*q)
+                cost+=take*value
+                remaining-=take
+                if not remaining:
+                    break
+            factor=gcd(cost,needed)
+            return [cost//factor,needed//factor]
+        pairs=[]
+        for p,q in levels:
+            result=mean(p,q)
+            pairs.append([None if missing else result,result])
+        results.append([missing,pairs])
+    return [total,results]
+
+
+def quantiles(data):
+    if type(data) is not dict or 'funding_quantiles' not in data:
+        return distribution(data)
+    from bisect import bisect_left
+    base=dict(data)
+    levels=base.pop('funding_quantiles')
+    if type(levels) is not list or not levels or 'funding_mass' not in base:
+        raise ValueError()
+    for pair in levels:
+        if (type(pair) is not list or len(pair)!=2 or any(type(v) is not int for v in pair)
+                or not 0<pair[0]<=pair[1]):
+            raise ValueError()
+    total,reports=distribution(base)
+    results=[]
+    for missing,rows in reports:
+        cumulative=[]
+        observed=0
+        for value,w in rows:
+            observed+=w
+            cumulative.append(observed)
+        def quantile(n,p,q):
+            if not n:
+                return None
+            rank=(n*p+q-1)//q
+            pos=bisect_left(cumulative,rank)
+            return rows[pos][0] if pos<len(rows) else None
+        results.append([missing,[[quantile(total,p,q),quantile(observed,p,q)] for p,q in levels]])
+    return [total,results]
+
+
+def distribution(data):
+    if type(data) is not dict or 'funding_mass' not in data:
+        return partition(data)
+    from bisect import bisect_right
+    base=dict(data)
+    bands=base.pop('funding_mass')
+    top=base.get('funds')
+    if base.get('funding_curve') is not True or type(top) is not int or type(bands) is not list or not bands:
+        raise ValueError()
+    changes={}
+    for band in bands:
+        if (type(band) is not list or len(band)!=3 or any(type(v) is not int for v in band)
+                or not 0<=band[0]<=band[1]<=top or band[2]<1):
+            raise ValueError()
+        lo,hi,w=band
+        changes[lo]=changes.get(lo,0)+w
+        changes[hi+1]=changes.get(hi+1,0)-w
+    ticks=sorted(changes)
+    prefix=[]
+    weight=total=last=0
+    for tick in ticks:
+        total+=(tick-last)*weight
+        weight+=changes[tick]
+        prefix.append((total,weight))
+        last=tick
+    def before(x):
+        j=bisect_right(ticks,x)-1
+        if j<0:
+            return 0
+        area,height=prefix[j]
+        return area+(x-ticks[j])*height
+    rows=partition(base)
+    hist=[{} for _ in range(1)]
+    missing=[0]*len(hist)
+    for lo,hi,plan in rows:
+        mass=before(hi+1)-before(lo)
+        if not mass:
+            continue
+        for j,item in enumerate([plan]):
+            if item is None:
+                missing[j]+=mass
+            else:
+                value=item[0]
+                hist[j][value]=hist[j].get(value,0)+mass
+    return [total,[[bad,[[v,h[v]] for v in sorted(h)]] for bad,h in zip(missing,hist)]]
+
+
+def partition(data):
+    if type(data) is not dict or 'funding_curve' not in data:
+        return point(data)
+    base=dict(data)
+    if base.pop('funding_curve') is not True or 'grant_limits' not in base or 'cap_gap' not in base:
+        raise ValueError()
+    high=base.get('funds')
+    if type(high) is not int or high<0:
+        raise ValueError()
+    def at(value):
+        return point(dict(base, funds=value))
+    left=at(0)
+    pending=[(0,high,left,at(high) if high else left)]
+    result=[]
+    while pending:
+        lo,hi,a,b=pending.pop()
+        if a==b:
+            if result and result[-1][2]==a:
+                result[-1][1]=hi
+            else:
+                result.append([lo,hi,a])
+        else:
+            mid=(lo+hi)//2
+            pending.append((mid+1,hi,b if mid+1==hi else at(mid+1),b))
+            pending.append((lo,mid,a,a if mid==lo else at(mid)))
+    return result
+
+
+def point(data):
+    if type(data) is not dict or 'cap_gap' not in data:
+        return capped(data)
+    ceiling=data['cap_gap']
+    if type(ceiling) is not int or ceiling<0 or 'local_caps' not in data:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='cap_gap'}
+    steps=base.pop('cap_steps',None) if 'cap_steps' in base else [1]*len(base['local_caps']) if type(base['local_caps']) is list else []
+    if type(steps) is not list or any(type(v) is not int or v<0 for v in steps):
+        raise ValueError()
+    delays=base.pop('cap_delays',[0]*len(steps))
+    if type(delays) is not list or len(delays)!=len(steps) or any(type(v) is not int or v<0 for v in delays):
+        raise ValueError()
+    periods=base.pop('cap_periods',[1]*len(steps))
+    if type(periods) is not list or len(periods)!=len(steps) or any(type(v) is not int or v<1 for v in periods):
+        raise ValueError()
+    grants=base.pop('grant_limits',[ceiling]*len(steps))
+    if type(grants) is not list or len(grants)!=len(steps) or any(type(v) is not int or v<0 for v in grants):
+        raise ValueError()
+    initial=capped(base)
+    if len(steps)!=len(base['local_caps']):
+        raise ValueError()
+    if initial is not None:
+        return [0,initial]
+    limits=base['local_caps']
+    def check(delta):
+        return capped(dict(base,local_caps=[cap+min(grant,max(0,delta-delay)//period)*step for cap,step,delay,period,grant in zip(limits,steps,delays,periods,grants)]))
+    return first(1,min(ceiling,base['funds']*max(periods)+max(delays)),check)
+
+
+def capped(data):
+    if type(data) is not dict or 'local_caps' not in data:
+        return floor_plan(data)
+    base={k:v for k,v in data.items() if k!='local_caps'}
+    caps=data['local_caps']
+    if 'loss_target' not in base or type(caps) is not list or any(type(x) is not int or x<0 for x in caps):
+        raise ValueError()
+    floor_plan(base)
+    if len(caps)!=len(base['pool']):
+        raise ValueError()
+    reports=[]
+    for report,cap in zip(base['pool'],caps):
+        row=report.copy()
+        row[4]=min(row[4],cap)
+        reports.append(row)
+    return floor_plan(dict(base,pool=reports))
+
+
+def floor_plan(data):
+    if type(data) is not dict or 'loss_target' not in data:
+        return previous(data)
+    target=data['loss_target']
+    if type(target) is not int or target<0:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='loss_target'}
+    if 'relief' not in base:
+        raise ValueError()
+    previous(base)
+    def check(amount):
+        plan=previous(dict(base,funds=amount))
+        return plan if plan is not None and plan[0]==0 and plan[2][0]<=target else None
+    return first(0,base['funds'],check)
+
+
+def first(low,high,check):
+    best=None
+    while low<=high:
+        mid=(low+high)//2
+        result=check(mid)
+        if result is None:
+            low=mid+1
+        else:
+            high=mid-1
+            best=[mid,result]
+    return best
+
+
+def previous(data):
+    if type(data) is not dict or 'relief' not in data:
+        return diagnose(data)
+    if set(data)!={'pool','funds','priorities','allowances','relief'} or data['relief'] is not True:
+        raise ValueError()
+    base={k:v for k,v in data.items() if k!='relief'}
+    original=allocate(base)
+    if original is not None:
+        return [0,base['allowances'],original]
+    limits=base['allowances']
+    levels=sorted({row[1]-cap for report,cap in zip(base['pool'],limits) if cap is not None
+                   for row in evaluate({'tradeoff':report}) if row[1]>cap})
+    lo,hi=0,len(levels)
+    best=None
+    while lo<hi:
+        mid=(lo+hi)//2
+        allowed=[None if cap is None else cap+levels[mid] for cap in limits]
+        plan=allocate(dict(base,allowances=allowed))
+        if plan is None:
+            lo=mid+1
+        else:
+            best=[levels[mid],allowed,plan]
+            hi=mid
+    return best
+
+
+def diagnose(data):
+    if type(data) is not dict or 'shortfall' not in data:
+        return allocate(data)
+    if set(data)!={'shortfall','pool','priorities','funds','allowances'} or data['shortfall'] is not True:
+        raise ValueError()
+    plan=allocate({k:v for k,v in data.items() if k!='shortfall'})
+    minima=[]
+    missing=[]
+    for i,(report,cap) in enumerate(zip(data['pool'],data['allowances'])):
+        curve=evaluate({'tradeoff':report})
+        first=next((r for r in curve if cap is None or r[1]<=cap),None)
+        if first is None:
+            missing.append(i)
+        minima.append(first)
+    total=None if missing else sum(r[0] for r in minima)
+    gap=None if missing else max(0,total-data['funds'])
+    return [total,gap,missing,minima,plan]
+
+
+def allocate(data):
+    if type(data) is not dict or 'priorities' not in data:
+        return minimax(data)
+    allowances=None
+    if 'allowances' in data:
+        allowances=data['allowances']
+        if type(allowances) is not list or any(x is not None and (type(x) is not int or x<0) for x in allowances):
+            raise ValueError()
+        data={k:v for k,v in data.items() if k!='allowances'}
+    if set(data)!={'pool','funds','priorities'}:
+        raise ValueError()
+    reports,funds,weights=data['pool'],data['funds'],data['priorities']
+    if type(reports) is not list or not reports or type(funds) is not int or funds<0:
+        raise ValueError()
+    if type(weights) is not list or len(weights)!=len(reports) or any(type(w) is not int or w<1 for w in weights):
+        raise ValueError()
+    if allowances is None:
+        allowances=[None]*len(reports)
+    if len(allowances)!=len(reports):
+        raise ValueError()
+    states={0:(0,[])}
+    for report,weight,limit in zip(reports,weights,allowances):
+        rows=evaluate({'tradeoff':report})
+        if limit is not None:
+            rows=[row for row in rows if row[1]<=limit]
+        after={}
+        for spend,(loss,path) in states.items():
+            for row in rows:
+                total=spend+row[0]
+                if total>funds:
+                    break
+                option=(loss+weight*row[1],path+[row])
+                if total not in after or option<after[total]:
+                    after[total]=option
+        states={}
+        best=None
+        for spend,(loss,path) in sorted(after.items()):
+            if best is None or loss<best:
+                states[spend]=(loss,path)
+                best=loss
+    if not states:
+        return None
+    return list(min((loss,cost,path) for cost,(loss,path) in states.items()))
+
+
+def minimax(data):
+    if type(data) is not dict or 'pool' not in data:
+        return inverse(data)
+    if set(data)!={'pool','funds'} or type(data['funds']) is not int or data['funds']<0:
+        raise ValueError()
+    pool=data['pool']
+    if type(pool) is not list or not pool:
+        raise ValueError()
+    curves=[evaluate({'tradeoff':item}) for item in pool]
+    from bisect import bisect_left
+    axes=[[-row[1] for row in curve] for curve in curves]
+    levels=sorted({row[1] for curve in curves for row in curve})
+    lo,hi=0,len(levels)
+    best=None
+    while lo<hi:
+        mid=(lo+hi)//2
+        positions=[bisect_left(axis,-levels[mid]) for axis in axes]
+        picks=[curve[i] for curve,i in zip(curves,positions) if i<len(curve)]
+        spend=sum(row[0] for row in picks)
+        if len(picks)==len(pool) and spend<=data['funds']:
+            best=[levels[mid],spend,picks]
+            hi=mid
+        else:
+            lo=mid+1
+    return best
+
+
+def unique_fields(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError()
+    return result
+
+
+def timeline(data):
+    if type(data) is not list or len(data) != 5:
+        raise ValueError()
+    cutoff, stop, age, minimum, records = data
+    if any(type(v) is not int or v < 0 for v in (cutoff, stop, age, minimum)):
+        raise ValueError()
+    if stop <= cutoff or minimum < 1 or type(records) is not list:
+        raise ValueError()
+    from itertools import groupby
+    arrivals = []
+    for record in records:
+        if type(record) is not list or len(record) != 4:
+            raise ValueError()
+        family, observed, received, value = record
+        if type(family) is not str or not family.strip() or type(value) is not bool:
+            raise ValueError()
+        if type(observed) is not int or type(received) is not int or not 0 <= observed <= received:
+            raise ValueError()
+        end = observed + age + 1
+        start = max(cutoff, received)
+        if start < min(stop, end):
+            arrivals.append((start, family, observed, value))
+            if end < stop:
+                arrivals.append((end, family, observed, None))
+    latest = {}
+    counts = [0, 0]
+
+    def status():
+        return ["insufficient", "contradicted", "corroborated", "split"][
+            (counts[0] >= minimum) + 2 * (counts[1] >= minimum)]
+
+    history = [[cutoff, status()]]
+    for tick, group in groupby(sorted(arrivals, key=lambda row: row[0]), key=lambda row: row[0]):
+        for _, family, observed, value in group:
+            last, votes = latest.get(family, (-1, set()))
+            if observed < last:
+                continue
+            if len(votes) == 1:
+                counts[next(iter(votes))] -= 1
+            if value is None:
+                latest.pop(family, None)
+                continue
+            votes = votes | {value} if observed == last else {value}
+            latest[family] = observed, votes
+            if len(votes) == 1:
+                counts[next(iter(votes))] += 1
+        current = status()
+        if tick == cutoff:
+            history[0][1] = current
+        elif current != history[-1][1]:
+            history.append([tick, current])
+    return history
+
+
+def divergence(data, grace):
+    actual = timeline(data)
+    start, stop, age, minimum, records = data
+    ideal = timeline([start, stop, age, minimum,
+                      [[f, t, t, v] for f, t, r, v in records]])
+    events = sorted([(t, i, v) for i, history in enumerate((actual, ideal))
+                     for t, v in history])
+    from itertools import groupby
+    current = [None, None]
+    last = start
+    gaps = []
+    for tick, group in groupby(events, key=lambda e: e[0]):
+        if tick > last and current[0] != current[1]:
+            gaps.append([last, tick, *current])
+        for _, i, value in group:
+            current[i] = value
+        last = tick
+    if current[0] != current[1]:
+        gaps.append([last, stop, *current])
+    excess = run = 0
+    previous = None
+    for a, b, _, _ in gaps:
+        if a != previous:
+            run = 0
+        excess += max(0,run+b-a-grace)**2-max(0,run-grace)**2
+        run += b-a
+        previous = b
+    return [excess, gaps]
+
+
+def inverse(data):
+    if type(data) is not dict or 'targets' not in data:
+        return evaluate(data)
+    if set(data)!={'tradeoff','targets'}:
+        raise ValueError()
+    targets=data['targets']
+    if type(targets) is not list or not targets or any(type(x) is not int or x<0 for x in targets):
+        raise ValueError()
+    rows=evaluate({'tradeoff':data['tradeoff']})
+    from bisect import bisect_left
+    keys=[-r[1] for r in rows]
+    result=[]
+    for target in targets:
+        pos=bisect_left(keys,-target)
+        result.append([target,rows[pos] if pos<len(rows) else None])
+    return result
+
+
+def evaluate(data):
+    from itertools import combinations
+    curve = type(data) is dict
+    if curve:
+        if set(data)!={'tradeoff'}:
+            raise ValueError()
+        data=data['tradeoff']
+        if type(data) is not list or len(data)!=14 or data[12] is not True:
+            raise ValueError()
+    scales = None
+    if type(data) is list and len(data)==14:
+        data, scales = data[:13], data[13]
+        if data[-1] is not True or type(scales) is not list or any(type(v) is not int or v<1 for v in scales):
+            raise ValueError()
+    relax = False
+    if type(data) is list and len(data)==13:
+        data, relax = data[:12], data[12]
+        if type(relax) is not bool:
+            raise ValueError()
+    ceilings = None
+    if type(data) is list and len(data)==12:
+        data, ceilings = data[:11], data[11]
+        if type(ceilings) is not list or any(type(c) is not int or c<0 for c in ceilings):
+            raise ValueError()
+    requires = []
+    if type(data) is list and len(data)==11:
+        data, requires = data[:10], data[10]
+    if type(data) is not list or len(data) != 10:
+        raise ValueError()
+    start, stop, ages, minimum, budget, grace, tariffs, conflicts, fees, records = data
+    if type(tariffs) is not dict or any(type(p) is not list or len(p)!=3 or
+            any(type(v) is not int for v in p) or p[0]<0 or p[1]<1 or p[2]<0 for p in tariffs.values() if p is not None):
+        raise ValueError()
+    if type(grace) is not int or grace < 0:
+        raise ValueError()
+    if type(budget) is not int or budget < 0:
+        raise ValueError()
+    if type(ages) is not list or not ages or any(type(a) is not int or a < 0 for a in ages):
+        raise ValueError()
+    ages = sorted(set(ages))
+    if ceilings is not None and len(ceilings)!=len(ages):
+        raise ValueError()
+    def allowed(costs):
+        return ceilings is None or all(x<=c for x,c in zip(costs,ceilings))
+    def scores(rows):
+        return [divergence([start, stop, a, minimum, rows], grace)[0] for a in ages]
+    baseline = scores(records)
+    families = sorted({f for f,t,r,v in records if tariffs.get(f) is not None and r > t+tariffs[f][2]})
+    if set(tariffs)!={r[0] for r in records}:
+        raise ValueError()
+    if type(conflicts) is not list:
+        raise ValueError()
+    blocked = set()
+    for pair in conflicts:
+        if type(pair) is not list or len(pair)!=2 or any(type(f) is not str or f not in tariffs for f in pair) or pair[0]==pair[1]:
+            raise ValueError()
+        blocked.add(tuple(sorted(pair)))
+    if type(fees) is not list:
+        raise ValueError()
+    surcharge = {}
+    for row in fees:
+        if type(row) is not list or len(row)!=3 or type(row[2]) is not int or row[2]<0:
+            raise ValueError()
+        if any(type(f) is not str or f not in tariffs for f in row[:2]) or row[0]==row[1]:
+            raise ValueError()
+        key=tuple(sorted(row[:2]))
+        if key in surcharge or key in blocked:
+            raise ValueError()
+        surcharge[key]=row[2]
+    if type(requires) is not list:
+        raise ValueError()
+    for pair in requires:
+        if type(pair) is not list or len(pair)!=2 or any(type(x) is not str or x not in tariffs for x in pair) or pair[0]==pair[1]:
+            raise ValueError()
+    effort = {f:tariffs[f][0] for f in families}
+    for f,t,r,v in records:
+        if f in effort:
+            effort[f] += tariffs[f][1]*max(0,r-t-tariffs[f][2])
+    if scales is None:
+        scales=[1]*len(ages)
+    if len(scales)!=len(ages):
+        raise ValueError()
+    def excess(costs):
+        return max([0]+[(x-c+w-1)//w for x,c,w in zip(costs,ceilings,scales)])
+    best = excess(baseline) if relax else 0
+    levels = {0:(best,max(baseline),sum(baseline),0,(),baseline)}
+    options = {0: (max(baseline), sum(baseline), 0, (), baseline)} if relax or allowed(baseline) else {}
+    for size in (1, 2):
+
+        for subset in combinations(families, size):
+            if subset in blocked or any(a in subset and b not in subset for a,b in requires):
+                continue
+            spent = surcharge.get(subset,0)+sum(effort[f] for f in subset)
+            if spent > budget:
+                continue
+            revised = [[f,t,min(t+tariffs[f][2],r) if f in subset else r,v] for f,t,r,v in records]
+            costs = scores(revised)
+            if curve:
+                row=(excess(costs),max(costs),sum(costs),size,subset,costs)
+                levels[spent]=min(levels.get(spent,row),row)
+                continue
+            if relax:
+                slack = excess(costs)
+                if slack>best:
+                    continue
+                if slack<best:
+                    options.clear()
+                    best=slack
+            elif not allowed(costs):
+                continue
+            candidate = (max(costs),sum(costs),size,subset,costs)
+            options[spent] = min(options.get(spent,candidate),candidate)
+
+    frontier = []
+    if curve:
+        previous=None
+        for spent,row in sorted(levels.items()):
+            if previous is None or row[:3]<previous:
+                frontier.append([spent,row[0],list(row[4]),[list(x) for x in zip(ages,baseline,row[5])]])
+                previous=row[:3]
+        return frontier
+    prior_score = None
+    for spent, option in sorted(options.items()):
+        if prior_score is None or option[:2] < prior_score:
+            prior_score = option[:2]
+            frontier.append([spent, list(option[3]), [list(row) for row in zip(ages,baseline,option[4])]])
+    return [best,frontier] if relax else frontier
+
+
+if __name__ == "__main__":
+    print("Adam Joseph Rivers, CEO & Founder, Synthicsoft Labs LLC | https://github.com/mitty93-lang/SENTINEL | https://github.com/mitty93-lang/NULLIFY", file=sys.stderr)
+    try:
+        print(json.dumps(solve(json.load(sys.stdin, object_pairs_hook=unique_fields))))
+    except (ValueError, TypeError, RecursionError):
+        sys.exit(2)
