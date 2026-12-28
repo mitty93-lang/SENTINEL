@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSPREFIXPATH-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Plan a consistent opening sequence with fallback orders for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a0e89ebef93f71c22104155acfbba552792da42d/releases/SEN-QUORUMFUNDINGLOSSPREFIXPATH-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a0e89ebef93f71c22104155acfbba552792da42d/releases/SEN-QUORUMFUNDINGLOSSPREFIXPATH-001/SENTINEL-SEN-QUORUMFUNDINGLOSSPREFIXPATH-001-v0.1.0.zip",
+  "package_sha256": "ae2a4878c4348c683cab82733615e447f6a2960f344c7b01b4f9b59a9757801f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Plan a consistent opening sequence with fallback orders for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a0e89ebef93f71c22104155acfbba552792da42d",
+  "archive_bytes": 262406
+}
