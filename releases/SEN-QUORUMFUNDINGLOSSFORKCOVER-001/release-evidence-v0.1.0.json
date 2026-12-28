@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCOVER-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the smallest preparation meeting every informed three-source benchmark for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1d8c26b3d88193b44a16b7ae0cfc98666e8d85af/releases/SEN-QUORUMFUNDINGLOSSFORKCOVER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1d8c26b3d88193b44a16b7ae0cfc98666e8d85af/releases/SEN-QUORUMFUNDINGLOSSFORKCOVER-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCOVER-001-v0.1.0.zip",
+  "package_sha256": "ae750a72c8ac8b1c1c29662b8e56fc250329adbc9d80ad650dfc216516b4f24d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the smallest preparation meeting every informed three-source benchmark for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1d8c26b3d88193b44a16b7ae0cfc98666e8d85af",
+  "archive_bytes": 789664
+}
