@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSPREFIXRESERVE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Keep the most fallback orders under either model for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/52001277f0807a58ced4bb9640332aac11d59088/releases/SEN-QUORUMFUNDINGLOSSPREFIXRESERVE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/52001277f0807a58ced4bb9640332aac11d59088/releases/SEN-QUORUMFUNDINGLOSSPREFIXRESERVE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSPREFIXRESERVE-001-v0.1.0.zip",
+  "package_sha256": "1ff0eb8ed169ec1112ce702eb93d7fac461c9392e27189496283299cb5fcd95e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Keep the most fallback orders under either model for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "52001277f0807a58ced4bb9640332aac11d59088",
+  "archive_bytes": 275471
+}
