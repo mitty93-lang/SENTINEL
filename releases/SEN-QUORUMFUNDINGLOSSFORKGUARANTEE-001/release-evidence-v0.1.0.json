@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKGUARANTEE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Maximize model-independent steps with at least two next actions for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/98169efa5fdd13f46eb31d27b0c83fa3e57a6c13/releases/SEN-QUORUMFUNDINGLOSSFORKGUARANTEE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/98169efa5fdd13f46eb31d27b0c83fa3e57a6c13/releases/SEN-QUORUMFUNDINGLOSSFORKGUARANTEE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKGUARANTEE-001-v0.1.0.zip",
+  "package_sha256": "d9d01cf186db5d08b61037a4d16b24f93635f046080f9430aa3910708071917a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Maximize model-independent steps with at least two next actions for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "98169efa5fdd13f46eb31d27b0c83fa3e57a6c13",
+  "archive_bytes": 273271
+}
