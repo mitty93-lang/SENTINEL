@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSWAP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Replace a withdrawn reservation while minimizing worst interval shortfall for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/7fd8a1c08e3caba6be506d716d9767b284c7e13a/releases/SEN-QUORUMFUNDINGLOSSFORKSWAP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/7fd8a1c08e3caba6be506d716d9767b284c7e13a/releases/SEN-QUORUMFUNDINGLOSSFORKSWAP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSWAP-001-v0.1.0.zip",
+  "package_sha256": "d7f599f469d830a1dd34450c919ebfe9eff59e44db9aab878a5fd3bd33e759c6",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Replace a withdrawn reservation while minimizing worst interval shortfall for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "7fd8a1c08e3caba6be506d716d9767b284c7e13a",
+  "archive_bytes": 1180362
+}
