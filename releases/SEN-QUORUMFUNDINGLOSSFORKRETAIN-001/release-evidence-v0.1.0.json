@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKRETAIN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Evaluate each installed fallback with one optional addition for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/59cb5b854d366bdccef3574809b8e846da09b40f/releases/SEN-QUORUMFUNDINGLOSSFORKRETAIN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/59cb5b854d366bdccef3574809b8e846da09b40f/releases/SEN-QUORUMFUNDINGLOSSFORKRETAIN-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKRETAIN-001-v0.1.0.zip",
+  "package_sha256": "120c2870e966f7c2651d615a8719221ffd196bee3ac270f97e7dc9b0d7086522",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Evaluate each installed fallback with one optional addition for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "59cb5b854d366bdccef3574809b8e846da09b40f",
+  "archive_bytes": 1315880
+}
