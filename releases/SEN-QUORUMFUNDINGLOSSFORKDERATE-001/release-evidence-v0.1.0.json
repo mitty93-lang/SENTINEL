@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKDERATE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Maintain deadline coverage after one transition slot is lost for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2da4ae9aa9d6ef9bf38fff5cc576d4affc49d5d6/releases/SEN-QUORUMFUNDINGLOSSFORKDERATE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2da4ae9aa9d6ef9bf38fff5cc576d4affc49d5d6/releases/SEN-QUORUMFUNDINGLOSSFORKDERATE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKDERATE-001-v0.1.0.zip",
+  "package_sha256": "53c3fa9545fca3a7fd10bc90358edcffe98f4b98681b6676d6c1a21ad7777528",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Maintain deadline coverage after one transition slot is lost for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2da4ae9aa9d6ef9bf38fff5cc576d4affc49d5d6",
+  "archive_bytes": 1544592
+}
