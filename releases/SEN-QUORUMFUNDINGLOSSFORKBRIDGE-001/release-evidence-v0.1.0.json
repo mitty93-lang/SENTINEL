@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKBRIDGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Plan feasible single changes and atomic replacements for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/92f5c172520ad9e8981c8afd78087d09e54d72bf/releases/SEN-QUORUMFUNDINGLOSSFORKBRIDGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/92f5c172520ad9e8981c8afd78087d09e54d72bf/releases/SEN-QUORUMFUNDINGLOSSFORKBRIDGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKBRIDGE-001-v0.1.0.zip",
+  "package_sha256": "46f450b026fbc6f961db4bbdf3bdbc59cf4ed4e5c0f5948e7d14a393785f5725",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Plan feasible single changes and atomic replacements for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "92f5c172520ad9e8981c8afd78087d09e54d72bf",
+  "archive_bytes": 1421227
+}
