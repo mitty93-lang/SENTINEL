@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKPOOL-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize fallback inventory at the adaptive peak loss limit for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a92f95fc1f714f05a75603d3d32bba41758b35b3/releases/SEN-QUORUMFUNDINGLOSSFORKPOOL-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a92f95fc1f714f05a75603d3d32bba41758b35b3/releases/SEN-QUORUMFUNDINGLOSSFORKPOOL-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKPOOL-001-v0.1.0.zip",
+  "package_sha256": "fa9e57650f87fab7ee4ada7d010fa7d088c685606457e87f7f19aa3d816ee22f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize fallback inventory at the adaptive peak loss limit for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a92f95fc1f714f05a75603d3d32bba41758b35b3",
+  "archive_bytes": 1239636
+}
