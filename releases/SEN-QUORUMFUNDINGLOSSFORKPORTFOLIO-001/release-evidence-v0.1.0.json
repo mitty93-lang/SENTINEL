@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKPORTFOLIO-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose one reservation before the outage size is known for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cfb168325c7722e7545deff30ef00a27928067bb/releases/SEN-QUORUMFUNDINGLOSSFORKPORTFOLIO-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cfb168325c7722e7545deff30ef00a27928067bb/releases/SEN-QUORUMFUNDINGLOSSFORKPORTFOLIO-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKPORTFOLIO-001-v0.1.0.zip",
+  "package_sha256": "1f125432ca59645b18902f8d3d1af100695a883564c138f488d40d314306db2d",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose one reservation before the outage size is known for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cfb168325c7722e7545deff30ef00a27928067bb",
+  "archive_bytes": 1033252
+}
