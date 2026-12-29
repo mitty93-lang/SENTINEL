@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKPRICE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize unequal insertion and removal costs under one unknown slot loss for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/cac31a2d5b77a4c367c290c89b8b584890e13261/releases/SEN-QUORUMFUNDINGLOSSFORKPRICE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/cac31a2d5b77a4c367c290c89b8b584890e13261/releases/SEN-QUORUMFUNDINGLOSSFORKPRICE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKPRICE-001-v0.1.0.zip",
+  "package_sha256": "9b601f933e7a4f6f6fca6beac280bceda209762e7b15e8e29a2821437f43dae5",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize unequal insertion and removal costs under one unknown slot loss for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "cac31a2d5b77a4c367c290c89b8b584890e13261",
+  "archive_bytes": 1626800
+}
