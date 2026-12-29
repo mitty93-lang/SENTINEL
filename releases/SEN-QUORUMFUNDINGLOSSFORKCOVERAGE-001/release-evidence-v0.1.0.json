@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCOVERAGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Maximize outage coverage under a reservation budget for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4f3505f6e69bc3868c8100a44cd32fec7608cca7/releases/SEN-QUORUMFUNDINGLOSSFORKCOVERAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4f3505f6e69bc3868c8100a44cd32fec7608cca7/releases/SEN-QUORUMFUNDINGLOSSFORKCOVERAGE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCOVERAGE-001-v0.1.0.zip",
+  "package_sha256": "e95c89d6f03cc9b0a948a0399688b777cdaca92b90198bd9f811a299acc5f879",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Maximize outage coverage under a reservation budget for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4f3505f6e69bc3868c8100a44cd32fec7608cca7",
+  "archive_bytes": 946288
+}
