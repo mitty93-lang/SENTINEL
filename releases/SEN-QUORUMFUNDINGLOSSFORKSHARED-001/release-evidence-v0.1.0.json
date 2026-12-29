@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSHARED-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose one shared reservation across uncertain demand intervals for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e25348b9aa164b20916407e58bd5de798143c69d/releases/SEN-QUORUMFUNDINGLOSSFORKSHARED-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e25348b9aa164b20916407e58bd5de798143c69d/releases/SEN-QUORUMFUNDINGLOSSFORKSHARED-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSHARED-001-v0.1.0.zip",
+  "package_sha256": "25ad7833168c8c5bef6a3484845a8e4ba764933ea1b206f61014bfe531be675e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose one shared reservation across uncertain demand intervals for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e25348b9aa164b20916407e58bd5de798143c69d",
+  "archive_bytes": 1093845
+}
