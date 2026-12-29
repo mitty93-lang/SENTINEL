@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKRATIO-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find exact slot price breakpoints for maximum reachable coverage after one loss for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8798d77d4f2db0a988d8229a033698cf836709de/releases/SEN-QUORUMFUNDINGLOSSFORKRATIO-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8798d77d4f2db0a988d8229a033698cf836709de/releases/SEN-QUORUMFUNDINGLOSSFORKRATIO-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKRATIO-001-v0.1.0.zip",
+  "package_sha256": "4422f30a921e966c07ed4b6624bffa76fd6dd7a6aa1e4af541dda9c3cba1b16a",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find exact slot price breakpoints for maximum reachable coverage after one loss for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8798d77d4f2db0a988d8229a033698cf836709de",
+  "archive_bytes": 1644797
+}
