@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKLIMITS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare insertion and removal capacities against transition length for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a9e859a2cc1ed9f4476a0a585fff086835886544/releases/SEN-QUORUMFUNDINGLOSSFORKLIMITS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a9e859a2cc1ed9f4476a0a585fff086835886544/releases/SEN-QUORUMFUNDINGLOSSFORKLIMITS-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKLIMITS-001-v0.1.0.zip",
+  "package_sha256": "1d213bcebeb5dd725b9c578247b54b5368b9420b7f723de4b9dfa6a3d7f0feb9",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare insertion and removal capacities against transition length for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a9e859a2cc1ed9f4476a0a585fff086835886544",
+  "archive_bytes": 1467127
+}
