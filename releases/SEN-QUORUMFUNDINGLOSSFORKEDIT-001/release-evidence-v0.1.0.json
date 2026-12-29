@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKEDIT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the lowest loss within each change limit for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/5b0e228eea5c070c3c812088ec4f8d8f44da55ae/releases/SEN-QUORUMFUNDINGLOSSFORKEDIT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/5b0e228eea5c070c3c812088ec4f8d8f44da55ae/releases/SEN-QUORUMFUNDINGLOSSFORKEDIT-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKEDIT-001-v0.1.0.zip",
+  "package_sha256": "ecf7bac1341802a3380cf7fa52a7b885da848427cae9b74b0d08ea8ea31516fa",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the lowest loss within each change limit for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "5b0e228eea5c070c3c812088ec4f8d8f44da55ae",
+  "archive_bytes": 1371410
+}
