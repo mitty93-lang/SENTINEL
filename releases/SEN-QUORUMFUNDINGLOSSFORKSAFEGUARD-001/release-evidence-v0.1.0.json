@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSAFEGUARD-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize advance reservations to withstand unavailable opening sources for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/53a6cc7d6f5ce31ddf353ac7309c2e367099d366/releases/SEN-QUORUMFUNDINGLOSSFORKSAFEGUARD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/53a6cc7d6f5ce31ddf353ac7309c2e367099d366/releases/SEN-QUORUMFUNDINGLOSSFORKSAFEGUARD-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSAFEGUARD-001-v0.1.0.zip",
+  "package_sha256": "9e5f6444364d5d4f139d0f73d757eed06d3f67ade735343f9d362ccf988bb8c5",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize advance reservations to withstand unavailable opening sources for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "53a6cc7d6f5ce31ddf353ac7309c2e367099d366",
+  "archive_bytes": 880441
+}
