@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKRESTORE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find every minimum restoration of unavailable opening sources for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9663a4f961bbb44f69710b662472cbb26b541288/releases/SEN-QUORUMFUNDINGLOSSFORKRESTORE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9663a4f961bbb44f69710b662472cbb26b541288/releases/SEN-QUORUMFUNDINGLOSSFORKRESTORE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKRESTORE-001-v0.1.0.zip",
+  "package_sha256": "44c6f3baf638e5be5d28efc6720d86479979ef5bb1ba1075aa7fdfdbd770eee0",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find every minimum restoration of unavailable opening sources for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9663a4f961bbb44f69710b662472cbb26b541288",
+  "archive_bytes": 844119
+}
