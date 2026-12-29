@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSPARE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Preselect one fallback for any single option withdrawal for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/057f5b1ecd976a8c5efc706b45d228fd99882965/releases/SEN-QUORUMFUNDINGLOSSFORKSPARE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/057f5b1ecd976a8c5efc706b45d228fd99882965/releases/SEN-QUORUMFUNDINGLOSSFORKSPARE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSPARE-001-v0.1.0.zip",
+  "package_sha256": "f3970dc2972847823836d4ef0243e31e680d36c4417a46a3bef28f527a9a7007",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Preselect one fallback for any single option withdrawal for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "057f5b1ecd976a8c5efc706b45d228fd99882965",
+  "archive_bytes": 1208906
+}
