@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKDEADLINE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose shared transition capacity for a completion deadline for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/0583ed5be2b0a3552a2deda83bc457dcc1352207/releases/SEN-QUORUMFUNDINGLOSSFORKDEADLINE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/0583ed5be2b0a3552a2deda83bc457dcc1352207/releases/SEN-QUORUMFUNDINGLOSSFORKDEADLINE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKDEADLINE-001-v0.1.0.zip",
+  "package_sha256": "89edce5347054a869a2a7373cfb05091a486cf95ab0a8937f27856685ba0b2ec",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose shared transition capacity for a completion deadline for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "0583ed5be2b0a3552a2deda83bc457dcc1352207",
+  "archive_bytes": 1509178
+}
