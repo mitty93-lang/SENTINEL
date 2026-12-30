@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKTARIFF-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose withdrawals when groups have unequal activation costs for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f99535f4161a1b6d731962df12692bb3b4c2a23a/releases/SEN-QUORUMFUNDINGLOSSFORKTARIFF-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f99535f4161a1b6d731962df12692bb3b4c2a23a/releases/SEN-QUORUMFUNDINGLOSSFORKTARIFF-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKTARIFF-001-v0.1.0.zip",
+  "package_sha256": "aba0866b50c1cafebee2f06c13532a0dce72960d6e33a55bdd105fe12188c15f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose withdrawals when groups have unequal activation costs for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f99535f4161a1b6d731962df12692bb3b4c2a23a",
+  "archive_bytes": 1912884
+}
