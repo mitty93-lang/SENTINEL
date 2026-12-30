@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKREPAIR-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find all least-cost withdrawals of incompatible starting requirements for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/56b63e09ec2db1a9a717b328f6e023f4a579ddde/releases/SEN-QUORUMFUNDINGLOSSFORKREPAIR-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/56b63e09ec2db1a9a717b328f6e023f4a579ddde/releases/SEN-QUORUMFUNDINGLOSSFORKREPAIR-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKREPAIR-001-v0.1.0.zip",
+  "package_sha256": "25187a5571951ab742208262ba3bc06971561f6e70ca7b5ff90a47e4c358fff2",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find all least-cost withdrawals of incompatible starting requirements for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "56b63e09ec2db1a9a717b328f6e023f4a579ddde",
+  "archive_bytes": 1839246
+}
