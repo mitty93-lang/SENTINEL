@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKKEEP-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Preserve covered starts when raising spending caps for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/649af0374f8fbf7f17d6f59f437e96425636ae1b/releases/SEN-QUORUMFUNDINGLOSSFORKKEEP-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/649af0374f8fbf7f17d6f59f437e96425636ae1b/releases/SEN-QUORUMFUNDINGLOSSFORKKEEP-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKKEEP-001-v0.1.0.zip",
+  "package_sha256": "8f0e894c59743a886ac895b2bff63e0383b6da6b3ff25a58e22fa4259d361f4f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Preserve covered starts when raising spending caps for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "649af0374f8fbf7f17d6f59f437e96425636ae1b",
+  "archive_bytes": 1723282
+}
