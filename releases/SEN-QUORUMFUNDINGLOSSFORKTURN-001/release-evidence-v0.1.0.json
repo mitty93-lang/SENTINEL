@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKTURN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Bound how many initially covered starts may be dropped under a spending cap for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/182427dd7eca60f435d68ab5b4b183a0d821d221/releases/SEN-QUORUMFUNDINGLOSSFORKTURN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/182427dd7eca60f435d68ab5b4b183a0d821d221/releases/SEN-QUORUMFUNDINGLOSSFORKTURN-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKTURN-001-v0.1.0.zip",
+  "package_sha256": "190068a6a74044d7d33f836b6dcdc40b2eac2013d5df89b80c14b8c6f96c4804",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Bound how many initially covered starts may be dropped under a spending cap for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "182427dd7eca60f435d68ab5b4b183a0d821d221",
+  "archive_bytes": 1746826
+}
