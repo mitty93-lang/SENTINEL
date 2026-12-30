@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCEILING-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Limit total reservation cost while minimizing worst excess under uncertain slot prices for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b01aeac816e6ef36731a61a3c5908b2a543bf6ee/releases/SEN-QUORUMFUNDINGLOSSFORKCEILING-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b01aeac816e6ef36731a61a3c5908b2a543bf6ee/releases/SEN-QUORUMFUNDINGLOSSFORKCEILING-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCEILING-001-v0.1.0.zip",
+  "package_sha256": "dd8022f17c38599063077e304f4d91e6485633777525a97464ce3b304dbf24cc",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Limit total reservation cost while minimizing worst excess under uncertain slot prices for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b01aeac816e6ef36731a61a3c5908b2a543bf6ee",
+  "archive_bytes": 1700504
+}
