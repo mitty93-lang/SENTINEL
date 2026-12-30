@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSHOCK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Choose withdrawals under a limit on simultaneous cost increases for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e6dfa1af3331ed21f2e5c1fc47760fcfe6988f8e/releases/SEN-QUORUMFUNDINGLOSSFORKSHOCK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e6dfa1af3331ed21f2e5c1fc47760fcfe6988f8e/releases/SEN-QUORUMFUNDINGLOSSFORKSHOCK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSHOCK-001-v0.1.0.zip",
+  "package_sha256": "7c9ef56a1c63e44d06b1becd86a9a40c715f7a0a85a932e52e5e00036aa157f4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Choose withdrawals under a limit on simultaneous cost increases for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e6dfa1af3331ed21f2e5c1fc47760fcfe6988f8e",
+  "archive_bytes": 1874590
+}
