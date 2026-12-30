@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKLEAST-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find a smallest conflicting set and count minimum conflicts under fixed limits for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/6fc3188c8a46a3e46afbb838114999758af7575b/releases/SEN-QUORUMFUNDINGLOSSFORKLEAST-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/6fc3188c8a46a3e46afbb838114999758af7575b/releases/SEN-QUORUMFUNDINGLOSSFORKLEAST-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKLEAST-001-v0.1.0.zip",
+  "package_sha256": "55c3582ec7cf265958abff9576769ea8089f4c1100db7ce93f0f9dfe6272318e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find a smallest conflicting set and count minimum conflicts under fixed limits for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "6fc3188c8a46a3e46afbb838114999758af7575b",
+  "archive_bytes": 1808555
+}
