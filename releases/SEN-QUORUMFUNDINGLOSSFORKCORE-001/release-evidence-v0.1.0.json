@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCORE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Explain infeasible coverage requirements with independently checkable witnesses for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/a50fbe3b06092205568f89424c88f6e7dfba9324/releases/SEN-QUORUMFUNDINGLOSSFORKCORE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/a50fbe3b06092205568f89424c88f6e7dfba9324/releases/SEN-QUORUMFUNDINGLOSSFORKCORE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCORE-001-v0.1.0.zip",
+  "package_sha256": "f0d2774ae70332a95c7e41641ec0e2130374788713a8a85c64b7cafb6b1b5408",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Explain infeasible coverage requirements with independently checkable witnesses for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "a50fbe3b06092205568f89424c88f6e7dfba9324",
+  "archive_bytes": 1793816
+}
