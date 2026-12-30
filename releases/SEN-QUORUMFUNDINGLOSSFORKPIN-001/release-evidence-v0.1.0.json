@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKPIN-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Require specific starting configurations under spending and turnover limits for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/9ec93f42a7f0e7c4ddeb3785886838dcb5ad0c32/releases/SEN-QUORUMFUNDINGLOSSFORKPIN-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/9ec93f42a7f0e7c4ddeb3785886838dcb5ad0c32/releases/SEN-QUORUMFUNDINGLOSSFORKPIN-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKPIN-001-v0.1.0.zip",
+  "package_sha256": "7482910d769aa5d9f38d98c035ed99f6419dc1ae0c56af3f5cf8fdd582ecd745",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Require specific starting configurations under spending and turnover limits for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "9ec93f42a7f0e7c4ddeb3785886838dcb5ad0c32",
+  "archive_bytes": 1773337
+}
