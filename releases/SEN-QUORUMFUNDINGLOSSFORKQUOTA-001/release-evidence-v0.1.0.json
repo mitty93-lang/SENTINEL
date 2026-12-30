@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKQUOTA-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute exact slot price intervals at every coverage quota after one slot loss for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/49f28bc82499176e69228eb98da26986340886b1/releases/SEN-QUORUMFUNDINGLOSSFORKQUOTA-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/49f28bc82499176e69228eb98da26986340886b1/releases/SEN-QUORUMFUNDINGLOSSFORKQUOTA-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKQUOTA-001-v0.1.0.zip",
+  "package_sha256": "49b90a90ee84107e5d467dfc54eaa72092a532893d0b42357554a73a47495588",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute exact slot price intervals at every coverage quota after one slot loss for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "49f28bc82499176e69228eb98da26986340886b1",
+  "archive_bytes": 1660886
+}
