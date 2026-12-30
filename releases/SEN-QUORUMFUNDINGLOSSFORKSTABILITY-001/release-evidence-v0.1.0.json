@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSTABILITY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize worst-case regret when withdrawal costs vary independently for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f280a7ff53147f647e1cb53c90aab166f30bd13a/releases/SEN-QUORUMFUNDINGLOSSFORKSTABILITY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f280a7ff53147f647e1cb53c90aab166f30bd13a/releases/SEN-QUORUMFUNDINGLOSSFORKSTABILITY-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSTABILITY-001-v0.1.0.zip",
+  "package_sha256": "69fa8fac4538f960445e0072907488d817af1cb433c1ff214eeee917c1cd39d9",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize worst-case regret when withdrawal costs vary independently for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f280a7ff53147f647e1cb53c90aab166f30bd13a",
+  "archive_bytes": 1856560
+}
