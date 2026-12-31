@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKTHROUGHPUT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize effort with backup capacity and live service requirements for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/43295c6fbd7abebf1c7069ab2fd792494b93d027/releases/SEN-QUORUMFUNDINGLOSSFORKTHROUGHPUT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/43295c6fbd7abebf1c7069ab2fd792494b93d027/releases/SEN-QUORUMFUNDINGLOSSFORKTHROUGHPUT-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKTHROUGHPUT-001-v0.1.0.zip",
+  "package_sha256": "002eebe09bd4db2ea86779eba1ef00b8b5faca603707d6212ad7c3e2203c5cad",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize effort with backup capacity and live service requirements for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "43295c6fbd7abebf1c7069ab2fd792494b93d027",
+  "archive_bytes": 1025319
+}
