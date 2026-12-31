@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKREACH-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the first budget that can breach each fixed withdrawal plan’s regret target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/044b1a49a65f2bc93af2e80be58b1a5c9de096a1/releases/SEN-QUORUMFUNDINGLOSSFORKREACH-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/044b1a49a65f2bc93af2e80be58b1a5c9de096a1/releases/SEN-QUORUMFUNDINGLOSSFORKREACH-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKREACH-001-v0.1.0.zip",
+  "package_sha256": "8dc581ab1c1c0a97073abdbc701ea9b44aa9525844ec7b1892235c4fb239e405",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the first budget that can breach each fixed withdrawal plan’s regret target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "044b1a49a65f2bc93af2e80be58b1a5c9de096a1",
+  "archive_bytes": 970029
+}
