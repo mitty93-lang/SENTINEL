@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKFALLBACK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize effort with interchangeable backup services for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/228f4fe9205fc193015ea6e2e98245ab864fd723/releases/SEN-QUORUMFUNDINGLOSSFORKFALLBACK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/228f4fe9205fc193015ea6e2e98245ab864fd723/releases/SEN-QUORUMFUNDINGLOSSFORKFALLBACK-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKFALLBACK-001-v0.1.0.zip",
+  "package_sha256": "a651d20aa2ecfd6c530c6e9dd6e89aac33d41b55db28005f45988f2c1654659c",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize effort with interchangeable backup services for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "228f4fe9205fc193015ea6e2e98245ab864fd723",
+  "archive_bytes": 1015604
+}
