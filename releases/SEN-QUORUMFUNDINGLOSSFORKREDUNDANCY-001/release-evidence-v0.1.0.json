@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKREDUNDANCY-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize upfront effort while tolerating failed interventions for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/19bba6bfe8714ea566de67a12a5677451086ece0/releases/SEN-QUORUMFUNDINGLOSSFORKREDUNDANCY-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/19bba6bfe8714ea566de67a12a5677451086ece0/releases/SEN-QUORUMFUNDINGLOSSFORKREDUNDANCY-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKREDUNDANCY-001-v0.1.0.zip",
+  "package_sha256": "c4c863081ae857139682d527a338ec17edd0971c2e4bfc49f1d872367ecbc808",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize upfront effort while tolerating failed interventions for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "19bba6bfe8714ea566de67a12a5677451086ece0",
+  "archive_bytes": 990425
+}
