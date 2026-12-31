@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKCASCADE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize effort under overlapping dependency outages for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e169de2e19479f90def4afb8f5afb11c4c07b1eb/releases/SEN-QUORUMFUNDINGLOSSFORKCASCADE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e169de2e19479f90def4afb8f5afb11c4c07b1eb/releases/SEN-QUORUMFUNDINGLOSSFORKCASCADE-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKCASCADE-001-v0.1.0.zip",
+  "package_sha256": "1d5f57ae769e7ff2026c0c40c60c7863ecbbcf35d0324b08402493d096131185",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize effort under overlapping dependency outages for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e169de2e19479f90def4afb8f5afb11c4c07b1eb",
+  "archive_bytes": 1006960
+}
