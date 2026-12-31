@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKEFFORT-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Minimize intervention effort with unavailable groups and unequal costs for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/1f7e786b738ad68f3543fb84047c99d3f11c6fd7/releases/SEN-QUORUMFUNDINGLOSSFORKEFFORT-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/1f7e786b738ad68f3543fb84047c99d3f11c6fd7/releases/SEN-QUORUMFUNDINGLOSSFORKEFFORT-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKEFFORT-001-v0.1.0.zip",
+  "package_sha256": "020b26ab63f026bc29df5793d1221be8a4216bfc4b171103f8d4e6a6e0ab63c9",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Minimize intervention effort with unavailable groups and unequal costs for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "1f7e786b738ad68f3543fb84047c99d3f11c6fd7",
+  "archive_bytes": 983565
+}
