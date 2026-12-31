@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKSHIELD-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find the smallest sets of groups to hold at baseline to meet each regret target for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4b69b302328ac008bcf77d3809dd55bf43c4f297/releases/SEN-QUORUMFUNDINGLOSSFORKSHIELD-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4b69b302328ac008bcf77d3809dd55bf43c4f297/releases/SEN-QUORUMFUNDINGLOSSFORKSHIELD-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKSHIELD-001-v0.1.0.zip",
+  "package_sha256": "7f5d6794e55025669aec884819d0d00663ee1ec0d3f6f551db7be6b957d0d067",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find the smallest sets of groups to hold at baseline to meet each regret target for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4b69b302328ac008bcf77d3809dd55bf43c4f297",
+  "archive_bytes": 977150
+}
