@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKBREAKPOINTS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find every activation budget that changes optimal withdrawals or regret for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3af86517e18f48906d95eeb5905a4c2554201ad9/releases/SEN-QUORUMFUNDINGLOSSFORKBREAKPOINTS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3af86517e18f48906d95eeb5905a4c2554201ad9/releases/SEN-QUORUMFUNDINGLOSSFORKBREAKPOINTS-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKBREAKPOINTS-001-v0.1.0.zip",
+  "package_sha256": "5489fb983a909dcdaf06e861deb90c086f97cf021df7e77ed28b3854b87b106f",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find every activation budget that changes optimal withdrawals or regret for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3af86517e18f48906d95eeb5905a4c2554201ad9",
+  "archive_bytes": 1411246
+}
