@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERLOSS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Report which single reviewer losses reduce an offline evidence matching.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/2a90510d3985df615527118abbd7f19f1a80862a/releases/SEN-REVIEWERLOSS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/2a90510d3985df615527118abbd7f19f1a80862a/releases/SEN-REVIEWERLOSS-001/SENTINEL-SEN-REVIEWERLOSS-001-v0.1.0.zip",
+  "package_sha256": "7618516d12604c74880e3d6c23f26f0bb94d4a4417420f9b0593170072bc18e2",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Report which single reviewer losses reduce an offline evidence matching.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "2a90510d3985df615527118abbd7f19f1a80862a",
+  "archive_bytes": 11509
+}
