@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERPAIRS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Identify pairs of individually replaceable reviewers whose simultaneous absence reduces independent offline evidence coverage.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3bf8aec5a0dacf4794f3bfe01b37aa935f7099f2/releases/SEN-REVIEWERPAIRS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3bf8aec5a0dacf4794f3bfe01b37aa935f7099f2/releases/SEN-REVIEWERPAIRS-001/SENTINEL-SEN-REVIEWERPAIRS-001-v0.1.0.zip",
+  "package_sha256": "4997454a1ab5d6d686f5e3dca0edf87e040be0461cbe1c1c0554321967308bef",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Identify pairs of individually replaceable reviewers whose simultaneous absence reduces independent offline evidence coverage.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3bf8aec5a0dacf4794f3bfe01b37aa935f7099f2",
+  "archive_bytes": 12125
+}
