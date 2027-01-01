@@ -1,0 +1,47 @@
+[
+  [
+    [
+      [
+        "A",
+        "r"
+      ],
+      [
+        "A",
+        "s"
+      ],
+      [
+        "B",
+        "t"
+      ]
+    ],
+    {
+      "maximum": 2,
+      "single_losses": [
+        "t"
+      ],
+      "joint_only": [
+        [
+          "r",
+          "s"
+        ]
+      ]
+    }
+  ],
+  [
+    [],
+    {
+      "maximum": 0,
+      "single_losses": [],
+      "joint_only": []
+    }
+  ],
+  [
+    [
+      [
+        "s",
+        false
+      ]
+    ],
+    null
+  ]
+]
