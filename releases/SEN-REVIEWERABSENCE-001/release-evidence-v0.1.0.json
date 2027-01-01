@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERABSENCE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Report the exact distribution of remaining evidence coverage for a fixed number of missing reviewers.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/b3cf231b7864fe6d7107c28b635eeeaf60d4e6e3/releases/SEN-REVIEWERABSENCE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/b3cf231b7864fe6d7107c28b635eeeaf60d4e6e3/releases/SEN-REVIEWERABSENCE-001/SENTINEL-SEN-REVIEWERABSENCE-001-v0.1.0.zip",
+  "package_sha256": "71d3cf187cde9b50265344f24b6b09aa45ee29e8fdc35d7cc10d82c8cd9f31d4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Report the exact distribution of remaining evidence coverage for a fixed number of missing reviewers.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "b3cf231b7864fe6d7107c28b635eeeaf60d4e6e3",
+  "archive_bytes": 11896
+}
