@@ -1,0 +1,19 @@
+{
+  "id": "SEN-QUORUMFUNDINGLOSSFORKRATES-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compare service setup and unit charges against effort for capacity expansion for offline evidence review rounds.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/8af129238636960d7179ec7533aeede33c9c6007/releases/SEN-QUORUMFUNDINGLOSSFORKRATES-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/8af129238636960d7179ec7533aeede33c9c6007/releases/SEN-QUORUMFUNDINGLOSSFORKRATES-001/SENTINEL-SEN-QUORUMFUNDINGLOSSFORKRATES-001-v0.1.0.zip",
+  "package_sha256": "23e43d7c508d7686980f9a6fe9c9e1b44f03537d47528ae5eb58e7e6c200d6d4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compare service setup and unit charges against effort for capacity expansion for offline evidence review rounds.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "8af129238636960d7179ec7533aeede33c9c6007",
+  "archive_bytes": 1046713
+}
