@@ -1,0 +1,58 @@
+[
+  [
+    {
+      "rows": [
+        [
+          "A",
+          "r"
+        ],
+        [
+          "A",
+          "s"
+        ],
+        [
+          "B",
+          "t"
+        ]
+      ],
+      "absent": 1
+    },
+    {
+      "histogram": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "worst_example": [
+        "t"
+      ]
+    }
+  ],
+  [
+    {
+      "rows": [],
+      "absent": 0
+    },
+    {
+      "histogram": [
+        [
+          0,
+          1
+        ]
+      ],
+      "worst_example": []
+    }
+  ],
+  [
+    {
+      "rows": [],
+      "absent": 1
+    },
+    null
+  ]
+]
