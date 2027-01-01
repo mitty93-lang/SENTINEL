@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWEROUTAGE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Calculate backup coverage requirements when any one reviewer is unavailable throughout an offline evidence review.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/55f27fc70cfcec304a16538322de3303dda156e0/releases/SEN-REVIEWEROUTAGE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/55f27fc70cfcec304a16538322de3303dda156e0/releases/SEN-REVIEWEROUTAGE-001/SENTINEL-SEN-REVIEWEROUTAGE-001-v0.1.0.zip",
+  "package_sha256": "874405da76416f8a31d742c3e01aa0ec86651c9439cd6dcdcd980d338732e6cb",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Calculate backup coverage requirements when any one reviewer is unavailable throughout an offline evidence review.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "55f27fc70cfcec304a16538322de3303dda156e0",
+  "archive_bytes": 14546
+}
