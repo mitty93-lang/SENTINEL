@@ -1,0 +1,64 @@
+[
+  [
+    {
+      "rows": [
+        [
+          "A",
+          "1"
+        ],
+        [
+          "B",
+          "2"
+        ]
+      ],
+      "states": [
+        [
+          100,
+          {
+            "1": 100,
+            "2": 50
+          }
+        ]
+      ],
+      "target": 2,
+      "confidence": 90
+    },
+    {
+      "reserve": 1,
+      "before": "1/2",
+      "after": "1"
+    }
+  ],
+  [
+    {
+      "rows": [],
+      "states": [
+        [
+          100,
+          {}
+        ]
+      ],
+      "target": 0,
+      "confidence": 100
+    },
+    {
+      "reserve": 0,
+      "before": "1",
+      "after": "1"
+    }
+  ],
+  [
+    {
+      "rows": [],
+      "states": [
+        [
+          100,
+          {}
+        ]
+      ],
+      "target": 1,
+      "confidence": 100
+    },
+    null
+  ]
+]
