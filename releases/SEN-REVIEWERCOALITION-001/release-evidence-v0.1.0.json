@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERCOALITION-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find every simultaneous reviewer outage of a given size that maximizes backup demand for offline evidence coverage.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ef8d67f4e6c2cdb1f091df9980d8cc6bba8a6f0e/releases/SEN-REVIEWERCOALITION-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ef8d67f4e6c2cdb1f091df9980d8cc6bba8a6f0e/releases/SEN-REVIEWERCOALITION-001/SENTINEL-SEN-REVIEWERCOALITION-001-v0.1.0.zip",
+  "package_sha256": "086008b4785cf06ef04bf6f02e9e80a51f50eb67471e8bcab0ab9da3c780a6d4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find every simultaneous reviewer outage of a given size that maximizes backup demand for offline evidence coverage.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ef8d67f4e6c2cdb1f091df9980d8cc6bba8a6f0e",
+  "archive_bytes": 15086
+}
