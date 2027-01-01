@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERMIXTURE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Model shared availability events in offline evidence review using exact scenario probabilities.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/e752aaa43fa0bf9837a1f60a47f93de3acce989b/releases/SEN-REVIEWERMIXTURE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/e752aaa43fa0bf9837a1f60a47f93de3acce989b/releases/SEN-REVIEWERMIXTURE-001/SENTINEL-SEN-REVIEWERMIXTURE-001-v0.1.0.zip",
+  "package_sha256": "c3529cf5b319304712a5c435cd7fc411466595066b56f771e1af906414c41a3e",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Model shared availability events in offline evidence review using exact scenario probabilities.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "e752aaa43fa0bf9837a1f60a47f93de3acce989b",
+  "archive_bytes": 13277
+}
