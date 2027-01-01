@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERRESERVE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Estimate the minimum number of guaranteed backup reviewers for an offline evidence coverage target.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/3ee3d2e1aa2d78f47ffcca5923032351a9c8ba45/releases/SEN-REVIEWERRESERVE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/3ee3d2e1aa2d78f47ffcca5923032351a9c8ba45/releases/SEN-REVIEWERRESERVE-001/SENTINEL-SEN-REVIEWERRESERVE-001-v0.1.0.zip",
+  "package_sha256": "39e808de0dc431135424bcd3bc3ca047ad6ca280d33c0060eab5d14172120ad4",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Estimate the minimum number of guaranteed backup reviewers for an offline evidence coverage target.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "3ee3d2e1aa2d78f47ffcca5923032351a9c8ba45",
+  "archive_bytes": 14122
+}
