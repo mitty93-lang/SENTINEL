@@ -1,0 +1,19 @@
+{
+  "id": "SEN-WITNESSCOVER-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Certify the largest offline evidence sample with distinct sources and reviewers using a minimum vertex cover.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/bab8f41f167ce5d2c511a9c0389b454946bae6f2/releases/SEN-WITNESSCOVER-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/bab8f41f167ce5d2c511a9c0389b454946bae6f2/releases/SEN-WITNESSCOVER-001/SENTINEL-SEN-WITNESSCOVER-001-v0.1.0.zip",
+  "package_sha256": "b0c54fa5bdf65911f6e3bb77422002359f93e0a45d54ea6f285f8c6389797b72",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Certify the largest offline evidence sample with distinct sources and reviewers using a minimum vertex cover.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "bab8f41f167ce5d2c511a9c0389b454946bae6f2",
+  "archive_bytes": 11476
+}
