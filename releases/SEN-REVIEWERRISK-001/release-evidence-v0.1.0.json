@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERRISK-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Compute an exact evidence coverage distribution from independent reviewer availability assumptions.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/4efc4b8203b45cf1f3273b6e3b87df8c0421ee4f/releases/SEN-REVIEWERRISK-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/4efc4b8203b45cf1f3273b6e3b87df8c0421ee4f/releases/SEN-REVIEWERRISK-001/SENTINEL-SEN-REVIEWERRISK-001-v0.1.0.zip",
+  "package_sha256": "068449d3aea474c423899b4326c4d51511370d72b6228df5874bf2749fcbad01",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Compute an exact evidence coverage distribution from independent reviewer availability assumptions.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "4efc4b8203b45cf1f3273b6e3b87df8c0421ee4f",
+  "archive_bytes": 12243
+}
