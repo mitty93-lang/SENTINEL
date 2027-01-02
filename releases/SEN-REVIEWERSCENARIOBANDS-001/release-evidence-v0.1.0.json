@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERSCENARIOBANDS-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Find all integer coverage percentages covering the most ReviewerPercentile scenarios under individual backup staffing caps.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/f1354a3c743190c3d4736285f64ecbd3c123b1d9/releases/SEN-REVIEWERSCENARIOBANDS-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/f1354a3c743190c3d4736285f64ecbd3c123b1d9/releases/SEN-REVIEWERSCENARIOBANDS-001/SENTINEL-SEN-REVIEWERSCENARIOBANDS-001-v0.1.0.zip",
+  "package_sha256": "31772942d342892cc7492c3c2c56b09231f8e4ed315d0ebff515e6927315a494",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Find all integer coverage percentages covering the most ReviewerPercentile scenarios under individual backup staffing caps.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "f1354a3c743190c3d4736285f64ecbd3c123b1d9",
+  "archive_bytes": 20340
+}
