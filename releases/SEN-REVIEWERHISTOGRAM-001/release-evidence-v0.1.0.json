@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERHISTOGRAM-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Report an anonymous histogram of backup staffing needs under simultaneous outages in offline evidence review.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/ba40e7ec444345c9de80b433a072eea930d664d7/releases/SEN-REVIEWERHISTOGRAM-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/ba40e7ec444345c9de80b433a072eea930d664d7/releases/SEN-REVIEWERHISTOGRAM-001/SENTINEL-SEN-REVIEWERHISTOGRAM-001-v0.1.0.zip",
+  "package_sha256": "c130bce2ca4cd9b84cd04f739eeb18e4a754bf4fd12b74541e2ed42d02d386ad",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Report an anonymous histogram of backup staffing needs under simultaneous outages in offline evidence review.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "ba40e7ec444345c9de80b433a072eea930d664d7",
+  "archive_bytes": 15691
+}
