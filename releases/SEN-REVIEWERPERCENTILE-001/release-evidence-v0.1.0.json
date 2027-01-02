@@ -1,0 +1,19 @@
+{
+  "id": "SEN-REVIEWERPERCENTILE-001",
+  "workstream": "ASSURANCE",
+  "category": "Independent technical assurance",
+  "objective": "Size backup staffing to meet a confidence requirement across a chosen percentage of offline review outage scenarios.",
+  "catalogue_ids": [
+    "SEN-CY-22-04"
+  ],
+  "state": "published_verified",
+  "version": "0.1.0",
+  "source_url": "https://github.com/mitty93-lang/SENTINEL/tree/84b46c1848883bc0dcbbb3ca9a3c7892099ccc92/releases/SEN-REVIEWERPERCENTILE-001/v0.1.0",
+  "package_url": "https://github.com/mitty93-lang/SENTINEL/blob/84b46c1848883bc0dcbbb3ca9a3c7892099ccc92/releases/SEN-REVIEWERPERCENTILE-001/SENTINEL-SEN-REVIEWERPERCENTILE-001-v0.1.0.zip",
+  "package_sha256": "005a3c51c82c3e72d3ff61f6a9c08367b9603144bb18beeb0c88d687eed1e8a0",
+  "tests": "3 CLI fixtures from clean archive",
+  "coverage": "Size backup staffing to meet a confidence requirement across a chosen percentage of offline review outage scenarios.",
+  "license": "LicenseRef-NULLIFY-Attribution-1.0",
+  "artifact_commit": "84b46c1848883bc0dcbbb3ca9a3c7892099ccc92",
+  "archive_bytes": 16163
+}
