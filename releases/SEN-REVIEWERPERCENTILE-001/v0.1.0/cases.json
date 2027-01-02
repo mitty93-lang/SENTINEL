@@ -1,0 +1,94 @@
+[
+  [
+    {
+      "rows": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ],
+      "states": [
+        [
+          100,
+          {
+            "x": 100,
+            "y": 0
+          }
+        ]
+      ],
+      "target": 2,
+      "confidence": 100,
+      "lost": 1,
+      "percent": 50
+    },
+    {
+      "backups": 1,
+      "covered": 1,
+      "groups": 2
+    }
+  ],
+  [
+    {
+      "rows": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ],
+      "states": [
+        [
+          100,
+          {
+            "x": 100,
+            "y": 0
+          }
+        ]
+      ],
+      "target": 2,
+      "confidence": 100,
+      "lost": 1,
+      "percent": 51
+    },
+    {
+      "backups": 2,
+      "covered": 2,
+      "groups": 2
+    }
+  ],
+  [
+    {
+      "rows": [
+        [
+          "a",
+          "x"
+        ],
+        [
+          "b",
+          "y"
+        ]
+      ],
+      "states": [
+        [
+          100,
+          {
+            "x": 100,
+            "y": 0
+          }
+        ]
+      ],
+      "target": 2,
+      "confidence": 100,
+      "lost": 1,
+      "percent": 101
+    },
+    null
+  ]
+]
